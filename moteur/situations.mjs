@@ -14,21 +14,24 @@ export const SITUATIONS = {
 // Combos qui comptent dans le score des stuffs (le corps à corps n'y compte pas, choix du joueur).
 export const SITUATIONS_SCORE = ['T1_13', 'T1_12', 'T2_22', 'T2_23'];
 
-const t1 = (pa, mp) => etatInitial({ pos: { X: [0, 0], M: mp }, tf: [], pa, pm: 3, log: [{ type: 'depart', pos: { X: [0, 0], M: mp }, pa }] });
+const t1 = (pa, mp, pm = 3) => etatInitial({ pos: { X: [0, 0], M: mp }, tf: [], pa, pm, log: [{ type: 'depart', pos: { X: [0, 0], M: mp }, pa }] });
 
+// Dofus Abyssal (niveau 200, ✅ règle du joueur, 29/11/2026) : en début de tour, +1 PM si aucun ennemi n'est au contact,
+// sinon +1 PA. Combos notés (monstre à distance) : 4 PM au lieu de 3 ; corps à corps : +1 PA (13 et 23 PA).
+// { abyssal: true } : départs d'un stuff qui porte l'Abyssal. Sans option : comme avant.
 // Tous les départs d'une recherche.
-export function departsSituation(cle) {
+export function departsSituation(cle, { abyssal = false } = {}) {
   const s = SITUATIONS[cle];
-  if (s.type === 'T1') return CASES_MONSTRE_4.map((mp) => t1(s.pa, mp));
-  if (s.type === 'T2') return departsT2(s.pa, CASES_MONSTRE_4);
-  return [departCorpsACorps(s.pa, { t2: s.type === 'CAC_T2' })];
+  if (s.type === 'T1') return CASES_MONSTRE_4.map((mp) => t1(s.pa, mp, abyssal ? 4 : 3));
+  if (s.type === 'T2') return departsT2(s.pa, CASES_MONSTRE_4, abyssal ? 4 : 3);
+  return [departCorpsACorps(s.pa + (abyssal ? 1 : 0), { t2: s.type === 'CAC_T2' })];
 }
 // Le départ d'un combo trouvé (case du monstre donnée), pour le rejouer.
-export function departCombo(cle, caseMonstre) {
+export function departCombo(cle, caseMonstre, { abyssal = false } = {}) {
   const s = SITUATIONS[cle];
-  if (s.type === 'T1') return t1(s.pa, caseMonstre);
-  if (s.type === 'T2') return departsT2(s.pa, [caseMonstre])[0];
-  return departCorpsACorps(s.pa, { t2: s.type === 'CAC_T2' });
+  if (s.type === 'T1') return t1(s.pa, caseMonstre, abyssal ? 4 : 3);
+  if (s.type === 'T2') return departsT2(s.pa, [caseMonstre], abyssal ? 4 : 3)[0];
+  return departCorpsACorps(s.pa + (abyssal ? 1 : 0), { t2: s.type === 'CAC_T2' });
 }
 // Actions rejouables à partir du journal d'un état (sorts et marches).
 export function actionsDuJournal(log) {

@@ -1,5 +1,5 @@
 // Page « Dégâts des sorts » : chaque sort avec le stuff et les résistances choisis, et la Synchro par niveau.
-import { $, nf, echap, entete, lire, garder, charger, ligne, panneauResist, NOM_EL, COULEUR_EL } from './commun.js';
+import { $, nf, echap, entete, lire, garder, charger, ligne, panneauResist, NOM_EL, COULEUR_EL, versionSako, dossierVoies, basculeSako, aSansSako } from './commun.js';
 import { degatsSynchro } from './formule.mjs';
 
 entete('sorts.html');
@@ -16,7 +16,7 @@ const LIGNES = [
 ];
 const ORDRE_EL = { T: 0, F: 1, E: 2, A: 3 };
 
-let SORTS, SYN, idx, V, resist, stuff = lire('stuff', 'offensif');
+let SORTS, SYN, idx, V, resist, stuff = lire('stuff', 'offensif'), sako = versionSako();
 const voieChoisie = () => $('voie').value;
 
 async function init() {
@@ -30,7 +30,11 @@ async function init() {
   resist = panneauResist($('resist'), (r) => { resist = r; maj(); }, { ouvert: false })();
   await chargerVoie();
 }
-async function chargerVoie() { V = await charger(`data/voies/${voieChoisie()}.json`); maj(); }
+// Version sans Sakochère : Terre-Feu seulement (29/11/2026) ; les autres voies n'ont que la version avec Sakochère.
+async function chargerVoie() {
+  basculeSako($('sako'), sako, async (v) => { sako = v; await chargerVoie(); }, voieChoisie());
+  V = await charger(`${dossierVoies(aSansSako(voieChoisie()) ? sako : 'avec')}/${voieChoisie()}.json`); maj();
+}
 
 function maj() {
   if (!['offensif', 'equilibre'].includes(stuff)) stuff = 'offensif';

@@ -1,0 +1,175 @@
+{
+ "fetchedAt": "2026-11-29T03:05:15.965Z",
+ "source": "https://api.dofusdb.fr",
+ "count": 24,
+ "data": [
+  {
+   "dofus": 694,
+   "nomDofus": "Dofus Pourpre",
+   "sort": 8395,
+   "nom": "Pourpre Profond",
+   "description": "{{spell,8395,1::Pourpre Profond}} :\n• Lorsque le porteur est attaqué, il gagne 1% de dommages finaux pendant 2 tours (cumulable 10 fois)."
+  },
+  {
+   "dofus": 737,
+   "nomDofus": "Dofus Émeraude",
+   "sort": 8393,
+   "nom": "Vert Émeraude",
+   "description": "{{spell,8393,1::Vert Émeraude}} :\n• Lorsque le porteur termine son tour, il gagne 100% de son niveau en bouclier pendant 1 tour pour chaque ennemi à son contact. Les effets sont réduits de moitié si l'ennemi est une invocation."
+  },
+  {
+   "dofus": 739,
+   "nomDofus": "Dofus Turquoise",
+   "sort": 5952,
+   "nom": "Bleu Turquoise",
+   "description": "{{spell,5952,1::Bleu Turquoise}} :\n• Lorsque le porteur effectue un coup critique, il gagne 1% de dommages finaux pendant 3 tours (cumulable 10 fois)."
+  },
+  {
+   "dofus": 972,
+   "nomDofus": "Dofus Cawotte",
+   "sort": 8418,
+   "nom": "Sagesse Wabbit",
+   "description": "{{spell,8418,1::Sagesse Wabbit}} :\n• Lorsque le porteur subit une tentative de retrait de PA ou de PM, il gagne 25 Esquive PA ou 25 Esquive PM pendant 1 tour (cumulable 1 fois, partagé entre les effets)."
+  },
+  {
+   "dofus": 6980,
+   "nomDofus": "Dofus Vulbis",
+   "sort": 8396,
+   "nom": "Rouge Vermeil",
+   "description": "{{spell,8396,1::Rouge Vermeil}} :\n• À chaque début de tour, le porteur gagne 10% de dommages finaux s'il n'a subi aucune attaque ennemie depuis son précédent tour de jeu. Sinon, il gagne 20 de Tacle."
+  },
+  {
+   "dofus": 7112,
+   "nomDofus": "Dofus Tacheté",
+   "sort": 18888,
+   "nom": "Harmonie de Pandala",
+   "description": "{{spell,18888,1::Harmonie de Pandala}} :\n• Lorsque le porteur occasionne des dommages durant son tour de jeu, lui et ses alliés porteurs du {{item,23408::Dorigami}} gagnent 20 de Dommages pendant 1 tour (cumulable 1 fois).\n• S'il n'en occasionne pas, lui et ses alliés porteurs du {{item,23237::Domakuro}} gagnent 100% de son niveau en bouclier pendant 1 tour."
+  },
+  {
+   "dofus": 7114,
+   "nomDofus": "Dofus Ébène",
+   "sort": 18629,
+   "nom": "Noir Ébène",
+   "description": "{{spell,18629,1::Noir Ébène}} :\n• Lorsque le porteur attaque en mêlée durant son tour, il gagne 2% de dommages à distance, et s'il attaque à distance, il gagne 2% de dommages en mêlée pendant 3 tours (cumulable 5 fois).\n• Déclencher les 2 effets dans le tour permet à la prochaine attaque d'appliquer un poison de 16 dans son élément pendant 2 tours (cumulable 2 fois).\n• Le temps de relance du poison est de 2 tours, mais peut être réinitialisé si la cible est achevée."
+  },
+  {
+   "dofus": 7115,
+   "nomDofus": "Dofus Ivoire",
+   "sort": 18665,
+   "nom": "Blanc Ivoire",
+   "description": "{{spell,18665,1::Blanc Ivoire}} :\n• Le porteur réduit de 50% les dommages d'une attaque sur 5. Les effets d'interception et de partage de dommages sont incompatibles."
+  },
+  {
+   "dofus": 7754,
+   "nomDofus": "Dofus Ocre",
+   "sort": 8394,
+   "nom": "Jaune Ocre",
+   "description": "{{spell,8394,1::Jaune Ocre}} :\n• À chaque début de tour, le porteur gagne 1 PA s'il n'a subi aucune attaque ennemie depuis son précédent tour de jeu. Sinon, il gagne 20 de Fuite."
+  },
+  {
+   "dofus": 8698,
+   "nomDofus": "Dofus Nébuleux",
+   "sort": 5454,
+   "nom": "Rêve Nébuleux",
+   "description": "{{spell,5454,1::Rêve Nébuleux}} :\n• Les tours impairs, le porteur sacrifie 10% de soins finaux pour gagner 20% de dommages finaux.\n• Les tours pairs, il sacrifie 10% de dommages finaux pour gagner 20% de soins finaux."
+  },
+  {
+   "dofus": 16061,
+   "nomDofus": "Dofus des Veilleurs",
+   "sort": 5453,
+   "nom": "Veille Dimensionnelle",
+   "description": "{{spell,5453,1::Veille Dimensionnelle}} :\n• Lorsque le porteur termine son tour, il soigne ses alliés alignés avec lui de 7% de leur vie."
+  },
+  {
+   "dofus": 17078,
+   "nomDofus": "Dokoko",
+   "sort": 6149,
+   "nom": "Le Singe et la Lune",
+   "description": "{{spell,6149,1::Le Singe et la Lune}} :\n• Tous les 3 tours à partir du tour 3, le porteur est soigné de 10% de sa vie."
+  },
+  {
+   "dofus": 18043,
+   "nomDofus": "Dofus Abyssal",
+   "sort": 6828,
+   "nom": "Descente aux Abysses",
+   "description": "{{spell,6828,1::Descente aux Abysses}} :\n• À chaque début de tour, le porteur gagne 1 PM si aucun ennemi n'est à son contact. Sinon, il gagne 1 PA."
+  },
+  {
+   "dofus": 19398,
+   "nomDofus": "Dofus Forgelave",
+   "sort": 10164,
+   "nom": "Forge du Volcan",
+   "description": "{{spell,10164,1::Forge du Volcan}} :\n• Le porteur gagne 100% de son niveau en bouclier selon les effets qu'il subit d'un ennemi (1 fois par type d'effet par tour) :\n • Dommages de poussée\n • Attirance ou poussée\n • Échange de positions, téléportation ou téléportail\n • Portage Pandawa"
+  },
+  {
+   "dofus": 19629,
+   "nomDofus": "Dofus Argenté",
+   "sort": 18674,
+   "nom": "Souvenir d'Argent",
+   "description": "{{spell,18674,1::Souvenir d'Argent}} :\n• Lorsque le porteur descend sous les 20% de sa vie, il est soigné de 20% de sa vie au début de son prochain tour (1 fois par combat)."
+  },
+  {
+   "dofus": 20286,
+   "nomDofus": "Dofus Argenté Scintillant",
+   "sort": 18672,
+   "nom": "Promesse d'Argent",
+   "description": "{{spell,18672,1::Promesse d'Argent}} :\n• Lorsque le porteur descend sous les 20% de sa vie, il est soigné de 30% de sa vie et gagne 20% de dommages finaux pendant 1 tour au début de son prochain tour (1 fois par combat)."
+  },
+  {
+   "dofus": 20987,
+   "nomDofus": "Dofus Cacao",
+   "sort": 12344,
+   "nom": "Bénédiction chocolatée",
+   "description": "{{spell,12344,1::Bénédiction chocolatée}} :\n• Lorsque le porteur est attaqué à distance en étant au contact d'un ennemi, il gagne 35% de son niveau en bouclier pendant 1 tour au début de son prochain tour."
+  },
+  {
+   "dofus": 23237,
+   "nomDofus": "Domakuro",
+   "sort": 17006,
+   "nom": "Rivière d'Encre",
+   "description": "{{spell,17006,1::Rivière d'Encre}} :\n• À chaque fin de tour sur les 4 premiers tours, le porteur et ses invocations gagnent jusqu'à 16 Dommages jusqu'à la fin du combat.\n• Ce bonus est réduit à chaque fois que le porteur attaque un ennemi durant son tour :\n • Aucune attaque : 16 Dommages.\n • 1 attaque : 8 Dommages.\n • 2 attaques et plus : 0 Dommages."
+  },
+  {
+   "dofus": 23408,
+   "nomDofus": "Dorigami",
+   "sort": 17307,
+   "nom": "Tigre de Papier",
+   "description": "{{spell,17307,1::Tigre de Papier}} :\n• À chaque début de tour sur les 5 premiers tours, le porteur gagne 100% de son niveau en bouclier pendant 1 tour.\n• Sur ces 5 premiers tours, si le porteur achève un ennemi durant son tour de jeu, il gagne un bouclier pendant 2 tours selon la nature de l'ennemi :\n • Invocation : 100% de son niveau en bouclier (cumulable 4 fois).\n • Combattant : 300% de son niveau en bouclier (cumulable 2 fois)."
+  },
+  {
+   "dofus": 26066,
+   "nomDofus": "Dofus du Cauchemar",
+   "sort": 20981,
+   "nom": "Éternel Cauchemar",
+   "description": "{{spell,20981,1::Éternel Cauchemar}} :\n• Bouclier Bontarien : lorsque le porteur est désenvoûté ou entravé, il gagne 100% de son niveau en bouclier pour 1 tour.\n• Puissance Brâkmarienne : lorsque le porteur occasionne ou subit des dommages de poussée, il gagne 100 de Puissance pour 1 tour. \n• Œil du Cauchemar : si le porteur déclenche les 2 effets dans le même tour, les dommages qu'il occasionne et subit sont augmentés de 10% pendant 1 tour.\n• Les effets ne peuvent être déclenchés qu'une seule fois par tour."
+  },
+  {
+   "dofus": 29135,
+   "nomDofus": "Dofus Verdoyant",
+   "sort": 28364,
+   "nom": "Dofus Verdoyant",
+   "description": ""
+  },
+  {
+   "dofus": 29136,
+   "nomDofus": "Dofus Sylvestre",
+   "sort": 28516,
+   "nom": "Garde Champêtre",
+   "description": "{{spell,28516,1::Garde Champêtre}} :\n• Le porteur gagne 8 de Puissance pendant 2 tours pour chaque PM qu'il utilise.\n• S'il n'a utilisé aucun PM durant son tour, il est soigné de 8% de sa vie."
+  },
+  {
+   "dofus": 30356,
+   "nomDofus": "Jyfus",
+   "sort": 30679,
+   "nom": "Jyfus",
+   "description": ""
+  },
+  {
+   "dofus": 31794,
+   "nomDofus": "Dofoozbz",
+   "sort": 31607,
+   "nom": "Éclosion Explosive",
+   "description": "{{spell,31607,1::Éclosion Explosive}} :\n• Lorsqu'une invocation du porteur est attaquée, le porteur gagne 1% de dommages finaux pendant 2 tours (cumulable 10 fois).\n• Si elle est achevée par un ennemi, le porteur occasionne 10 dommages dans son meilleur élément aux ennemis dans un cercle de taille 2 autour d'elle."
+  }
+ ]
+}

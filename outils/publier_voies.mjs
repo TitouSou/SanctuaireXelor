@@ -7,6 +7,8 @@
 // joueur, avec le statut « vérifié en jeu ». S'il fait mieux, on publie le nouveau combo « simulé », et le combo
 // vérifié reste à côté (verifieEnJeu), recalculé sur le même stuff.
 // Usage :  node outils/publier_voies.mjs [--cible <dossier>]
+//          node outils/publier_voies.mjs --sans-sako   (28/11/2026) : stuffs sans Sakochère, de outils/resultats/voies-sans-sako/
+//          vers site/data/voies-sans-sako/ (mêmes règles, combos Terre-Feu vérifiés en jeu compris).
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +19,8 @@ import { SP } from '../moteur/sorts.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const iC = process.argv.indexOf('--cible'); // --cible <dossier> : publier ailleurs (essais)
-const SOURCE = join(HERE, 'resultats', 'voies'), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', 'voies');
+const SANS_SAKO = process.argv.includes('--sans-sako'), NOM_DOSSIER = SANS_SAKO ? 'voies-sans-sako' : 'voies';
+const SOURCE = join(HERE, 'resultats', NOM_DOSSIER), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', NOM_DOSSIER);
 mkdirSync(CIBLE, { recursive: true });
 const PROFILS = ['offensif', 'equilibre'];
 

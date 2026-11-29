@@ -4,7 +4,7 @@
   "F",
   "E"
  ],
- "date": "2026-11-26",
+ "date": "2026-11-29",
  "statut": "simulé",
  "format": 2,
  "reglages": {
@@ -41,7 +41,7 @@
     "dofus2": "Dofus Turquoise",
     "dofus3": "Dofus Pourpre",
     "dofus4": "Joueur majeur",
-    "dofus5": "Pugiliste",
+    "dofus5": "Ravageur Eau majeur",
     "dofus6": "Puissant majeur"
    },
    "panoplies": [
@@ -50,8 +50,8 @@
     "Panoplie du frigostien approximatif 2"
    ],
    "points": {
-    "int": 175,
-    "cha": 335
+    "int": 205,
+    "cha": 318
    },
    "pa": 12,
    "pm": 6,
@@ -69,36 +69,36 @@
    "ecartElements": "F/E : 10 % d'écart (maximum 10 %)",
    "stats": {
     "fo": 210,
-    "int": 695,
-    "cha": 645,
+    "int": 725,
+    "cha": 628,
     "agi": 520,
     "pui": 290,
     "doT": 27,
     "doF": 86,
-    "doE": 56,
+    "doE": 68,
     "doA": 86,
     "doN": 27,
-    "crit": 80,
+    "crit": 86,
     "doCrit": 122,
     "sorts": 0,
     "dist": 0,
-    "melee": 6,
+    "melee": 0,
     "armes": 0,
     "doPou": 8,
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4707,
-    "T1_12": 4258,
-    "T2_22": 6575,
-    "T2_23": 6727
+    "T1_13": 4689,
+    "T1_12": 4232,
+    "T2_22": 6574,
+    "T2_23": 6719
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5567,
+   "score": 5554,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -394,7 +394,7 @@
      }
     ],
     "degats": {
-     "offensif": 4707
+     "offensif": 4689
     },
     "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
     "statut": "simulé"
@@ -472,7 +472,7 @@
      }
     ],
     "degats": {
-     "offensif": 4258
+     "offensif": 4232
     },
     "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
     "statut": "simulé"
@@ -570,7 +570,7 @@
      }
     ],
     "degats": {
-     "offensif": 6575
+     "offensif": 6574
     },
     "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
     "statut": "simulé"
@@ -672,7 +672,7 @@
      }
     ],
     "degats": {
-     "offensif": 6727
+     "offensif": 6719
     },
     "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
     "statut": "simulé"
@@ -1121,7 +1121,7 @@
      }
     ],
     "degats": {
-     "offensif": 4250
+     "offensif": 4224
     },
     "trouveAvec": "corps à corps (Katana de Spiritueur)",
     "statut": "simulé"
@@ -1219,7 +1219,7 @@
      }
     ],
     "degats": {
-     "offensif": 6578
+     "offensif": 6577
     },
     "trouveAvec": "corps à corps (Katana de Spiritueur)",
     "statut": "simulé"
@@ -1409,7 +1409,7 @@
   }
  },
  "moyenne": {
-  "offensif": 5567,
+  "offensif": 5554,
   "equilibre": 4979
  },
  "offensifArme": {
@@ -1490,12 +1490,12 @@
  "stuffsTurquoise": {
   "date": "2026-11-26",
   "regle": "5 PM si au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur 6 PM",
-  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste (Turquoise autorisé)",
+  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste, Pugiliste, Impétueux, Barbare, Ciseaux du Destin (Turquoise autorisé)",
   "offensif": {
    "pm": 6,
-   "score6": 5566,
+   "score6": 5554,
    "score5": 5654,
-   "publieAvant": 5399,
+   "publieAvant": 5554,
    "jeu": "combos publiés de l'Offensif",
    "methode": "rapide"
   },
@@ -1503,7 +1503,7 @@
    "pm": 6,
    "score6": 4979,
    "score5": 4877,
-   "publieAvant": 4797,
+   "publieAvant": 4979,
    "jeu": "combos publiés de l'Offensif",
    "methode": "rapide"
   }

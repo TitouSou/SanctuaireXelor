@@ -8,10 +8,14 @@
 // variantes qui vont avec. Les dégâts de chaque combo sont recalculés avec le nouveau stuff, dans l'ordre des coups
 // (Dofus Turquoise, outils/degats.mjs, comboOrdonne), et doivent retrouver ceux de l'optimiseur.
 // Usage :  node outils/appliquer_stuffs.mjs [--essai]   (--essai : affiche sans rien écrire)
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+//          node outils/appliquer_stuffs.mjs --sans-sako [--essai]   (28/11/2026) : stuffs sans Sakochère (stuffs-sans-sako-pm6/,
+//          -pm5/), écrits à part dans outils/resultats/voies-sans-sako/<voie>.json ; outils/resultats/voies/ n'est pas touché.
+//          Un stuff publié qui ne porte pas la Sakochère (les deux stuffs Eau) est repris tel quel.
+//          Terre-Feu seulement (VOIES_SANS_SAKO, choix du joueur du 29/11/2026).
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VOIES, comboOrdonne, combo } from './degats.mjs';
+import { VOIES, comboOrdonne, combo, lignesComparables } from './degats.mjs';
 import { lireArme, TYPES_ARMES, comboJouableAvec } from '../moteur/armes.mjs';
 import { SITUATIONS, SITUATIONS_SCORE, departCombo } from '../moteur/situations.mjs';
 import { creerSimulateur } from '../moteur/simulateur.mjs';
@@ -19,7 +23,14 @@ import { SP } from '../moteur/sorts.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const R = join(HERE, 'resultats', 'voies'), SITE_VOIES = join(HERE, '..', 'site', 'data', 'voies');
-const ESSAI = process.argv.includes('--essai');
+// Objets exclus du mode « sans » : lus dans outils/optimiseur_stuff.mjs (EXCLUS_SANS), pour ne jamais retenir un stuff
+// calculé avant qu'un objet soit banni (Pugiliste, 28/11/2026).
+const EXCLUS_SANS = new RegExp(/const EXCLUS_SANS = \/(.*)\/i;/.exec(readFileSync(join(HERE, 'optimiseur_stuff.mjs'), 'utf8'))[1], 'i');
+const ESSAI = process.argv.includes('--essai'), SANS_SAKO = process.argv.includes('--sans-sako');
+const DOSSIER_PM = (tag) => join(R, SANS_SAKO ? `stuffs-sans-sako-${tag}` : `stuffs-${tag}`);
+const SORTIE = SANS_SAKO ? join(HERE, 'resultats', 'voies-sans-sako') : R;
+if (SANS_SAKO) mkdirSync(SORTIE, { recursive: true });
+const porteSako = (o) => Object.values(o || {}).includes('Sakochère');
 const SEUIL_5PM = 0.05, PROFILS = ['offensif', 'equilibre'], NOM = { offensif: 'Offensif', equilibre: 'Équilibré' };
 const lire = (f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
 const ITEMS = JSON.parse(readFileSync(join(HERE, '..', 'data', 'current', 'items.json'), 'utf8')).data;
@@ -38,21 +49,31 @@ function degatsFiche(cle, f, stats, A) {
   if ((f.coups || []).length && !Af) throw new Error(`${cle} : arme du combo introuvable (${f.arme})`);
   const sim = creerSimulateur({ stats, opt: { tacle: !!SITUATIONS[cle].tacle }, arme: Af });
   const d = departCombo(cle, f.caseMonstre), l = sim.lignesCombo(d, f.actions), seq = sim.sequenceCombo(d, f.actions);
-  const tri = (o) => JSON.stringify(Object.entries(o).sort());
-  if (tri(l) !== tri(f.lignes)) throw new Error(`${cle} : le combo rejoué ne retrouve pas ses lignes`);
+  if (lignesComparables(l) !== lignesComparables(f.lignes)) throw new Error(`${cle} : le combo rejoué ne retrouve pas ses lignes`);
   if (Math.abs(seq.length - Object.values(l).reduce((a, b) => a + b, 0)) > 0) throw new Error(`${cle} : ordre des coups incomplet`);
   return { total: comboOrdonne(seq, stats, null, A), sansTurquoise: combo(l, stats, null, A) };
 }
 
 const bilan = [];
 let erreurs = 0;
-for (const voie of Object.keys(VOIES)) {
+// Version sans Sakochère : Terre-Feu seulement (choix du joueur, 29/11/2026 : c'est la voie qu'il joue).
+const VOIES_SANS_SAKO = ['terre-feu'];
+for (const voie of SANS_SAKO ? VOIES_SANS_SAKO : Object.keys(VOIES)) {
   const fr = join(R, `${voie}.json`), r = lire(fr), pub = lire(join(SITE_VOIES, `${voie}.json`));
   if (!r || !pub || r.format !== 2 || pub.format !== 2) { console.log(`${voie} : résultats introuvables ou pas au format 2`); erreurs++; continue; }
   const nouveau = { combos: {}, corpsACorps: {}, stuffs: {}, armes: {}, variantes: {}, moyenne: {} }, choix = {};
   for (const p of PROFILS) {
-    const p6 = lire(join(R, 'stuffs-pm6', `${voie}.${p}.json`)), p5 = lire(join(R, 'stuffs-pm5', `${voie}.${p}.json`));
+    if (SANS_SAKO && !porteSako(pub.stuffs[p].objets)) {
+      // Stuff sans Sakochère déjà publié (Kokulte en Eau) : repris tel quel, avec ses combos, son corps à corps et ses variantes.
+      for (const g of Object.keys(nouveau)) nouveau[g][p] = r[g][p];
+      choix[p] = { inchange: true, pm: r.stuffs[p].pm, publieAvant: pub.stuffs[p].score, familier: r.stuffs[p].objets.familier };
+      bilan.push(`${voie.padEnd(9)} ${NOM[p].padEnd(9)} ${String(pub.stuffs[p].score).padStart(5)} : inchangé (pas de Sakochère : ${r.stuffs[p].objets.familier})`);
+      continue;
+    }
+    const p6 = lire(join(DOSSIER_PM('pm6'), `${voie}.${p}.json`)), p5 = lire(join(DOSSIER_PM('pm5'), `${voie}.${p}.json`));
     if (!p6?.ok) { console.log(`${voie} ${NOM[p]} : pas de stuff à 6 PM`); erreurs++; continue; }
+    const exclus = [p6, p5].filter((x) => x?.ok).flatMap((x) => Object.values(x.best.objets)).filter((o) => EXCLUS_SANS.test(o));
+    if (exclus.length) { console.log(`${voie} ${NOM[p]} : résultat calculé avec un objet exclu depuis (${[...new Set(exclus)].join(', ')}) : à recalculer`); erreurs++; continue; }
     const b6 = p6.best, b5 = p5?.ok ? p5.best : null, garde5 = !!b5 && b5.score >= b6.score * (1 + SEUIL_5PM), b = garde5 ? b5 : b6;
     // Jeu de combos sur lequel le stuff a été noté.
     const nomJeu = b.combosRetenus?.nom;
@@ -102,11 +123,14 @@ for (const voie of Object.keys(VOIES)) {
     } catch (e) { console.log(e.message); erreurs++; }
   }
   if (Object.keys(nouveau.stuffs).length !== 2) continue;
+  const regle = '5 PM si au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur 6 PM';
   const sortie = { ...r, date: new Date().toISOString().slice(0, 10), ...nouveau,
-    stuffsTurquoise: { date: '2026-11-26', regle: '5 PM si au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur 6 PM',
-      mode: 'sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste (Turquoise autorisé)', ...choix } };
-  if (!ESSAI) writeFileSync(fr, JSON.stringify(sortie, null, 1));
+    ...(SANS_SAKO ? { stuffsSansSako: { date: new Date().toISOString().slice(0, 10), regle: `${regle} sans Sakochère`,
+      mode: 'sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste, Pugiliste, Impétueux, Barbare, Ciseaux du Destin, Sakochère, Kwaltess, Kougnard, Monture du Vénérable ; montures autorisées', ...choix } }
+      : { stuffsTurquoise: { date: '2026-11-26', regle, mode: 'sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste, Pugiliste, Impétueux, Barbare, Ciseaux du Destin (Turquoise autorisé)', ...choix } }) };
+  if (!ESSAI) writeFileSync(join(SORTIE, `${voie}.json`), JSON.stringify(sortie, null, 1));
 }
 console.log(bilan.join('\n'));
-console.log(erreurs ? `${erreurs} erreur(s) : rien n'est fiable, à corriger` : ESSAI ? 'essai : rien écrit' : 'stuffs appliqués dans outils/resultats/voies/ ; reste à lancer outils/publier_voies.mjs');
+console.log(erreurs ? `${erreurs} erreur(s) : rien n'est fiable, à corriger` : ESSAI ? 'essai : rien écrit'
+  : `stuffs appliqués dans ${SORTIE} ; reste à lancer outils/publier_voies.mjs${SANS_SAKO ? ' --sans-sako' : ''}`);
 process.exit(erreurs ? 1 : 0);

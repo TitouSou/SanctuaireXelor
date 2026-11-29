@@ -11,18 +11,24 @@ import { SITUATIONS, departsSituation, departCombo, actionsDuJournal } from '../
 const [fSpec, fSortie] = process.argv.slice(2);
 const spec = JSON.parse(readFileSync(fSpec, 'utf8'));
 const sit = SITUATIONS[spec.situation];
-const bannis = new Set([...(spec.bannis || []), 'Paradoxe', 'Faille', 'Glas']); // sans Cadran sur le plateau ; Glas : niveau 200
+// Glas (niveau 200) : banni au niveau 199 ; autorisé si spec.niveau vaut 200 (29/11/2026, outils/pilote_voies.mjs --niveau 200).
+const bannis = new Set([...(spec.bannis || []), 'Paradoxe', 'Faille', ...(spec.niveau === 200 ? [] : ['Glas'])]); // sans Cadran sur le plateau
 const sim = creerSimulateur({ stats: spec.stats, sorts: Object.keys(SP).filter((k) => !bannis.has(k)), opt: { tacle: !!sit.tacle }, arme: spec.arme || null });
 const t0 = Date.now();
-const best = sim.search(departsSituation(spec.situation), { beam: spec.beam || 4000 });
+// Abyssal (niveau 200, 29/11/2026) : spec.abyssal → 4 PM (combos notés) ou +1 PA (corps à corps).
+const AB = { abyssal: !!spec.abyssal };
+const best = sim.search(departsSituation(spec.situation, AB), { beam: spec.beam || 4000 });
 const caseMonstre = best.log[0].pos.M;
 const actions = actionsDuJournal(best.log);
 // Contrôle : le combo se rejoue à l'identique depuis son départ.
-const rejoue = sim.rejouer(departCombo(spec.situation, caseMonstre), actions);
+const rejoue = sim.rejouer(departCombo(spec.situation, caseMonstre, AB), actions);
 if (Math.abs(rejoue.dmg - best.dmg) > 1e-6) throw new Error(`Rejeu différent : ${rejoue.dmg} au lieu de ${best.dmg}`);
 writeFileSync(fSortie, JSON.stringify({
   situation: spec.situation, degats: best.dmg, load: best.load, caseMonstre, actions,
-  lignes: sim.lignesCombo(departCombo(spec.situation, caseMonstre), actions),
+  lignes: sim.lignesCombo(departCombo(spec.situation, caseMonstre, AB), actions),
+  // Ordre des coups (29/11/2026) : nécessaire pour noter un stuff avec le Dofus Turquoise (niveau 200).
+  // (et, au niveau 200, mêlée ou distance pour chaque coup : Ébène, % mêlée / distance coup par coup)
+  ...sim.sequenceDetaillee(departCombo(spec.situation, caseMonstre, AB), actions), ...(spec.abyssal ? { abyssal: true } : {}),
   paRestants: best.pa, journal: formaterLog(best.log), duree: (Date.now() - t0) / 1000,
   arme: best.log.some((l) => l.sort === 'Arme') ? spec.arme.nom : null,
   coups: best.log.filter((l) => l.sort === 'Arme').map((l) => l.coup),

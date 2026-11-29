@@ -4,7 +4,7 @@
   "E",
   "A"
  ],
- "date": "2026-11-26",
+ "date": "2026-11-29",
  "statut": "simulé",
  "format": 2,
  "reglages": {
@@ -42,7 +42,7 @@
     "dofus3": "Puissant majeur",
     "dofus4": "Dofus Pourpre",
     "dofus5": "Savant majeur",
-    "dofus6": "Pugiliste"
+    "dofus6": "Joueur majeur"
    },
    "panoplies": [
     "Panoplie de Padgref 3",
@@ -50,8 +50,8 @@
     "Panoplie du frigostien approximatif 2"
    ],
    "points": {
-    "cha": 355,
-    "agi": 135
+    "cha": 335,
+    "agi": 175
    },
    "pa": 12,
    "pm": 6,
@@ -70,35 +70,35 @@
    "stats": {
     "fo": 210,
     "int": 580,
-    "cha": 605,
-    "agi": 655,
+    "cha": 645,
+    "agi": 695,
     "pui": 290,
     "doT": 27,
     "doF": 86,
     "doE": 56,
     "doA": 86,
     "doN": 27,
-    "crit": 80,
+    "crit": 86,
     "doCrit": 122,
     "sorts": 0,
     "dist": 0,
-    "melee": 6,
+    "melee": 0,
     "armes": 0,
     "doPou": 8,
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4451,
-    "T1_12": 4183,
-    "T2_22": 6226,
-    "T2_23": 6466
+    "T1_13": 4418,
+    "T1_12": 4161,
+    "T2_22": 6212,
+    "T2_23": 6445
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5332,
+   "score": 5309,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -398,7 +398,7 @@
      }
     ],
     "degats": {
-     "offensif": 4451
+     "offensif": 4418
     },
     "trouveAvec": "Marteau du Glouragan (faisceau 4000)",
     "statut": "simulé"
@@ -480,7 +480,7 @@
      }
     ],
     "degats": {
-     "offensif": 4183
+     "offensif": 4161
     },
     "trouveAvec": "Marteau du Glouragan (faisceau 4000)",
     "statut": "simulé"
@@ -581,7 +581,7 @@
      }
     ],
     "degats": {
-     "offensif": 6226
+     "offensif": 6212
     },
     "trouveAvec": "Marteau du Glouragan (faisceau 4000)",
     "statut": "simulé"
@@ -682,7 +682,7 @@
      }
     ],
     "degats": {
-     "offensif": 6466
+     "offensif": 6445
     },
     "trouveAvec": "Marteau du Glouragan (faisceau 4000)",
     "statut": "simulé"
@@ -1144,7 +1144,7 @@
      }
     ],
     "degats": {
-     "offensif": 4187
+     "offensif": 4166
     },
     "trouveAvec": "corps à corps (Katana de Spiritueur)",
     "statut": "simulé"
@@ -1245,7 +1245,7 @@
      }
     ],
     "degats": {
-     "offensif": 6229
+     "offensif": 6216
     },
     "trouveAvec": "corps à corps (Katana de Spiritueur)",
     "statut": "simulé"
@@ -1442,7 +1442,7 @@
   }
  },
  "moyenne": {
-  "offensif": 5332,
+  "offensif": 5309,
   "equilibre": 5104
  },
  "offensifArme": {
@@ -1522,12 +1522,12 @@
  "stuffsTurquoise": {
   "date": "2026-11-26",
   "regle": "5 PM si au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur 6 PM",
-  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste (Turquoise autorisé)",
+  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste, Pugiliste, Impétueux, Barbare, Ciseaux du Destin (Turquoise autorisé)",
   "offensif": {
    "pm": 6,
-   "score6": 5331,
-   "score5": 5423,
-   "publieAvant": 5163,
+   "score6": 5309,
+   "score5": 5392,
+   "publieAvant": 5309,
    "jeu": "combos publiés de l'Offensif",
    "methode": "rapide"
   },
@@ -1535,7 +1535,7 @@
    "pm": 5,
    "score6": 4848,
    "score5": 5104,
-   "publieAvant": 4409,
+   "publieAvant": 5104,
    "jeu": "combos publiés de l'Offensif",
    "methode": "depistage"
   }

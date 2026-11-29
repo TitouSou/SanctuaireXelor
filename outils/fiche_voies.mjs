@@ -4,6 +4,8 @@
 // tour ; PA jamais négatifs, grille stricte), mêmes dégâts que ceux enregistrés, mêmes variantes que celles du stuff.
 // Code de sortie 1 au moindre écart.
 // Usage :  node outils/fiche_voies.mjs [--verifier-seulement]
+//          node outils/fiche_voies.mjs --sans-sako [--verifier-seulement]   (28/11/2026) : stuffs sans Sakochère
+//          (site/data/voies-sans-sako/), écrit docs/RESULTATS_VOIES_SANS_SAKO.md
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,7 +18,9 @@ import { MAITRISE } from '../moteur/armes.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const iD = process.argv.indexOf('--dossier');
-const DOSSIER = iD > 0 ? process.argv[iD + 1] : join(HERE, '..', 'site', 'data', 'voies');
+const SANS_SAKO = process.argv.includes('--sans-sako');
+const DOSSIER = iD > 0 ? process.argv[iD + 1] : join(HERE, '..', 'site', 'data', SANS_SAKO ? 'voies-sans-sako' : 'voies');
+const FICHIER_MD = SANS_SAKO ? 'RESULTATS_VOIES_SANS_SAKO.md' : 'RESULTATS_VOIES.md';
 const ORDRE = Object.keys(VOIES);
 const NOM_VOIE = { 'terre-feu': 'Terre-Feu', 'terre-eau': 'Terre-Eau', 'terre-air': 'Terre-Air', 'feu-eau': 'Feu-Eau', 'feu-air': 'Feu-Air',
   'eau-air': 'Eau-Air', terre: 'Terre', feu: 'Feu', eau: 'Eau', air: 'Air', multi: 'Multi (4 éléments)' };
@@ -109,10 +113,11 @@ function texteArme(A) {
   return `Coup d'arme (${A.nom}) : ${A.pa} PA, PO ${A.po.join('-')}${A.ligne ? ', en ligne' : ''}${A.diag ? ', en diagonale' : ''}, ${A.t} fois par tour, ${A.cc} % de crit (+${A.cb} en critique) ; ${eff}.`;
 }
 
-const md = ['# Résultats par voie (niveau 199)', '',
+const md = [SANS_SAKO ? '# Résultats par voie, stuffs sans Sakochère (niveau 199)' : '# Résultats par voie (niveau 199)', '',
+  ...(SANS_SAKO ? ['Version des stuffs sans la Sakochère (ni Kwaltess, Kougnard, Monture du Vénérable), montures autorisées. Les combos sont ceux des stuffs publiés (fichier RESULTATS_VOIES) : seuls les stuffs, donc les dégâts, changent.', ''] : []),
   'Généré par `node outils/fiche_voies.mjs` à partir de `site/data/voies/*.json` (calcul : `outils/pilote_voies.mjs`). Ne pas modifier à la main.', '',
   'Tous ces combos sont **simulés** tant que le joueur ne les a pas testés en jeu (Terre-Feu : voir `docs/RESULTATS_REFERENCE.md`, vérifié en jeu).', '',
-  'Règles : jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni), Ocre imposé, sans Glas (niveau 200). Depuis le 18/11/2026, chaque stuff a ses combos et son jeu de variantes, et l\'arme du stuff peut entrer dans ses combos (coup d\'arme, ⚔). Score d\'un stuff : moyenne des 4 combos T1 et T2 (le corps à corps n\'y compte pas). Équilibre entre éléments : 10 % (bi-éléments), 20 % (multi). Stuffs à 5 PM autorisés depuis le 24/11/2026 (Offensif comme Équilibré, 12 PA obligatoires) quand ils font au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur stuff à 6 PM du même profil. Effet du Dofus Turquoise estimé (+1 % de dommages finaux par critique déjà porté dans le combo, 10 au plus). Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 est un repère), aucune résistance % négative et au moins 20 % de moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre). Dégâts moyens, crits compris, sur un monstre sans résistance.', '',
+  'Règles : jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin), Ocre imposé, sans Glas (niveau 200). Depuis le 18/11/2026, chaque stuff a ses combos et son jeu de variantes, et l\'arme du stuff peut entrer dans ses combos (coup d\'arme, ⚔). Score d\'un stuff : moyenne des 4 combos T1 et T2 (le corps à corps n\'y compte pas). Équilibre entre éléments : 10 % (bi-éléments), 20 % (multi). Stuffs à 5 PM autorisés depuis le 24/11/2026 (Offensif comme Équilibré, 12 PA obligatoires) quand ils font au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur stuff à 6 PM du même profil. Effet du Dofus Turquoise estimé (+1 % de dommages finaux par critique déjà porté dans le combo, 10 au plus). Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 est un repère), aucune résistance % négative et au moins 20 % de moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre). Dégâts moyens, crits compris, sur un monstre sans résistance.', '',
   'Notation : X = le Xélor, toujours en (0,0) au départ ; M = le monstre. TF = entités en Téléfrag après le sort.', ''];
 const fichiers = existsSync(DOSSIER) ? readdirSync(DOSSIER).filter((f) => f.endsWith('.json')) : [];
 const voies = fichiers.map((f) => f.replace(/\.json$/, '')).sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
@@ -151,7 +156,7 @@ for (const voie of voies) {
 md.push('', ...corps);
 console.log(erreurs ? `\n${erreurs} échec(s)` : `\n${voies.length} voie(s) vérifiée(s) pas à pas : tous les combos se rejouent à l'identique.`);
 if (!process.argv.includes('--verifier-seulement') && !erreurs) {
-  writeFileSync(join(HERE, '..', 'docs', 'RESULTATS_VOIES.md'), md.join('\n') + '\n');
-  console.log('Écrit : docs/RESULTATS_VOIES.md');
+  writeFileSync(join(HERE, '..', 'docs', FICHIER_MD), md.join('\n') + '\n');
+  console.log(`Écrit : docs/${FICHIER_MD}`);
 }
 process.exit(erreurs ? 1 : 0);

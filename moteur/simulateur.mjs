@@ -177,9 +177,13 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
   // traceur : quand il est défini (voir lignesCombo), chaque coup porté est signalé « Sort|bonus de base ».
   // Sert à décrire un combo par ses lignes de dégâts, pour l'optimiseur de stuff (outils/degats.mjs).
   let traceur = null;
+  // État du coup en cours (29/11/2026, niveau 200) : le traceur reçoit aussi « mêlée » (1 si le monstre est sur une case
+  // voisine du Xélor au moment du coup, 0 sinon), pour l'Ébène et les % mêlée / distance coup par coup.
+  let courant = null;
+  const contactCourant = () => (courant && courant.pos.M && dist(courant.pos.X, courant.pos.M) === 1 ? 1 : 0);
   function sd(name, extra = 0) {
     const k = name + '|' + extra;
-    if (traceur) traceur(k);
+    if (traceur) traceur(k, contactCourant());
     let v = memo.get(k);
     if (v === undefined) {
       const [el, n, c] = DMG[name];
@@ -202,7 +206,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
   }
   function glas(k) {
     k = Math.min(k, OPT.glas_cap);
-    if (traceur) traceur('Glas|' + k);
+    if (traceur) traceur('Glas|' + k, contactCourant());
     let tot = 0;
     for (const el of 'TFAE') tot += degatsLigne(el, [3 + 3 * k, 3 + 3 * k], [4 + 3 * k, 4 + 3 * k], 5, stats, { resist }).moyenne;
     return tot;
@@ -304,6 +308,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
     const dx0 = t[0] - X[0], dy0 = t[1] - X[1];
     if (A.deplace && !(dx0 === 0 || dy0 === 0 || Math.abs(dx0) === Math.abs(dy0))) return null;
     const n = clone(s);
+    courant = n;
     n.pa -= A.pa; n.cnt.Arme = (n.cnt.Arme || 0) + 1;
     const d0 = n.dmg, nlog = n.log.length, contacts = [];
     const coup = { pa: A.pa, X: [...X], M: [...t], et: n.et, nbLignes: A.nbLignes, deplace: A.deplace };
@@ -326,8 +331,8 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
         if (occ(n).has(ck(nxt))) {
           // ❓ Dommages de poussée (formule non vérifiée) : seulement si une entité bloque une poussée.
           if (e.type === 'repousse') {
-            if (traceur) traceur('Poussee|' + (e.n - faits));
-            n.dmg += degatsPoussee(stats, e.n - faits);
+            if (traceur) traceur('Poussee|' + (e.n - faits), contacts[0] ?? contactCourant());
+            n.dmg += degatsPoussee(stats, e.n - faits, stats.niveau ?? 199);
           }
           break;
         }
@@ -337,7 +342,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
       if (faits && !refuse) move(n, ent, cur);
     });
     if (refuse) return null;
-    if (traceur) traceur('Arme|' + contacts.join('') + '|' + (n.mait ? 1 : 0));
+    if (traceur) traceur('Arme|' + contacts.join('') + '|' + (n.mait ? 1 : 0), contacts[0] ?? 0);
     // Espace-temps, une fois par ligne de dégâts, après tous les effets de l'arme (✅).
     if (n.et && n.dmg > d0) {
       const ev2 = [];
@@ -381,6 +386,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
     if (tgt !== undefined && (s.ct[key] || 0) >= sp.c) return null;
     if (!legalTarget(s, spell, t)) return null;
     const n = clone(s);
+    courant = n;
     n.load[sp.p] = spell; n.pa -= cost; n.cnt[spell] = (n.cnt[spell] || 0) + 1;
     if (tgt !== undefined) n.ct[key] = (n.ct[key] || 0) + 1;
     const ev = [], X = n.pos.X, d0 = n.dmg, nlog = n.log.length;
@@ -756,10 +762,19 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
     try { rejouer(depart, actions); } finally { traceur = null; }
     return seq;
   }
+  // Même ordre, avec pour chaque coup s'il est porté en mêlée (1) ou à distance (0) (29/11/2026, niveau 200 : Ébène,
+  // % mêlée / distance coup par coup). ❓ Dégâts déclenchés (explosion du Sablier, poison de l'Aiguille) : classés selon
+  // les positions au moment où ils sont comptés.
+  function sequenceDetaillee(depart, actions) {
+    const sequence = [], melee = [];
+    traceur = (k, m) => { sequence.push(k); melee.push(m ? 1 : 0); };
+    try { rejouer(depart, actions); } finally { traceur = null; courant = null; }
+    return { sequence, melee };
+  }
 
   return {
     cast: avecGrille(cast), walks: avecGrille(walks), targets, successeurs: avecGrille(successeurs), cle,
-    search: avecGrille(search), rejouer: avecGrille(rejouer), lignesCombo: avecGrille(lignesCombo), sequenceCombo: avecGrille(sequenceCombo), sd, autorises, OPT, grille: maGrille, arme: ARME,
+    search: avecGrille(search), rejouer: avecGrille(rejouer), lignesCombo: avecGrille(lignesCombo), sequenceCombo: avecGrille(sequenceCombo), sequenceDetaillee: avecGrille(sequenceDetaillee), sd, autorises, OPT, grille: maGrille, arme: ARME,
   };
 }
 

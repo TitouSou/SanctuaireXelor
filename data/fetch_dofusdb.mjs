@@ -46,7 +46,11 @@ async function byIds(path, ids) {
 
 
 const GEAR_TYPES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 17, 19, 21, 22, 81, 82, 114, 271]; // équipements et armes
-const OTHER_TYPES = [18, 121, 23, 151]; // familiers, montiliers, Dofus, trophées
+// Familiers, montiliers, Dofus, trophées, et montures (28/11/2026) : Dragodinde (331), Muldo (332), Volkorne (333).
+// Les montures se portent dans la case du familier (✅ joueur). Leurs objets ont les valeurs de niveau 200 (✅ relevés
+// du joueur, 28/11/2026). Ne pas utiliser /mounts : ses effets (diceSide) sont les anciennes valeurs du niveau 100.
+// Prysmaradites (29/11/2026, niveau 200) : type 217, une case à part ; seules leurs caractéristiques permanentes comptent.
+const OTHER_TYPES = [18, 121, 23, 151, 331, 332, 333, 217];
 const XELOR = 5;
 
 // On ne garde que les champs utiles (l'API a longtemps ignoré $select et renvoyé les objets complets).
@@ -63,10 +67,12 @@ const WEAPON_KEEP = ['apCost', 'minRange', 'range', 'criticalHitProbability', 'c
 // (champ volatil) : c'est iconId qui montre un changement d'image.
 const ITEM_KEEP = ['id', 'name', 'level', 'itemSetId', 'effects', 'criterions', 'typeId', 'twoHanded', 'iconId', 'img'];
 // L'API applique $select (constaté le 18/11/2026) : on demande aussi les champs d'arme et d'image.
-const ITEM_FIELDS = ['id', 'name', 'level', 'itemSetId', 'effects', 'criterions', 'typeId', 'twoHanded', 'iconId', 'img', 'possibleEffects', ...WEAPON_KEEP]
+const ITEM_FIELDS = ['id', 'name', 'level', 'itemSetId', 'effects', 'criterions', 'typeId', 'twoHanded', 'iconId', 'img', 'possibleEffects', 'isLegendary', ...WEAPON_KEEP]
   .map((f) => `$select[]=${f}`).join('&');
 const SET_KEEP = ['id', 'name', 'level', 'effects', 'bonusIsSecret', 'isCosmetic'];
-const allegerObjet = (i) => pick(i, 'apCost' in i ? [...ITEM_KEEP, ...WEAPON_KEEP] : ITEM_KEEP);
+// Objets légendaires (29/11/2026) : isLegendary n'est gardé que s'il est vrai (26 objets de niveau 200, interdits
+// au niveau 200 par le joueur), pour ne pas ajouter un champ à tous les objets.
+const allegerObjet = (i) => ({ ...pick(i, 'apCost' in i ? [...ITEM_KEEP, ...WEAPON_KEEP] : ITEM_KEEP), ...(i.isLegendary ? { isLegendary: true } : {}) });
 const allegerPanoplie = (s) => ({ ...pick(s, SET_KEEP), items: (s.items || []).map((x) => (typeof x === 'object' ? x.id : x)) });
 
 async function save(name, data) {
@@ -89,8 +95,16 @@ for (const t of OTHER_TYPES) items = items.concat(await getAll(`/items?typeId=${
 const typeFilter = inIds('typeId', GEAR_TYPES);
 for (const ch of [1, 23]) items = items.concat(await getAll(`/items?${typeFilter}&level[$lt]=160&effects.characteristic=${ch}&${ITEM_FIELDS}`));
 const seen = new Set();
-items = items.filter((i) => !seen.has(i.id) && seen.add(i.id)).map(allegerObjet);
+items = items.filter((i) => !seen.has(i.id) && seen.add(i.id));
+// Effets spéciaux des Dofus (29/11/2026, modélisés au niveau 200 : docs/MECANIQUES.md) : DofusDB les décrit comme un sort
+// lancé par le Dofus (effet 1175, diceNum = identifiant du sort). On garde le texte de ces sorts pour voir leurs changements.
+const sortsDofus = items.filter((i) => i.typeId === 23).flatMap((i) => [...(i.effects || []), ...(i.possibleEffects || [])]
+  .filter((e) => e.effectId === 1175 && e.diceNum > 0).map((e) => ({ dofus: i.id, sort: e.diceNum })));
+items = items.map(allegerObjet);
 await save('items', items);
+const sorts = new Map((await byIds('/spells', [...new Set(sortsDofus.map((x) => x.sort))])).map((s) => [s.id, s]));
+await save('dofus-effets', sortsDofus.map(({ dofus, sort }) => ({ dofus, nomDofus: items.find((i) => i.id === dofus)?.name?.fr,
+  sort, nom: sorts.get(sort)?.name?.fr, description: sorts.get(sort)?.description?.fr })));
 
 const setIds = [...new Set(items.map((i) => i.itemSetId).filter((x) => x > 0))];
 await save('item-sets', (await byIds('/item-sets', setIds)).map(allegerPanoplie));

@@ -62,18 +62,21 @@
       <a class="carte" href="mecaniques.html"><div class="titre"><b>Mécaniques</b></div><span class="muted">Les règles modélisées par le moteur : Téléfrag, positions précédentes, chaque sort.</span></a>
     </div>
   </section>
-  <p class="muted" style="font-size:13px;margin:0">Données des objets et des sorts : DofusDB. Jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni). Site fait par un joueur. Seules les images des objets viennent d'Ankama (via DofusDB) ; le plateau, les sorts et les autres visuels sont faits maison.</p>
+  <p class="muted" style="font-size:13px;margin:0">Données des objets et des sorts : DofusDB. Jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin). Site fait par un joueur. Seules les images des objets viennent d'Ankama (via DofusDB) ; le plateau, les sorts et les autres visuels sont faits maison.</p>
 </div>
 <script type="module">
-import { $, nf, entete, charger, statutHTML, pastillesElements, echap } from './js/commun.js';
+import { $, nf, entete, charger, statutHTML, pastillesElements, echap, aSansSako } from './js/commun.js';
 entete('index.html');
 try {
   const idx = await charger('data/index.json');
+  // Moyennes des stuffs avec Sakochère ; Terre-Feu (seule voie qui a la version sans Sakochère, 29/11/2026) affiche aussi
+  // celles des stuffs sans Sakochère.
   for (const f of ['bi', 'mono', 'multi']) {
-    $(f).innerHTML = idx.voies.filter((v) => v.famille === f).map((v) => `<a class="carte" href="voie.html?v=${v.id}">
+    $(f).innerHTML = idx.voies.filter((x) => x.famille === f).map((v) => `<a class="carte" href="voie.html?v=${v.id}">
       <div class="titre"><b>${echap(v.nom)}</b>${pastillesElements(v.elements)}</div>
       <div>${statutHTML(v.statut)}</div>
       <div class="chiffres"><div><div class="k">Offensif</div><div class="v">${nf(v.moyenne.offensif)}</div></div><div><div class="k">Équilibré</div><div class="v">${nf(v.moyenne.equilibre)}</div></div></div>
+      ${aSansSako(v.id) && v.sansSako ? `<span class="muted num" style="font-size:12.5px">Sans Sakochère : Offensif ${nf(v.sansSako.moyenne.offensif)} · Équilibré ${nf(v.sansSako.moyenne.equilibre)}</span>` : ''}
       <span class="muted num" style="font-size:12.5px">Offensif : 13 PA ${nf(v.combos.offensif.T1_13.degats)} · 23 PA ${nf(v.combos.offensif.T2_23.degats)}${Object.values(v.combos.offensif).some((c) => c.arme) ? ' · avec coup d\'arme' : ''}</span></a>`).join('');
   }
 } catch (e) { $('bi').innerHTML = `<p class="muted">${echap(e.message)}</p>`; }

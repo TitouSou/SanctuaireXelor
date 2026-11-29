@@ -68,9 +68,10 @@ export const puissanceMaitrise = (s) => {
 //   multiplicateurs = (1 + % dommages d'armes) × (1 + % mêlée au contact, sinon % distance)
 // Chance de crit : crit de l'arme + crit du stuff, plafonnée à 100 % ; 0 % sur l'arme = jamais de crit (✅).
 // Résistances du monstre : fixe, puis %, sur le coup normal et le critique (règle 8).
-function ligneElement(el, n, arme, s, { melee, pArme, resist }) {
+// finaux (niveau 200, 29/11/2026) : multiplicateur de dommages finaux, avant les résistances (1 = sans effet).
+function ligneElement(el, n, arme, s, { melee, pArme, resist, finaux = 1 }) {
   const m = 1 + ((s[CARAC[el]] || 0) + (s.pui || 0) + pArme) / 100;
-  const mul = (1 + (s.armes || 0) / 100) * (1 + (melee ? s.melee || 0 : s.dist || 0) / 100);
+  const mul = (1 + (s.armes || 0) / 100) * (1 + (melee ? s.melee || 0 : s.dist || 0) / 100) * finaux;
   const d = s[DO[el]] || 0, b = (n[0] + n[1]) / 2;
   let normal = (b * m + d) * mul, crit = ((b + arme.cb) * m + d + (s.doCrit || 0)) * mul;
   if (resist && resist[el]) {

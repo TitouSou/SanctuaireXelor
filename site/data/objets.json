@@ -978,15 +978,15 @@
     "+6% Critique"
    ]
   },
-  "Pugiliste": {
-   "id": 30454,
+  "Ravageur Eau majeur": {
+   "id": 12690,
    "niveau": 150,
    "type": "Trophée",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151270.png",
+   "img": "https://api.dofusdb.fr/img/items/151054.png",
    "effets": [
-    "+6% Dommages mêlée",
-    "-6% Résistance distance"
+    "+6% Critique",
+    "+12 Dommages Eau"
    ]
   },
   "Slip Iholo": {
@@ -1068,6 +1068,17 @@
    "img": "https://api.dofusdb.fr/img/items/23027.png",
    "effets": [
     "+300 Vitalité"
+   ]
+  },
+  "Ravageur Feu majeur": {
+   "id": 12693,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151057.png",
+   "effets": [
+    "+6% Critique",
+    "+12 Dommages Feu"
    ]
   },
   "Canne Harr": {
@@ -1494,17 +1505,6 @@
     "+120 Chance"
    ]
   },
-  "Ravageur Eau majeur": {
-   "id": 12690,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151054.png",
-   "effets": [
-    "+6% Critique",
-    "+12 Dommages Eau"
-   ]
-  },
   "Dévastateur Eau majeur": {
    "id": 16264,
    "niveau": 150,
@@ -1664,6 +1664,101 @@
    "effets": [
     "+1 PA",
     "-1 PM"
+   ]
+  },
+  "Muldo Doré et Émeraude": {
+   "id": 33075,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97160.png",
+   "effets": [
+    "+60 Puissance",
+    "+1 PM",
+    "+30 Dommages Critiques",
+    "Fertile"
+   ]
+  },
+  "Casque de Missiz Frizz": {
+   "id": 14060,
+   "niveau": 196,
+   "type": "Chapeau",
+   "panoplie": "Panoplie de Missiz Frizz",
+   "img": "https://api.dofusdb.fr/img/items/16358.png",
+   "effets": [
+    "+400 Vitalité",
+    "+40 Force",
+    "+30 Sagesse",
+    "+40 Puissance",
+    "+6% Critique",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+15 Prospection",
+    "+7% Résistance Feu",
+    "+7% Résistance Air",
+    "+10 Tacle",
+    "+8 Esquive PM"
+   ]
+  },
+  "Alliance de Missiz Frizz": {
+   "id": 14061,
+   "niveau": 198,
+   "type": "Anneau",
+   "panoplie": "Panoplie de Missiz Frizz",
+   "img": "https://api.dofusdb.fr/img/items/9267.png",
+   "effets": [
+    "+300 Vitalité",
+    "+50 Force",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+3% Critique",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+10 Soins",
+    "+10 Résistances Terre",
+    "-7 Fuite",
+    "+10 Dommages Critiques"
+   ]
+  },
+  "Pelle du Professeur Xa": {
+   "id": 12112,
+   "niveau": 191,
+   "type": "Pelle",
+   "panoplie": "Panoplie du Professeur Xa",
+   "img": "https://api.dofusdb.fr/img/items/8063.png",
+   "effets": [
+    "15 à 21 dommages Neutre",
+    "5 à 7 vol Neutre",
+    "--1 à -0 PA",
+    "+200 Vitalité",
+    "+50 Force",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+5% Critique",
+    "+1 PA",
+    "+8 Dommages Neutre",
+    "+8 Dommages Terre",
+    "+8 Dommages Feu",
+    "+8 Dommages Eau",
+    "+20 Prospection",
+    "+10% Résistance Air",
+    "+5 Fuite",
+    "+5 Retrait PA"
+   ]
+  },
+  "Muldo Ambre et Émeraude": {
+   "id": 33268,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97310.png",
+   "effets": [
+    "+1 PM",
+    "+30 Dommages Terre",
+    "+30 Dommages Critiques",
+    "Fertile"
    ]
   }
  },
@@ -1933,6 +2028,20 @@
      "+40 Agilité",
      "+2 Portée",
      "+1 PA"
+    ]
+   }
+  },
+  "Panoplie de Missiz Frizz": {
+   "bonus": {
+    "2": [
+     "+150 Vitalité",
+     "+30 Force",
+     "+7% Résistance Eau",
+     "+7% Résistance Terre",
+     "+60 Intelligence",
+     "+10 Dommages Feu",
+     "+60 Chance",
+     "+10 Dommages Eau"
     ]
    }
   }

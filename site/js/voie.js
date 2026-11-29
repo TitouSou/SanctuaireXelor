@@ -1,7 +1,8 @@
 // Page d'une voie : combos pas à pas, choix du stuff, résistances du monstre.
 // Les étapes viennent de site/data/pas/<voie>.json (rejouées par le moteur au build) ; seuls les dégâts sont
 // recalculés ici, avec la formule du moteur (js/formule.mjs).
-import { $, nf, echap, entete, lire, garder, charger, statutHTML, ligne, panneauResist, pastillesElements, COULEUR_EL, NOM_EL, spriteObjet, activerInfobulles } from './commun.js';
+import { $, nf, echap, entete, lire, garder, charger, statutHTML, ligne, panneauResist, pastillesElements, COULEUR_EL, NOM_EL, spriteObjet, activerInfobulles,
+  versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako } from './commun.js';
 import { creerPlateau } from './plateau.js';
 import { hauteurFixe, clavierLecteur } from './lecteur.js';
 import { multiplicateursTurquoise } from './formule.mjs';
@@ -25,12 +26,12 @@ const P = (p) => (p ? `(${p[0]},${p[1]})` : '—');
 const params = new URLSearchParams(location.search);
 const idVoie = params.get('v') || 'terre-feu';
 let etat = { situation: params.get('s') || 'T1_13', version: params.get('c') || 'principal', stuff: lire('stuff', 'offensif'), i: 0 };
-let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, resist, plateau, combo;
+let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie);
 
 async function init() {
   try {
     let SD;
-    [V, PAS, SD] = await Promise.all([charger(`data/voies/${idVoie}.json`), charger(`data/pas/${idVoie}.json`), charger('data/sorts.json')]);
+    [V, PAS, SD] = await Promise.all([charger(`${dossierVoies(sako)}/${idVoie}.json`), charger(`${dossierPas(sako)}/${idVoie}.json`), charger('data/sorts.json')]);
     SORTS = SD.sorts; AUTRES = SD.autres;
   } catch (e) {
     $('titre').textContent = 'Voie introuvable';
@@ -41,13 +42,18 @@ async function init() {
   // Sprites des objets du stuff (site/data/objets.json) : la page marche sans, avec des cases vides.
   OBJETS = (await charger('data/objets.json').catch(() => ({ objets: {} }))).objets;
   activerInfobulles(OBJETS);
-  const info = idx.voies.find((v) => v.id === idVoie);
+  const info = INFO = idx.voies.find((v) => v.id === idVoie);
   document.title = `${info.nom} · Sanctuaire Xélor`;
   $('famille').textContent = FAMILLE[info.famille];
   $('titre').textContent = info.nom;
   $('elements').innerHTML = pastillesElements(V.elements);
-  $('statutVoie').innerHTML = statutHTML(V.statut);
-  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. Chaque stuff a ses propres combos. Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance.`;
+  majEntete();
+  // Stuffs avec ou sans Sakochère (28/11/2026 ; Terre-Feu seulement depuis le 29/11/2026) : chaque stuff a ses combos.
+  basculeSako($('sako'), sako, async (v) => {
+    sako = v;
+    [V, PAS] = await Promise.all([charger(`${dossierVoies(sako)}/${idVoie}.json`), charger(`${dossierPas(sako)}/${idVoie}.json`)]);
+    etat.i = 0; majEntete(); changerCombo(); majStuff();
+  }, idVoie);
   if (!['offensif', 'equilibre'].includes(etat.stuff)) etat.stuff = 'offensif';
   if (!PAS.combos[etat.stuff][etat.situation]) etat.situation = 'T1_13';
   $('situations').innerHTML = Object.keys(COURT).filter((k) => PAS.combos[etat.stuff][k]).map((k) => `<button data-s="${k}">${COURT[k]}</button>`).join('') +
@@ -64,6 +70,10 @@ async function init() {
   clavierLecteur($('prec'), $('suiv'));
   changerCombo();
   majStuff();
+}
+function majEntete() {
+  $('statutVoie').innerHTML = statutHTML(V.statut);
+  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. Chaque stuff a ses propres combos.${aSansSako(idVoie) ? ` Stuffs ${texteSako(sako)}.` : ''} Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance.`;
 }
 const nomAutre = (s) => AUTRES[s] || s;
 const nomSort = (s) => SORTS[s]?.nom || nomAutre(s);
@@ -95,7 +105,7 @@ function changerCombo() {
   if (!c[etat.version]) etat.version = 'principal';
   combo = c[etat.version];
   const url = new URL(location.href);
-  url.searchParams.set('v', idVoie); url.searchParams.set('s', etat.situation);
+  url.searchParams.set('v', idVoie); url.searchParams.set('s', etat.situation); if (aSansSako(idVoie)) url.searchParams.set('k', sako);
   if (etat.version === 'verifie') url.searchParams.set('c', 'verifie'); else url.searchParams.delete('c');
   history.replaceState(null, '', url);
   $('situations').querySelectorAll('[data-s]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === etat.situation)));
@@ -114,7 +124,7 @@ function majStuff() {
   document.querySelectorAll('[data-stuff]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stuff === etat.stuff)));
   const st = V.stuffs[etat.stuff], s = st.stats;
   $('resumeStuff').textContent = `${nf(st.pv)} PV · ${st.pa} PA / ${st.pm} PM${st.pm === 5 ? ' (stuff à 5 PM)' : ''} · PO ${st.po >= 0 ? '+' : ''}${st.po} · ${s.crit} % crit · ${s.doCrit} Do crit`;
-  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}`;
+  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
   $('objets').innerHTML = Object.entries(st.objets).filter(([, v]) => v).map(([k, v]) => `<li style="display:contents"><span class="slot">${SLOT[k] || k}</span><span class="obj"${OBJETS[v] ? ` data-objet="${echap(v)}" tabindex="0"` : ""}>${spriteObjet(OBJETS[v]?.img, 28)}<span>${echap(v)}</span></span></li>`).join('');
   $('variantes').innerHTML = Object.entries(V.variantes[etat.stuff]).sort((a, b) => +a[0].slice(1) - +b[0].slice(1))
     .map(([p, s]) => `<li><b>${echap(SORTS[s]?.nom || nomAutre(s))}</b> <span class="muted">(paire ${p.slice(1)})</span></li>`).join('');

@@ -48,7 +48,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SP } from '../moteur/sorts.mjs';
-import { VOIES, combo, jouable } from './degats.mjs';
+import { VOIES, combo, comboJeu, jouable, lignesComparables } from './degats.mjs';
 import { lireArme, degatsCoupArme, TYPES_ARMES } from '../moteur/armes.mjs';
 import { SITUATIONS_SCORE, SITUATIONS, departCombo } from '../moteur/situations.mjs';
 import { creerSimulateur } from '../moteur/simulateur.mjs';
@@ -61,12 +61,18 @@ const EQ_SEUL = argv.includes('--equilibres-seulement'), OFF_SEUL = argv.include
 const AVEC_ARME = argv.includes('--avec-arme');
 const PROFIL_SEUL = EQ_SEUL ? 'equilibre' : OFF_SEUL ? 'offensif' : null;
 if (EQ_SEUL && OFF_SEUL) { console.error('--equilibres-seulement et --offensifs-seulement : un seul à la fois'); process.exit(1); }
+// --niveau 200 (29/11/2026, demande du joueur : stuffs de l'arrivée au niveau 200) : Glas autorisé dans les combos,
+// optimiseur en mode « n200 » (règles d'objets du niveau 200, voir outils/optimiseur_stuff.mjs), résultats à part dans
+// outils/resultats/voies-200/ (le niveau 199 n'est jamais touché).
+const NIVEAU = +opt('niveau', 199);
+if (![199, 200].includes(NIVEAU)) { console.error(`Niveau inconnu : ${NIVEAU} (199 ou 200)`); process.exit(1); }
+const N200 = NIVEAU === 200;
 const CFG = {
   voies: (opt('voies') || Object.keys(VOIES).filter((v) => PROFIL_SEUL || AVEC_ARME || v !== 'terre-feu').join(',')).split(','),
   armes: +opt('armes', 4), // --avec-arme : nombre d'armes essayées au départ (les meilleures en dégâts par PA)
   travailleurs: +opt('travailleurs', 7), beam: +opt('beam', 4000), beamFinal: +opt('beam-final', 12000),
   essais: +opt('essais', 16), iter: +opt('iter', 100000), tours: +opt('tours', 3), paires: +opt('paires', 12),
-  dossier: opt('dossier', join(HERE, 'resultats', 'voies')),
+  dossier: opt('dossier', join(HERE, 'resultats', N200 ? 'voies-200' : 'voies')),
   // --equilibres-seulement / --offensifs-seulement : passes jusqu'à convergence (voir recalculerProfil).
   passesMax: +opt('passes-max', 10), passesStables: +opt('passes-stables', 2), trouveMin: +opt('trouve-min', 3),
 };
@@ -78,6 +84,16 @@ const RAPIDE = argv.includes('--rapide'), DEPISTAGE = argv.includes('--depistage
 // (--depistage --passes-max 2 : une 2e passe, qui reprend la 1re depuis le cache.)
 if (DEPISTAGE && opt('passes-max') === undefined) CFG.passesMax = 1;
 const METHODE = RAPIDE ? 'rapide' : DEPISTAGE ? 'depistage' : 'complete';
+// --sans-sako (28/11/2026, demande du joueur) : stuffs sans la Sakochère ni les montiliers à PA hors de portée, montures
+// autorisées (optimiseur --mode sans-sako). Résultats à part : <dossier>/stuffs-sans-sako-<pm>/ ; les stuffs publiés et
+// stuffs-pm6/, stuffs-pm5/ ne sont pas touchés. Seulement avec --offensifs-seulement / --equilibres-seulement.
+const SANS_SAKO = argv.includes('--sans-sako');
+// Niveau 200 : les modes à un seul profil lisent les combos publiés du site (niveau 199) : pas encore prévus au niveau 200.
+
+if (SANS_SAKO && !PROFIL_SEUL) { console.error('--sans-sako va avec --offensifs-seulement ou --equilibres-seulement'); process.exit(1); }
+if (SANS_SAKO && N200) { console.error('--sans-sako ne va pas avec --niveau 200'); process.exit(1); }
+if (PROFIL_SEUL && N200) { console.error('--offensifs-seulement / --equilibres-seulement : pas encore prévus au niveau 200'); process.exit(1); }
+const MODE_OBJETS = N200 ? 'n200' : SANS_SAKO ? 'sans-sako' : 'sans';
 const PM_MIN = +opt('pm-min', 6), PM_MAX = opt('pm-max') === undefined ? Infinity : +opt('pm-max');
 const PM_TAG = PM_MIN === 6 && !Number.isFinite(PM_MAX) ? 'pm6' : PM_MIN === PM_MAX ? `pm${PM_MIN}` : `pm${PM_MIN}-${PM_MAX}`;
 const CACHE = join(CFG.dossier, 'cache');
@@ -117,10 +133,11 @@ async function tache(type, spec, lancer) {
 }
 
 // Recherche d'un combo (outils/tache_recherche.mjs).
-function recherche(stats, bannis, situation, beam, arme = null) {
+// abyssal (niveau 200) : départs d'un stuff qui porte le Dofus Abyssal (4 PM, ou +1 PA au corps à corps).
+function recherche(stats, bannis, situation, beam, arme = null, abyssal = false) {
   // moteur : version des règles (2 = corrections du joueur du 14/11/2026) ; une nouvelle version refait les recherches.
   // Avec une arme (coup d'arme, 18/11/2026) : version 3, l'arme fait partie de la description.
-  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}) };
+  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}), ...(N200 ? { niveau: 200 } : {}), ...(abyssal ? { abyssal: true } : {}) };
   return tache('recherche', spec, async (cle, sortie) => {
     const f = join(CACHE, `recherche-${cle}.spec.json`);
     writeFileSync(f, JSON.stringify(spec));
@@ -171,9 +188,9 @@ const variantesDe = (res) => Object.fromEntries(Object.values(res).flatMap((r) =
 const moyenneRes = (res, sits) => sits.reduce((a, s) => a + res[s].degats, 0) / sits.length;
 
 // Recherche des combos des situations « sits », puis résolution des conflits de variantes, paire par paire.
-async function resoudre(voie, stats, base, sits, beam, fixes = {}, arme = null) {
+async function resoudre(voie, stats, base, sits, beam, fixes = {}, arme = null, abyssal = false) {
   const lancer = async (fx, garder = {}) => Object.fromEntries(await Promise.all(sits.map(async (s) =>
-    [s, garder[s] || await recherche(stats, bannisDe(base, fx), s, beam, arme)])));
+    [s, garder[s] || await recherche(stats, bannisDe(base, fx), s, beam, arme, abyssal)])));
   let res = await lancer(fixes);
   for (let n = 0; n < 20; n++) {
     const c = conflits(res);
@@ -197,11 +214,20 @@ async function resoudre(voie, stats, base, sits, beam, fixes = {}, arme = null) 
 function statsFictives(elements) {
   const c = { 1: 1000, 2: 880, 4: 700 }[elements.length], d = { 1: 80, 2: 65, 4: 50 }[elements.length];
   const CAR = { T: 'fo', F: 'int', E: 'cha', A: 'agi' }, DOK = { T: 'doT', F: 'doF', E: 'doE', A: 'doA' };
-  const s = { fo: 100, int: 100, cha: 100, agi: 100, pui: 120, doT: 0, doF: 0, doE: 0, doA: 0, doN: 26, crit: 72, doCrit: 137, sorts: 6 };
+  const s = { fo: 100, int: 100, cha: 100, agi: 100, pui: 120, doT: 0, doF: 0, doE: 0, doA: 0, doN: 26, crit: 72, doCrit: 137, sorts: 6, ...(N200 ? { niveau: 200 } : {}) };
   for (const e of elements) { s[CAR[e]] = c; s[DOK[e]] = d; }
   return s;
 }
 const lignesDe = (res, sits) => Object.fromEntries(sits.map((s) => [s, res[s].lignes]));
+// Niveau 200 (29/11/2026) : le Dofus Turquoise y est autorisé dès la recherche complète ; l'optimiseur a alors besoin de
+// l'ordre des coups (sequence, écrit par outils/tache_recherche.mjs). Au niveau 199 : les lignes seules, comme avant.
+// Avec resA (combos cherchés avec l'Abyssal, 4 PM) : un deuxième jeu, jouable seulement par un stuff qui porte l'Abyssal.
+const jeu200 = (nom, res, sits, abyssal) => ({ nom, arme: null, ...(abyssal ? { abyssal: true } : {}),
+  combos: Object.fromEntries(sits.map((s) => [s, { lignes: res[s].lignes, coups: res[s].coups || [], sequence: res[s].sequence, melee: res[s].melee }])) });
+const pourOpt = (combos, res, resA = null) => (N200 ? { jeux: [jeu200('combos', res, Object.keys(combos), false),
+  ...(resA ? [jeu200("combos avec l'Abyssal (4 PM)", resA, Object.keys(combos), true)] : [])] } : combos);
+// Dégâts d'un combo trouvé, avec un stuff (niveau 200 : effets des Dofus, dans l'ordre des coups ; sinon les lignes).
+const degatsFiche = (r, stats, situation) => (N200 ? comboJeu({ lignes: r.lignes, sequence: r.sequence, melee: r.melee }, stats, null, null, situation) : combo(r.lignes, stats));
 const moyenne = (combos, stats) => { const v = Object.values(combos); return v.reduce((a, c) => a + combo(c, stats), 0) / v.length; };
 const signature = (combos) => JSON.stringify(Object.entries(combos).map(([k, l]) => [k, Object.entries(l).sort()]));
 const resume = (res, sits) => sits.map((s) => `${s} ${Math.round(res[s].degats)}`).join(', ');
@@ -215,33 +241,38 @@ async function traiterVoie(voie) {
 
   // 0. Combos avec le stuff fictif.
   let R = await resoudre(voie, statsFictives(V.elementsPoints), base, S, CFG.beam);
-  let combos = lignesDe(R.res, S);
-  journal(voie, `tour 0 (stuff fictif) : ${resume(R.res, S)}`);
+  let combos = lignesDe(R.res, S), resC = R.res;
+  // Niveau 200 : les mêmes combos cherchés pour un stuff qui porte l'Abyssal (4 PM), à chaque recherche.
+  const chercherAbyssal = (stats, beam) => (N200 ? resoudre(voie, stats, base, S, beam, {}, null, true) : null);
+  let RA = await chercherAbyssal(statsFictives(V.elementsPoints), CFG.beam);
+  journal(voie, `tour 0 (stuff fictif) : ${resume(R.res, S)}${RA ? ` ; avec l'Abyssal : ${resume(RA.res, S)}` : ''}`);
   historique.push({ tour: 0, combos: resume(R.res, S) });
 
   // 1. Allers-retours stuff ↔ combos.
   let off = null;
   for (let k = 1; k <= CFG.tours; k++) {
-    off = await optimiser(voie, 'offensif', combos, off?.objets);
+    off = await optimiser(voie, 'offensif', pourOpt(combos, resC, RA?.res), off?.objets);
     const R2 = await resoudre(voie, off.stats, base, S, CFG.beam);
+    if (N200) RA = await chercherAbyssal(off.stats, CFG.beam);
     const c2 = lignesDe(R2.res, S), avant = moyenne(combos, off.stats), apres = moyenne(c2, off.stats);
     journal(voie, `tour ${k} : stuff ${off.score} ; combos avec ce stuff ${Math.round(avant)} → ${Math.round(apres)} (${resume(R2.res, S)})`);
     historique.push({ tour: k, stuff: off.score, avant: Math.round(avant), apres: Math.round(apres), combos: resume(R2.res, S) });
     const progres = signature(c2) !== signature(combos) && apres > avant + 0.5;
     if (!progres) break; // combos stables : le stuff est optimisé sur les bons combos
-    R = R2; combos = c2;
+    R = R2; combos = c2; resC = R2.res;
   }
 
   // 2. Recherche finale, puis stuffs Offensif et Équilibré.
   const Rf = await resoudre(voie, off.stats, base, S, CFG.beamFinal);
   const cf = lignesDe(Rf.res, S);
   journal(voie, `recherche finale (faisceau ${CFG.beamFinal}) : ${Math.round(moyenne(combos, off.stats))} → ${Math.round(moyenne(cf, off.stats))}`);
-  if (moyenne(cf, off.stats) > moyenne(combos, off.stats)) { R = Rf; combos = cf; }
-  off = await optimiser(voie, 'offensif', combos, off.objets);
-  let eq = await optimiser(voie, 'equilibre', combos, off.objets);
+  if (moyenne(cf, off.stats) > moyenne(combos, off.stats)) { R = Rf; combos = cf; resC = Rf.res; }
+  if (N200) { const RAf = await chercherAbyssal(off.stats, CFG.beamFinal); if (moyenneRes(RAf.res, S) > moyenneRes(RA.res, S)) RA = RAf; }
+  off = await optimiser(voie, 'offensif', pourOpt(combos, resC, RA?.res), off.objets);
+  let eq = await optimiser(voie, 'equilibre', pourOpt(combos, resC, RA?.res), off.objets);
   // L'Équilibré respecte aussi les contraintes de l'Offensif : s'il tape plus, l'Offensif repart de lui.
   const offensifAuMoinsEquilibre = async () => {
-    if (eq.score > off.score) { journal(voie, 'l\'Équilibré tape plus que l\'Offensif : nouvel essai de l\'Offensif à partir de lui'); off = await optimiser(voie, 'offensif', combos, eq.objets); }
+    if (eq.score > off.score) { journal(voie, 'l\'Équilibré tape plus que l\'Offensif : nouvel essai de l\'Offensif à partir de lui'); off = await optimiser(voie, 'offensif', pourOpt(combos, resC, RA?.res), eq.objets); }
   };
   await offensifAuMoinsEquilibre();
 
@@ -256,29 +287,35 @@ async function traiterVoie(voie) {
   }
   const cfin = lignesDe(choix, S);
   if (signature(cfin) !== signature(combos)) {
-    combos = cfin;
+    combos = cfin; resC = choix;
     journal(voie, 'combos changés par la recherche avec l\'Équilibré : nouvelle optimisation des stuffs');
-    off = await optimiser(voie, 'offensif', combos, off.objets);
-    eq = await optimiser(voie, 'equilibre', combos, eq.objets);
+    off = await optimiser(voie, 'offensif', pourOpt(combos, resC, RA?.res), off.objets);
+    eq = await optimiser(voie, 'equilibre', pourOpt(combos, resC, RA?.res), eq.objets);
     await offensifAuMoinsEquilibre();
   }
   const variantes = variantesDe(choix);
 
   // 3. Corps à corps, avec le jeu de variantes de la voie (les paires libres restent libres).
-  const Rc = await resoudre(voie, off.stats, bannisDe(base, variantes), ['CAC_T1', 'CAC_T2'], CFG.beamFinal);
+  // Niveau 200 : si l'Offensif porte l'Abyssal, son corps à corps se joue avec +1 PA.
+  const offAbyssal = N200 && !!off.stats.abyssal;
+  const Rc = await resoudre(voie, off.stats, bannisDe(base, variantes), ['CAC_T1', 'CAC_T2'], CFG.beamFinal, {}, null, offAbyssal);
 
-  const fiche = (r, src) => ({
+  const fiche = (r, src, sit) => ({
     caseMonstre: r.caseMonstre, actions: r.actions, lignes: r.lignes, paRestants: r.paRestants, journal: r.journal,
-    degats: { offensif: Math.round(combo(r.lignes, off.stats)), equilibre: Math.round(combo(r.lignes, eq.stats)) }, trouveAvec: src,
+    ...(N200 ? { sequence: r.sequence, melee: r.melee, ...(r.abyssal ? { abyssal: true } : {}) } : {}),
+    degats: { offensif: Math.round(degatsFiche(r, off.stats, sit)), equilibre: Math.round(degatsFiche(r, eq.stats, sit)) }, trouveAvec: src,
   });
   const sortie = {
     voie, elements: V.elementsPoints, date: new Date().toISOString().slice(0, 10), statut: 'simulé',
-    reglages: { beam: CFG.beam, beamFinal: CFG.beamFinal, essais: CFG.essais, iter: CFG.iter, bannis: [...base, 'Glas'] },
+    reglages: { beam: CFG.beam, beamFinal: CFG.beamFinal, essais: CFG.essais, iter: CFG.iter, bannis: N200 ? base : [...base, 'Glas'] },
     variantes: { ...variantes, ...variantesDe(Rc.res) },
     stuffs: { offensif: off, equilibre: eq },
-    combos: Object.fromEntries(S.map((s) => [s, fiche(choix[s], trouve[s])])),
-    corpsACorps: Object.fromEntries(['CAC_T1', 'CAC_T2'].map((s) => [s, fiche(Rc.res[s], 'offensif')])),
-    moyenne: { offensif: Math.round(moyenne(combos, off.stats)), equilibre: Math.round(moyenne(combos, eq.stats)) },
+    combos: Object.fromEntries(S.map((s) => [s, fiche(choix[s], trouve[s], s)])),
+    // Niveau 200 : combos d'un stuff qui porte l'Abyssal (4 PM) ; le jeu retenu par chaque stuff est dans combosRetenus.
+    ...(RA ? { variantesAbyssal: RA.variantes, combosAbyssal: Object.fromEntries(S.map((s) => [s, fiche(RA.res[s], 'offensif', s)])) } : {}),
+    corpsACorps: Object.fromEntries(['CAC_T1', 'CAC_T2'].map((s) => [s, fiche(Rc.res[s], 'offensif', s)])),
+    // (niveau 200 : la moyenne est le score des stuffs, sur leur jeu retenu, effets des Dofus compris)
+    moyenne: N200 ? { offensif: Math.round(off.score), equilibre: Math.round(eq.score) } : { offensif: Math.round(moyenne(combos, off.stats)), equilibre: Math.round(moyenne(combos, eq.stats)) },
     historique,
   };
   writeFileSync(fichier, JSON.stringify(sortie, null, 1));
@@ -295,7 +332,7 @@ async function traiterVoie(voie) {
 // Méthode des passes : voir passes() plus bas. Ce n'est pas une preuve d'optimalité : un meilleur stuff peut exister.
 const SITE_VOIES = join(HERE, '..', 'site', 'data', 'voies');
 const NOM = { offensif: 'Offensif', equilibre: 'Équilibré' };
-const dossierPM = (tag) => join(CFG.dossier, `stuffs-${tag}`);
+const dossierPM = (tag, mode = MODE_OBJETS) => join(CFG.dossier, mode === 'sans-sako' ? `stuffs-sans-sako-${tag}` : `stuffs-${tag}`);
 const lireSiExiste = (f) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
 function jeuxPublies(voie) {
   const pub = JSON.parse(readFileSync(join(SITE_VOIES, `${voie}.json`), 'utf8'));
@@ -310,7 +347,7 @@ function jeuxPublies(voie) {
     const sim = creerSimulateur({ stats: pub.stuffs.offensif.stats, opt: { tacle: !!SITUATIONS[s].tacle }, arme: A });
     const d = departCombo(s, fiche.caseMonstre), seq = sim.sequenceCombo(d, fiche.actions), l = sim.lignesCombo(d, fiche.actions);
     const tri = (o) => JSON.stringify(Object.entries(o).sort());
-    if (tri(l) !== tri(fiche.lignes)) throw new Error(`${voie} ${s} : le combo rejoué ne retrouve pas ses lignes (${tri(l)} au lieu de ${tri(fiche.lignes)})`);
+    if (lignesComparables(l) !== lignesComparables(fiche.lignes)) throw new Error(`${voie} ${s} : le combo rejoué ne retrouve pas ses lignes (${tri(l)} au lieu de ${tri(fiche.lignes)})`);
     return seq;
   };
   const jeu = (nom, fiches) => ({ nom, arme: S.map((s) => ((fiches[s].coups || []).length ? fiches[s].arme : null)).find(Boolean) || null,
@@ -337,21 +374,26 @@ async function recalculerProfil(voie, profil) {
   const bis = actuel6?.ok ? [] : [autre.objets, ...(pm6 ? [ancien.objets] : []), ...(pm6Autre?.best ? [pm6Autre.best.objets] : [])];
   // Mode --rapide : la descente part aussi des stuffs déjà trouvés pour cette voie (les deux profils, 6 PM et 5 PM) : un
   // stuff à 5 PM peut redevenir un bon stuff à 6 PM en changeant un ou deux objets, et inversement (25/11/2026).
-  if (RAPIDE) for (const tag of ['pm6', 'pm5']) for (const pr of [profil, autreProfil]) {
-    const x = lireSiExiste(join(dossierPM(tag), `${voie}.${pr}.json`));
+  // En mode « sans-sako », elle part aussi des stuffs trouvés avec la Sakochère (stuffs-pm6/, stuffs-pm5/) : la Sakochère
+  // est retirée par l'optimiseur et sa case remplie par la descente (28/11/2026).
+  if (RAPIDE) for (const mode of SANS_SAKO ? ['sans-sako', 'sans'] : ['sans']) for (const tag of ['pm6', 'pm5']) for (const pr of [profil, autreProfil]) {
+    const x = lireSiExiste(join(dossierPM(tag, mode), `${voie}.${pr}.json`));
     if (x?.ok && x.best?.objets) bis.push(x.best.objets);
   }
-  journal(voie, `${Nom} seul (${PM_TAG}) : publié ${ancien.score} (${ancien.pv} PV, ${ancien.pm} PM) ; jeux : ${jeux.map((j) => j.nom).join(' / ')}${pm6 ? ` ; départ du meilleur à 6 PM (${pm6.best.score})` : ''}`);
+  journal(voie, `${Nom} seul (${PM_TAG}${SANS_SAKO ? " sans Sakochère" : ""}) : publié ${ancien.score} (${ancien.pv} PV, ${ancien.pm} PM) ; jeux : ${jeux.map((j) => j.nom).join(' / ')}${pm6 ? ` ; départ du meilleur à 6 PM (${pm6.best.score})` : ''}`);
   const P = RAPIDE ? await descentes(voie, profil, pourOptimiseur(jeux), [depart0, ...bis], `${Nom} ${PM_TAG}`)
     : await passes(voie, profil, pourOptimiseur(jeux), depart0, bis, `${Nom} ${PM_TAG}`);
   const best = P.best;
   mkdirSync(dossierPM(PM_TAG), { recursive: true });
   // Un résultat de recherche complète n'est jamais écrasé par un résultat plus rapide (rapide ou dépistage) : on compare.
-  const fichierPM = join(dossierPM(PM_TAG), `${voie}.${profil}.json`), existant = lireSiExiste(fichierPM);
+  // Un résultat qui porte un objet exclu depuis (Pugiliste, 28/11/2026) n'est jamais gardé : il est remplacé.
+  const fichierPM = join(dossierPM(PM_TAG), `${voie}.${profil}.json`), lu = lireSiExiste(fichierPM);
+  const existant = lu?.best?.objets && porteExclu(lu.best.objets) ? null : lu;
+  if (lu && !existant) journal(voie, `${Nom} (${PM_TAG}${SANS_SAKO ? " sans Sakochère" : ""}) : résultat précédent ignoré (${lu.best.score}, il porte un objet exclu)`);
   // Et jamais par un résultat moins bon (25/11/2026) : le meilleur stuff trouvé reste, quelle que soit la méthode.
   if (existant?.ok && ((METHODE !== 'complete' && (existant.methode || 'complete') === 'complete' && existant.best.score >= best.score)
     || !best.contraintesRespectees || existant.best.score > best.score)) {
-    journal(voie, `${Nom} (${PM_TAG}) : résultat précédent gardé (${existant.best.score}, ${existant.methode || 'complete'}) ; méthode ${METHODE} : ${best.score}${best.contraintesRespectees ? '' : ', contraintes NON respectées'}`);
+    journal(voie, `${Nom} (${PM_TAG}${SANS_SAKO ? " sans Sakochère" : ""}) : résultat précédent gardé (${existant.best.score}, ${existant.methode || 'complete'}) ; méthode ${METHODE} : ${best.score}${best.contraintesRespectees ? '' : ', contraintes NON respectées'}`);
     return { voie, ok: !!existant.ok, best: existant.best };
   }
   const sortie = { voie, profil, date: new Date().toISOString().slice(0, 10), methode: METHODE, regles: reglesObjets(), ok: !!best.contraintesRespectees,
@@ -359,7 +401,7 @@ async function recalculerProfil(voie, profil) {
     recherche: P.bilan, converge: P.converge, passes: P.passes, best };
   writeFileSync(fichierPM, JSON.stringify(sortie, null, 1));
   if (!best.contraintesRespectees) { journal(voie, `AUCUN essai ne respecte toutes les contraintes (${Nom}, ${PM_TAG})`); return { voie, ok: false, best }; }
-  journal(voie, `${Nom} seul (${PM_TAG}) TERMINÉ : publié ${ancien.score} → ${best.score} (${best.pv} PV, ${best.pm} PM, jeu « ${best.combosRetenus?.nom} »)`);
+  journal(voie, `${Nom} seul (${PM_TAG}${SANS_SAKO ? " sans Sakochère" : ""}) TERMINÉ : publié ${ancien.score} → ${best.score} (${best.pv} PV, ${best.pm} PM, jeu « ${best.combosRetenus?.nom} »)`);
   return { voie, ok: true, best };
 }
 
@@ -378,21 +420,42 @@ async function recalculerProfil(voie, profil) {
 const ITEMS = JSON.parse(readFileSync(join(HERE, '..', 'data', 'current', 'items.json'), 'utf8')).data;
 // Mêmes exclusions que l'optimiseur (niveau, MJ, conditions bloquantes, mode « sans »).
 const COND_BLOQUANTE = /(^|[&|(])(PX|PN|Pm|Q[a-zA-Z]|P[sSaA]|OS|PE|BI|Sc)[<>=!~]/;
-const EXCLUS_SANS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste/i; // 24/11/2026 : Turquoise autorisé, Arcaniste banni
+const EXCLUS_SANS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste|Pugiliste|Impétueux|Barbare|Ciseaux du Destin/i; // 24/11/2026 : Turquoise autorisé, Arcaniste banni. 28/11/2026 : aucun malus de résistance distance ou mêlée (Pugiliste, Impétueux, Barbare, Ciseaux du Destin)
+// Mode « sans-sako » (28/11/2026) : doit rester identique à EXCLUS_SAKO de outils/optimiseur_stuff.mjs.
+const EXCLUS_SAKO = /^(Sakochère|Kwaltess|Kougnard|Monture du Vénérable)$/;
+// Niveau 200 (29/11/2026) : doivent rester identiques à EXCLUS_200 et MALUS_UN de outils/optimiseur_stuff.mjs.
+const EXCLUS_200 = /^(Dolmanax|Dofus Vulbis|Dofus Argenté Scintillant|Dofus Sylvestre|Dofus Tacheté)$/;
+const MALUS_UN = /^(Arcaniste|Pugiliste|Impétueux|Barbare)$/;
+const LEGENDAIRES = new Set(ITEMS.filter((i) => i.isLegendary).map((i) => i.name.fr));
+const exclu200 = (n) => EXCLUS_200.test(n) || LEGENDAIRES.has(n);
+const porteExclu = (objets) => {
+  const v = Object.values(objets || {}).filter(Boolean);
+  if (N200) return v.some(exclu200) || v.filter((o) => MALUS_UN.test(o)).length > 1;
+  return v.some((o) => EXCLUS_SANS.test(o) || (SANS_SAKO && EXCLUS_SAKO.test(o)));
+};
 // Règles d'objets écrites dans la description des tâches « stuff » et « evaluation » (24/11/2026) : la clé du cache est
 // l'empreinte de cette description ; sans elles, des essais faits avec d'autres objets exclus (ou un autre minimum de PM)
 // seraient réutilisés. Doit rester identique à EXCLUS_SANS de outils/optimiseur_stuff.mjs (le pilote ne passe pas --mode :
 // l'optimiseur est en mode « sans »).
-const reglesObjets = () => ({ mode: 'sans', exclus: EXCLUS_SANS.source, pmMin: PM_MIN, ...(Number.isFinite(PM_MAX) ? { pmMax: PM_MAX } : {}) });
+const reglesObjets = () => ({ mode: MODE_OBJETS, ...(N200
+  ? { niveau: 200, exclus: EXCLUS_200.source, legendaires: 'interdits', malusUn: MALUS_UN.source, montures: [331, 332, 333], prysmaradites: 217 }
+  : { exclus: EXCLUS_SANS.source, ...(SANS_SAKO ? { exclusSako: EXCLUS_SAKO.source, montures: [331, 332, 333] } : {}) }),
+  pmMin: PM_MIN, ...(Number.isFinite(PM_MAX) ? { pmMax: PM_MAX } : {}) });
 // Options PM passées à l'optimiseur (rien à 6 PM : comportement d'avant).
-const argsPM = () => [...(PM_MIN !== 6 ? ['--pm-min', String(PM_MIN)] : []), ...(Number.isFinite(PM_MAX) ? ['--pm-max', String(PM_MAX)] : [])];
+const argsPM = () => [...(N200 ? ['--mode', 'n200'] : SANS_SAKO ? ['--mode', 'sans-sako'] : []), ...(PM_MIN !== 6 ? ['--pm-min', String(PM_MIN)] : []), ...(Number.isFinite(PM_MAX) ? ['--pm-max', String(PM_MAX)] : [])];
 {
   const m = /const EXCLUS_SANS = \/(.*)\/i;/.exec(readFileSync(join(HERE, 'optimiseur_stuff.mjs'), 'utf8'));
   if (!m || m[1] !== EXCLUS_SANS.source) { console.error(`EXCLUS_SANS diffère entre le pilote (${EXCLUS_SANS.source}) et l'optimiseur (${m?.[1]})`); process.exit(1); }
+  const k = /const EXCLUS_SAKO = \/(.*)\/;/.exec(readFileSync(join(HERE, 'optimiseur_stuff.mjs'), 'utf8'));
+  if (!k || k[1] !== EXCLUS_SAKO.source) { console.error(`EXCLUS_SAKO diffère entre le pilote (${EXCLUS_SAKO.source}) et l'optimiseur (${k?.[1]})`); process.exit(1); }
+  for (const [n, re] of [['EXCLUS_200', EXCLUS_200], ['MALUS_UN', MALUS_UN]]) {
+    const x = new RegExp(`const ${n} = \/(.*)\/;`).exec(readFileSync(join(HERE, 'optimiseur_stuff.mjs'), 'utf8'));
+    if (!x || x[1] !== re.source) { console.error(`${n} diffère entre le pilote (${re.source}) et l'optimiseur (${x?.[1]})`); process.exit(1); }
+  }
 }
 const ARMES = new Map(ITEMS.filter((i) => TYPES_ARMES.includes(i.typeId)).map((i) => [i.name.fr, {
   arme: lireArme(i),
-  accessible: i.level <= 199 && !/\bMJ\b/.test(i.name.fr) && !COND_BLOQUANTE.test(i.criterions || '') && !empecheLesPAPM(i.criterions, PM_MIN, PM_MAX) && !EXCLUS_SANS.test(i.name.fr),
+  accessible: i.level <= NIVEAU && !/\bMJ\b/.test(i.name.fr) && !COND_BLOQUANTE.test(i.criterions || '') && !empecheLesPAPM(i.criterions, PM_MIN, PM_MAX) && (N200 ? !exclu200(i.name.fr) : !EXCLUS_SANS.test(i.name.fr)),
 }]));
 const armeDe = (nom) => { const a = ARMES.get(nom)?.arme; return a && a.utilisable ? a : null; };
 // Armes essayées au départ : les k meilleures en dégâts moyens par PA (avec les stats du stuff), plus l'arme portée.
@@ -408,7 +471,7 @@ const signatureJeu = (j) => JSON.stringify(SITUATIONS_SCORE.map((s) => [Object.e
 function jeuDe(R, A, nom) {
   const utilise = SITUATIONS_SCORE.some((s) => (R.res[s].coups || []).length);
   return { nom, arme: utilise ? A.nom : null, variantes: R.variantes, R,
-    combos: Object.fromEntries(SITUATIONS_SCORE.map((s) => [s, { lignes: R.res[s].lignes, coups: R.res[s].coups || [] }])) };
+    combos: Object.fromEntries(SITUATIONS_SCORE.map((s) => [s, { lignes: R.res[s].lignes, coups: R.res[s].coups || [], ...(N200 ? { sequence: R.res[s].sequence } : {}) }])) };
 }
 const pourOptimiseur = (jeux) => ({ jeux: jeux.map((j) => ({ nom: j.nom, arme: j.arme, combos: j.combos })) });
 // (les combos d'un jeu peuvent porter « sequence », l'ordre des coups : nécessaire pour noter un stuff avec le Turquoise)
@@ -478,7 +541,8 @@ const ficheArme = (r, profil, stats, A, src) => ({
 async function traiterVoieArme(voie) {
   const fichier = join(CFG.dossier, `${voie}.json`);
   const r = JSON.parse(readFileSync(fichier, 'utf8'));
-  const pub = JSON.parse(readFileSync(join(SITE_VOIES, `${voie}.json`), 'utf8'));
+  // Niveau 200 : rien n'est publié ; le départ est le résultat du pilote complet (outils/resultats/voies-200/<voie>.json).
+  const pub = N200 ? { combos: r.combos, corpsACorps: r.corpsACorps } : JSON.parse(readFileSync(join(SITE_VOIES, `${voie}.json`), 'utf8'));
   // État de départ : les résultats publiés avant le coup d'arme (format 1). Gardé pour les relances.
   const ancien = r.avantArme || { stuffs: r.stuffs, combos: pub.combos, corpsACorps: pub.corpsACorps, variantes: r.variantes, moyenne: r.moyenne, date: r.date };
   const V = VOIES[voie], base = V.sansPerturbation ? ['Perturbation'] : [], S = SITUATIONS_SCORE;
@@ -486,7 +550,7 @@ async function traiterVoieArme(voie) {
   journal(voie, `coup d'arme : Offensif publié ${offA.score} (${offA.objets.arme}), Équilibré gardé ${eqS.score} (${eqS.objets.arme})`);
   // Jeu publié, sans coup d'arme : toujours jouable.
   const jeuPublie = { nom: 'combos publiés (sans arme)', arme: null, variantes: ancien.variantes, publie: true,
-    combos: Object.fromEntries(S.map((s) => [s, { lignes: ancien.combos[s].lignes, coups: [] }])) };
+    combos: Object.fromEntries(S.map((s) => [s, { lignes: ancien.combos[s].lignes, coups: [], ...(N200 ? { sequence: ancien.combos[s].sequence } : {}) }])) };
   const reeval = await evaluerStuff(voie, 'offensif', pourOptimiseur([jeuPublie]), offA.objets);
   journal(voie, `  ancien Offensif réévalué (malus corrigés) : ${offA.score} → ${reeval.score}`);
 
@@ -562,7 +626,7 @@ async function traiterVoieArme(voie) {
   const eqFinal = { ...eqS, combos: Object.fromEntries(S.map((s) => [s, combosEq[s].degats.equilibre])), score: Math.round(cEq.m) };
   const sortie = {
     voie, elements: V.elementsPoints, date: new Date().toISOString().slice(0, 10), statut: 'simulé', format: 2,
-    reglages: { beam: CFG.beam, beamFinal: CFG.beamFinal, essais: CFG.essais, iter: CFG.iter, armes: CFG.armes, bannis: [...base, 'Glas'] },
+    reglages: { beam: CFG.beam, beamFinal: CFG.beamFinal, essais: CFG.essais, iter: CFG.iter, armes: CFG.armes, bannis: N200 ? base : [...base, 'Glas'] },
     stuffs: { offensif: offFinal, equilibre: eqFinal },
     armes: { offensif: A, equilibre: Aeq },
     variantes: { offensif: { ...cOff.j.variantes, ...cacOff.variantes }, equilibre: { ...cEq.j.variantes, ...cacEq.variantes } },
@@ -590,7 +654,7 @@ if (AVEC_ARME) {
 }
 
 if (PROFIL_SEUL) {
-  journal('pilote', `${NOM[PROFIL_SEUL]}s seuls (${PM_TAG}, méthode ${METHODE}, exclus ${EXCLUS_SANS.source}) : ${CFG.voies.join(', ')} ; ${CFG.travailleurs} processus ; ${CFG.essais} essais × ${CFG.iter} itérations ; `
+  journal('pilote', `${NOM[PROFIL_SEUL]}s seuls (${PM_TAG}, méthode ${METHODE}, exclus ${EXCLUS_SANS.source}${SANS_SAKO ? ` et ${EXCLUS_SAKO.source}, montures autorisées` : ''}) : ${CFG.voies.join(', ')} ; ${CFG.travailleurs} processus ; ${CFG.essais} essais × ${CFG.iter} itérations ; `
     + `passes : au plus ${CFG.passesMax}, ${CFG.passesStables} stables, retrouvé ${CFG.trouveMin} fois`);
   const echecs = [], infaisables = [];
   await Promise.all(CFG.voies.map((v) => recalculerProfil(v, PROFIL_SEUL).then((x) => { if (!x.ok) infaisables.push(v); })

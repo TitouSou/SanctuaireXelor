@@ -4,7 +4,7 @@
   "T",
   "A"
  ],
- "date": "2026-11-26",
+ "date": "2026-11-29",
  "statut": "simulé",
  "format": 2,
  "reglages": {
@@ -1599,12 +1599,12 @@
  "stuffsTurquoise": {
   "date": "2026-11-26",
   "regle": "5 PM si au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur 6 PM",
-  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste (Turquoise autorisé)",
+  "mode": "sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste, Pugiliste, Impétueux, Barbare, Ciseaux du Destin (Turquoise autorisé)",
   "offensif": {
    "pm": 5,
    "score6": 5276,
    "score5": 5670,
-   "publieAvant": 5088,
+   "publieAvant": 5670,
    "jeu": "combos publiés de l'Offensif",
    "methode": "depistage"
   },
@@ -1612,7 +1612,7 @@
    "pm": 5,
    "score6": 4953,
    "score5": 5218,
-   "publieAvant": 4775,
+   "publieAvant": 5218,
    "jeu": "combos publiés de l'Offensif",
    "methode": "depistage"
   }

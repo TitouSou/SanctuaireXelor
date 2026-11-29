@@ -90,6 +90,39 @@ export function activerInfobulles(objets) {
 export function lire(cle, defaut) { try { const v = localStorage.getItem('xelor.' + cle); return v === null ? defaut : JSON.parse(v); } catch { return defaut; } }
 export function garder(cle, v) { try { localStorage.setItem('xelor.' + cle, JSON.stringify(v)); } catch { /* navigation privée */ } }
 
+// Version des stuffs (28/11/2026) : « sans » = sans Sakochère (familier à 14 millions de kamas ; montures autorisées), par
+// défaut ; « avec » = les stuffs calculés avec la Sakochère. Chaque stuff a ses combos.
+// Terre-Feu seulement (choix du joueur, 29/11/2026 : c'est la voie qu'il joue) : les autres voies n'ont que la version avec
+// Sakochère, sans bascule. Liste vérifiée par build/construire_site.mjs (voiesSansSako de data/index.json).
+// Le paramètre d'adresse « k » (sans / avec) l'emporte sur la préférence gardée.
+export const VERSIONS_SAKO = { sans: 'Sans Sakochère', avec: 'Avec Sakochère' };
+export const VOIES_SANS_SAKO = ['terre-feu'];
+export const aSansSako = (voie) => VOIES_SANS_SAKO.includes(voie);
+export const texteSako = (v) => (v === 'avec' ? 'avec Sakochère' : 'sans Sakochère');
+// Version choisie par le visiteur (sans voie : sa préférence) ; pour une voie sans version sans Sakochère : « avec ».
+export function versionSako(voie = null) {
+  if (voie && !aSansSako(voie)) return 'avec';
+  const k = new URLSearchParams(location.search).get('k');
+  const v = VERSIONS_SAKO[k] ? k : lire('sako', 'sans');
+  return VERSIONS_SAKO[v] ? v : 'sans';
+}
+export const dossierVoies = (v) => (v === 'avec' ? 'data/voies' : 'data/voies-sans-sako');
+export const dossierPas = (v) => (v === 'avec' ? 'data/pas' : 'data/pas-sans-sako');
+// Boutons « Sans Sakochère / Avec Sakochère » dans `conteneur` ; `surChangement(v)` est appelé au clic.
+// Avec `voie` : rien n'est affiché si la voie n'a pas de version sans Sakochère.
+export function basculeSako(conteneur, v, surChangement, voie = null) {
+  conteneur.hidden = !!voie && !aSansSako(voie);
+  if (conteneur.hidden) { conteneur.innerHTML = ''; return; }
+  conteneur.innerHTML = `<div class="bascule petite" role="group" aria-label="Version des stuffs">${Object.entries(VERSIONS_SAKO)
+    .map(([k, n]) => `<button data-sako="${k}" aria-pressed="${k === v}">${n}</button>`).join('')}</div>`;
+  conteneur.querySelectorAll('[data-sako]').forEach((b) => b.addEventListener('click', () => {
+    conteneur.querySelectorAll('[data-sako]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    garder('sako', b.dataset.sako);
+    const url = new URL(location.href); url.searchParams.set('k', b.dataset.sako); history.replaceState(null, '', url);
+    surChangement(b.dataset.sako);
+  }));
+}
+
 export async function charger(url) {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`Impossible de charger ${url} (${r.status})`);

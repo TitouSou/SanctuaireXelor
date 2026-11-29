@@ -62,7 +62,7 @@ export function ligneMoteur(cle, s, resist = null, arme = null) {
     lignes.forEach((e, i) => { moyenne += degatsLigneArme(e, arme, s, { melee: (x.length === lignes.length ? x[i] : x[0]) === '1', pArme, resist }).moyenne; });
     return { moyenne };
   }
-  if (nom === 'Poussee') return { moyenne: degatsPoussee(s, extra) };
+  if (nom === 'Poussee') return { moyenne: degatsPoussee(s, extra, s.niveau ?? 199) }; // niveau 200 : stats.niveau (29/11/2026)
   if (nom === 'Glas') {
     const k = extra; let tot = 0, normal = 0, crit = 0;
     for (const el of 'TFAE') {
@@ -97,6 +97,16 @@ export function ligne(cle, s, resist = null) {
   return degatsLigne(el, n, c, cb, s, { resist });
 }
 
+// Lignes d'un combo comparées sans tenir compte du nombre de lignes de l'arme (28/11/2026). Un combo trouvé avec une arme
+// et joué avec une autre (comboJouableAvec) garde dans sa fiche la clé de l'arme d'origine (« Arme|111|0 » pour le
+// Katana de Spiritueur, 3 lignes) alors que le rejeu avec l'arme portée donne la sienne (« Arme|1|0 », Épée d'Otomaï,
+// 1 ligne). Si tous les contacts sont égaux, les deux clés valent la même chose avec n'importe quelle arme (ligneMoteur :
+// toutes ses lignes à la distance du premier contact) : on les ramène à un seul contact. Sert aux contrôles de rejeu.
+export const cleComparable = (k) => k.replace(/^Arme\|(\d)\1*\|/, 'Arme|$1|');
+export const lignesComparables = (l) => JSON.stringify(Object.entries(Object.entries(l).reduce((o, [k, n]) => {
+  const c = cleComparable(k); o[c] = (o[c] || 0) + n; return o;
+}, {})).sort());
+
 // comboDef : { ligne: nombre de coups }, avec les clés de SORTS (Terre-Feu historique) ou celles du moteur (« Sort|bonus »).
 // arme : arme du moteur portée par le stuff (nécessaire si le combo frappe à l'arme).
 export function combo(comboDef, s, resist = null, arme = null) {
@@ -126,8 +136,82 @@ export function comboOrdonne(sequence, s, resist = null, arme = null) {
   const m = multiplicateursTurquoise(sequence.map((k) => ({ pc: probaCritique(k, s, arme), bonus: !k.startsWith('Poussee|') })));
   return sequence.reduce((a, k, i) => a + val(k) * m[i], 0);
 }
+// ---------- Niveau 200 : effets des Dofus (✅ règles du joueur, 29/11/2026, docs/MECANIQUES.md) ----------
+// Seulement si stats.niveau vaut 200 (le niveau 199 ne change pas). Drapeaux posés par l'optimiseur (mode n200) :
+// turquoise, nebuleux, ebene, domakuro, abyssal (l'Abyssal ne change que les départs des combos : 4 PM).
+//  - dommages finaux : bonus additionnés (Turquoise, Nébuleux), appliqués avant les résistances ;
+//  - Nébuleux : +20 % aux tours impairs, −10 % aux tours pairs ; +5 % en moyenne pour la recherche des stuffs
+//    (stats.nebuleuxCas : 'impair', 'pair', 'moyenne' ou 'aucun', choix du site) ;
+//  - Domakuro : +16 Dommages aux combos à 22 et 23 PA (et au corps à corps du T2), le set-up n'attaquant pas ;
+//  - Ébène : un coup en mêlée (monstre sur une case voisine) donne +2 % de dommages à distance aux coups suivants, un
+//    coup à distance +2 % de dommages en mêlée (5 cumuls chacun) ; après une attaque en mêlée ET une à distance, l'attaque
+//    suivante pose un poison de 16 dans son élément : un tic compté, 16 × (1 + (carac + Puissance)/100) + dommages de
+//    l'élément, sans critique ni multiplicateur, puis résistances (une fois par combo, relance de 2 tours) ;
+//  - chaque coup reçoit son % de dommages mêlée ou distance (au lieu de la moyenne des deux, règle 8).
+// Les dégâts déclenchés (explosion du Sablier, poison de l'Aiguille, poussée) ne sont pas des attaques pour l'Ébène.
+export const NEBULEUX = { impair: 0.20, pair: -0.10, moyenne: 0.05, aucun: 0 };
+export const EFFETS_200 = { domakuro: 16, ebeneParCumul: 2, ebeneCumulsMax: 5, poisonEbene: 16 };
+const SITUATIONS_T2 = new Set(['T2_22', 'T2_23', 'CAC_T2']);
+const DECLENCHES = new Set(['Poussee', 'SablierBoom', 'Aiguille']);
+const estAttaque = (k) => !DECLENCHES.has(k.split('|')[0]);
+const avecDommages = (s, v) => ({ ...s, doT: (s.doT || 0) + v, doF: (s.doF || 0) + v, doE: (s.doE || 0) + v, doA: (s.doA || 0) + v, doN: (s.doN || 0) + v });
+// Un coup (clé du moteur) au niveau 200 : melee (coup en mêlée), s2 : stats avec les cumuls de l'Ébène, finaux.
+function coup200(cle, s2, { resist, arme, melee, finaux }) {
+  const [nom, x, y] = cle.split('|'), extra = +x || 0;
+  if (nom === 'Arme') {
+    if (!arme) throw new Error(`Coup d'arme sans arme : ${cle}`);
+    const pArme = y === '1' ? puissanceMaitrise(s2) : 0, lignes = arme.effets.filter((e) => e.type === 'degats');
+    return lignes.reduce((a, e, i) => a + degatsLigneArme(e, arme, s2, { melee: (x.length === lignes.length ? x[i] : x[0]) === '1', pArme, resist, finaux }).moyenne, 0);
+  }
+  if (nom === 'Poussee') return degatsPoussee(s2, extra, s2.niveau ?? 199);
+  const dm = melee ? s2.melee || 0 : s2.dist || 0;
+  if (nom === 'Glas') {
+    const b = [3 + 3 * extra, 3 + 3 * extra], bc = [4 + 3 * extra, 4 + 3 * extra];
+    return ['T', 'F', 'A', 'E'].reduce((a, el) => a + degatsLigne(el, b, bc, 5, s2, { resist, dm, finaux }).moyenne, 0);
+  }
+  if (!DMG[nom]) throw new Error(`Ligne de dégâts inconnue : ${cle}`);
+  const [el, n, c] = DMG[nom];
+  return degatsLigne(el, n, c, SP[nom] ? SP[nom].cb : 5, s2, { extra, resist, dm, finaux }).moyenne;
+}
+// Poison de l'Ébène posé par l'attaque `cle`, dans son élément (Glas et « meilleur élément » : le plus fort).
+function poisonEbene(cle, s, resist, arme) {
+  const tic = (el) => {
+    const v = EFFETS_200.poisonEbene * (1 + ((s[CARAC[el]] || 0) + (s.pui || 0)) / 100) + (s[DO[el]] || 0);
+    const r = resist && resist[el];
+    return r ? Math.max(0, (v - (r.fixe || 0)) * (1 - (r.pct || 0) / 100)) : v;
+  };
+  const nom = cle.split('|')[0];
+  let els = ['T', 'F', 'E', 'A', 'N'];
+  if (DMG[nom]) els = [DMG[nom][0]];
+  if (nom === 'Glas') els = ['T', 'F', 'A', 'E'];
+  if (nom === 'Arme' && arme) { const e = arme.effets.find((x) => x.type === 'degats'); if (e && e.el !== 'meilleur') els = [e.el]; }
+  return Math.max(...els.map(tic));
+}
+// Dégâts moyens d'un combo au niveau 200 (c : { sequence, melee }) ; situation : clé de la situation (T1_13…).
+export function combo200(c, s, { resist = null, arme = null, situation = null } = {}) {
+  if (!c.sequence) throw new Error("Niveau 200 : il faut l'ordre des coups du combo (sequence)");
+  const seq = c.sequence, mel = c.melee || seq.map(() => 0);
+  const st = s.domakuro && SITUATIONS_T2.has(situation) ? avecDommages(s, EFFETS_200.domakuro) : s;
+  const neb = s.nebuleux ? (NEBULEUX[s.nebuleuxCas || 'moyenne'] ?? NEBULEUX.moyenne) : 0;
+  const turq = s.turquoise ? multiplicateursTurquoise(seq.map((k) => ({ pc: probaCritique(k, st, arme), bonus: !k.startsWith('Poussee|') }))) : null;
+  const max = EFFETS_200.ebeneParCumul * EFFETS_200.ebeneCumulsMax;
+  let bm = 0, bd = 0, aMelee = false, aDist = false, pret = false, pose = false, total = 0;
+  seq.forEach((k, i) => {
+    const melee = mel[i] === 1;
+    const s2 = s.ebene ? { ...st, melee: (st.melee || 0) + bm, dist: (st.dist || 0) + bd } : st;
+    total += coup200(k, s2, { resist, arme, melee, finaux: 1 + neb + (turq && !k.startsWith('Poussee|') ? turq[i] - 1 : 0) });
+    if (!s.ebene || !estAttaque(k)) return;
+    if (pret && !pose) { total += poisonEbene(k, st, resist, arme); pose = true; }
+    if (melee) { bd = Math.min(max, bd + EFFETS_200.ebeneParCumul); aMelee = true; } else { bm = Math.min(max, bm + EFFETS_200.ebeneParCumul); aDist = true; }
+    if (aMelee && aDist) pret = true;
+  });
+  return total;
+}
+
 // Dégâts d'un combo d'un jeu ({ lignes, coups, sequence? }). Avec le Turquoise, l'ordre des coups est obligatoire.
-export function comboJeu(c, s, resist = null, arme = null) {
+// situation (clé T1_13…) : utile au niveau 200 seulement (Domakuro).
+export function comboJeu(c, s, resist = null, arme = null, situation = null) {
+  if (s.niveau === 200) return combo200(c, s, { resist, arme, situation });
   if (!s.turquoise) return combo(c.lignes, s, resist, arme);
   if (!c.sequence) throw new Error("Stuff avec le Dofus Turquoise : il faut l'ordre des coups du combo (sequence)");
   return comboOrdonne(c.sequence, s, resist, arme);
@@ -139,11 +223,12 @@ export function comboJeu(c, s, resist = null, arme = null) {
 // l'est (moteur/armes.mjs, comboJouableAvec). Le stuff est noté sur le meilleur jeu jouable.
 // Renvoie { score : moyenne des situations du jeu retenu, choix : indice du jeu, degats : { situation: dégâts } }.
 export const jouable = (jeu, arme) => Object.values(jeu.combos).every((c) => comboJouableAvec(c.coups, jeu.arme, arme));
+// Niveau 200 : un jeu cherché avec l'Abyssal (jeu.abyssal : 4 PM) n'est jouable que par un stuff qui le porte.
 export function meilleurJeu(jeux, s, arme = null, resist = null) {
   let best = { score: -Infinity, choix: -1, degats: {} };
   jeux.forEach((jeu, i) => {
-    if (!jouable(jeu, arme)) return;
-    const degats = Object.fromEntries(Object.entries(jeu.combos).map(([k, c]) => [k, comboJeu(c, s, resist, arme)]));
+    if (!jouable(jeu, arme) || (jeu.abyssal && !s.abyssal)) return;
+    const degats = Object.fromEntries(Object.entries(jeu.combos).map(([k, c]) => [k, comboJeu(c, s, resist, arme, k)]));
     const v = Object.values(degats), score = v.reduce((a, b) => a + b, 0) / v.length;
     if (score > best.score) best = { score, choix: i, degats };
   });

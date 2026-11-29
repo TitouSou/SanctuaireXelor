@@ -4,7 +4,7 @@ Généré par `node outils/fiche_voies.mjs` à partir de `site/data/voies/*.json
 
 Tous ces combos sont **simulés** tant que le joueur ne les a pas testés en jeu (Terre-Feu : voir `docs/RESULTATS_REFERENCE.md`, vérifié en jeu).
 
-Règles : jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni), Ocre imposé, sans Glas (niveau 200). Depuis le 18/11/2026, chaque stuff a ses combos et son jeu de variantes, et l'arme du stuff peut entrer dans ses combos (coup d'arme, ⚔). Score d'un stuff : moyenne des 4 combos T1 et T2 (le corps à corps n'y compte pas). Équilibre entre éléments : 10 % (bi-éléments), 20 % (multi). Stuffs à 5 PM autorisés depuis le 24/11/2026 (Offensif comme Équilibré, 12 PA obligatoires) quand ils font au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur stuff à 6 PM du même profil. Effet du Dofus Turquoise estimé (+1 % de dommages finaux par critique déjà porté dans le combo, 10 au plus). Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 est un repère), aucune résistance % négative et au moins 20 % de moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre). Dégâts moyens, crits compris, sur un monstre sans résistance.
+Règles : jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin), Ocre imposé, sans Glas (niveau 200). Depuis le 18/11/2026, chaque stuff a ses combos et son jeu de variantes, et l'arme du stuff peut entrer dans ses combos (coup d'arme, ⚔). Score d'un stuff : moyenne des 4 combos T1 et T2 (le corps à corps n'y compte pas). Équilibre entre éléments : 10 % (bi-éléments), 20 % (multi). Stuffs à 5 PM autorisés depuis le 24/11/2026 (Offensif comme Équilibré, 12 PA obligatoires) quand ils font au moins +5 % sur la moyenne des 4 combos T1 / T2 par rapport au meilleur stuff à 6 PM du même profil. Effet du Dofus Turquoise estimé (+1 % de dommages finaux par critique déjà porté dans le combo, 10 au plus). Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 est un repère), aucune résistance % négative et au moins 20 % de moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre). Dégâts moyens, crits compris, sur un monstre sans résistance.
 
 Notation : X = le Xélor, toujours en (0,0) au départ ; M = le monstre. TF = entités en Téléfrag après le sort.
 
@@ -17,18 +17,18 @@ Moyenne des 4 combos T1 / T2 de chaque stuff (avec ses propres combos), puis dé
 | [Terre-Feu](#terre-feu) | 5 568 | 4 927 | 4 532 ⚔ | 3 902 | 6 742 ⚔ | 7 095 ⚔ | 4 030 ⚔ | 6 762 ⚔ | aucun |
 | [Terre-Eau](#terre-eau) | 5 300 | 5 231 | 4 274 | 3 979 | 6 360 ⚔ | 6 585 ⚔ | 3 980 | 6 335 ⚔ | aucun |
 | [Terre-Air](#terre-air) | 5 670 | 5 218 | 4 649 ⚔ | 4 338 ⚔ | 6 728 ⚔ | 6 966 ⚔ | 4 411 ⚔ | 6 731 ⚔ | aucun |
-| [Feu-Eau](#feu-eau) | 5 567 | 4 979 | 4 707 ⚔ | 4 258 ⚔ | 6 575 ⚔ | 6 727 ⚔ | 4 250 ⚔ | 6 578 ⚔ | aucun |
-| [Feu-Air](#feu-air) | 5 908 | 5 370 | 4 930 ⚔ | 4 578 ⚔ | 6 986 ⚔ | 7 137 ⚔ | 4 578 ⚔ | 6 999 ⚔ | aucun |
-| [Eau-Air](#eau-air) | 5 332 | 5 104 | 4 451 ⚔ | 4 183 ⚔ | 6 226 ⚔ | 6 466 ⚔ | 4 187 ⚔ | 6 229 ⚔ | aucun |
+| [Feu-Eau](#feu-eau) | 5 554 | 4 979 | 4 689 ⚔ | 4 232 ⚔ | 6 574 ⚔ | 6 719 ⚔ | 4 224 ⚔ | 6 577 ⚔ | aucun |
+| [Feu-Air](#feu-air) | 5 878 | 5 370 | 4 901 ⚔ | 4 547 ⚔ | 6 957 ⚔ | 7 106 ⚔ | 4 547 ⚔ | 6 971 ⚔ | aucun |
+| [Eau-Air](#eau-air) | 5 309 | 5 104 | 4 418 ⚔ | 4 161 ⚔ | 6 212 ⚔ | 6 445 ⚔ | 4 166 ⚔ | 6 216 ⚔ | aucun |
 | [Terre](#terre) | 5 384 | 5 384 | 4 348 | 3 991 | 6 529 ⚔ | 6 669 ⚔ | 3 978 | 6 365 ⚔ | aucun |
 | [Feu](#feu) | 5 926 | 5 406 | 4 754 | 4 416 | 7 191 ⚔ | 7 344 ⚔ | 4 422 | 7 192 ⚔ | aucun |
 | [Eau](#eau) | 5 599 | 5 346 | 4 707 ⚔ | 4 269 ⚔ | 6 635 ⚔ | 6 785 ⚔ | 4 269 ⚔ | 6 611 ⚔ | aucun |
 | [Air](#air) | 5 208 | 4 753 | 4 203 | 3 903 | 6 399 ⚔ | 6 328 | 4 199 ⚔ | 6 417 ⚔ | aucun |
-| [Multi (4 éléments)](#multi-4-éléments) | 5 490 | 4 951 | 4 614 ⚔ | 4 144 ⚔ | 6 494 ⚔ | 6 707 ⚔ | 4 132 ⚔ | 6 457 ⚔ | aucun |
+| [Multi (4 éléments)](#multi-4-éléments) | 5 488 | 4 951 | 4 603 ⚔ | 4 131 ⚔ | 6 500 ⚔ | 6 716 ⚔ | 4 118 ⚔ | 6 464 ⚔ | aucun |
 
 ## Terre-Feu
 
-Éléments : Terre, Feu. Calculé le 26/11/2026, statut : **simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)**.
+Éléments : Terre, Feu. Calculé le 29/11/2026, statut : **simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 280 (Katana de Spiritueur) ; armes essayées : Hache Téroïde, Katana de Spiritueur, Marteau d'Henual, Masse Clochecuivre ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 13 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -332,7 +332,7 @@ Total : **Équilibré ≈ 5 993**, 0 PA restants. Statut : **simulé**.
 
 ## Terre-Eau
 
-Éléments : Terre, Eau. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Terre, Eau. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 5 026 (Serpe Aigrie) ; armes essayées : Bâton Champmanique, Az'tech, Pelle Fik, Grésilosceptre, Serpe Aigrie ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 12 passe(s), 192 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Serpe Aigrie (faisceau 12000).
 
@@ -626,7 +626,7 @@ Total : **Équilibré ≈ 6 252**, 0 PA restants. Statut : **simulé**.
 
 ## Terre-Air
 
-Éléments : Terre, Air. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Terre, Air. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 4 963 (Katana de Spiritueur) ; armes essayées : Az'tech, Kukri Kura, Bâton Champmanique, Masse Ossiale, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 11 passe(s), 176 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -932,7 +932,7 @@ Total : **Équilibré ≈ 6 255**, 0 PA restants. Statut : **simulé**.
 
 ## Feu-Eau
 
-Éléments : Feu, Eau. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Feu, Eau. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 061 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Marteau des Anciens Steamers, Canne Harr, Dard du Supervizœuf, Katana de Spiritueur ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 11 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -954,11 +954,11 @@ Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 061 
 | Dofus | Dofus Turquoise |
 | Dofus | Dofus Pourpre |
 | Dofus | Joueur majeur |
-| Dofus | Pugiliste |
+| Dofus | Ravageur Eau majeur |
 | Dofus | Puissant majeur |
 
-Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **175 Intelligence / 335 Chance**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
-Stats : Force 210, Intelligence 695, Chance 645, Agilité 520, Puissance 290 ; Do Terre 27, Feu 86, Eau 56, Air 86, Neutre 27 ; 80 % de crit, 122 Do crit, +0 % aux sorts. Équilibre F/E : 10 % d'écart (maximum 10 %).
+Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **205 Intelligence / 318 Chance**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
+Stats : Force 210, Intelligence 725, Chance 628, Agilité 520, Puissance 290 ; Do Terre 27, Feu 86, Eau 68, Air 86, Neutre 27 ; 86 % de crit, 122 Do crit, +0 % aux sorts. Équilibre F/E : 10 % d'écart (maximum 10 %).
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
@@ -980,7 +980,7 @@ Départ : X (0,0), M (-1,0).
 | 8 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 3→2 | M, X |
 | 9 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 707**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 689**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
@@ -997,7 +997,7 @@ Départ : X (0,0), M (-1,0).
 | 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
 | 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 258**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 232**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
@@ -1018,7 +1018,7 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 3→3 | M, X |
 | 12 | Perturbation | M |  | (0,0) | (1,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 575**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 574**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
@@ -1040,9 +1040,9 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (-1,0) | (0,0) | (-1,0) | 4→2 | X |
 | 13 | Souvenir | M |  | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 727**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 719**, 0 PA restants. Statut : **simulé**.
 
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 534 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 529 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
 
@@ -1060,7 +1060,7 @@ Départ : X (0,0), M (1,0), position précédente de M en (2,0).
 | 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
 | 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 4 250**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 224**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
 
@@ -1081,7 +1081,7 @@ Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M
 | 11 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 4→2 | M, X |
 | 12 | Réfraction | M | Aiguille | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 578**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 577**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -1232,7 +1232,7 @@ Total : **Équilibré ≈ 5 862**, 0 PA restants. Statut : **simulé**.
 
 ## Feu-Air
 
-Éléments : Feu, Air. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Feu, Air. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 438 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Canne Harr, Katana de Spiritueur, Masse Clochecuivre ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 19 fois au hasard ; convergé ; jeu de combos retenu : Marteau du Glouragan (faisceau 4000).
 
@@ -1252,13 +1252,13 @@ Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 438 
 | Familier / montilier | Sakochère |
 | Dofus | Dofus Ocre |
 | Dofus | Dofus Turquoise |
-| Dofus | Pugiliste |
+| Dofus | Ravageur Feu majeur |
 | Dofus | Dofus Pourpre |
 | Dofus | Savant majeur |
 | Dofus | Puissant majeur |
 
-Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **320 Intelligence / 203 Agilité**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
-Stats : Force 210, Intelligence 900, Chance 250, Agilité 723, Puissance 290 ; Do Terre 27, Feu 86, Eau 56, Air 86, Neutre 27 ; 80 % de crit, 122 Do crit, +0 % aux sorts. Équilibre F/A : 10 % d'écart (maximum 10 %).
+Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **305 Intelligence / 223 Agilité**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
+Stats : Force 210, Intelligence 885, Chance 250, Agilité 743, Puissance 290 ; Do Terre 27, Feu 98, Eau 56, Air 86, Neutre 27 ; 86 % de crit, 122 Do crit, +0 % aux sorts. Équilibre F/A : 10 % d'écart (maximum 10 %).
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
@@ -1280,7 +1280,7 @@ Départ : X (0,0), M (-1,0).
 | 8 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 3→2 | M, X |
 | 9 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 930**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 901**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
@@ -1297,7 +1297,7 @@ Départ : X (0,0), M (-1,0).
 | 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
 | 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 578**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 547**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
@@ -1318,7 +1318,7 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 11 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 4→3 | M, X |
 | 12 | Perturbation | M |  | (-1,0) | (-2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 986**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 957**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
@@ -1339,7 +1339,7 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 11 | Perturbation | M |  | (-1,0) | (-2,0) | 6→3 | M, X |
 | 12 | Perturbation | M |  | (-1,0) | (0,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 7 137**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 7 106**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
 
@@ -1357,7 +1357,7 @@ Départ : X (0,0), M (1,0), position précédente de M en (2,0).
 | 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
 | 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 4 578**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 547**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
 
@@ -1378,7 +1378,7 @@ Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M
 | 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
 | 12 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 999**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 971**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -1526,7 +1526,7 @@ Total : **Équilibré ≈ 6 307**, 0 PA restants. Statut : **simulé**.
 
 ## Eau-Air
 
-Éléments : Eau, Air. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Eau, Air. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 849 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Marteau des Anciens Steamers, Canne Harr, Dard du Supervizœuf, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : Marteau du Glouragan (faisceau 4000).
 
@@ -1549,10 +1549,10 @@ Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 849 
 | Dofus | Puissant majeur |
 | Dofus | Dofus Pourpre |
 | Dofus | Savant majeur |
-| Dofus | Pugiliste |
+| Dofus | Joueur majeur |
 
-Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **355 Chance / 135 Agilité**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
-Stats : Force 210, Intelligence 580, Chance 605, Agilité 655, Puissance 290 ; Do Terre 27, Feu 86, Eau 56, Air 86, Neutre 27 ; 80 % de crit, 122 Do crit, +0 % aux sorts. Équilibre E/A : 10 % d'écart (maximum 10 %).
+Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **335 Chance / 175 Agilité**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
+Stats : Force 210, Intelligence 580, Chance 645, Agilité 695, Puissance 290 ; Do Terre 27, Feu 86, Eau 56, Air 86, Neutre 27 ; 86 % de crit, 122 Do crit, +0 % aux sorts. Équilibre E/A : 10 % d'écart (maximum 10 %).
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
@@ -1575,7 +1575,7 @@ Départ : X (0,0), M (-1,0).
 | 9 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
 | 10 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 451**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 418**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
@@ -1593,7 +1593,7 @@ Départ : X (0,0), M (-1,0).
 | 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 4→3 | M, X |
 | 9 | Flétrissement | M |  | (0,0) | (-1,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 4 183**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 161**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
@@ -1615,7 +1615,7 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 12 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
 | 13 | Perturbation | M |  | (0,0) | (1,0) | 3→0 | X |
 
-Total : **Offensif ≈ 6 226**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 212**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
@@ -1637,7 +1637,7 @@ Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
 | 12 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
 | 13 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 466**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 445**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
 
@@ -1656,7 +1656,7 @@ Départ : X (0,0), M (1,0), position précédente de M en (2,0).
 | 9 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 4→3 | M, X |
 | 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 4 187**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 166**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
 
@@ -1678,7 +1678,7 @@ Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M
 | 12 | Réfraction | M |  | (0,0) | (1,0) | 4→2 | X |
 | 13 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 229**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 216**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -1832,7 +1832,7 @@ Total : **Équilibré ≈ 5 916**, 0 PA restants. Statut : **simulé**.
 
 ## Terre
 
-Éléments : Terre. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Terre. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 5 338 (Serpe Aigrie) ; armes essayées : Kukri Kura, Youyettes, Bâton Champmanique, Bâton Beau, Serpe Aigrie ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 25 passe(s), 400 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Équilibré : Serpe Aigrie (faisceau 12000).
 
@@ -2114,7 +2114,7 @@ Total : **Équilibré ≈ 6 365**, 0 PA restants. Statut : **simulé**.
 
 ## Feu
 
-Éléments : Feu. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Feu. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 692 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Canne Harr, Pelle Vice, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -2397,7 +2397,7 @@ Total : **Équilibré ≈ 6 237**, 0 PA restants. Statut : **simulé**.
 
 ## Eau
 
-Éléments : Eau. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Eau. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 956 (Marteau Aigri) ; armes essayées : Hache Rot, Tonfas de Barbéryl, Baguette Hique, Pelle Fik, Marteau Aigri ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 7 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Tonfas de Barbéryl (faisceau 12000).
 
@@ -2689,7 +2689,7 @@ Total : **Équilibré ≈ 6 290**, 0 PA restants. Statut : **simulé**.
 
 ## Air
 
-Éléments : Air. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Air. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 056 (Katana de Spiritueur) ; armes essayées : Marteau des Anciens Steamers, Marteau du Glouragan, Épée Loponèze, Hachoirs de Viandargh, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -3011,7 +3011,7 @@ Total : **Équilibré ≈ 5 607**, 0 PA restants. Statut : **simulé**.
 
 ## Multi (4 éléments)
 
-Éléments : Terre, Feu, Eau, Air. Calculé le 26/11/2026, statut : **simulé**.
+Éléments : Terre, Feu, Eau, Air. Calculé le 29/11/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 920 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Az'tech, Masse Ossiale, Pelle Vice, Katana de Spiritueur ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -3033,11 +3033,11 @@ Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 920 
 | Dofus | Dofus Turquoise |
 | Dofus | Dofus Pourpre |
 | Dofus | Puissant majeur |
-| Dofus | Acrobate majeur |
-| Dofus | Pugiliste |
+| Dofus | Joueur majeur |
+| Dofus | Ravageur Eau majeur |
 
-Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **325 Force / 60 Intelligence / 165 Chance**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
-Stats : Force 535, Intelligence 580, Chance 415, Agilité 580, Puissance 290 ; Do Terre 27, Feu 86, Eau 56, Air 86, Neutre 27 ; 80 % de crit, 122 Do crit, +0 % aux sorts. Équilibre T/F/E/A : 19 % d'écart (maximum 20 %).
+Panoplies : Panoplie de Padgref 3, Panoplie Superstitieuse 3, Panoplie du frigostien approximatif 2. Points : **325 Force / 90 Intelligence / 105 Chance / 90 Agilité**. 12 PA / 6 PM, **2 945 PV**, PO +2. Résistances % : Terre 22, Feu 7, Eau 15, Air 13, Neutre 19 (moyenne 15,2 %, minimum 7 %).
+Stats : Force 535, Intelligence 610, Chance 415, Agilité 610, Puissance 290 ; Do Terre 27, Feu 86, Eau 68, Air 86, Neutre 27 ; 86 % de crit, 122 Do crit, +0 % aux sorts. Équilibre T/F/E/A : 20 % d'écart (maximum 20 %).
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
@@ -3059,7 +3059,7 @@ Départ : X (0,0), M (-2,0).
 | 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
 | 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
 
-Total : **Offensif ≈ 4 614**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 603**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
@@ -3076,7 +3076,7 @@ Départ : X (0,0), M (-1,0).
 | 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
 | 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 144**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 131**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
@@ -3097,7 +3097,7 @@ Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
 | 11 | Réfraction | M | Aiguille | (-1,0) | (-2,0) | 5→3 | X |
 | 12 | Perturbation | M |  | (-1,0) | (0,0) | 3→0 | X |
 
-Total : **Offensif ≈ 6 494**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 500**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
@@ -3119,9 +3119,9 @@ Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
 | 12 | Réfraction | M |  | (-1,0) | (-2,0) | 4→2 | X |
 | 13 | Souvenir | M |  | (-1,0) | (-2,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 707**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 716**, 0 PA restants. Statut : **simulé**.
 
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 556 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 562 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
 
@@ -3139,7 +3139,7 @@ Départ : X (0,0), M (1,0), position précédente de M en (2,0).
 | 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
 | 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 4 132**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 118**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
 
@@ -3160,7 +3160,7 @@ Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M
 | 11 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 5→3 | M, X |
 | 12 | Perturbation | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 457**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 464**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 

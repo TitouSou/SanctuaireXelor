@@ -68,6 +68,37 @@ Fait (26/11/2026) : **Dofus Turquoise autorisé, Arcaniste banni, stuffs à 5 PM
 
 À décider avec le joueur avant de coder : la forme sur le site (deuxième version de chaque stuff, nouveau mode d'objets, choix sur la page), quels stuffs (les 20 qui la portent, Offensif et Équilibré), la règle des 5 PM, les combos (gardés ou recherchés à nouveau), et s'il faut exclure d'autres objets trop chers.
 
+**29/11/2026 : le « sans Sakochère » ne sert qu'à Terre-Feu** (la voie que le joueur joue ; il aura les kamas de la Sakochère avant de changer de voie). Sur le site, seule la page Terre-Feu aura l'option sans Sakochère ; les résultats sans Sakochère des autres voies sont abandonnés.
+
+✅ **Appliqué le 29/11/2026** (accord du joueur), après le calcul `outils/resultats/voies/chaine-terre-feu.sh` :
+- Terre-Feu sans Sakochère : Offensif 5 318 à 6 PM (5 558 à 5 PM, +4,5 %, sous le seuil) ; Équilibré 5 018 à 5 PM (+8,5 % sur son meilleur 6 PM, 4 625), 3 845 PV, résistances min 4 / moyenne 21 %, il joue les combos sans coup d'arme (Pelle du Professeur Xa pour ses caractéristiques). Publié dans `site/data/voies-sans-sako/terre-feu.json` (`appliquer_stuffs.mjs --sans-sako`, Terre-Feu seulement : `VOIES_SANS_SAKO`).
+- Les 4 Offensifs avec Sakochère qui portaient le Pugiliste, à 6 PM : Feu-Eau 5 554 (−0,2 %), Feu-Air 5 878 (−0,5 %), Eau-Air 5 309 (−0,4 %), Multi 5 488 (0 %). PV, résistances et PM inchangés ; aucun 5 PM ne passe le seuil. L'affinage 6 PM de ces 4 Offensifs (H3) est sauté (choix du joueur).
+- Site : la bascule « Sans / Avec Sakochère » n'apparaît que sur Terre-Feu (`VOIES_SANS_SAKO` de `site/js/commun.js`, vérifiée par le build) ; la carte Terre-Feu de l'accueil donne aussi les moyennes sans Sakochère.
+
+## En cours (29/11/2026) : stuffs du niveau 200
+
+Demande du joueur : des stuffs pour **l'arrivée au niveau 200**, pour les **11 voies** (6 bi-éléments, 4 mono, multi), sans objets interdits. Décisions du joueur :
+
+- **objets légendaires interdits** : les 26 objets marqués `isLegendary` sur DofusDB, tous de niveau 200 (Clairvoyance de Mériana, Bottes de Mille Lieues, Ciseaux du Destin…) ;
+- **familiers et montiliers** : tous autorisés, Sakochère comprise. Un familier « légendaire » est un familier normal avec un modificateur légendaire (par exemple Brutalité du Trool) : les modificateurs ne sont pas comptés. **Montures** autorisées (case du familier, valeurs de niveau 200) ;
+- **prysmaradites** autorisées (type 217, 25 objets, une case à part) : seules leurs caractéristiques permanentes comptent ; leurs effets déclenchés (sort lancé par l'effet 1175, tous limités aux tours 1 à 3) sont ignorés : le stuff doit être efficace sur la durée. Leur PA compte dans le plafond de 12 PA ;
+- **trophées à malus de résistance %** (Arcaniste, Pugiliste, Impétueux, Barbare) : autorisés, **un au plus par stuff** ;
+- **Dofus** : autorisés Ocre, Turquoise, Pourpre, Glaces, Émeraude, Ivoire, et les 23 Dofus sans effet sur le calcul (jamais choisis : pas d'exception à gérer). Interdits : Dolmanax, Vulbis (les deux), Argenté Scintillant ;
+- **Glas** (seul sort qui change au niveau 200 ; valeurs DofusDB de la version 3.7.14.18, après la baisse de la 3.7) : 3 PA, portée 0 à 3 en ligne, 4 lignes Feu / Eau / Air / Terre à 3 (4 en critique), +3 à chaque ligne par Téléfrag consommé depuis son dernier lancer, au plus 6 ; zone carré 3×3 ; un tour sur deux. Les Téléfrags consommés pendant le set-up comptent pour le T2 (22 et 23 PA).
+
+Fait le 29/11/2026 :
+
+- données : prysmaradites (type 217) et champ `isLegendary` récupérés (rapport de différences validé par le joueur : 25 objets ajoutés, 26 marqués légendaires, rien d'autre) ;
+- optimiseur `--mode n200` : niveau 200 (1 050 + 100 PV, 995 points de caractéristiques), case prysmaradite, montures, règles d'objets ci-dessus (`EXCLUS_200`, `MALUS_UN`) ; dommages de poussée au niveau 200 (`stats.niveau`) ;
+- pilote `--niveau 200` : Glas autorisé dans les recherches de combos, résultats dans `outils/resultats/voies-200/` ; l'ordre des coups (`sequence`) passe de la recherche à l'optimiseur, nécessaire au Dofus Turquoise dès la recherche complète. Le niveau 199 n'a pas bougé (tests de non-régression identiques) ;
+- premiers essais : Glas entre dans les combos T1 et T2 (T2 à 22 PA : 5 594 → 5 992 sur une recherche courte, sans changer de stuff).
+
+- **effets des Dofus** (29/11/2026, règles du joueur dans `docs/MECANIQUES.md`, niveau 200 seulement) : Nébuleux (+5 % de dommages finaux en moyenne), Abyssal (combos cherchés aussi avec 4 PM, corps à corps à +1 PA : jeu « avec l'Abyssal », jouable seulement par un stuff qui le porte), Ébène (mêlée / distance coup par coup, poison), Domakuro (+16 Dommages à 22 et 23 PA) ; dommages finaux additionnés, avant les résistances ; % mêlée ou distance coup par coup (`combo200` dans `outils/degats.mjs`, `sequenceDetaillee` dans le moteur). Sylvestre et Tacheté interdits. Contrôles faits sur un combo : sans effet, même résultat qu'au 199 ; Nébuleux ×1,05 ; Domakuro +254 à 22 PA, 0 à 13 PA. Premier essai d'optimiseur : le Nébuleux et le Dofus des Glaces entrent dans le stuff Terre-Feu (à faire valider par le joueur s'ils sont dans tous les stuffs). La récupération DofusDB garde aussi le texte des effets des Dofus (`dofus-effets.json`, appliqué avec l'accord du joueur le 29/11).
+
+✅ Mesure sur Terre-Feu (29/11/2026, `chaine-200.sh`) : 4 h 19 ; Offensif 7 548, Équilibré 7 388 (3 650 PV chacun, 6 PM). Les deux portent le Dofus des Glaces, l'Offensif aussi le Nébuleux : **validés par le joueur**. Le Pourpre n'est plus choisi (non compté au 200). Au T1, le combo à 13 PA est celui à 12 PA (1 PA inutilisé). En cours : les 10 autres voies (`chaine-200-voies.sh`, lancée le 29/11 à 17 h 01, environ 45 h estimées).
+
+À faire ensuite : coup d'arme (pas encore prévu pour l'Abyssal), passes par profil et 5 PM au niveau 200 (les modes à un seul profil lisent encore les combos publiés du 199) ; sur le site, le choix du cas du Nébuleux (tour impair, tour pair, moyenne, non équipé) ; affichage sur le site à décider avec le joueur.
+
 ## Plus tard
 
-- Niveau 200 (Glas et grades de sorts) ; exos PA/PM ; contributions de visiteurs ; saisie de son propre stuff ; placement libre du monstre avec recherche en direct ; simulateur libre des sorts Xélor ; PvP.
+- Niveau 200 (le Glas est en cours, voir plus haut) ; exos PA/PM ; contributions de visiteurs ; saisie de son propre stuff ; placement libre du monstre avec recherche en direct ; simulateur libre des sorts Xélor ; PvP.

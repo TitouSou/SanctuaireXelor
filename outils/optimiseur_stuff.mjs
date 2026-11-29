@@ -8,7 +8,9 @@
 //        résistance % négative sur les cinq éléments, moyenne des cinq ≥ 20 %, pas de condition de portée.
 //   node outils/optimiseur_stuff.mjs --voie terre-feu --profil ancien-equilibre  (ancien profil : PV ≥ 3000, PO ≥ 1 ;
 //        celui des stuffs de référence de docs/RESULTATS_REFERENCE.md)
-//   options : --mode sans|tous   --pv 3500   --pv-max 4500   --po 1   --essais 8   --iter 60000   --graine 1
+//   options : --mode sans|tous|sans-sako   --pv 3500   --pv-max 4500   --po 1   --essais 8   --iter 60000   --graine 1
+//             --mode sans-sako (28/11/2026) : mode « sans » sans la Sakochère ni les montiliers à PA jugés hors de portée par le
+//                            joueur (EXCLUS_SAKO), avec les montures (Dragodindes, Muldos, Volkornes) dans la case du familier
 //             --pm-min 6     PM minimum du stuff (5 : stuffs à 5 PM, 24/11/2026 ; les objets à condition « CM<6 » deviennent
 //                            candidats, leur condition est vérifiée sur les PA et PM totaux)   --pm-max 5   PM maximum (aucun par défaut)
 //             --res-min 0    résistance % minimale sur chacun des cinq éléments (Terre, Feu, Eau, Air, Neutre)
@@ -67,7 +69,8 @@ const CFG = {
   paires: +(args.paires || 0), // descente par paires d'objets après le recuit : K meilleurs objets par emplacement (0 = sans)
   graine: +(args.graine || 1),
   data: args.data || join(HERE, '..', 'data', 'current'),
-  niveau: 199,
+  // Niveau du personnage (29/11/2026) : 200 avec --mode n200 (stuffs de l'arrivée au niveau 200), sinon 199.
+  niveau: (args.mode || 'sans') === 'n200' ? 200 : 199,
   // Dofus 3 : plus d'armes à deux mains, toutes se portent avec un bouclier (✅ validé par le joueur ;
   // twoHanded est à faux partout dans DofusDB). L'option --deux-mains <typeIds> reste si cela change.
   deuxMains: new Set(String(args['deux-mains'] || '').split(',').filter(Boolean).map(Number)),
@@ -107,7 +110,10 @@ const CH = { 1: 'pa', 23: 'pm', 19: 'po', 10: 'fo', 15: 'int', 13: 'cha', 14: 'a
 const RES = ['rT', 'rF', 'rE', 'rA', 'rN'];
 const NOMS_RES = { rT: 'terre', rF: 'feu', rE: 'eau', rA: 'air', rN: 'neutre' };
 // turquoise : 1 si le stuff porte le Dofus Turquoise (effet spécial, outils/degats.mjs, comboOrdonne ; 24/11/2026).
-const KEYS = [...new Set([...Object.values(CH), 'turquoise'])];
+// Niveau 200 (29/11/2026) : effets des Dofus Nébuleux, Abyssal, Ébène et Domakuro (outils/degats.mjs, combo200).
+const EFFET_DOFUS_200 = { 8698: 'nebuleux', 18043: 'abyssal', 7114: 'ebene', 23237: 'domakuro' };
+const DRAPEAUX_200 = Object.values(EFFET_DOFUS_200);
+const KEYS = [...new Set([...Object.values(CH), 'turquoise', ...DRAPEAUX_200])];
 
 // Valeur d'une ligne d'effet au meilleur jet. Malus : description qui commence par « -#1 ». DofusDB stocke les malus
 // en négatif (« -11 à -15 » : from -11, to -15) ; le meilleur jet est le plus PETIT malus (-11) : ✅ validé par le
@@ -128,10 +134,18 @@ function stats(effects) {
 
 // Emplacements, par typeId DofusDB.
 const ARMES = [2, 3, 4, 5, 6, 7, 8, 19, 21, 22, 114, 271];
+// Montures (28/11/2026) : Dragodinde (331), Muldo (332), Volkorne (333), dans la case du familier (✅ joueur : on porte une
+// monture ou un familier). Valeurs DofusDB des objets = niveau 200 (✅ 5 montures relevées en jeu par le joueur). Pour
+// l'instant, seul le mode « sans-sako » les propose : les stuffs publiés (avec Sakochère) ont été calculés sans elles.
+const TYPES_MONTURES = [331, 332, 333];
 const SLOT_DE_TYPE = { 16: 'coiffe', 1: 'amulette', 9: 'anneau', 10: 'ceinture', 11: 'bottes', 17: 'cape', 81: 'cape', 82: 'bouclier',
-  18: 'familier', 121: 'familier', 23: 'dofus', 151: 'dofus', ...Object.fromEntries(ARMES.map((t) => [t, 'arme'])) };
+  18: 'familier', 121: 'familier', 23: 'dofus', 151: 'dofus', ...Object.fromEntries(ARMES.map((t) => [t, 'arme'])),
+  ...(['sans-sako', 'n200'].includes(CFG.mode) ? Object.fromEntries(TYPES_MONTURES.map((t) => [t, 'familier'])) : {}),
+  // Prysmaradites (type 217, niveau 200, 29/11/2026) : une case à part ; seules leurs caractéristiques permanentes comptent
+  // (leurs effets déclenchés, sorts des tours 1 à 3, ne sont pas dans « effects »). Leur PA compte dans les 12 PA.
+  ...(CFG.mode === 'n200' ? { 217: 'prysmaradite' } : {}) };
 const SLOTS = ['coiffe', 'amulette', 'anneau1', 'anneau2', 'ceinture', 'bottes', 'cape', 'arme', 'bouclier', 'familier',
-  'dofus1', 'dofus2', 'dofus3', 'dofus4', 'dofus5', 'dofus6'];
+  'dofus1', 'dofus2', 'dofus3', 'dofus4', 'dofus5', 'dofus6', ...(CFG.mode === 'n200' ? ['prysmaradite'] : [])];
 const familleSlot = (s) => s.replace(/\d$/, '');
 
 // ---------- Conditions d'objet (criterions DofusDB) ----------
@@ -142,7 +156,18 @@ const COND_STAT = { CS: 'fo', CI: 'int', CC: 'cha', CA: 'agi', CV: 'vit', CW: 's
 // alignement (Ps, Pa…), serveur spécial (OS), et conditions non identifiées (PE, BI, Sc) : exclues par prudence.
 const COND_EXCLUES = /^(PX|PN|Pm|Q[a-zA-Z]|P[sSaA]|OS|PE|BI|Sc)$/;
 
-const EXCLUS_SANS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste/i; // 24/11/2026 : Turquoise autorisé, Arcaniste banni
+const EXCLUS_SANS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste|Pugiliste|Impétueux|Barbare|Ciseaux du Destin/i; // 24/11/2026 : Turquoise autorisé, Arcaniste banni. 28/11/2026 : aucun malus de résistance distance ou mêlée (Pugiliste, Impétueux, Barbare, Ciseaux du Destin)
+// Mode « sans-sako » (✅ joueur, 28/11/2026) : en plus, la Sakochère (14 millions de kamas) et les trois montiliers à PA
+// qu'il ne peut pas avoir. Montures « Sauvage » écartées (aucune n'existe parmi les objets DofusDB, par prudence).
+const EXCLUS_SAKO = /^(Sakochère|Kwaltess|Kougnard|Monture du Vénérable)$/;
+const MONTURE_SAUVAGE = (it) => TYPES_MONTURES.includes(it.typeId) && /Sauvage/i.test(nom(it));
+// Mode « n200 » (✅ joueur, 29/11/2026) : stuffs de l'arrivée au niveau 200. Interdits : les objets légendaires (isLegendary,
+// 26 objets de niveau 200, Ciseaux du Destin compris), le Dolmanax, les deux Vulbis et l'Argenté Scintillant. Autorisés :
+// tous les familiers et montiliers (Sakochère comprise), les montures, les prysmaradites, le Dofus des Glaces, et les
+// trophées à malus de résistance % (EXCLUS_SANS ne s'applique pas), mais un seul de ceux-ci par stuff (MALUS_UN).
+const EXCLUS_200 = /^(Dolmanax|Dofus Vulbis|Dofus Argenté Scintillant|Dofus Sylvestre|Dofus Tacheté)$/;
+const MALUS_UN = /^(Arcaniste|Pugiliste|Impétueux|Barbare)$/;
+if (!['sans', 'tous', 'sans-sako', 'n200'].includes(CFG.mode)) { console.error(`Mode inconnu : ${CFG.mode} (sans, tous, sans-sako ou n200)`); process.exit(1); }
 function exclu(it) {
   const c = it.criterions || '';
   if (it.level > CFG.niveau) return 'niveau';
@@ -151,7 +176,9 @@ function exclu(it) {
   const bloquant = at.find((a) => COND_EXCLUES.test(a.cle));
   if (bloquant) return `condition ${bloquant.cle}`;
   if (empecheLesPAPM(c, CFG.pmMin, CFG.pmMax)) return `empêche 12 PA / ${CFG.pmMin} PM`;
-  if (CFG.mode === 'sans' && EXCLUS_SANS.test(nom(it))) return 'mode sans';
+  if (CFG.mode === 'n200') { if (it.isLegendary) return 'légendaire'; if (EXCLUS_200.test(nom(it))) return 'mode n200'; }
+  else if (CFG.mode !== 'tous' && EXCLUS_SANS.test(nom(it))) return 'mode sans';
+  if (CFG.mode === 'sans-sako' && (EXCLUS_SAKO.test(nom(it)) || MONTURE_SAUVAGE(it))) return 'mode sans-sako';
   return null;
 }
 
@@ -161,8 +188,9 @@ for (const it of ITEMS) {
   const f = SLOT_DE_TYPE[it.typeId];
   if (!f || exclu(it)) continue;
   const cond = parseCond(it.criterions || '');
-  CAND[f].push({ id: it.id, nom: nom(it), set: it.itemSetId > 0 ? it.itemSetId : null, s: { ...stats(it.effects), ...(it.id === 739 ? { turquoise: 1 } : {}) },
+  CAND[f].push({ id: it.id, nom: nom(it), set: it.itemSetId > 0 ? it.itemSetId : null, s: { ...stats(it.effects), ...(it.id === 739 ? { turquoise: 1 } : {}), ...(CFG.mode === 'n200' && EFFET_DOFUS_200[it.id] ? { [EFFET_DOFUS_200[it.id]]: 1 } : {}) },
     deuxMains: !!it.twoHanded || CFG.deuxMains.has(it.typeId), pk: /pk<\d/i.test(it.criterions || ''),
+    malusUn: CFG.mode === 'n200' && MALUS_UN.test(nom(it)),
     arme: f === 'arme' ? lireArme(it) : null,
     cond: atomes(cond).some((a) => COND_STAT[a.cle]) ? cond : null });
 }
@@ -179,8 +207,10 @@ const ELP = VOIES[CFG.voie].elementsPoints.map((e) => CARAC[e]);
 // Plus de 2 caractéristiques (multi) : répartition gloutonne dans evaluer (GLOUTON).
 const REPARTS = [];
 const GLOUTON = ELP.length > 2;
-if (ELP.length === 1) REPARTS.push({ [ELP[0]]: maxAvec(990) });
-else if (ELP.length === 2) for (let a = 0; COUT[a] <= 990; a += 5) REPARTS.push({ [ELP[0]]: a, [ELP[1]]: maxAvec(990 - COUT[a]) });
+// Points de caractéristiques : 990 au niveau 199, 995 au niveau 200 (5 par niveau).
+const POINTS = CFG.niveau === 200 ? 995 : 990;
+if (ELP.length === 1) REPARTS.push({ [ELP[0]]: maxAvec(POINTS) });
+else if (ELP.length === 2) for (let a = 0; COUT[a] <= POINTS; a += 5) REPARTS.push({ [ELP[0]]: a, [ELP[1]]: maxAvec(POINTS - COUT[a]) });
 
 // ---------- Évaluation ----------
 function assembler(etat) {
@@ -218,12 +248,12 @@ function ecartElements(s) {
 // caractéristique, c'est exact sans la contrainte d'équilibre ; avec elle, c'est une bonne approximation.
 function repartitionGloutonne(statsDe, penaliteEcart) {
   const r = Object.fromEntries(ELP.map((c) => [c, 0]));
-  let budget = 990;
+  let budget = POINTS;
   // Sans résistance, le score est exactement linéaire en chaque caractéristique : on mesure une fois le gain d'un
   // point par caractéristique (bien plus rapide). Avec des résistances (plancher à 0), on recalcule tout.
   // Le jeu de combos retenu (selon l'arme) est choisi une fois, avec une répartition égale des points ;
   // le score exact est recalculé ensuite dans evaluer.
-  const milieu = Object.fromEntries(ELP.map((c) => [c, maxAvec(Math.floor(990 / ELP.length))]));
+  const milieu = Object.fromEntries(ELP.map((c) => [c, maxAvec(Math.floor(POINTS / ELP.length))]));
   const ch = meilleurJeu(COMBOS, statsDe(milieu), armeCourante, null).choix;
   const fixes = ch < 0 ? {} : Object.fromEntries(Object.entries(COMBOS[ch].combos).map(([k, c]) => [k, c.lignes]));
   const sv = (st, res) => scoreVoie(CFG.voie, st, res, fixes, armeCourante);
@@ -261,8 +291,9 @@ function evaluer(etat) {
   const ids = etat.filter(Boolean).map((x) => x.id);
   if (new Set(ids).size !== ids.length) penalite += 1e6;
   if (etat.some((x) => x?.pk) && setsActifs > 1) penalite += 1e6;
+  if (etat.filter((x) => x?.malusUn).length > 1) penalite += 1e6; // niveau 200 : un seul trophée à malus de résistance %
 
-  const pa = 7 + t.pa, pm = 3 + t.pm, pv = 1045 + 100 + t.vit, po = t.po;
+  const pa = 7 + t.pa, pm = 3 + t.pm, pv = (CFG.niveau === 200 ? 1050 : 1045) + 100 + t.vit, po = t.po;
   penalite += 3000 * Math.max(0, 12 - pa) + 3000 * Math.max(0, CFG.pmMin - pm) + 3000 * Math.max(0, pm - CFG.pmMax);
   penalite += 2 * Math.max(0, CFG.pvMin - pv) + 400 * Math.max(0, CFG.poMin - po) + 2 * Math.max(0, pv - CFG.pvMax);
   // Résistances % (profil Équilibré) : chaque point manquant coûte 300 (élément sous le minimum) ou 300 par point
@@ -279,7 +310,8 @@ function evaluer(etat) {
   let bestKo = -Infinity, adjKo = -Infinity, repKo = null, finKo = null, penEqKo = 0, ecartKo = 1;
   const statsDe = (r) => ({ fo: t.fo + 100 + (r.fo || 0), int: t.int + 100 + (r.int || 0), cha: t.cha + 100 + (r.cha || 0), agi: t.agi + 100 + (r.agi || 0),
       pui: t.pui, doT: t.doT + t.do, doF: t.doF + t.do, doE: t.doE + t.do, doA: t.doA + t.do, doN: t.doN + t.do,
-      crit: t.crit, doCrit: t.doCrit, sorts: t.sorts, dist: t.dist, melee: t.melee, armes: t.armes, doPou: t.doPou, ...(t.turquoise ? { turquoise: 1 } : {}) });
+      crit: t.crit, doCrit: t.doCrit, sorts: t.sorts, dist: t.dist, melee: t.melee, armes: t.armes, doPou: t.doPou, ...(t.turquoise ? { turquoise: 1 } : {}), ...(CFG.niveau !== 199 ? { niveau: CFG.niveau } : {}),
+      ...Object.fromEntries(DRAPEAUX_200.filter((k) => t[k]).map((k) => [k, 1])) });
   const penaliteEcart = (s) => { const e = ecartElements(s), exces = Math.max(0, e - CFG.ecartMax); return [exces > 0 ? 500 + 20000 * exces : 0, e]; };
   const reparts = GLOUTON ? [repartitionGloutonne(statsDe, penaliteEcart)] : REPARTS;
   for (const r of reparts) {

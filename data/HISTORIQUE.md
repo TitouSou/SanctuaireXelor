@@ -1,3 +1,6 @@
 - 12/11/2026 02:34:03 : données DofusDB appliquées (10 fichiers)
 - 18/11/2026 16:24:11 : données DofusDB appliquées (11 fichiers)
 - 20/11/2026 12:36:04 : données DofusDB appliquées : seul `items.json` change (ajout de `iconId` et `img`, image des objets) ; les 10 autres fichiers étaient identiques et gardent leur version du 18/11/2026
+- 28/11/2026 02:16:18 : données DofusDB appliquées (11 fichiers)
+- 29/11/2026 02:56:57 : données DofusDB appliquées (11 fichiers)
+- 29/11/2026 04:14:05 : données DofusDB appliquées (12 fichiers)

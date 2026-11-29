@@ -1,9 +1,10 @@
 // Page « Stuffs » : le stuff Offensif ou Équilibré de chaque voie, objet par objet.
-import { $, nf, echap, entete, lire, garder, charger, statutHTML, pastillesElements, spriteObjet, activerInfobulles } from './commun.js';
+import { $, nf, echap, entete, lire, garder, charger, statutHTML, pastillesElements, spriteObjet, activerInfobulles,
+  versionSako, dossierVoies, basculeSako, VERSIONS_SAKO, texteSako, aSansSako } from './commun.js';
 
 entete('stuffs.html');
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
-  arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',
+  arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier / monture', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',
   dofus4: 'Dofus / trophée', dofus5: 'Dofus / trophée', dofus6: 'Dofus / trophée' };
 const CARAC = { fo: 'Force', int: 'Intelligence', cha: 'Chance', agi: 'Agilité' };
 const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
@@ -35,8 +36,9 @@ function differences(a, b) {
 }
 
 const params = new URLSearchParams(location.search);
-let IDX, OBJ, V, voie = params.get('v') || lire('voie', 'terre-feu'), profil = params.get('p') || lire('stuff', 'offensif');
+let IDX, OBJ, V, voie = params.get('v') || lire('voie', 'terre-feu'), profil = params.get('p') || lire('stuff', 'offensif'), sako = versionSako();
 const cache = new Map();
+const chargerVoie = async (v, k) => { const c = `${k}/${v}`; if (!cache.has(c)) cache.set(c, await charger(`${dossierVoies(k)}/${v}.json`)); return cache.get(c); };
 
 async function init() {
   [IDX, OBJ] = await Promise.all([charger('data/index.json'), charger('data/objets.json')]);
@@ -52,22 +54,29 @@ async function init() {
 
 async function maj() {
   garder('voie', voie); garder('stuff', profil);
-  const url = new URL(location.href); url.searchParams.set('v', voie); url.searchParams.set('p', profil); history.replaceState(null, '', url);
+  // Version sans Sakochère : Terre-Feu seulement (29/11/2026). `sako` garde le choix du visiteur ; `k` est la version affichée.
+  const k = aSansSako(voie) ? sako : 'avec';
+  basculeSako($('sako'), sako, (v) => { sako = v; maj(); }, voie);
+  $('texteSako').style.display = aSansSako(voie) ? 'flex' : 'none';
+  const url = new URL(location.href); url.searchParams.set('v', voie); url.searchParams.set('p', profil);
+  if (aSansSako(voie)) url.searchParams.set('k', sako); else url.searchParams.delete('k');
+  history.replaceState(null, '', url);
   $('voies').querySelectorAll('[data-voie]').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.voie === voie));
     // Stuffs à 5 PM (24/11/2026) : marqués dans la liste des voies, pour le profil affiché.
-    b.querySelector('.tag-5pm').hidden = IDX.voies.find((v) => v.id === b.dataset.voie)?.pm?.[profil] !== 5;
+    const iv = IDX.voies.find((v) => v.id === b.dataset.voie);
+    b.querySelector('.tag-5pm').hidden = (aSansSako(b.dataset.voie) && sako === 'sans' ? iv?.sansSako : iv)?.pm?.[profil] !== 5;
   });
   document.querySelectorAll('[data-profil]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.profil === profil)));
   $('profilTexte').textContent = TEXTE_PROFIL[profil];
-  if (!cache.has(voie)) cache.set(voie, await charger(`data/voies/${voie}.json`));
-  V = cache.get(voie);
+  V = await chargerVoie(voie, k);
+  const autreVersion = aSansSako(voie) ? await chargerVoie(voie, k === 'avec' ? 'sans' : 'avec').catch(() => null) : null;
   const info = IDX.voies.find((v) => v.id === voie), st = V.stuffs[profil], autre = V.stuffs[profil === 'offensif' ? 'equilibre' : 'offensif'];
   document.title = `Stuff ${NOM_PROFIL[profil]} ${info.nom} · Sanctuaire Xélor`;
-  $('titre').textContent = `${info.nom} · ${NOM_PROFIL[profil]}`;
+  $('titre').textContent = `${info.nom} · ${NOM_PROFIL[profil]}${aSansSako(voie) ? ` · ${texteSako(k)}` : ''}`;
   $('elements').innerHTML = pastillesElements(V.elements);
   $('statut').innerHTML = statutHTML(V.statut);
-  $('lienCombos').href = `voie.html?v=${voie}`;
+  $('lienCombos').href = `voie.html?v=${voie}${aSansSako(voie) ? `&k=${k}` : ''}`;
   $('lienCombos').onclick = () => garder('stuff', profil);
   const s = st.stats, rp = st.resistancesPct, rpA = autre.resistancesPct;
   const cle = (k, v, sous = '') => `<div class="cle"><div class="k">${k}</div><div class="v">${v}</div>${sous ? `<div class="s">${sous}</div>` : ''}</div>`;
@@ -85,9 +94,17 @@ async function maj() {
   const nomAutre = NOM_PROFIL[profil === 'offensif' ? 'equilibre' : 'offensif'];
   const memesPoints = Object.keys(CARAC).every((k) => (st.points[k] || 0) === (autre.points[k] || 0));
   // Stuff à 5 PM (règle du joueur, 24/11/2026) : retenu seulement s'il fait au moins +5 % par rapport au meilleur à 6 PM.
-  const t = V.stuffsTurquoise?.[profil];
-  const cinqPM = st.pm === 5 ? `<p><b>Stuff à 5 PM</b> : il fait ${nf(st.score)} de dégâts moyens contre ${t?.score6 ? `${nf(t.score6)} pour le meilleur stuff ${NOM_PROFIL[profil]} à 6 PM (+${((st.score / t.score6 - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)` : 'le meilleur stuff à 6 PM'}, au-delà du seuil de +5 % : il est donc retenu. Les combos n'utilisent que 3 PM ; il en reste 2 pour se placer, au lieu de 3.</p>` : '';
-  $('comparaison').innerHTML = cinqPM + (!diff.length && memesPoints
+  // Version sans Sakochère : son bilan 5 PM / 6 PM est dans stuffsSansSako (stuffsTurquoise y est celui des stuffs avec).
+  const t = (k === 'sans' ? V.stuffsSansSako : V.stuffsTurquoise)?.[profil];
+  const cinqPM = st.pm === 5 ? `<p><b>Stuff à 5 PM</b> : il fait ${nf(st.score)} de dégâts moyens contre ${t?.score6 ? `${nf(t.score6)} pour le meilleur stuff ${NOM_PROFIL[profil]} à 6 PM${aSansSako(voie) ? ` ${texteSako(k)}` : ''} (+${((st.score / t.score6 - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)` : 'le meilleur stuff à 6 PM'}, au-delà du seuil de +5 % : il est donc retenu. Les combos n'utilisent que 3 PM ; il en reste 2 pour se placer, au lieu de 3.</p>` : '';
+  // Comparaison avec l'autre version des stuffs (avec / sans Sakochère, 28/11/2026), même profil.
+  const stV = autreVersion?.stuffs[profil];
+  const diffV = stV ? Object.keys(differences(st.objets, stV.objets)) : [];
+  const nomV = texteSako(k === 'avec' ? 'sans' : 'avec');
+  const versionTxt = !stV ? '' : !diffV.length && Object.keys(CARAC).every((k) => (st.points[k] || 0) === (stV.points[k] || 0))
+    ? `<p><b>Ce stuff ne porte pas la Sakochère</b> : il est le même avec et sans Sakochère.</p>`
+    : `<p><b>Par rapport au stuff ${NOM_PROFIL[profil]} ${nomV}</b> : ${st.score - stV.score >= 0 ? '+' : ''}${nf(st.score - stV.score)} dégâts moyens (${st.score >= stV.score ? '+' : ''}${((st.score / stV.score - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %), ${st.pv - stV.pv >= 0 ? '+' : ''}${nf(st.pv - stV.pv)} PV, ${st.pm} PM contre ${stV.pm}, ${diffV.length} emplacement${diffV.length > 1 ? 's' : ''} différent${diffV.length > 1 ? 's' : ''} (familier : ${echap(st.objets.familier || '—')}, contre ${echap(stV.objets.familier || '—')}).</p>`;
+  $('comparaison').innerHTML = versionTxt + cinqPM + (!diff.length && memesPoints
     ? `<p><b>Offensif et Équilibré sont identiques pour cette voie</b> : le stuff qui fait le plus de dégâts respecte déjà le profil Équilibré (au moins 3 500 PV, aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments).</p>
       <p class="muted" style="font-size:13.5px">Combos avec ce stuff : 13 PA ${nf(st.combos.T1_13)} · 12 PA ${nf(st.combos.T1_12)} · 22 PA ${nf(st.combos.T2_22)} · 23 PA ${nf(st.combos.T2_23)}.</p>`
     : `<p><b>Par rapport à l'${nomAutre}</b> : ${ecart >= 0 ? '+' : ''}${nf(ecart)} dégâts moyens (${ecart >= 0 ? '+' : ''}${((st.score / autre.score - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %), ${ecartPV >= 0 ? '+' : ''}${nf(ecartPV)} PV, ${rp && rpA ? `résistance moyenne ${rp.moyenne - rpA.moyenne >= 0 ? '+' : ''}${(Math.round((rp.moyenne - rpA.moyenne) * 10) / 10).toLocaleString('fr-FR')} points, ` : ''}portée ${st.po - autre.po >= 0 ? '+' : ''}${st.po - autre.po}. ${

@@ -18,7 +18,7 @@ Après une mise à jour appliquée : relancer le build et les tests de non-régr
 |---|---|
 | `characteristics.json` | Identifiants des caractéristiques (1 = PA, 23 = PM, 10 = Force, 15 = Intelligence, 18 = % crit, 86 = Do crit, 88 à 92 = dommages Terre/Feu/Eau/Air/Neutre, 33 à 37 = % résistances…) |
 | `effects.json` | Identifiants des effets, avec leur description. Une description qui commence par `-#1` signale un malus |
-| `items.json` | Équipements de niveau 160 à 200, équipements de bas niveau donnant PA ou PM, familiers, montiliers, Dofus, trophées |
+| `items.json` | Équipements de niveau 160 à 200, équipements de bas niveau donnant PA ou PM, familiers, montiliers, Dofus, trophées, et depuis le 28/11/2026 les **montures** (objets de type 331 Dragodinde, 332 Muldo, 333 Volkorne : 308 objets, valeurs de niveau 200 ✅ vérifiées par le joueur). Ne pas utiliser l'API `/mounts` : ses effets (`diceSide`) sont les anciennes valeurs du niveau 100 |
 | `item-sets.json` | Panoplies. `effects[k]` = bonus pour k+1 pièces |
 | `spell-variants.json`, `spells.json`, `spell-levels.json` | Sorts du Xélor (classe 5), toutes les variantes et tous les grades. Le grade utilisé est le plus haut dont `minPlayerLevel` ≤ 199 |
 | `spells-annexes.json` | Sous-sorts utiles : Téléfrag (+2 PA), effets des Dofus Ocre et Vulbis, etc. |

@@ -9,6 +9,8 @@
 //   site/data/pas/<voie>.json  les étapes des combos de chaque stuff (et du combo vérifié en jeu quand il est gardé à
 //                              côté), avec l'arme de chaque stuff (coup d'arme, 18/11/2026) ;
 //   site/data/objets.json      les objets des stuffs (effets au jet max) et les bonus des panoplies actives ;
+//   site/data/pas-sans-sako/<voie>.json  (28/11/2026) les étapes des combos des stuffs sans Sakochère
+//                              (site/data/voies-sans-sako/, publiés par outils/publier_voies.mjs --sans-sako), s'ils existent ;
 //   site/js/formule.mjs        la formule des dégâts, copiée telle quelle ;
 //   site/js/armes.mjs          le coup d'arme (moteur/armes.mjs), copié tel quel ;
 //   site/mecaniques.html       docs/MECANIQUES.md mis en page.
@@ -144,13 +146,28 @@ function totalSite(liste, ordre, stats, arme) {
 }
 
 // ---------- Voies ----------
-const DOSSIER = join(SITE, 'data', 'voies');
-const voies = readdirSync(DOSSIER).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, ''))
+// Deux versions des stuffs (28/11/2026) : les stuffs publiés (avec Sakochère, site/data/voies/) et, s'ils existent, les stuffs
+// sans Sakochère (site/data/voies-sans-sako/, Terre-Feu seulement depuis le 29/11/2026), avec leurs combos. Chacune a ses
+// étapes (pas/ et pas-sans-sako/) ; index.json donne la liste des voies qui ont la version sans Sakochère (voiesSansSako).
+const DOSSIER = join(SITE, 'data', 'voies'), DOSSIER_SANS = join(SITE, 'data', 'voies-sans-sako');
+const listeVoies = (d) => readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, ''))
   .sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
+const voies = listeVoies(DOSSIER);
+const VERSIONS = [{ nom: '', dossier: DOSSIER, pas: 'pas' }, ...(existsSync(DOSSIER_SANS) ? [{ nom: 'sans Sakochère', dossier: DOSSIER_SANS, pas: 'pas-sans-sako' }] : [])];
+if (VERSIONS.length > 1) {
+  const sans = listeVoies(DOSSIER_SANS);
+  // Terre-Feu seulement depuis le 29/11/2026 (choix du joueur) : chaque voie sans Sakochère doit aussi être publiée avec.
+  const orphelines = sans.filter((v) => !voies.includes(v));
+  const prevues = JSON.parse(/export const VOIES_SANS_SAKO = (\[.*\]);/.exec(readFileSync(join(SITE, 'js', 'commun.js'), 'utf8'))[1].replace(/'/g, '"'));
+  if (sans.join() !== prevues.join()) ko(`voies sans Sakochère publiées (${sans.join(', ')}) différentes de VOIES_SANS_SAKO de site/js/commun.js (${prevues.join(', ')})`);
+  if (orphelines.length) ko(`voies sans Sakochère absentes des voies publiées : ${orphelines.join(', ')}`);
+}
 const index = [];
-for (const voie of voies) {
-  const r = JSON.parse(readFileSync(join(DOSSIER, `${voie}.json`), 'utf8'));
-  if (r.format !== 2) { ko(`${voie} : format ${r.format || 1} (relancer outils/publier_voies.mjs)`); continue; }
+for (const version of VERSIONS) for (const voie of voies) {
+  if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
+  const r = JSON.parse(readFileSync(join(version.dossier, `${voie}.json`), 'utf8'));
+  const tag = version.nom ? `${voie} (${version.nom})` : voie;
+  if (r.format !== 2) { ko(`${tag} : format ${r.format || 1} (relancer outils/publier_voies.mjs)`); continue; }
   // Format 2 : chaque stuff a ses combos et son arme.
   const pas = { voie, armes: r.armes, combos: {} };
   for (const st of ['offensif', 'equilibre']) {
@@ -161,20 +178,22 @@ for (const voie of voies) {
       for (const [quoi, c] of variantes) {
         const e = etapes(cle, c, r.stuffs[st].stats, r.armes[st]);
         const site = totalSite(e.etapes, e.ordre, r.stuffs[st].stats, r.armes[st]);
-        if (Math.abs(site - c.degats[st]) > 1) ko(`${voie} ${st} ${cle} ${quoi} : le site calcule ${Math.round(site)} au lieu de ${c.degats[st]}`);
+        if (Math.abs(site - c.degats[st]) > 1) ko(`${tag} ${st} ${cle} ${quoi} : le site calcule ${Math.round(site)} au lieu de ${c.degats[st]}`);
         pas.combos[st][cle][quoi] = { caseMonstre: c.caseMonstre, statut: c.statut, degats: c.degats, arme: c.arme || null, paRestants: e.etapes.at(-1).pa,
           depart: e.depart, etapes: e.etapes, ordre: e.ordre };
       }
     }
   }
-  ecrire(join(SITE, 'data', 'pas', `${voie}.json`), JSON.stringify(pas) + '\n');
-  index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, statut: r.statut, date: r.date, moyenne: r.moyenne,
+  ecrire(join(SITE, 'data', version.pas, `${voie}.json`), JSON.stringify(pas) + '\n');
+  const resume = { statut: r.statut, date: r.date, moyenne: r.moyenne,
     pm: { offensif: r.stuffs.offensif.pm, equilibre: r.stuffs.equilibre.pm },
     combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...r.corpsACorps[st] })
-      .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) });
+      .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) };
+  if (!version.nom) index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, ...resume });
+  else { const v = index.find((x) => x.id === voie); if (v) v.sansSako = resume; }
 }
 ecrire(join(SITE, 'data', 'index.json'), JSON.stringify({
-  situations: SITUATIONS, score: SITUATIONS_SCORE, voies: index,
+  situations: SITUATIONS, score: SITUATIONS_SCORE, voies: index, voiesSansSako: index.filter((v) => v.sansSako).map((v) => v.id),
 }, null, 1) + '\n');
 
 // ---------- Objets des stuffs (page Stuffs) ----------
@@ -197,8 +216,9 @@ function texteEffet(e) {
   return /^\d/.test(txt) ? `+${txt}` : txt;
 }
 const objets = {}, panoplies = {};
-for (const voie of voies) {
-  const r = JSON.parse(readFileSync(join(DOSSIER, `${voie}.json`), 'utf8'));
+for (const version of VERSIONS) for (const voie of voies) {
+  if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
+  const r = JSON.parse(readFileSync(join(version.dossier, `${voie}.json`), 'utf8'));
   for (const st of Object.values(r.stuffs)) {
     for (const n of Object.values(st.objets)) {
       if (!n || objets[n]) continue;
@@ -290,4 +310,4 @@ for (const [chemin, contenu] of sorties) {
   else { mkdirSync(dirname(chemin), { recursive: true }); writeFileSync(chemin, contenu); console.log(`Écrit : ${chemin.slice(RACINE.length + 1)}`); }
 }
 if (erreurs || perimes) { console.log(`\n${erreurs} écart(s) de dégâts, ${perimes} fichier(s) périmé(s).`); process.exit(1); }
-console.log(`\nSite à jour : ${voies.length} voies, dégâts recalculés par le site identiques aux dégâts publiés.`);
+console.log(`\nSite à jour : ${voies.length} voies${VERSIONS.length > 1 ? ' (avec et sans Sakochère)' : ''}, dégâts recalculés par le site identiques aux dégâts publiés.`);

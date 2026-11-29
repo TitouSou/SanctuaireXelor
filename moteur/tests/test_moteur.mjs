@@ -9,6 +9,7 @@ import { STATS_PROTOTYPE, SYNCHRO_DEGATS, degatsSynchro, multiplicateursTurquois
 import { STUFFS_REFERENCE, ANCIENS_STUFFS } from '../stuffs_reference.mjs';
 import { SP, BANNIS_T2_TERRE_FEU } from '../sorts.mjs';
 import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 let erreurs = 0;
@@ -374,6 +375,12 @@ try {
   const out = execFileSync(process.execPath, [fileURLToPath(new URL('../../outils/fiche_voies.mjs', import.meta.url)), '--verifier-seulement'], { encoding: 'utf8' });
   verif('Combos des voies rejoués à l\'identique', true, out.trim().split('\n').at(-1));
 } catch (e) { verif('Combos des voies rejoués à l\'identique', false, (e.stdout || e.message).trim().split('\n').slice(-5).join(' | ')); }
+
+// Stuffs sans Sakochère (28/11/2026), s'ils sont publiés : mêmes vérifications.
+if (existsSync(fileURLToPath(new URL('../../site/data/voies-sans-sako', import.meta.url)))) try {
+  const out = execFileSync(process.execPath, [fileURLToPath(new URL('../../outils/fiche_voies.mjs', import.meta.url)), '--sans-sako', '--verifier-seulement'], { encoding: 'utf8' });
+  verif('Combos des voies sans Sakochère rejoués à l\'identique', true, out.trim().split('\n').at(-1));
+} catch (e) { verif('Combos des voies sans Sakochère rejoués à l\'identique', false, (e.stdout || e.message).trim().split('\n').slice(-5).join(' | ')); }
 
 // ---------- Données du site (build/construire_site.mjs) ----------
 // Les fichiers du site sont à jour, et la formule du site redonne exactement les dégâts publiés.

@@ -12,23 +12,23 @@ Notation : X = le Xélor, toujours en (0,0) au départ ; M = le monstre. TF = en
 
 Moyenne des 4 combos T1 / T2 de chaque stuff (avec ses propres combos), puis dégâts de chaque combo de l'Offensif (⚔ : avec coup d'arme). Dernière colonne : sorts dont l'effet vient de DofusDB et n'a pas encore été vérifié en jeu.
 
-| Voie | Offensif | Équilibré | T1 13 | T1 12 | T2 22 | T2 23 | CàC T1 | CàC T2 | Sorts à vérifier en jeu |
-|---|---|---|---|---|---|---|---|---|---|
-| [Terre-Feu](#terre-feu) | 5 568 | 4 927 | 4 532 ⚔ | 3 902 | 6 742 ⚔ | 7 095 ⚔ | 4 030 ⚔ | 6 762 ⚔ | aucun |
-| [Terre-Eau](#terre-eau) | 5 300 | 5 231 | 4 274 | 3 979 | 6 360 ⚔ | 6 585 ⚔ | 3 980 | 6 335 ⚔ | aucun |
-| [Terre-Air](#terre-air) | 5 670 | 5 218 | 4 649 ⚔ | 4 338 ⚔ | 6 728 ⚔ | 6 966 ⚔ | 4 411 ⚔ | 6 731 ⚔ | aucun |
-| [Feu-Eau](#feu-eau) | 5 554 | 4 979 | 4 689 ⚔ | 4 232 ⚔ | 6 574 ⚔ | 6 719 ⚔ | 4 224 ⚔ | 6 577 ⚔ | aucun |
-| [Feu-Air](#feu-air) | 5 878 | 5 370 | 4 901 ⚔ | 4 547 ⚔ | 6 957 ⚔ | 7 106 ⚔ | 4 547 ⚔ | 6 971 ⚔ | aucun |
-| [Eau-Air](#eau-air) | 5 309 | 5 104 | 4 418 ⚔ | 4 161 ⚔ | 6 212 ⚔ | 6 445 ⚔ | 4 166 ⚔ | 6 216 ⚔ | aucun |
-| [Terre](#terre) | 5 384 | 5 384 | 4 348 | 3 991 | 6 529 ⚔ | 6 669 ⚔ | 3 978 | 6 365 ⚔ | aucun |
-| [Feu](#feu) | 5 926 | 5 406 | 4 754 | 4 416 | 7 191 ⚔ | 7 344 ⚔ | 4 422 | 7 192 ⚔ | aucun |
-| [Eau](#eau) | 5 599 | 5 346 | 4 707 ⚔ | 4 269 ⚔ | 6 635 ⚔ | 6 785 ⚔ | 4 269 ⚔ | 6 611 ⚔ | aucun |
-| [Air](#air) | 5 208 | 4 753 | 4 203 | 3 903 | 6 399 ⚔ | 6 328 | 4 199 ⚔ | 6 417 ⚔ | aucun |
-| [Multi (4 éléments)](#multi-4-éléments) | 5 488 | 4 951 | 4 603 ⚔ | 4 131 ⚔ | 6 500 ⚔ | 6 716 ⚔ | 4 118 ⚔ | 6 464 ⚔ | aucun |
+| Voie | Offensif | Équilibré | T1 13 | T1 12 | T2 22 | T2 23 | Sorts à vérifier en jeu |
+|---|---|---|---|---|---|---|---|
+| [Terre-Feu](#terre-feu) | 5 661 | 5 020 | 4 725 ⚔ | 4 175 ⚔ | 6 723 ⚔ | 7 020 ⚔ | aucun |
+| [Terre-Eau](#terre-eau) | 5 300 | 5 231 | 4 274 | 3 979 | 6 360 ⚔ | 6 585 ⚔ | aucun |
+| [Terre-Air](#terre-air) | 5 765 | 5 238 | 4 612 ⚔ | 4 340 ⚔ | 7 032 ⚔ | 7 075 ⚔ | aucun |
+| [Feu-Eau](#feu-eau) | 5 554 | 4 989 | 4 689 ⚔ | 4 232 ⚔ | 6 574 ⚔ | 6 719 ⚔ | aucun |
+| [Feu-Air](#feu-air) | 5 893 | 5 377 | 4 911 ⚔ | 4 564 ⚔ | 6 959 ⚔ | 7 139 ⚔ | aucun |
+| [Eau-Air](#eau-air) | 5 365 | 5 287 | 4 527 ⚔ | 4 058 ⚔ | 6 311 ⚔ | 6 562 ⚔ | aucun |
+| [Terre](#terre) | 5 407 | 5 407 | 4 341 | 3 983 | 6 535 ⚔ | 6 767 ⚔ | aucun |
+| [Feu](#feu) | 6 028 | 5 391 | 5 003 ⚔ | 4 636 ⚔ | 7 135 ⚔ | 7 337 ⚔ | aucun |
+| [Eau](#eau) | 5 600 | 5 389 | 4 701 ⚔ | 4 275 ⚔ | 6 626 ⚔ | 6 796 ⚔ | aucun |
+| [Air](#air) | 5 420 | 4 756 | 4 376 ⚔ | 4 181 ⚔ | 6 399 ⚔ | 6 722 ⚔ | aucun |
+| [Multi (4 éléments)](#multi-4-éléments) | 5 502 | 5 000 | 4 603 ⚔ | 4 122 ⚔ | 6 534 ⚔ | 6 748 ⚔ | aucun |
 
 ## Terre-Feu
 
-Éléments : Terre, Feu. Calculé le 29/11/2026, statut : **simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)**.
+Éléments : Terre, Feu. Calculé le 01/12/2026, statut : **simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 280 (Katana de Spiritueur) ; armes essayées : Hache Téroïde, Katana de Spiritueur, Marteau d'Henual, Masse Clochecuivre ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 13 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -58,128 +58,92 @@ Stats : Force 845, Intelligence 925, Chance 100, Agilité 610, Puissance 120 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Souvenir, Aiguille, Réfraction, Poussière, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Horloge, Frappe de Xélor, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Horloge, Frappe de Xélor.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Réfraction | M |  | (-2,0) | (0,0) | 10→8 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 8→6 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 6→4 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 4→4 | M, X |
-| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 8 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Réfraction | M |  | (2,0) | (0,0) | 10→8 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 8→8 | M, X |
+| 5 | Réfraction | M | Sablier explose | (0,0) | (2,0) | 8→6 | X |
+| 6 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→4 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 4→4 | M, X |
+| 8 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 4→4 |  |
+| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 4→0 | M, X |
 
-Total : **Offensif ≈ 4 532**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 725**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Engrenage, Sables du Temps, Poussière, Sablier de Xélor, Rayon Obscur, Souvenir, Réfraction — Offensif ≈ 4 283 avec ce stuff (départ M (2,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Engrenage, Sables du Temps, Poussière, Sablier de Xélor, Rayon Obscur, Souvenir, Réfraction — Offensif ≈ 4 219 avec ce stuff (départ M (2,0)).
 
-#### Offensif · T1 burst à 12 PA (Ocre inactif)
+#### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→11 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 9→7 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 7→5 | M, X |
-| 5 | Réfraction | M |  | (0,0) | (-2,0) | 5→3 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 3→1 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 4 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 5 | Sablier de Xélor | M |  | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 3 902**, 1 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 175**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Réfraction, Souvenir, Réfraction — Offensif ≈ 3 907 avec ce stuff (départ M (2,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Réfraction, Souvenir, Réfraction — Offensif ≈ 3 843 avec ce stuff (départ M (2,0)).
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 20→18 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 18→14 | X |
-| 4 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 14→13 | M, X |
-| 5 | Réfraction | M | Sablier explose | (0,0) | (-2,0) | 13→11 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 11→11 | M, X |
-| 7 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 9→9 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 9→5 | M, X |
-| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (0,0) | 5→3 | M, X |
-| 11 | Réfraction | M | Aiguille | (-1,0) | (0,0) | 3→1 | X |
-
-Total : **Offensif ≈ 6 742**, 1 PA restants. Statut : **simulé**.
-
-✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Réfraction, Frappe de Xélor — Offensif ≈ 6 069 avec ce stuff (départ M (-4,0)).
-
-#### Offensif · T2 burst à 23 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 15→14 | M, X |
-| 5 | Horloge | M | Sablier explose | (0,0) | (-2,0) | 14→10 | X |
-| 6 | Sables du Temps | M | 2 échanges ; +2 PA | (0,0) | (-2,0) | 10→8 | M, X |
-| 7 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-2,0) | 8→6 | M, X |
-| 8 | Réfraction | M | Aiguille | (0,0) | (-2,0) | 6→4 | X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 4→4 | M, X |
-| 10 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 4→4 |  |
-| 11 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 4→0 | M, X |
-
-Total : **Offensif ≈ 7 095**, 0 PA restants. Statut : **simulé**.
-
-✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Horloge, Réfraction — Offensif ≈ 6 368 avec ce stuff (départ M (-4,0)).
-
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Sablier de Xélor | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 10→10 | M, X |
-| 3 | Réfraction | M |  | (1,0) | (0,0) | 10→8 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
-| 5 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 6→4 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 7 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 4→0 | M, X |
-
-Total : **Offensif ≈ 4 030**, 0 PA restants. Statut : **simulé**.
-
-✅ Pour comparer, le combo **vérifié en jeu** : Espace-temps, Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Souvenir, Réfraction, Réfraction — Offensif ≈ 3 908 avec ce stuff (départ M (1,0)).
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
 | 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
-| 2 | Espace-temps | M |  | (0,0) | (1,0) | 18→16 | X |
-| 3 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 16→14 | X |
-| 4 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→14 | M, X |
-| 5 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Rayon Obscur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
-| 7 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 8→7 | M, X |
-| 8 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 7→5 | M, X |
-| 9 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 5→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Frappe de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 18→18 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 18→17 | M, X |
+| 4 | Sablier de Xélor | M |  | (1,0) | (-1,0) | 17→15 | M, X |
+| 5 | Rayon Obscur | M |  | (1,0) | (-1,0) | 15→11 | X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 11→11 | M, X |
+| 7 | Réfraction | M | Sablier explose | (-1,0) | (1,0) | 11→9 | X |
+| 8 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 9→7 | M, X |
+| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 7→5 | M, X |
+| 10 | Réfraction | M | Aiguille | (1,0) | (-1,0) | 5→3 | X |
+| 11 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 3→3 | M, X |
+| 12 | Frappe de Xélor | M |  | (-1,0) | (-3,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 762**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 723**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Espace-temps, Sablier de Xélor, Engrenage, Rayon Obscur, Horloge, Sables du Temps, Frappe de Xélor, Réfraction, Souvenir, Poussière, Réfraction — Offensif ≈ 6 053 avec ce stuff (départ M (1,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Réfraction, Frappe de Xélor — Offensif ≈ 5 944 avec ce stuff (départ M (-4,0)).
+
+#### Offensif · T2 burst à 23 PA ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 19→19 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 19→18 | M, X |
+| 4 | Sablier de Xélor | M |  | (1,0) | (-1,0) | 18→16 | M, X |
+| 5 | Rayon Obscur | M |  | (1,0) | (-1,0) | 16→12 | X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 12→12 | M, X |
+| 7 | Réfraction | M | Sablier explose | (-1,0) | (1,0) | 12→10 | X |
+| 8 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 10→8 | M, X |
+| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 8→6 | M, X |
+| 10 | Horloge | M | Aiguille | (1,0) | (-1,0) | 6→2 | X |
+| 11 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 2→2 | M, X |
+| 12 | Réfraction | M |  | (-1,0) | (1,0) | 2→0 | X |
+
+Total : **Offensif ≈ 7 020**, 0 PA restants. Statut : **simulé**.
+
+✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Horloge, Réfraction — Offensif ≈ 6 243 avec ce stuff (départ M (-4,0)).
 
 ### Stuff Équilibré
 
@@ -207,132 +171,96 @@ Stats : Force 795, Intelligence 915, Chance 240, Agilité 530, Puissance 150 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Équilibré : Astrolabe, Souvenir, Aiguille, Réfraction, Poussière, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Horloge, Frappe de Xélor, Espace-temps.
+Variantes du stuff Équilibré : Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Horloge, Frappe de Xélor.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Réfraction | M |  | (-2,0) | (0,0) | 10→8 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 8→6 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 6→4 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 4→4 | M, X |
-| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 8 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 12→12 | M, X |
+| 3 | Sablier de Xélor | M |  | (0,0) | (2,0) | 12→10 | M, X |
+| 4 | Réfraction | M |  | (0,0) | (2,0) | 10→8 | X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 8→6 | M, X |
+| 6 | Réfraction | M | Sablier explose | (2,0) | (0,0) | 6→4 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 4→4 | M, X |
+| 8 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 4→4 |  |
+| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 4→0 | M, X |
 
-Total : **Équilibré ≈ 3 974**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 140**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Engrenage, Sables du Temps, Poussière, Sablier de Xélor, Rayon Obscur, Souvenir, Réfraction — Équilibré ≈ 3 851 avec ce stuff (départ M (2,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Engrenage, Sables du Temps, Poussière, Sablier de Xélor, Rayon Obscur, Souvenir, Réfraction — Équilibré ≈ 3 793 avec ce stuff (départ M (2,0)).
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif)
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→11 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 9→7 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 7→5 | M, X |
-| 5 | Réfraction | M |  | (0,0) | (-2,0) | 5→3 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 3→1 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 12→11 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 11→9 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 9→7 | M, X |
+| 4 | Réfraction | M | Aiguille | (2,0) | (0,0) | 7→5 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 5→5 | M, X |
+| 6 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 5→3 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 3→3 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (2,0) | 3→1 | X |
 
-Total : **Équilibré ≈ 3 481**, 1 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 653**, 1 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Réfraction, Souvenir, Réfraction — Équilibré ≈ 3 485 avec ce stuff (départ M (2,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Réfraction, Souvenir, Réfraction — Équilibré ≈ 3 426 avec ce stuff (départ M (2,0)).
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 20→18 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 18→14 | X |
-| 4 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 14→13 | M, X |
-| 5 | Réfraction | M | Sablier explose | (0,0) | (-2,0) | 13→11 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 11→11 | M, X |
-| 7 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 9→9 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 9→5 | M, X |
-| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (0,0) | 5→3 | M, X |
-| 11 | Réfraction | M | Aiguille | (-1,0) | (0,0) | 3→1 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 22→21 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 21→19 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 19→17 | M, X |
+| 4 | Réfraction | M | Aiguille | (2,0) | (0,0) | 17→15 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 15→15 | M, X |
+| 6 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 15→13 | M, X |
+| 7 | Rayon Obscur | M | Sablier explose | (2,0) | (0,0) | 13→9 | X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 9→9 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 9→9 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 9→5 | M, X |
+| 11 | Réfraction | M |  | (1,0) | (2,0) | 5→3 | X |
+| 12 | Frappe de Xélor | M |  | (1,0) | (0,0) | 3→0 | X |
 
-Total : **Équilibré ≈ 5 958**, 1 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 006**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Réfraction, Frappe de Xélor — Équilibré ≈ 5 461 avec ce stuff (départ M (-4,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Réfraction, Frappe de Xélor — Équilibré ≈ 5 347 avec ce stuff (départ M (-4,0)).
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 15→14 | M, X |
-| 5 | Horloge | M | Sablier explose | (0,0) | (-2,0) | 14→10 | X |
-| 6 | Sables du Temps | M | 2 échanges ; +2 PA | (0,0) | (-2,0) | 10→8 | M, X |
-| 7 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-2,0) | 8→6 | M, X |
-| 8 | Réfraction | M | Aiguille | (0,0) | (-2,0) | 6→4 | X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 4→4 | M, X |
-| 10 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 4→4 |  |
-| 11 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 23→22 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 22→20 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 20→18 | M, X |
+| 4 | Rayon Obscur | M | Aiguille | (2,0) | (0,0) | 18→14 | X |
+| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 14→14 | M, X |
+| 6 | Horloge | M | Sablier explose | (0,0) | (2,0) | 14→10 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 10→8 | M, X |
+| 8 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 8→8 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 8→8 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 8→4 | M, X |
+| 11 | Réfraction | M |  | (1,0) | (2,0) | 4→2 | X |
+| 12 | Réfraction | M |  | (1,0) | (2,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 6 295**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 280**, 0 PA restants. Statut : **simulé**.
 
-✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Horloge, Réfraction — Équilibré ≈ 5 745 avec ce stuff (départ M (-4,0)).
-
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Sablier de Xélor | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 10→10 | M, X |
-| 3 | Réfraction | M |  | (1,0) | (0,0) | 10→8 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
-| 5 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 6→4 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 7 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 3 527**, 0 PA restants. Statut : **simulé**.
-
-✅ Pour comparer, le combo **vérifié en jeu** : Espace-temps, Sablier de Xélor, Engrenage, Sables du Temps, Poussière, Souvenir, Réfraction, Réfraction — Équilibré ≈ 3 485 avec ce stuff (départ M (1,0)).
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
-| 2 | Espace-temps | M |  | (0,0) | (1,0) | 18→16 | X |
-| 3 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 16→14 | X |
-| 4 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→14 | M, X |
-| 5 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Rayon Obscur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
-| 7 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 8→7 | M, X |
-| 8 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 7→5 | M, X |
-| 9 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 5→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Frappe de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 5 993**, 0 PA restants. Statut : **simulé**.
-
-✅ Pour comparer, le combo **vérifié en jeu** : Espace-temps, Sablier de Xélor, Engrenage, Rayon Obscur, Horloge, Sables du Temps, Frappe de Xélor, Réfraction, Souvenir, Poussière, Réfraction — Équilibré ≈ 5 442 avec ce stuff (départ M (1,0)).
+✅ Pour comparer, le combo **vérifié en jeu** : Poussière, Sablier de Xélor, Rayon Obscur, Sables du Temps, Horloge, Rouage, marche, Engrenage, Souvenir, Horloge, Réfraction — Équilibré ≈ 5 630 avec ce stuff (départ M (-4,0)).
 
 ## Terre-Eau
 
-Éléments : Terre, Eau. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Terre, Eau. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 5 026 (Serpe Aigrie) ; armes essayées : Bâton Champmanique, Az'tech, Pelle Fik, Grésilosceptre, Serpe Aigrie ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 12 passe(s), 192 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Serpe Aigrie (faisceau 12000).
 
@@ -442,44 +370,6 @@ Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
 
 Total : **Offensif ≈ 6 585**, 0 PA restants. Statut : **simulé**.
 
-#### Offensif · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→9 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 9→9 | M, X |
-| 5 | Régulateur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→6 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 6→5 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 8 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 9 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→0 | M, X |
-
-Total : **Offensif ≈ 3 980**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 20→18 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 18→19 | M, X |
-| 4 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 19→15 | M, X |
-| 5 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 15→11 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 11→10 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 10→9 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 0,0 ; distance, cible à 2 case(s) (PO 1-2) | (2,0) | (0,0) | 9→3 | M, X |
-| 9 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 6 335**, 0 PA restants. Statut : **simulé**.
-
 ### Stuff Équilibré
 
 | Emplacement | Objet |
@@ -586,47 +476,9 @@ Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
 
 Total : **Équilibré ≈ 6 498**, 0 PA restants. Statut : **simulé**.
 
-#### Équilibré · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→9 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 9→9 | M, X |
-| 5 | Régulateur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→6 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 6→5 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 8 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 9 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 3 929**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 20→18 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 18→19 | M, X |
-| 4 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 19→15 | M, X |
-| 5 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 15→11 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 11→10 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 10→9 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 0,0 ; distance, cible à 2 case(s) (PO 1-2) | (2,0) | (0,0) | 9→3 | M, X |
-| 9 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 6 252**, 0 PA restants. Statut : **simulé**.
-
 ## Terre-Air
 
-Éléments : Terre, Air. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Terre, Air. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 4 963 (Katana de Spiritueur) ; armes essayées : Az'tech, Kukri Kura, Bâton Champmanique, Masse Ossiale, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 11 passe(s), 176 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -656,129 +508,84 @@ Stats : Force 760, Intelligence 480, Chance 190, Agilité 585, Puissance 320 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Distorsion, Gousset, Horloge, Espace-temps.
+Variantes du stuff Offensif : Souvenir, Aiguille, Régulateur, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Gousset, Horloge.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 10→6 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 5 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 7 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 6→5 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 9 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 13→9 | — |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 9→9 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 9→8 | M, X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 8→8 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 8→6 | M, X |
+| 6 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 6→4 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 4→4 | M, X |
+| 8 | Horloge | M | Aiguille | (-1,0) | (1,0) | 4→0 | X |
 
-Total : **Offensif ≈ 4 649**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 612**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→11 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 11→9 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 9→5 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 5→5 | M, X |
-| 5 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 5→5 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 5→5 | M, X |
-| 7 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 8→8 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 8→7 | M, X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 7→7 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 7→5 | M, X |
+| 6 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 5→3 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 3→3 | M, X |
+| 8 | Régulateur | M | Aiguille | (-1,0) | (1,0) | 3→0 | X |
 
-Total : **Offensif ≈ 4 338**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 340**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→21 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; +2 PA | (0,0) | (-2,0) | 19→17 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-2,0) | 17→13 | X |
-| 5 | Engrenage | (-1,0) | 1 échange | (-2,0) | (0,0) | 13→10 | M, X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 10→10 | M, X |
-| 7 | Horloge | M |  | (0,0) | (-2,0) | 10→6 | X |
-| 8 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→6 | M, X |
-| 9 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 10 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 6→5 | M, X |
-| 11 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 12 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 13 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 22→21 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 21→19 | M, X |
+| 3 | Sablier de Xélor | M |  | (2,0) | (0,0) | 19→17 | M, X |
+| 4 | Horloge | M | Aiguille | (2,0) | (0,0) | 17→13 | X |
+| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 13→13 | M, X |
+| 6 | Régulateur | M | Sablier explose | (0,0) | (2,0) | 13→10 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 10→8 | M, X |
+| 8 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 8→8 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 8→8 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 8→4 | M, X |
+| 11 | Horloge | M |  | (1,0) | (2,0) | 4→0 | X |
 
-Total : **Offensif ≈ 6 728**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 7 032**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→22 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 22→20 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 20→16 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 16→16 | M, X |
-| 5 | Horloge | M |  | (0,0) | (-2,0) | 16→12 | X |
-| 6 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→12 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 12→12 | M, X |
-| 8 | Engrenage | (-2,1) |  | (0,0) | (-2,2) | 12→9 | M, X |
-| 9 | Rouage | (-1,1) | 1 échange ; +2 PA | (-2,2) | (0,0) | 9→7 | M, X |
-| 10 | Distorsion | (-1,1) | 1 échange ; +2 PA | (0,0) | (-2,2) | 7→5 | M, X |
-| 11 | Ralentissement | M | +1 PA | (0,0) | (-2,2) | 5→4 | M, X |
-| 12 | Marche (3 PM) | (-2,1) |  | (-2,1) | (-2,2) | 4→4 |  |
-| 13 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,1) | (-2,2) | 4→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 19→17 | X |
+| 3 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 17→17 |  |
+| 4 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 17→16 | M, X |
+| 5 | Horloge | M |  | (1,0) | (-1,0) | 16→12 | X |
+| 6 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 12→12 | M, X |
+| 7 | Horloge | M | Sablier explose | (-1,0) | (1,0) | 12→8 | X |
+| 8 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 8→6 | M, X |
+| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 6→6 | M, X |
+| 10 | Souvenir | M |  | (-1,0) | (1,0) | 6→4 | M, X |
+| 11 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (1,0) | 4→2 | M, X |
+| 12 | Gousset | M | Aiguille ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) | (-1,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 966**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→7 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 5 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 8 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Gousset | M | Aiguille ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 411**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 7 075**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 560 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 22→20 | X |
-| 2 | Espace-temps | M |  | (0,0) | (1,0) | 20→18 | X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 18→14 | X |
-| 4 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→15 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 15→15 | M, X |
-| 6 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 15→11 | M, X |
-| 7 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 11→7 | M, X |
-| 8 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
-| 9 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 11 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 4→3 | M, X |
-| 12 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 6 731**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -806,133 +613,99 @@ Stats : Force 895, Intelligence 380, Chance 380, Agilité 730, Puissance 240 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Équilibré : Astrolabe, Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Distorsion, Gousset, Horloge, Espace-temps.
+Variantes du stuff Équilibré : Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Distorsion, Gousset, Horloge, Espace-temps.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 10→6 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 5 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 7 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 6→5 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 9 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Espace-temps | M |  | (0,0) | (2,0) | 13→11 | — |
+| 2 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 11→12 | M, X |
+| 3 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 12→12 |  |
+| 4 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 12→8 | M, X |
+| 5 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 8→6 | M, X |
+| 6 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 6→6 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 6→6 | M, X |
+| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +1 PA | (2,0) | (1,0) | 6→5 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +1 PA | (2,0) | (1,0) | 5→4 | M, X |
+| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 4→2 | M, X |
+| 11 | Gousset | M | Aiguille ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 4 248**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
-
-Départ : X (0,0), M (-2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→11 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 11→9 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 9→5 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 5→5 | M, X |
-| 5 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 5→5 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 5→5 | M, X |
-| 7 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 3 948**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→21 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; +2 PA | (0,0) | (-2,0) | 19→17 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-2,0) | 17→13 | X |
-| 5 | Engrenage | (-1,0) | 1 échange | (-2,0) | (0,0) | 13→10 | M, X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 10→10 | M, X |
-| 7 | Horloge | M |  | (0,0) | (-2,0) | 10→6 | X |
-| 8 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→6 | M, X |
-| 9 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 10 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 6→5 | M, X |
-| 11 | Ralentissement | M | +1 PA | (0,0) | (-2,0) | 5→4 | M, X |
-| 12 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 13 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 6 234**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→22 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 22→20 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 20→16 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 16→16 | M, X |
-| 5 | Horloge | M |  | (0,0) | (-2,0) | 16→12 | X |
-| 6 | Astrolabe | X | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→12 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 12→12 | M, X |
-| 8 | Engrenage | (-2,1) |  | (0,0) | (-2,2) | 12→9 | M, X |
-| 9 | Rouage | (-1,1) | 1 échange ; +2 PA | (-2,2) | (0,0) | 9→7 | M, X |
-| 10 | Distorsion | (-1,1) | 1 échange ; +2 PA | (0,0) | (-2,2) | 7→5 | M, X |
-| 11 | Ralentissement | M | +1 PA | (0,0) | (-2,2) | 5→4 | M, X |
-| 12 | Marche (3 PM) | (-2,1) |  | (-2,1) | (-2,2) | 4→4 |  |
-| 13 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,1) | (-2,2) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 6 442**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→7 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 5 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 8 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Gousset | M | Aiguille ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 3 988**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 287**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 538 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
+#### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 22→20 | X |
-| 2 | Espace-temps | M |  | (0,0) | (1,0) | 20→18 | X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 18→14 | X |
-| 4 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→15 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 15→15 | M, X |
-| 6 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 15→11 | M, X |
-| 7 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 11→7 | M, X |
-| 8 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
-| 9 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 11 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 4→3 | M, X |
-| 12 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
+| 1 | Espace-temps | M |  | (0,0) | (2,0) | 12→10 | — |
+| 2 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 10→11 | M, X |
+| 3 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 11→11 |  |
+| 4 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 11→7 | M, X |
+| 5 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 7→5 | M, X |
+| 6 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 5→5 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 5→5 | M, X |
+| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +1 PA | (2,0) | (1,0) | 5→4 | M, X |
+| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 4→2 | M, X |
+| 10 | Gousset | M | Aiguille ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 6 255**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 990**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 538 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
+
+#### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
+
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Espace-temps | M |  | (0,0) | (2,0) | 22→20 | X |
+| 2 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 20→21 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 21→19 | M, X |
+| 4 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 19→15 | M, X |
+| 5 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 15→15 |  |
+| 6 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 15→11 | M, X |
+| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +1 PA | (2,0) | (1,0) | 11→10 | M, X |
+| 8 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 10→6 | M, X |
+| 9 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 6→6 | M, X |
+| 10 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 6→6 | M, X |
+| 11 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +2 PA | (2,0) | (1,0) | 6→4 | M, X |
+| 12 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) ; +1 PA | (2,0) | (1,0) | 4→3 | M, X |
+| 13 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 1,0) | (2,0) | (1,0) | 3→0 | M, X |
+
+Total : **Équilibré ≈ 6 265**, 0 PA restants. Statut : **simulé**.
+
+#### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 19→19 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 19→18 | M, X |
+| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 18→16 | M, X |
+| 5 | Horloge | M | Aiguille | (1,0) | (-1,0) | 16→12 | X |
+| 6 | Distorsion | (0,-1) | 1 échange ; +2 PA | (-1,0) | (1,0) | 12→10 | M, X |
+| 7 | Engrenage | (1,1) |  | (-1,0) | (1,2) | 10→7 | M, X |
+| 8 | Rouage | (0,1) | 1 échange ; +2 PA | (1,2) | (-1,0) | 7→5 | M, X |
+| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,2) | 5→5 | M, X |
+| 10 | Marche (2 PM) | (1,0) |  | (1,0) | (1,2) | 5→5 |  |
+| 11 | Gelure | M | 1 échange ; +2 PA | (1,2) | (1,0) | 5→5 | M, X |
+| 12 | Ralentissement | M | +1 PA | (1,2) | (1,0) | 5→4 | M, X |
+| 13 | Ralentissement | M | +1 PA | (1,2) | (1,0) | 4→3 | M, X |
+| 14 | Régulateur | M |  | (1,2) | (1,0) | 3→0 | X |
+
+Total : **Équilibré ≈ 6 410**, 0 PA restants. Statut : **simulé**.
 
 ## Feu-Eau
 
-Éléments : Feu, Eau. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Feu, Eau. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 061 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Marteau des Anciens Steamers, Canne Harr, Dard du Supervizœuf, Katana de Spiritueur ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 11 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -1044,45 +817,6 @@ Total : **Offensif ≈ 6 719**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 529 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→4 | M, X |
-| 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 224**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 22→20 | M, X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 20→16 | M, X |
-| 4 | Sablier de Xélor | M |  | (1,0) | (0,0) | 16→14 | M, X |
-| 5 | Réfraction | M |  | (1,0) | (0,0) | 14→12 | X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
-| 7 | Perturbation | M |  | (0,0) | (-1,0) | 12→9 | M, X |
-| 8 | Rayon Obscur | M | Sablier explose | (0,0) | (-1,0) | 9→5 | X |
-| 9 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 5→4 | M, X |
-| 10 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 11 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 4→2 | M, X |
-| 12 | Réfraction | M | Aiguille | (0,0) | (1,0) | 2→0 | X |
-
-Total : **Offensif ≈ 6 577**, 0 PA restants. Statut : **simulé**.
-
 ### Stuff Équilibré
 
 | Emplacement | Objet |
@@ -1109,130 +843,88 @@ Stats : Force 100, Intelligence 675, Chance 585, Agilité 470, Puissance 300 ; D
 
 Coup d'arme (Marteau des Anciens Steamers) : 4 PA, PO 1-1, 1 fois par tour, 15 % de crit (+3 en critique) ; 27 à 32 Eau, 14 à 17 Air, 6 à 8 vol Air.
 
-Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Gousset, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 13→13 | M, X |
-| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 13→13 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 13→9 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 9→7 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 7→7 | M, X |
-| 6 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 7→5 | M, X |
-| 7 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 3→2 | M, X |
-| 9 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→13 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 13→13 | M, X |
+| 3 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→11 | M, X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 11→11 | M, X |
+| 5 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 11→7 | M, X |
+| 6 | Sablier de Xélor | M |  | (0,0) | (1,0) | 7→5 | M, X |
+| 7 | Réfraction | M |  | (0,0) | (1,0) | 5→3 | X |
+| 8 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
+| 9 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 4 237**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 248**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→12 | M, X |
-| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 12→12 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 12→8 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 8→6 | M, X |
-| 5 | Sablier de Xélor | M |  | (-1,0) | (0,0) | 6→4 | M, X |
-| 6 | Réfraction | M |  | (-1,0) | (0,0) | 4→2 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 4 | Sablier de Xélor | M |  | (0,0) | (1,0) | 8→6 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 3 836**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 832**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 22→18 | X |
-| 2 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 18→16 | X |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 16→16 | M, X |
-| 4 | Rayon Obscur | M |  | (-1,0) | (0,0) | 16→12 | X |
-| 5 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 6 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 10→8 | X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 8→8 | M, X |
-| 8 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-1,0) | 8→6 | M, X |
-| 9 | Réfraction | M | Aiguille | (0,0) | (-1,0) | 6→4 | X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 4→3 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 3→3 | M, X |
-| 12 | Perturbation | M |  | (0,0) | (1,0) | 3→0 | M, X |
+| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→16 | M, X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 16→12 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 12→10 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 8→6 | M, X |
+| 10 | Réfraction | M | Aiguille | (0,0) | (1,0) | 6→4 | X |
+| 11 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 4→3 | M, X |
+| 12 | Perturbation | M |  | (1,0) | (2,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 5 860**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 5 867**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 23→19 | X |
-| 2 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 19→17 | X |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 17→17 | M, X |
-| 4 | Rayon Obscur | M |  | (-1,0) | (0,0) | 17→13 | X |
-| 5 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 13→11 | M, X |
-| 6 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 11→9 | X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 9→9 | M, X |
-| 8 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-1,0) | 9→7 | M, X |
-| 9 | Réfraction | M | Aiguille | (0,0) | (-1,0) | 7→5 | X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 5→4 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 4→4 | M, X |
-| 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (-1,0) | (0,0) | (-1,0) | 4→2 | X |
-| 13 | Souvenir | M |  | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 19→17 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→17 | M, X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 17→13 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 13→13 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 13→11 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 11→9 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 9→9 | M, X |
+| 9 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 9→8 | M, X |
+| 10 | Réfraction | M |  | (1,0) | (0,0) | 8→6 | X |
+| 11 | Perturbation | M |  | (1,0) | (2,0) | 6→3 | X |
+| 12 | Perturbation | M |  | (1,0) | (0,0) | 3→0 | X |
 
-Total : **Équilibré ≈ 5 983**, 0 PA restants. Statut : **simulé**.
-
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 479 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Marteau des Anciens Steamers) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→4 | M, X |
-| 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 3 828**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 22→20 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 20→16 | M, X |
-| 4 | Sablier de Xélor | M |  | (1,0) | (0,0) | 16→14 | M, X |
-| 5 | Réfraction | M |  | (1,0) | (0,0) | 14→12 | X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
-| 7 | Perturbation | M |  | (0,0) | (-1,0) | 12→9 | M, X |
-| 8 | Rayon Obscur | M | Sablier explose | (0,0) | (-1,0) | 9→5 | X |
-| 9 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 5→4 | M, X |
-| 10 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 11 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 4→2 | M, X |
-| 12 | Réfraction | M | Aiguille | (0,0) | (1,0) | 2→0 | X |
-
-Total : **Équilibré ≈ 5 862**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 010**, 0 PA restants. Statut : **simulé**.
 
 ## Feu-Air
 
-Éléments : Feu, Air. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Feu, Air. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 438 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Canne Harr, Katana de Spiritueur, Masse Clochecuivre ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 19 fois au hasard ; convergé ; jeu de combos retenu : Marteau du Glouragan (faisceau 4000).
 
@@ -1262,123 +954,84 @@ Stats : Force 210, Intelligence 885, Chance 250, Agilité 743, Puissance 290 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 13→9 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 9→9 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 9→9 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 9→7 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 7→7 | M, X |
-| 6 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 7→5 | M, X |
-| 7 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 3→2 | M, X |
-| 9 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→13 | M, X |
+| 2 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 13→13 | M, X |
+| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 13→9 | M, X |
+| 4 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 7→7 | M, X |
+| 6 | Sablier de Xélor | M |  | (0,0) | (1,0) | 7→5 | M, X |
+| 7 | Réfraction | M |  | (0,0) | (1,0) | 5→3 | X |
+| 8 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
+| 9 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 901**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 911**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 12→8 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 8→8 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 8→8 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 8→6 | M, X |
-| 5 | Sablier de Xélor | M |  | (-1,0) | (0,0) | 6→4 | M, X |
-| 6 | Réfraction | M |  | (-1,0) | (0,0) | 4→2 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
+| 3 | Sablier de Xélor | M |  | (0,0) | (1,0) | 12→10 | M, X |
+| 4 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 10→6 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 547**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 564**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 22→18 | X |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 18→18 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 18→18 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 18→16 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-1,0) | 16→12 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 10→8 | X |
-| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 8→8 | M, X |
-| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-1,0) | 8→6 | M, X |
-| 10 | Réfraction | M | Aiguille | (0,0) | (-1,0) | 6→4 | X |
-| 11 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 4→3 | M, X |
-| 12 | Perturbation | M |  | (-1,0) | (-2,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 6 957**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · T2 burst à 23 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 23→19 | X |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 19→19 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 19→19 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 19→17 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-1,0) | 17→13 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 13→11 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 11→9 | X |
-| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 9→9 | M, X |
-| 9 | Réfraction | M |  | (0,0) | (-1,0) | 9→7 | X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 7→6 | M, X |
-| 11 | Perturbation | M |  | (-1,0) | (-2,0) | 6→3 | M, X |
-| 12 | Perturbation | M |  | (-1,0) | (0,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 7 106**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→4 | M, X |
-| 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 547**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
 | 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
 | 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
 | 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→16 | M, X |
-| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (0,0) | 16→14 | M, X |
-| 5 | Rayon Obscur | M | Aiguille | (1,0) | (0,0) | 14→10 | X |
-| 6 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
-| 7 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 8→6 | X |
-| 8 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 6→6 | M, X |
-| 9 | Perturbation | M |  | (0,0) | (-1,0) | 6→3 | M, X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
-| 12 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 16→12 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 12→10 | X |
+| 7 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 10→8 | X |
+| 8 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 9 | Réfraction | M | Aiguille | (1,0) | (0,0) | 6→4 | X |
+| 10 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
+| 11 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 4→3 | M, X |
+| 12 | Perturbation | M |  | (1,0) | (2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 971**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 959**, 0 PA restants. Statut : **simulé**.
+
+#### Offensif · T2 burst à 23 PA ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 23→23 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 23→23 | M, X |
+| 3 | Sablier de Xélor | M |  | (0,0) | (1,0) | 23→21 | M, X |
+| 4 | Rayon Obscur | M |  | (0,0) | (1,0) | 21→17 | X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→15 | M, X |
+| 6 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 15→13 | X |
+| 7 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 13→9 | X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 9→9 | M, X |
+| 9 | Réfraction | M |  | (0,0) | (1,0) | 9→7 | X |
+| 10 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 7→6 | M, X |
+| 11 | Perturbation | M |  | (1,0) | (2,0) | 6→3 | M, X |
+| 12 | Perturbation | M |  | (1,0) | (0,0) | 3→0 | M, X |
+
+Total : **Offensif ≈ 7 139**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -1406,127 +1059,90 @@ Stats : Force 100, Intelligence 845, Chance 200, Agilité 660, Puissance 300 ; D
 
 Coup d'arme (Canne Harr) : 4 PA, PO 1-2, en ligne, 1 fois par tour, 20 % de crit (+7 en critique) ; 8 à 11 Feu, 15 à 20 Air, 5 à 7 vol Feu.
 
-Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Flétrissement, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Gousset.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (-1,0) | 13→9 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 9→9 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 9→9 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 9→7 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 7→7 | M, X |
-| 6 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 7→5 | M, X |
-| 7 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 3→2 | M, X |
-| 9 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 2→0 | X |
+| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (1,0) | 13→9 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 9→9 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 9→9 | M, X |
+| 4 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 5 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 7→7 | M, X |
+| 6 | Sablier de Xélor | M |  | (0,0) | (1,0) | 7→5 | M, X |
+| 7 | Réfraction | M |  | (0,0) | (1,0) | 5→3 | X |
+| 8 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
+| 9 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 2→0 | X |
 
 Total : **Équilibré ≈ 4 493**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (-1,0) | 12→8 | — |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 8→8 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 8→8 | M, X |
-| 4 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 8→6 | M, X |
-| 5 | Sablier de Xélor | M |  | (-1,0) | (0,0) | 6→4 | M, X |
-| 6 | Réfraction | M |  | (-1,0) | (0,0) | 4→2 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 4 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 5 | Sablier de Xélor | M |  | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
 Total : **Équilibré ≈ 4 192**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (-1,0) | 22→18 | X |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 18→18 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 18→18 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 18→16 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-1,0) | 16→12 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 10→8 | X |
-| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 8→8 | M, X |
-| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-1,0) | 8→6 | M, X |
-| 10 | Réfraction | M | Aiguille | (0,0) | (-1,0) | 6→4 | X |
-| 11 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 4→3 | M, X |
-| 12 | Perturbation | M |  | (-1,0) | (-2,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 6 293**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (-1,0) | 23→19 | X |
-| 2 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 19→19 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 19→19 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-1,0) | 19→17 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-1,0) | 17→13 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 13→11 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-1,0) | (0,0) | 11→9 | X |
-| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 9→9 | M, X |
-| 9 | Réfraction | M |  | (0,0) | (-1,0) | 9→7 | X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 7→6 | M, X |
-| 11 | Perturbation | M |  | (-1,0) | (-2,0) | 6→3 | M, X |
-| 12 | Perturbation | M |  | (-1,0) | (0,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 6 503**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Canne Harr) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→4 | M, X |
-| 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 4 192**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
 | 1 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (1,0) | 22→18 | X |
-| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→16 | M, X |
-| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (0,0) | 16→14 | M, X |
-| 5 | Rayon Obscur | M | Aiguille | (1,0) | (0,0) | 14→10 | X |
-| 6 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
-| 7 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 8→6 | X |
-| 8 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 6→6 | M, X |
-| 9 | Perturbation | M |  | (0,0) | (-1,0) | 6→3 | M, X |
-| 10 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
-| 12 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 18→18 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 18→18 | M, X |
+| 4 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | M, X |
+| 5 | Réfraction | M |  | (0,0) | (1,0) | 16→14 | X |
+| 6 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 14→12 | M, X |
+| 7 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 12→10 | X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 10→10 | M, X |
+| 9 | Rayon Obscur | M |  | (0,0) | (1,0) | 10→6 | X |
+| 10 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→5 | M, X |
+| 11 | Perturbation | M |  | (1,0) | (2,0) | 5→2 | M, X |
+| 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0) | (1,0) | (2,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 6 307**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 304**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 555 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
+
+#### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Sablier de Xélor | M |  | (0,0) | (1,0) | 23→21 | X |
+| 2 | Coup d'arme (Canne Harr) | M | mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (1,0) | 21→17 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→17 | M, X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 17→13 | X |
+| 5 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 13→11 | M, X |
+| 6 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 11→9 | X |
+| 7 | Réfraction | M |  | (1,0) | (0,0) | 9→7 | X |
+| 8 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 7→7 | M, X |
+| 9 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 7→6 | M, X |
+| 10 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 6→6 | M, X |
+| 11 | Flétrissement | M |  | (0,0) | (1,0) | 6→3 | M, X |
+| 12 | Flétrissement | M |  | (0,0) | (1,0) | 3→0 | M, X |
+
+Total : **Équilibré ≈ 6 520**, 0 PA restants. Statut : **simulé**.
 
 ## Eau-Air
 
-Éléments : Eau, Air. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Eau, Air. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 849 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Marteau des Anciens Steamers, Canne Harr, Dard du Supervizœuf, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : Marteau du Glouragan (faisceau 4000).
 
@@ -1556,129 +1172,87 @@ Stats : Force 210, Intelligence 580, Chance 645, Agilité 695, Puissance 290 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Flétrissement, Réfraction, Gelure, Ralentissement, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Flétrissement, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Gousset.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 13→13 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 13→11 | M, X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 11→7 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 7→7 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 7→6 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 6→5 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 5→5 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 5→4 | M, X |
-| 9 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
-| 10 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→13 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 13→13 | M, X |
+| 3 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→12 | M, X |
+| 4 | Sablier de Xélor | M |  | (1,0) | (0,0) | 12→10 | M, X |
+| 5 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 10→6 | M, X |
+| 6 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 6→4 | M, X |
+| 7 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 9 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 418**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 527**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→12 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 10→6 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 6→6 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 6→5 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 5→4 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 4→4 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 4→3 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 3→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 4 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 5 | Sablier de Xélor | M |  | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 161**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 058**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 22→20 | M, X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 20→16 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 16→16 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 16→15 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 15→14 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 14→14 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 14→13 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 13→10 | M, X |
-| 10 | Flétrissement | M |  | (0,0) | (-1,0) | 10→7 | M, X |
-| 11 | Réfraction | M |  | (0,0) | (-1,0) | 7→5 | X |
-| 12 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
-| 13 | Perturbation | M |  | (0,0) | (1,0) | 3→0 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→16 | M, X |
+| 4 | Réfraction | M |  | (1,0) | (0,0) | 16→14 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 14→14 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 14→12 | X |
+| 7 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→11 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 11→11 | M, X |
+| 9 | Flétrissement | M |  | (0,0) | (1,0) | 11→8 | M, X |
+| 10 | Flétrissement | M |  | (0,0) | (1,0) | 8→5 | M, X |
+| 11 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 5→3 | M, X |
+| 12 | Perturbation | M |  | (1,0) | (2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 6 212**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 311**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 23→23 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 23→21 | M, X |
-| 3 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 21→17 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 17→17 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 17→16 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 16→15 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 15→15 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 15→14 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 14→11 | M, X |
-| 10 | Flétrissement | M |  | (0,0) | (-1,0) | 11→8 | M, X |
-| 11 | Rayon Obscur | M |  | (0,0) | (-1,0) | 8→4 | X |
-| 12 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
-| 13 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 19→17 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→17 | M, X |
+| 4 | Réfraction | M |  | (1,0) | (0,0) | 17→15 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 15→15 | M, X |
+| 6 | Gousset | M | Sablier explose ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) | (0,0) | (1,0) | 15→13 | X |
+| 7 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→12 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
+| 9 | Flétrissement | M |  | (0,0) | (1,0) | 12→9 | M, X |
+| 10 | Flétrissement | M |  | (0,0) | (1,0) | 9→6 | M, X |
+| 11 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→4 | M, X |
+| 12 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 13 | Souvenir | M | 1 échange | (0,0) | (1,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 6 445**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 562**, 0 PA restants. Statut : **simulé**.
 
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→8 | M, X |
-| 5 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 8→7 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 7→6 | M, X |
-| 8 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→4 | M, X |
-| 9 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 4→3 | M, X |
-| 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 4 166**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 22→20 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 20→20 | M, X |
-| 4 | Perturbation | M |  | (0,0) | (-1,0) | 20→17 | M, X |
-| 5 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 17→13 | M, X |
-| 6 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→12 | M, X |
-| 7 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 12→11 | M, X |
-| 8 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 11→10 | M, X |
-| 9 | Flétrissement | M |  | (1,0) | (0,0) | 10→7 | M, X |
-| 10 | Flétrissement | M |  | (1,0) | (0,0) | 7→4 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 12 | Réfraction | M |  | (0,0) | (1,0) | 4→2 | X |
-| 13 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
-
-Total : **Offensif ≈ 6 216**, 0 PA restants. Statut : **simulé**.
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 593 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 ### Stuff Équilibré
 
@@ -1706,133 +1280,101 @@ Stats : Force 190, Intelligence 440, Chance 755, Agilité 775, Puissance 190 ; D
 
 Coup d'arme (Marteau des Anciens Steamers) : 4 PA, PO 1-1, 1 fois par tour, 15 % de crit (+3 en critique) ; 27 à 32 Eau, 14 à 17 Air, 6 à 8 vol Air.
 
-Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Flétrissement, Réfraction, Gelure, Ralentissement, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Souvenir, Flétrissement, Gelure, Ralentissement, Compte-goutte, Distorsion, Gousset, Pendule, Espace-temps.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 13→13 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 13→11 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 11→7 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 7→7 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 7→6 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 6→5 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 5→5 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 5→4 | M, X |
-| 9 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
-| 10 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→13 | M, X |
+| 2 | Espace-temps | M |  | (1,0) | (0,0) | 13→11 | M, X |
+| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 11→9 | M, X |
+| 4 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 5 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 7→6 | M, X |
+| 6 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 6→5 | M, X |
+| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 5→5 | M, X |
+| 9 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 5→4 | M, X |
+| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 4→2 | X |
+| 11 | Souvenir | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 4 272**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 433**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 574 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→12 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 10→6 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 6→6 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 6→5 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 5→4 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 4→4 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 4→3 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 3→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
+| 2 | Espace-temps | M |  | (1,0) | (0,0) | 12→10 | M, X |
+| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
+| 4 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 5 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 6→5 | M, X |
+| 6 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 5→5 | M, X |
+| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 5→4 | M, X |
+| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 4→4 | M, X |
+| 9 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 4→3 | M, X |
+| 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 4 161**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 260**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 22→20 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 20→16 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 16→16 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 16→15 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 15→14 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 14→14 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 14→13 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 13→10 | M, X |
-| 10 | Flétrissement | M |  | (0,0) | (-1,0) | 10→7 | M, X |
-| 11 | Réfraction | M |  | (0,0) | (-1,0) | 7→5 | X |
-| 12 | Réfraction | M |  | (0,0) | (-1,0) | 5→3 | X |
-| 13 | Perturbation | M |  | (0,0) | (1,0) | 3→0 | X |
+| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 18→18 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 18→18 | M, X |
+| 4 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 18→17 | M, X |
+| 5 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 17→16 | M, X |
+| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 16→16 | M, X |
+| 7 | Ralentissement | M | +1 PA | (0,0) | (1,0) | 16→15 | M, X |
+| 8 | Compte-goutte | M | 1 échange | (1,0) | (0,0) | 15→12 | M, X |
+| 9 | Distorsion | (0,-1) | 1 échange ; +2 PA | (0,0) | (1,0) | 12→10 | M, X |
+| 10 | Flétrissement | M |  | (0,0) | (1,0) | 10→7 | M, X |
+| 11 | Flétrissement | M |  | (0,0) | (1,0) | 7→4 | M, X |
+| 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0) | (0,0) | (1,0) | 4→2 | X |
+| 13 | Souvenir | M |  | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 5 904**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 113**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 574 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 23→23 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-1,0) | (0,0) | 23→21 | M, X |
-| 3 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 21→17 | M, X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 17→17 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 17→16 | M, X |
-| 6 | Ralentissement | M | +1 PA | (-1,0) | (0,0) | 16→15 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 15→15 | M, X |
-| 8 | Ralentissement | M | +1 PA | (0,0) | (-1,0) | 15→14 | M, X |
-| 9 | Flétrissement | M |  | (0,0) | (-1,0) | 14→11 | M, X |
-| 10 | Flétrissement | M |  | (0,0) | (-1,0) | 11→8 | M, X |
-| 11 | Rayon Obscur | M |  | (0,0) | (-1,0) | 8→4 | X |
-| 12 | Réfraction | M |  | (0,0) | (-1,0) | 4→2 | X |
-| 13 | Réfraction | M |  | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 19→19 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 19→19 | M, X |
+| 4 | Espace-temps | M |  | (0,0) | (1,0) | 19→17 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +4 PA | (1,0) | (0,0) | 17→18 | M, X |
+| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 18→17 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 17→17 | M, X |
+| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 17→16 | M, X |
+| 9 | Pendule | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 16→12 | M, X |
+| 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 12→9 | M, X |
+| 11 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 12 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 7→4 | M, X |
+| 13 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 4→2 | M, X |
+| 14 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 6 080**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 342**, 0 PA restants. Statut : **simulé**.
 
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Marteau des Anciens Steamers) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→8 | M, X |
-| 5 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 8→7 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 7→6 | M, X |
-| 8 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→4 | M, X |
-| 9 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 4→3 | M, X |
-| 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 4 158**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 22→20 | M, X |
-| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 20→20 | M, X |
-| 4 | Perturbation | M |  | (0,0) | (-1,0) | 20→17 | M, X |
-| 5 | Coup d'arme (Marteau des Anciens Steamers) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 17→13 | M, X |
-| 6 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→12 | M, X |
-| 7 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 12→11 | M, X |
-| 8 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 11→10 | M, X |
-| 9 | Flétrissement | M |  | (1,0) | (0,0) | 10→7 | M, X |
-| 10 | Flétrissement | M |  | (1,0) | (0,0) | 7→4 | M, X |
-| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
-| 12 | Réfraction | M |  | (0,0) | (1,0) | 4→2 | X |
-| 13 | Réfraction | M |  | (0,0) | (1,0) | 2→0 | X |
-
-Total : **Équilibré ≈ 5 916**, 0 PA restants. Statut : **simulé**.
+⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 574 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 ## Terre
 
-Éléments : Terre. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Terre. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (20/11/2026) : ancien Offensif 5 338 (Serpe Aigrie) ; armes essayées : Kukri Kura, Youyettes, Bâton Champmanique, Bâton Beau, Serpe Aigrie ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 25 passe(s), 400 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Équilibré : Serpe Aigrie (faisceau 12000).
 
@@ -1862,117 +1404,80 @@ Stats : Force 1 347, Intelligence 100, Chance 310, Agilité 100, Puissance 135 ;
 
 Coup d'arme (Serpe Aigrie) : 6 PA, PO 1-2, en ligne, 1 fois par tour, 10 % de crit (+5 en critique) ; 28 à 32 Neutre, 18 à 22 Terre, 6 à 10 vol Eau.
 
-Variantes du stuff Offensif : Astrolabe, Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Horloge, Espace-temps.
+Variantes du stuff Offensif : Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Horloge.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif)
 
-Départ : X (0,0), M (-4,0).
+Départ : X (0,0), M (4,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 13→11 | M, X |
-| 2 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-4,0) | 11→11 | M, X |
-| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-4,0) | 11→9 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-4,0) | 9→5 | X |
-| 5 | Marche (2 PM) | (-2,0) |  | (-2,0) | (-4,0) | 5→5 |  |
-| 6 | Engrenage | (-3,0) | 1 échange ; +2 PA | (-4,0) | (-2,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (-4,0) | 4→4 | M, X |
-| 8 | Horloge | M |  | (-2,0) | (-4,0) | 4→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 13→11 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 11→9 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 9→5 | X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (4,0) | 5→5 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 5→5 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 5→4 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (2,0) | (4,0) | 4→4 | M, X |
+| 8 | Horloge | M |  | (2,0) | (4,0) | 4→0 | X |
 
-Total : **Offensif ≈ 4 348**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 341**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif)
 
-Départ : X (0,0), M (-4,0).
+Départ : X (0,0), M (4,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 12→10 | M, X |
-| 2 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-4,0) | 10→10 | M, X |
-| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-4,0) | 10→8 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-4,0) | 8→4 | X |
-| 5 | Marche (2 PM) | (-2,0) |  | (-2,0) | (-4,0) | 4→4 |  |
-| 6 | Engrenage | (-3,0) | 1 échange ; +2 PA | (-4,0) | (-2,0) | 4→3 | M, X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (-4,0) | 3→3 | M, X |
-| 8 | Régulateur | M |  | (-2,0) | (-4,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 12→10 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 10→8 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 8→4 | X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (4,0) | 4→4 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 4→4 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 4→3 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (2,0) | (4,0) | 3→3 | M, X |
+| 8 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Offensif ≈ 3 991**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 3 983**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (4,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 22→20 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-4,0) | (0,0) | 20→18 | M, X |
-| 3 | Horloge | M | Aiguille | (-4,0) | (0,0) | 18→14 | X |
-| 4 | Marche (2 PM) | (-2,0) |  | (-2,0) | (0,0) | 14→14 |  |
-| 5 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 14→13 | M, X |
-| 6 | Horloge | M |  | (0,0) | (-2,0) | 13→9 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (-2,0) | (0,0) | 9→3 | M, X |
-| 9 | Astrolabe | X | 1 échange ; +2 PA | (0,0) | (-2,0) | 3→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M |  | (-2,0) | (0,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 22→20 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 20→18 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 18→14 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (4,0) | 14→14 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 14→14 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 14→13 | M, X |
+| 7 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (4,0) | (2,0) | 13→7 | M, X |
+| 8 | Horloge | M |  | (4,0) | (2,0) | 7→3 | X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (2,0) | (4,0) | 3→3 | M, X |
+| 10 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Offensif ≈ 6 529**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 535**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (4,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 23→21 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-4,0) | (0,0) | 21→19 | M, X |
-| 3 | Horloge | M | Aiguille | (-4,0) | (0,0) | 19→15 | X |
-| 4 | Marche (2 PM) | (-2,0) |  | (-2,0) | (0,0) | 15→15 |  |
-| 5 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 15→14 | M, X |
-| 6 | Horloge | M |  | (0,0) | (-2,0) | 14→10 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (-2,0) | (0,0) | 10→4 | M, X |
-| 9 | Ralentissement | M | +1 PA | (-2,0) | (0,0) | 4→3 | M, X |
-| 10 | Régulateur | M |  | (-2,0) | (0,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 23→21 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 21→19 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 19→15 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (4,0) | 15→15 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 15→15 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 15→14 | M, X |
+| 7 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (4,0) | (2,0) | 14→8 | M, X |
+| 8 | Horloge | M |  | (4,0) | (2,0) | 8→4 | X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (2,0) | (4,0) | 4→4 | M, X |
+| 10 | Ralentissement | M | +1 PA | (2,0) | (4,0) | 4→3 | M, X |
+| 11 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Offensif ≈ 6 669**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→9 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 9→9 | M, X |
-| 5 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→5 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 8 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→0 | M, X |
-
-Total : **Offensif ≈ 3 978**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Coup d'arme (Serpe Aigrie) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (2,0) | 20→14 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→15 | M, X |
-| 4 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 15→14 | M, X |
-| 5 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 8→7 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 9 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 7→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 6 365**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 767**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -2000,121 +1505,84 @@ Stats : Force 1 347, Intelligence 100, Chance 310, Agilité 100, Puissance 135 ;
 
 Coup d'arme (Serpe Aigrie) : 6 PA, PO 1-2, en ligne, 1 fois par tour, 10 % de crit (+5 en critique) ; 28 à 32 Neutre, 18 à 22 Terre, 6 à 10 vol Eau.
 
-Variantes du stuff Équilibré : Astrolabe, Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Horloge, Espace-temps.
+Variantes du stuff Équilibré : Rouage, Souvenir, Aiguille, Régulateur, Gelure, Ralentissement, Engrenage, Horloge.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif)
 
-Départ : X (0,0), M (-4,0).
+Départ : X (0,0), M (4,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 13→11 | M, X |
-| 2 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-4,0) | 11→11 | M, X |
-| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-4,0) | 11→9 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-4,0) | 9→5 | X |
-| 5 | Marche (2 PM) | (-2,0) |  | (-2,0) | (-4,0) | 5→5 |  |
-| 6 | Engrenage | (-3,0) | 1 échange ; +2 PA | (-4,0) | (-2,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (-4,0) | 4→4 | M, X |
-| 8 | Horloge | M |  | (-2,0) | (-4,0) | 4→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 13→11 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 11→9 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 9→5 | X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (4,0) | 5→5 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 5→5 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 5→4 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (2,0) | (4,0) | 4→4 | M, X |
+| 8 | Horloge | M |  | (2,0) | (4,0) | 4→0 | X |
 
-Total : **Équilibré ≈ 4 348**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 341**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif)
 
-Départ : X (0,0), M (-4,0).
+Départ : X (0,0), M (4,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 12→10 | M, X |
-| 2 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-4,0) | 10→10 | M, X |
-| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (-4,0) | 10→8 | M, X |
-| 4 | Horloge | M | Aiguille | (0,0) | (-4,0) | 8→4 | X |
-| 5 | Marche (2 PM) | (-2,0) |  | (-2,0) | (-4,0) | 4→4 |  |
-| 6 | Engrenage | (-3,0) | 1 échange ; +2 PA | (-4,0) | (-2,0) | 4→3 | M, X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (-4,0) | 3→3 | M, X |
-| 8 | Régulateur | M |  | (-2,0) | (-4,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 12→10 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 10→8 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 8→4 | X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (4,0) | 4→4 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 4→4 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 4→3 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (2,0) | (4,0) | 3→3 | M, X |
+| 8 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Équilibré ≈ 3 991**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 983**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (4,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 22→20 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-4,0) | (0,0) | 20→18 | M, X |
-| 3 | Horloge | M | Aiguille | (-4,0) | (0,0) | 18→14 | X |
-| 4 | Marche (2 PM) | (-2,0) |  | (-2,0) | (0,0) | 14→14 |  |
-| 5 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 14→13 | M, X |
-| 6 | Horloge | M |  | (0,0) | (-2,0) | 13→9 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (-2,0) | (0,0) | 9→3 | M, X |
-| 9 | Astrolabe | X | 1 échange ; +2 PA | (0,0) | (-2,0) | 3→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M |  | (-2,0) | (0,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 22→20 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 20→18 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 18→14 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (4,0) | 14→14 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 14→14 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 14→13 | M, X |
+| 7 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (4,0) | (2,0) | 13→7 | M, X |
+| 8 | Horloge | M |  | (4,0) | (2,0) | 7→3 | X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (2,0) | (4,0) | 3→3 | M, X |
+| 10 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Équilibré ≈ 6 529**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 535**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-4,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (4,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Rouage | (-2,0) | 1 échange ; +2 PA | (-4,0) | (0,0) | 23→21 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-4,0) | (0,0) | 21→19 | M, X |
-| 3 | Horloge | M | Aiguille | (-4,0) | (0,0) | 19→15 | X |
-| 4 | Marche (2 PM) | (-2,0) |  | (-2,0) | (0,0) | 15→15 |  |
-| 5 | Engrenage | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 15→14 | M, X |
-| 6 | Horloge | M |  | (0,0) | (-2,0) | 14→10 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 8 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (-2,0) | (0,0) | 10→4 | M, X |
-| 9 | Ralentissement | M | +1 PA | (-2,0) | (0,0) | 4→3 | M, X |
-| 10 | Régulateur | M |  | (-2,0) | (0,0) | 3→0 | X |
+| 1 | Rouage | (2,0) | 1 échange ; +2 PA | (4,0) | (0,0) | 23→21 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (4,0) | (0,0) | 21→19 | M, X |
+| 3 | Horloge | M | Aiguille | (4,0) | (0,0) | 19→15 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (4,0) | 15→15 | M, X |
+| 5 | Marche (2 PM) | (2,0) |  | (2,0) | (4,0) | 15→15 |  |
+| 6 | Engrenage | (3,0) | 1 échange ; +2 PA | (4,0) | (2,0) | 15→14 | M, X |
+| 7 | Coup d'arme (Serpe Aigrie) | M | distance, cible à 2 case(s) (PO 1-2) | (4,0) | (2,0) | 14→8 | M, X |
+| 8 | Horloge | M |  | (4,0) | (2,0) | 8→4 | X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (2,0) | (4,0) | 4→4 | M, X |
+| 10 | Ralentissement | M | +1 PA | (2,0) | (4,0) | 4→3 | M, X |
+| 11 | Régulateur | M |  | (2,0) | (4,0) | 3→0 | X |
 
-Total : **Équilibré ≈ 6 669**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→9 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 9→9 | M, X |
-| 5 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→5 | M, X |
-| 6 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 8 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→0 | M, X |
-
-Total : **Équilibré ≈ 3 978**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Coup d'arme (Serpe Aigrie) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-2) | (0,0) | (2,0) | 20→14 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 14→15 | M, X |
-| 4 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 15→14 | M, X |
-| 5 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 8→7 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 9 | Horloge | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 7→3 | M, X |
-| 10 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 6 365**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 767**, 0 PA restants. Statut : **simulé**.
 
 ## Feu
 
-Éléments : Feu. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Feu. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 692 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Canne Harr, Pelle Vice, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -2144,118 +1612,84 @@ Stats : Force 210, Intelligence 1 097, Chance 250, Agilité 520, Puissance 290 ;
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Réfraction, Poussière, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur.
 
-#### Offensif · T1 burst à 13 PA (Ocre actif)
+#### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→13 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 13→11 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 11→9 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 9→7 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-2,0) | 7→3 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 7 | Compte-goutte | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 2→0 | X |
-
-Total : **Offensif ≈ 4 754**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · T1 burst à 12 PA (Ocre inactif)
-
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→12 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 10→8 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 8→6 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-2,0) | 6→2 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 2→2 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 2→0 | X |
+| 1 | Sablier de Xélor | M |  | (0,0) | (1,0) | 13→11 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 11→11 | M, X |
+| 3 | Réfraction | M |  | (1,0) | (0,0) | 11→9 | X |
+| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 5 | Réfraction | M | Sablier explose | (1,0) | (0,0) | 7→5 | X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 5→5 | M, X |
+| 7 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 5→4 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
+| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 4→0 | M, X |
 
-Total : **Offensif ≈ 4 416**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 5 003**, 0 PA restants. Statut : **simulé**.
+
+#### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 8→8 | M, X |
+| 4 | Sablier de Xélor | M |  | (0,0) | (1,0) | 8→6 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→4 | M, X |
+| 6 | Réfraction | M |  | (1,0) | (0,0) | 4→2 | X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
+
+Total : **Offensif ≈ 4 636**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 20→18 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 18→14 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 14→12 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 12→10 | X |
-| 6 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 10→10 |  |
-| 7 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 10→6 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 6→5 | M, X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 5→5 | M, X |
-| 10 | Perturbation | M |  | (-1,0) | (0,0) | 5→2 | M, X |
-| 11 | Réfraction | M |  | (-1,0) | (0,0) | 2→0 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→16 | M, X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 16→12 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→12 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 12→10 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
+| 8 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (0,0) | 8→6 | M, X |
+| 9 | Réfraction | M | Aiguille | (1,0) | (0,0) | 6→4 | X |
+| 10 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
+| 11 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 4→3 | M, X |
+| 12 | Perturbation | M |  | (1,0) | (2,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 7 191**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 7 135**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 15→13 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 13→11 | X |
-| 6 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 11→11 |  |
-| 7 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 11→7 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 7→6 | M, X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 6→6 | M, X |
-| 10 | Perturbation | M |  | (-1,0) | (0,0) | 6→3 | M, X |
-| 11 | Perturbation | M |  | (-1,0) | (-2,0) | 3→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 19→17 | X |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→17 | M, X |
+| 4 | Rayon Obscur | M |  | (1,0) | (0,0) | 17→13 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 13→13 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 13→11 | X |
+| 7 | Perturbation | M |  | (0,0) | (-1,0) | 11→8 | X |
+| 8 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 6→6 | M, X |
+| 10 | Perturbation | M |  | (0,0) | (-1,0) | 6→3 | M, X |
+| 11 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 3→2 | M, X |
+| 12 | Réfraction | M |  | (1,0) | (0,0) | 2→0 | X |
 
-Total : **Offensif ≈ 7 344**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 8→8 | M, X |
-| 4 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +4 PA | (0,0) | (2,0) | 8→8 | M, X |
-| 5 | Rayon Obscur | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 8→4 | M, X |
-| 6 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 4→2 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 422**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 20→18 | X |
-| 3 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 18→18 | M, X |
-| 4 | Rayon Obscur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 18→14 | M, X |
-| 5 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→10 | M, X |
-| 7 | Perturbation | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→7 | M, X |
-| 8 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 7→7 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 7→3 | M, X |
-| 10 | Compte-goutte | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 3→2 | M, X |
-| 11 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 2→2 | M, X |
-| 12 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 2→0 | X |
-
-Total : **Offensif ≈ 7 192**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 7 337**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -2283,121 +1717,83 @@ Stats : Force 160, Intelligence 1 097, Chance 100, Agilité 310, Puissance 210 ;
 
 Coup d'arme (Épée d'Otomaï) : 4 PA, PO 1-1, 1 fois par tour, 15 % de crit (+15 en critique) ; 36 à 44 Feu.
 
-Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Réfraction, Poussière, Sablier de Xélor, Compte-goutte, Sables du Temps, Rayon Obscur, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Perturbation, Souvenir, Réfraction, Poussière, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif)
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→13 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 13→11 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 11→9 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 9→7 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-2,0) | 7→3 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 7 | Compte-goutte | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 2→0 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Rayon Obscur | M |  | (2,0) | (0,0) | 10→6 | X |
+| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (2,0) | (0,0) | 6→4 | M, X |
+| 5 | Poussière | (1,0) | 1 échange ; +2 PA | (0,0) | (2,0) | 4→2 | M, X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (2,0) | (0,0) | 2→2 | M, X |
+| 7 | Réfraction | M | Sablier explose | (2,0) | (0,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 4 342**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 335**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif)
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→12 | M, X |
-| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Poussière | (-1,0) | 1 échange ; +2 PA | (0,0) | (-2,0) | 10→8 | M, X |
-| 4 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 8→6 | M, X |
-| 5 | Rayon Obscur | M |  | (0,0) | (-2,0) | 6→2 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 2→2 | M, X |
-| 7 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 2→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 12→12 | M, X |
+| 2 | Sables du Temps | M | 2 échanges ; +2 PA | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Sablier de Xélor | M |  | (2,0) | (0,0) | 10→8 | M, X |
+| 4 | Rayon Obscur | M |  | (2,0) | (0,0) | 8→4 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 4→4 | M, X |
+| 6 | Poussière | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 4→2 | M, X |
+| 7 | Réfraction | M | Sablier explose | (2,0) | (0,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 4 116**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 047**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 20→18 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 18→14 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 14→12 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 12→10 | X |
-| 6 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 10→10 |  |
-| 7 | Coup d'arme (Épée d'Otomaï) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 10→6 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 6→5 | M, X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 5→5 | M, X |
-| 10 | Perturbation | M |  | (-1,0) | (0,0) | 5→2 | M, X |
-| 11 | Réfraction | M |  | (-1,0) | (0,0) | 2→0 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 22→21 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 21→19 | M, X |
+| 3 | Rayon Obscur | M |  | (2,0) | (0,0) | 19→15 | X |
+| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (2,0) | (0,0) | 15→13 | M, X |
+| 5 | Réfraction | M | Sablier explose | (2,0) | (0,0) | 13→11 | X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 11→11 | M, X |
+| 7 | Réfraction | M |  | (0,0) | (2,0) | 11→9 | X |
+| 8 | Poussière | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 9→7 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 7→7 |  |
+| 10 | Coup d'arme (Épée d'Otomaï) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 7→3 | M, X |
+| 11 | Perturbation | M |  | (1,0) | (2,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 6 509**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 529**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Poussière | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 15→13 | M, X |
-| 5 | Réfraction | M | Sablier explose | (-2,0) | (0,0) | 13→11 | X |
-| 6 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 11→11 |  |
-| 7 | Coup d'arme (Épée d'Otomaï) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 11→7 | X |
-| 8 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 7→6 | M, X |
-| 9 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 6→6 | M, X |
-| 10 | Perturbation | M |  | (-1,0) | (0,0) | 6→3 | M, X |
-| 11 | Perturbation | M |  | (-1,0) | (-2,0) | 3→0 | M, X |
+| 1 | Poussière | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 23→21 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 21→19 | M, X |
+| 3 | Rayon Obscur | M |  | (2,0) | (0,0) | 19→15 | X |
+| 4 | Engrenage | (1,0) | 1 échange ; +2 PA | (0,0) | (2,0) | 15→14 | M, X |
+| 5 | Réfraction | M | Sablier explose | (0,0) | (2,0) | 14→12 | X |
+| 6 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 12→12 |  |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (0,0) | (1,0) | 12→10 | M, X |
+| 8 | Coup d'arme (Épée d'Otomaï) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 10→6 | M, X |
+| 9 | Souvenir | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 10 | Perturbation | M |  | (1,0) | (2,0) | 6→3 | M, X |
+| 11 | Perturbation | M |  | (1,0) | (0,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 6 655**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 8→8 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→8 | M, X |
-| 5 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 8→6 | M, X |
-| 6 | Rayon Obscur | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 6→2 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 4 122**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 20→18 | X |
-| 3 | Poussière | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 18→18 | M, X |
-| 4 | Rayon Obscur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 18→14 | M, X |
-| 5 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 14→12 | M, X |
-| 6 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→10 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 10→10 | M, X |
-| 8 | Perturbation | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→7 | M, X |
-| 9 | Poussière | X | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 7→3 | M, X |
-| 10 | Compte-goutte | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 3→2 | M, X |
-| 11 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 2→0 | X |
-
-Total : **Équilibré ≈ 6 237**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 653**, 0 PA restants. Statut : **simulé**.
 
 ## Eau
 
-Éléments : Eau. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Eau. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 956 (Marteau Aigri) ; armes essayées : Hache Rot, Tonfas de Barbéryl, Baguette Hique, Pelle Fik, Marteau Aigri ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 7 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Tonfas de Barbéryl (faisceau 12000).
 
@@ -2427,122 +1823,87 @@ Stats : Force 210, Intelligence 150, Chance 1 282, Agilité 185, Puissance 40 ; 
 
 Coup d'arme (Tonfas de Barbéryl) : 3 PA, PO 1-1, 2 fois par tour, 15 % de crit (+5 en critique) ; 9 à 12 Eau, 7 à 10 vol Eau.
 
-Variantes du stuff Offensif : Astrolabe, Permutation, Gelure, Ralentissement, Compte-goutte, Pétrification, Clepsydre, Espace-temps.
+Variantes du stuff Offensif : Permutation, Aiguille, Gelure, Ralentissement, Compte-goutte, Pétrification, Clepsydre.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→11 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 11→11 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 11→10 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 10→7 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 7→7 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 7→4 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 4→3 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 3→2 | M, X |
-| 9 | Gelure | M |  | (-1,0) | (-2,0) | 2→0 | M, X |
+| 1 | Permutation | M | 1 échange ; +2 PA | (2,0) | (0,0) | 13→11 | M, X |
+| 2 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 11→11 |  |
+| 3 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 11→8 | M, X |
+| 4 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 8→7 | M, X |
+| 5 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 7→4 | M, X |
+| 6 | Compte-goutte | M | 1 échange ; +2 PA | (2,0) | (1,0) | 4→3 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (1,0) | (2,0) | 3→3 | M, X |
+| 8 | Ralentissement | M | +1 PA | (1,0) | (2,0) | 3→2 | M, X |
+| 9 | Gelure | M |  | (1,0) | (2,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 4 707**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 701**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 12→9 | — |
-| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 9→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 6→6 | M, X |
-| 4 | Marche (2 PM) | (-3,0) |  | (-3,0) | (0,0) | 6→6 |  |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (-3,0) | 6→5 | M, X |
-| 6 | Permutation | M | 1 échange ; +2 PA | (-3,0) | (-1,0) | 5→3 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-3,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-3,0) | 3→2 | M, X |
-| 9 | Ralentissement | M | +1 PA | (-1,0) | (-3,0) | 2→1 | M, X |
+| 1 | Permutation | M | 1 échange ; +2 PA | (2,0) | (0,0) | 12→10 | M, X |
+| 2 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 10→10 |  |
+| 3 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 10→7 | M, X |
+| 4 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 7→6 | M, X |
+| 5 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 6→3 | M, X |
+| 6 | Compte-goutte | M | 1 échange ; +2 PA | (2,0) | (1,0) | 3→2 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (1,0) | (2,0) | 2→2 | M, X |
+| 8 | Ralentissement | M | +1 PA | (1,0) | (2,0) | 2→1 | M, X |
 
-Total : **Offensif ≈ 4 269**, 1 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 275**, 1 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 20→20 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 20→19 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 19→16 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 16→16 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 16→13 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 13→12 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 12→11 | M, X |
-| 9 | Pétrification | M |  | (-1,0) | (-2,0) | 11→7 | X |
-| 10 | Pétrification | M | +1 PA | (-1,0) | (-2,0) | 7→4 | X |
-| 11 | Clepsydre | M |  | (-1,0) | (-2,0) | 4→0 | X |
+| 1 | Permutation | M | 1 échange ; +2 PA | (2,0) | (0,0) | 22→20 | M, X |
+| 2 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 20→20 |  |
+| 3 | Compte-goutte | M | 1 échange ; +2 PA | (2,0) | (1,0) | 20→19 | M, X |
+| 4 | Pétrification | M |  | (2,0) | (1,0) | 19→15 | X |
+| 5 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 15→12 | X |
+| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 12→9 | X |
+| 7 | Pétrification | M | +1 PA | (2,0) | (1,0) | 9→6 | X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (1,0) | (2,0) | 6→6 | M, X |
+| 9 | Ralentissement | M | +1 PA | (1,0) | (2,0) | 6→5 | M, X |
+| 10 | Ralentissement | M | +1 PA | (1,0) | (2,0) | 5→4 | M, X |
+| 11 | Clepsydre | M | Clepsydre : PA en plus au tour suivant (cumulable 3 fois) | (1,0) | (2,0) | 4→0 | X |
 
-Total : **Offensif ≈ 6 635**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 626**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Clepsydre ×1 sur cible en Téléfrag : PA en plus au tour suivant (cumulable 3 fois).
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 21→21 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 21→20 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 20→17 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 17→17 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 17→14 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 14→13 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 13→12 | M, X |
-| 9 | Pétrification | M |  | (-1,0) | (-2,0) | 12→8 | X |
-| 10 | Pétrification | M | +1 PA | (-1,0) | (-2,0) | 8→5 | X |
-| 11 | Compte-goutte | M | 1 échange | (-2,0) | (-1,0) | 5→2 | M, X |
-| 12 | Gelure | M | 1 échange | (-1,0) | (-2,0) | 2→0 | M, X |
+| 1 | Permutation | M | 1 échange ; +2 PA | (2,0) | (0,0) | 23→21 | M, X |
+| 2 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 21→21 |  |
+| 3 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 21→18 | M, X |
+| 4 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 18→17 | M, X |
+| 5 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 17→14 | M, X |
+| 6 | Compte-goutte | M | 1 échange ; +2 PA | (2,0) | (1,0) | 14→13 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (1,0) | (2,0) | 13→13 | M, X |
+| 8 | Ralentissement | M | +1 PA | (1,0) | (2,0) | 13→12 | M, X |
+| 9 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (2,0) | 12→10 | M, X |
+| 10 | Clepsydre | M | Aiguille ; Clepsydre : PA en plus au tour suivant (cumulable 3 fois) | (1,0) | (2,0) | 10→6 | X |
+| 11 | Clepsydre | M |  | (1,0) | (2,0) | 6→2 | X |
+| 12 | Gelure | M |  | (1,0) | (2,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 785**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 796**, 0 PA restants. Statut : **simulé**.
 
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
-| 2 | Espace-temps | M |  | (1,0) | (0,0) | 12→10 | M, X |
-| 3 | Coup d'arme (Tonfas de Barbéryl) | M | Espace-temps × 2 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 10→9 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | Espace-temps × 2 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 9→6 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 6→5 | M, X |
-| 6 | Permutation | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→3 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 3→2 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 2→1 | M, X |
-
-Total : **Offensif ≈ 4 269**, 1 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→19 | X |
-| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 19→16 | X |
-| 3 | Espace-temps | M |  | (0,0) | (1,0) | 16→14 | X |
-| 4 | Clepsydre | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 14→10 | X |
-| 5 | Permutation | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 10→10 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 10→10 | M, X |
-| 7 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 10→9 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 9→8 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 8→7 | M, X |
-| 10 | Pétrification | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 7→3 | X |
-| 11 | Pétrification | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 3→0 | X |
-
-Total : **Offensif ≈ 6 611**, 0 PA restants. Statut : **simulé**.
+⏳ En plus, hors du burst : Clepsydre ×1 sur cible en Téléfrag : PA en plus au tour suivant (cumulable 3 fois).
 
 ### Stuff Équilibré
 
@@ -2570,126 +1931,91 @@ Stats : Force 170, Intelligence 200, Chance 1 042, Agilité 245, Puissance 145 ;
 
 Coup d'arme (Tonfas de Barbéryl) : 3 PA, PO 1-1, 2 fois par tour, 15 % de crit (+5 en critique) ; 9 à 12 Eau, 7 à 10 vol Eau.
 
-Variantes du stuff Équilibré : Astrolabe, Permutation, Gelure, Ralentissement, Compte-goutte, Pétrification, Clepsydre, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Souvenir, Gelure, Ralentissement, Compte-goutte, Pétrification, Clepsydre.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→11 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 11→11 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 11→10 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 10→7 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 7→7 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 7→4 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 4→3 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 3→2 | M, X |
-| 9 | Gelure | M |  | (-1,0) | (-2,0) | 2→0 | M, X |
+| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 13→10 | — |
+| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 10→7 | — |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 7→7 | M, X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 7→7 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 7→6 | M, X |
+| 6 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 6→5 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 5→5 | M, X |
+| 8 | Ralentissement | M | +1 PA | (0,0) | (1,0) | 5→4 | M, X |
+| 9 | Clepsydre | M | Clepsydre : PA en plus au tour suivant (cumulable 3 fois) | (0,0) | (1,0) | 4→0 | X |
 
-Total : **Équilibré ≈ 4 510**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 499**, 0 PA restants. Statut : **simulé**.
+
+⏳ En plus, hors du burst : Clepsydre ×1 sur cible en Téléfrag : PA en plus au tour suivant (cumulable 3 fois).
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 12→9 | — |
-| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (-1,0) | 9→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 6→6 | M, X |
-| 4 | Marche (2 PM) | (-3,0) |  | (-3,0) | (0,0) | 6→6 |  |
-| 5 | Compte-goutte | M | 1 échange ; +2 PA | (-1,0) | (-3,0) | 6→5 | M, X |
-| 6 | Permutation | M | 1 échange ; +2 PA | (-3,0) | (-1,0) | 5→3 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-3,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-3,0) | 3→2 | M, X |
-| 9 | Ralentissement | M | +1 PA | (-1,0) | (-3,0) | 2→1 | M, X |
+| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→9 | — |
+| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 9→6 | — |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 6→6 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→5 | M, X |
+| 6 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 5→4 | M, X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
+| 8 | Ralentissement | M | +1 PA | (0,0) | (1,0) | 4→3 | M, X |
+| 9 | Compte-goutte | M | 1 échange | (1,0) | (0,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 4 087**, 1 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 242**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 20→20 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 20→19 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 19→16 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 16→16 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 16→13 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 13→12 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 12→11 | M, X |
-| 9 | Pétrification | M |  | (-1,0) | (-2,0) | 11→7 | X |
-| 10 | Pétrification | M | +1 PA | (-1,0) | (-2,0) | 7→4 | X |
-| 11 | Clepsydre | M |  | (-1,0) | (-2,0) | 4→0 | X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 22→22 | M, X |
+| 3 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→19 | M, X |
+| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 19→16 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 16→15 | M, X |
+| 6 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 15→14 | M, X |
+| 7 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 14→13 | M, X |
+| 8 | Pétrification | M |  | (1,0) | (0,0) | 13→9 | X |
+| 9 | Clepsydre | M |  | (1,0) | (0,0) | 9→5 | X |
+| 10 | Pétrification | M | +1 PA | (1,0) | (0,0) | 5→2 | X |
+| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 12 | Gelure | M |  | (0,0) | (1,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 6 313**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 337**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Permutation | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→21 | M, X |
-| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 21→21 |  |
-| 3 | Compte-goutte | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 21→20 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 20→17 | M, X |
-| 5 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 17→17 | M, X |
-| 6 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 17→14 | M, X |
-| 7 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 14→13 | M, X |
-| 8 | Ralentissement | M | +1 PA | (-1,0) | (-2,0) | 13→12 | M, X |
-| 9 | Pétrification | M |  | (-1,0) | (-2,0) | 12→8 | X |
-| 10 | Pétrification | M | +1 PA | (-1,0) | (-2,0) | 8→5 | X |
-| 11 | Compte-goutte | M | 1 échange | (-2,0) | (-1,0) | 5→2 | M, X |
-| 12 | Gelure | M | 1 échange | (-1,0) | (-2,0) | 2→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 23→23 | M, X |
+| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 23→23 | M, X |
+| 3 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→20 | M, X |
+| 4 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 20→17 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; +2 PA | (1,0) | (0,0) | 17→16 | M, X |
+| 6 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 16→15 | M, X |
+| 7 | Ralentissement | M | +1 PA | (1,0) | (0,0) | 15→14 | M, X |
+| 8 | Pétrification | M |  | (1,0) | (0,0) | 14→10 | X |
+| 9 | Clepsydre | M |  | (1,0) | (0,0) | 10→6 | X |
+| 10 | Pétrification | M | +1 PA | (1,0) | (0,0) | 6→3 | X |
+| 11 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 3→3 | M, X |
+| 12 | Compte-goutte | M | 1 échange | (1,0) | (0,0) | 3→0 | M, X |
 
-Total : **Équilibré ≈ 6 474**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
-| 2 | Espace-temps | M |  | (1,0) | (0,0) | 12→10 | M, X |
-| 3 | Coup d'arme (Tonfas de Barbéryl) | M | Espace-temps × 2 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 10→9 | M, X |
-| 4 | Coup d'arme (Tonfas de Barbéryl) | M | Espace-temps × 2 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 9→6 | M, X |
-| 5 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 6→5 | M, X |
-| 6 | Permutation | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→3 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 3→2 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 2→1 | M, X |
-
-Total : **Équilibré ≈ 4 087**, 1 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→19 | X |
-| 2 | Coup d'arme (Tonfas de Barbéryl) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 19→16 | X |
-| 3 | Espace-temps | M |  | (0,0) | (1,0) | 16→14 | X |
-| 4 | Clepsydre | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 14→10 | X |
-| 5 | Permutation | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 10→10 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 10→10 | M, X |
-| 7 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 10→9 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 9→8 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 8→7 | M, X |
-| 10 | Pétrification | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 7→3 | X |
-| 11 | Pétrification | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 3→0 | X |
-
-Total : **Équilibré ≈ 6 290**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 476**, 0 PA restants. Statut : **simulé**.
 
 ## Air
 
-Éléments : Air. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Air. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 5 056 (Katana de Spiritueur) ; armes essayées : Marteau des Anciens Steamers, Marteau du Glouragan, Épée Loponèze, Hachoirs de Viandargh, Katana de Spiritueur ; 1 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 3 fois au hasard ; convergé ; jeu de combos retenu : Katana de Spiritueur (faisceau 4000).
 
@@ -2719,133 +2045,91 @@ Stats : Force 210, Intelligence 520, Chance 250, Agilité 1 097, Puissance 290 ;
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Souvenir, Flétrissement, Gelure, Ralentissement, Engrenage, Distorsion, Dessèchement, Gousset, Pendule, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Souvenir, Flétrissement, Gelure, Ralentissement, Compte-goutte, Distorsion, Gousset, Pendule, Espace-temps.
 
-#### Offensif · T1 burst à 13 PA (Ocre actif)
+#### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 13→11 | — |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 11→12 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 12→10 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 10→7 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 7→4 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 4→4 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 4→3 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 203**, 0 PA restants. Statut : **simulé**.
-
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 727 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Offensif · T1 burst à 12 PA (Ocre inactif)
-
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 12→10 | — |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 10→11 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 9→6 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 6→3 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 9 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 13→13 | M, X |
+| 2 | Espace-temps | M |  | (1,0) | (0,0) | 13→11 | M, X |
+| 3 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 11→9 | M, X |
+| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 9→9 | M, X |
+| 5 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 9→7 | M, X |
+| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 7→7 | M, X |
+| 7 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 7→4 | M, X |
+| 8 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 4→3 | M, X |
+| 9 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 3→0 | M, X |
 
-Total : **Offensif ≈ 3 903**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 376**, 0 PA restants. Statut : **simulé**.
 
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 727 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
+#### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
+
+Départ : X (0,0), M (1,0).
+
+| # | Sort | Cible | Effet | X | M | PA | TF |
+|---|---|---|---|---|---|---|---|
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
+| 2 | Espace-temps | M |  | (1,0) | (0,0) | 12→10 | M, X |
+| 3 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 10→8 | M, X |
+| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 8→8 | M, X |
+| 5 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 8→6 | M, X |
+| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 7 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 6→5 | M, X |
+| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +1 PA | (0,0) | (1,0) | 5→4 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +1 PA | (0,0) | (1,0) | 4→3 | M, X |
+| 10 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 3→0 | M, X |
+
+Total : **Offensif ≈ 4 181**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 22→20 | X |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 20→21 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 21→19 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 19→19 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 19→16 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 16→13 | M, X |
-| 7 | Pendule | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 13→9 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 9 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 9→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 5→4 | M, X |
-| 11 | Marche (1 PM) | (-1,0) |  | (-1,0) | (0,0) | 4→4 |  |
-| 12 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X -2,0, M -1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (-2,0) | (-1,0) | 4→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 22→22 | M, X |
+| 2 | Espace-temps | M |  | (1,0) | (0,0) | 22→20 | M, X |
+| 3 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0 ; mêlée, cible à 1 case(s) (PO 1-1) ; +2 PA | (1,0) | (0,0) | 20→18 | M, X |
+| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 18→18 | M, X |
+| 5 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 18→16 | M, X |
+| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 16→13 | M, X |
+| 7 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 13→10 | M, X |
+| 8 | Pendule | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 10→6 | M, X |
+| 9 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 6→4 | M, X |
+| 11 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +2 PA | (0,0) | (1,0) | 4→3 | M, X |
+| 12 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) ; +1 PA | (0,0) | (1,0) | 3→2 | M, X |
+| 13 | Souvenir | M | Espace-temps : retour aux positions précédentes (X 0,0, M 1,0) | (0,0) | (1,0) | 2→0 | M, X |
 
 Total : **Offensif ≈ 6 399**, 0 PA restants. Statut : **simulé**.
 
-#### Offensif · T2 burst à 23 PA
-
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 23→21 | X |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 21→22 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 20→20 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 20→17 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 17→14 | M, X |
-| 7 | Pendule | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 14→10 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 9 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 10→6 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 6→5 | M, X |
-| 11 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 5→4 | M, X |
-| 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 4→2 | M, X |
-| 13 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 6 328**, 0 PA restants. Statut : **simulé**.
-
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 727 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
+#### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→7 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 7→8 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 8→8 | M, X |
-| 5 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 8→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 6→5 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (0,0) | 4→4 |  |
-| 10 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 1,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (2,0) | (1,0) | 4→0 | M, X |
-
-Total : **Offensif ≈ 4 199**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 20→16 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 16→17 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 17→17 | M, X |
-| 5 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 17→17 | M, X |
-| 6 | Pendule | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 17→13 | M, X |
-| 7 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 13→10 | M, X |
-| 8 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 10→8 | M, X |
-| 9 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 8→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 11 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 12 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 19→19 | M, X |
+| 3 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 19→19 | M, X |
+| 4 | Espace-temps | M |  | (0,0) | (1,0) | 19→17 | M, X |
+| 5 | Compte-goutte | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +4 PA | (1,0) | (0,0) | 17→18 | M, X |
+| 6 | Distorsion | (0,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 18→16 | M, X |
+| 7 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 16→13 | M, X |
+| 8 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 13→10 | M, X |
+| 9 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 10→8 | M, X |
+| 10 | Pendule | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 8→4 | M, X |
+| 11 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +2 PA | (1,0) | (0,0) | 4→4 | M, X |
+| 12 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 4→3 | M, X |
+| 13 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) ; +1 PA | (1,0) | (0,0) | 3→2 | M, X |
+| 14 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 0,0) | (1,0) | (0,0) | 2→0 | M, X |
 
-Total : **Offensif ≈ 6 417**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 722**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 727 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
@@ -2879,139 +2163,97 @@ Variantes du stuff Équilibré : Astrolabe, Souvenir, Flétrissement, Gelure, Ra
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif)
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 13→11 | — |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 11→12 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 12→10 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 10→7 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 7→4 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 4→4 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 4→3 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 13→13 | M, X |
+| 2 | Espace-temps | M |  | (2,0) | (0,0) | 13→11 | M, X |
+| 3 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 11→13 | M, X |
+| 4 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 13→10 | M, X |
+| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 10→7 | M, X |
+| 6 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→5 | M, X |
+| 8 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 5→4 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 4→3 | M, X |
+| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 3→2 | M, X |
+| 11 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 3 897**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 889**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif)
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 12→10 | — |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 10→11 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 11→9 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 9→6 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 6→3 | M, X |
-| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 3→3 | M, X |
-| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 3→2 | M, X |
-| 9 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
+| 1 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 12→12 | M, X |
+| 2 | Espace-temps | M |  | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 10→12 | M, X |
+| 4 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→9 | M, X |
+| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→6 | M, X |
+| 6 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→4 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
+| 8 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +2 PA | (0,0) | (2,0) | 4→3 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) ; +1 PA | (0,0) | (2,0) | 3→2 | M, X |
+| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 3 632**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 624**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Équilibré · T2 burst à 22 PA
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 22→20 | X |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 20→21 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 21→19 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 19→19 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 19→16 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 16→13 | M, X |
-| 7 | Pendule | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 13→9 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 9→9 | M, X |
-| 9 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 9→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 5→4 | M, X |
-| 11 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 4→2 | M, X |
-| 12 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
+| 1 | Espace-temps | M |  | (0,0) | (2,0) | 22→20 | X |
+| 2 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 20→21 | M, X |
+| 3 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 21→19 | M, X |
+| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 19→19 | M, X |
+| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 19→16 | M, X |
+| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 16→13 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 13→13 | M, X |
+| 8 | Pendule | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 13→9 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 9→8 | M, X |
+| 10 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 8→4 | M, X |
+| 11 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
+| 12 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 5 605**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 5 613**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 #### Équilibré · T2 burst à 23 PA
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (-2,0) | 23→21 | X |
-| 2 | Engrenage | (-1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +4 PA | (-2,0) | (0,0) | 21→22 | M, X |
-| 3 | Distorsion | (-1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 22→20 | M, X |
-| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 20→20 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 20→17 | M, X |
-| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 17→14 | M, X |
-| 7 | Pendule | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 14→10 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +2 PA | (-2,0) | (0,0) | 10→10 | M, X |
-| 9 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 10→6 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 6→5 | M, X |
-| 11 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) ; +1 PA | (-2,0) | (0,0) | 5→4 | M, X |
-| 12 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 4→2 | M, X |
-| 13 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X -2,0, M 0,0) | (-2,0) | (0,0) | 2→0 | M, X |
+| 1 | Espace-temps | M |  | (0,0) | (2,0) | 23→21 | X |
+| 2 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 21→22 | M, X |
+| 3 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 22→20 | M, X |
+| 4 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 20→20 | M, X |
+| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 20→17 | M, X |
+| 6 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 17→14 | M, X |
+| 7 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 14→14 | M, X |
+| 8 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 14→13 | M, X |
+| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 10 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
+| 11 | Pendule | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 8→4 | M, X |
+| 12 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
+| 13 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
 
-Total : **Équilibré ≈ 5 876**, 0 PA restants. Statut : **simulé**.
-
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Équilibré · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 12→12 | M, X |
-| 2 | Espace-temps | M |  | (1,0) | (0,0) | 12→10 | M, X |
-| 3 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 1,0, M 2,0) ; +2 PA | (1,0) | (2,0) | 10→10 | M, X |
-| 4 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→7 | M, X |
-| 5 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 7→8 | M, X |
-| 6 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 8→6 | M, X |
-| 7 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→3 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 9 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 3→2 | M, X |
-| 10 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 3 631**, 0 PA restants. Statut : **simulé**.
-
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Équilibré · Corps à corps, T2 à 22 PA
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Pendule | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 20→16 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 16→17 | M, X |
-| 4 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 17→17 | M, X |
-| 5 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 17→14 | M, X |
-| 6 | Distorsion | (1,-1) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 14→12 | M, X |
-| 7 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 12→12 | M, X |
-| 8 | Dessèchement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 12→8 | M, X |
-| 9 | Flétrissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 8→5 | M, X |
-| 10 | Ralentissement | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +1 PA | (2,0) | (0,0) | 5→4 | M, X |
-| 11 | Gousset | M | Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 12 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 5 607**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 5 896**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 681 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
 
 ## Multi (4 éléments)
 
-Éléments : Terre, Feu, Eau, Air. Calculé le 29/11/2026, statut : **simulé**.
+Éléments : Terre, Feu, Eau, Air. Calculé le 01/12/2026, statut : **simulé**.
 
 Recalcul de l'Offensif avec le coup d'arme (19/11/2026) : ancien Offensif 4 920 (Katana de Spiritueur) ; armes essayées : Marteau du Glouragan, Az'tech, Masse Ossiale, Pelle Vice, Katana de Spiritueur ; 2 tour(s) stuff ↔ combos ; dernière optimisation : 3 passe(s), 48 essais ; meilleur retrouvé 10 fois au hasard ; convergé ; jeu de combos retenu : tour 1 : Katana de Spiritueur (faisceau 12000).
 
@@ -3041,126 +2283,87 @@ Stats : Force 535, Intelligence 610, Chance 415, Agilité 610, Puissance 290 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Gousset, Espace-temps.
+Variantes du stuff Offensif : Astrolabe, Perturbation, Souvenir, Aiguille, Réfraction, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Gousset.
 
 #### Offensif · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Réfraction | M |  | (-2,0) | (0,0) | 10→8 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 8→8 | M, X |
-| 5 | Réfraction | M | Sablier explose | (0,0) | (-2,0) | 8→6 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→4 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 4→4 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 10→10 | M, X |
+| 4 | Réfraction | M |  | (0,0) | (2,0) | 10→8 | X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 8→6 | M, X |
+| 6 | Réfraction | M | Sablier explose | (2,0) | (0,0) | 6→4 | X |
+| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 4→4 | M, X |
+| 8 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 4→4 |  |
+| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 4→0 | M, X |
 
 Total : **Offensif ≈ 4 603**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-1,0).
+Départ : X (0,0), M (1,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Astrolabe | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→12 | M, X |
-| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 12→12 | M, X |
-| 3 | Sables du Temps | M | 1 échange ; +2 PA | (-1,0) | (0,0) | 12→10 | M, X |
-| 4 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (0,0) | 10→6 | M, X |
-| 5 | Sablier de Xélor | M |  | (-1,0) | (0,0) | 6→4 | M, X |
-| 6 | Réfraction | M |  | (-1,0) | (0,0) | 4→2 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-1,0) | 2→2 | M, X |
-| 8 | Réfraction | M | Sablier explose | (0,0) | (-1,0) | 2→0 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 12→8 | — |
+| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 8→6 | — |
+| 3 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 6→6 | M, X |
+| 4 | Réfraction | M |  | (1,0) | (0,0) | 6→4 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 4→4 | M, X |
+| 6 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (0,0) | 4→2 | M, X |
+| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (1,0) | 2→2 | M, X |
+| 8 | Réfraction | M | Sablier explose | (0,0) | (1,0) | 2→0 | X |
 
-Total : **Offensif ≈ 4 131**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 4 122**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Rayon Obscur | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 15→15 | M, X |
-| 5 | Réfraction | M | Sablier explose | (0,0) | (-2,0) | 15→13 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→11 | M, X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 11→11 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 11→11 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 11→7 | M, X |
-| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (-2,0) | 7→5 | M, X |
-| 11 | Réfraction | M | Aiguille | (-1,0) | (-2,0) | 5→3 | X |
-| 12 | Perturbation | M |  | (-1,0) | (0,0) | 3→0 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 22→21 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 21→19 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 19→17 | M, X |
+| 4 | Rayon Obscur | M | Aiguille | (2,0) | (0,0) | 17→13 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 13→13 | M, X |
+| 6 | Réfraction | M | Sablier explose | (0,0) | (2,0) | 13→11 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 11→9 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 9→9 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 9→9 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 9→5 | M, X |
+| 11 | Réfraction | M |  | (1,0) | (2,0) | 5→3 | X |
+| 12 | Perturbation | M |  | (1,0) | (0,0) | 3→0 | X |
 
-Total : **Offensif ≈ 6 500**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 534**, 0 PA restants. Statut : **simulé**.
 
 #### Offensif · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (2,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→22 | M, X |
-| 2 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 22→22 | M, X |
-| 3 | Sablier de Xélor | M |  | (0,0) | (-2,0) | 22→20 | M, X |
-| 4 | Rayon Obscur | M |  | (0,0) | (-2,0) | 20→16 | X |
-| 5 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 16→14 | M, X |
-| 6 | Gousset | M | Sablier explose ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) | (-2,0) | (0,0) | 14→12 | X |
-| 7 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 12→12 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 12→12 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 12→8 | M, X |
-| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (-2,0) | 8→6 | M, X |
-| 11 | Réfraction | M | Aiguille | (-1,0) | (-2,0) | 6→4 | X |
-| 12 | Réfraction | M |  | (-1,0) | (-2,0) | 4→2 | X |
-| 13 | Souvenir | M |  | (-1,0) | (-2,0) | 2→0 | X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 23→22 | M, X |
+| 2 | Sablier de Xélor | M |  | (2,0) | (0,0) | 22→20 | M, X |
+| 3 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 20→18 | M, X |
+| 4 | Rayon Obscur | M | Aiguille | (2,0) | (0,0) | 18→14 | X |
+| 5 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 14→14 | M, X |
+| 6 | Gousset | M | Sablier explose ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0) | (0,0) | (2,0) | 14→12 | X |
+| 7 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 12→10 | M, X |
+| 8 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 10→10 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 10→10 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 10→6 | M, X |
+| 11 | Réfraction | M |  | (1,0) | (2,0) | 6→4 | X |
+| 12 | Réfraction | M |  | (1,0) | (2,0) | 4→2 | X |
+| 13 | Souvenir | M |  | (1,0) | (2,0) | 2→0 | X |
 
-Total : **Offensif ≈ 6 716**, 0 PA restants. Statut : **simulé**.
+Total : **Offensif ≈ 6 748**, 0 PA restants. Statut : **simulé**.
 
 ⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 562 dégâts Air (Offensif) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Offensif · Corps à corps, T1 à 12 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 10→6 | — |
-| 3 | Astrolabe | M | 1 échange ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 4 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 5 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 6 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 6→6 | M, X |
-| 7 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 6→4 | M, X |
-| 8 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 4→2 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Offensif ≈ 4 118**, 0 PA restants. Statut : **simulé**.
-
-#### Offensif · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 22→18 | X |
-| 2 | Sablier de Xélor | M |  | (0,0) | (1,0) | 18→16 | X |
-| 3 | Espace-temps | M |  | (0,0) | (1,0) | 16→14 | X |
-| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 14→12 | X |
-| 5 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 12→13 | M, X |
-| 6 | Rayon Obscur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 13→9 | M, X |
-| 7 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 9→7 | M, X |
-| 8 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 7→7 | M, X |
-| 9 | Réfraction | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 7→5 | M, X |
-| 10 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→5 | M, X |
-| 11 | Réfraction | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 5→3 | M, X |
-| 12 | Perturbation | M | Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 3→0 | M, X |
-
-Total : **Offensif ≈ 6 464**, 0 PA restants. Statut : **simulé**.
 
 ### Stuff Équilibré
 
@@ -3188,120 +2391,87 @@ Stats : Force 665, Intelligence 665, Chance 455, Agilité 570, Puissance 270 ; D
 
 Coup d'arme (Katana de Spiritueur) : 4 PA, PO 1-1, 1 fois par tour, 20 % de crit (+7 en critique) ; 10 à 16 Terre, 10 à 16 Feu, 10 à 16 Air.
 
-Variantes du stuff Équilibré : Astrolabe, Souvenir, Aiguille, Régulateur, Gelure, Sablier de Xélor, Engrenage, Sables du Temps, Rayon Obscur, Gousset, Horloge, Espace-temps.
+Variantes du stuff Équilibré : Astrolabe, Rouage, Souvenir, Aiguille, Réfraction, Gelure, Ralentissement, Engrenage, Sables du Temps, Horloge.
 
 #### Équilibré · T1 burst à 13 PA (Ocre actif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 13→12 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 12→10 | M, X |
-| 3 | Horloge | M | Aiguille | (-2,0) | (0,0) | 10→6 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 5 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→4 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 4→4 | M, X |
-| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 8 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 13→12 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 12→10 | M, X |
+| 3 | Réfraction | M | Aiguille | (2,0) | (0,0) | 10→8 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 8→8 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 8→6 | M, X |
+| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 6→6 | M, X |
+| 7 | Ralentissement | M | +1 PA | (0,0) | (2,0) | 6→5 | M, X |
+| 8 | Ralentissement | M | +1 PA | (0,0) | (2,0) | 5→4 | M, X |
+| 9 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 4→4 |  |
+| 10 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 4→0 | M, X |
 
-Total : **Équilibré ≈ 3 953**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 4 217**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T1 burst à 12 PA (Ocre inactif) ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0).
+Départ : X (0,0), M (2,0).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→11 | M, X |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-2,0) | (0,0) | 11→9 | M, X |
-| 3 | Régulateur | M | Aiguille | (-2,0) | (0,0) | 9→6 | X |
-| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 6→6 | M, X |
-| 5 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 6→4 | M, X |
-| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 4→4 | M, X |
-| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 4→4 |  |
-| 8 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 4→0 | M, X |
+| 1 | Engrenage | (1,0) | 1 échange ; +2 PA | (2,0) | (0,0) | 12→11 | M, X |
+| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (2,0) | (0,0) | 11→9 | M, X |
+| 3 | Réfraction | M | Aiguille | (2,0) | (0,0) | 9→7 | X |
+| 4 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (2,0) | 7→7 | M, X |
+| 5 | Sables du Temps | M | 1 échange ; +2 PA | (2,0) | (0,0) | 7→5 | M, X |
+| 6 | Gelure | M | 1 échange ; +2 PA | (0,0) | (2,0) | 5→5 | M, X |
+| 7 | Ralentissement | M | +1 PA | (0,0) | (2,0) | 5→4 | M, X |
+| 8 | Marche (1 PM) | (1,0) |  | (1,0) | (2,0) | 4→4 |  |
+| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (2,0) | 4→0 | M, X |
 
-Total : **Équilibré ≈ 3 724**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 3 908**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 22 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 22→21 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 21→19 | M, X |
-| 3 | Horloge | M |  | (-2,0) | (0,0) | 19→15 | X |
-| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (-2,0) | (0,0) | 15→13 | M, X |
-| 5 | Horloge | M | Sablier explose | (-2,0) | (0,0) | 13→9 | X |
-| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 9→9 | M, X |
-| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 9→9 |  |
-| 8 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 9→5 | M, X |
-| 9 | Astrolabe | M | 1 échange ; +2 PA | (-2,0) | (-1,0) | 5→5 | M, X |
-| 10 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (-2,0) | 5→5 | M, X |
-| 11 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (-2,0) | 5→3 | M, X |
-| 12 | Régulateur | M | Aiguille | (-1,0) | (-2,0) | 3→0 | X |
+| 1 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (0,0) | (1,0) | 22→20 | X |
+| 2 | Astrolabe | M | 1 échange ; +2 PA | (1,0) | (0,0) | 20→20 | M, X |
+| 3 | Horloge | M | Aiguille | (1,0) | (0,0) | 20→16 | X |
+| 4 | Sables du Temps | M | 2 échanges ; +2 PA | (1,0) | (0,0) | 16→14 | M, X |
+| 5 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (1,0) | (0,0) | 14→10 | M, X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (1,0) | 10→10 | M, X |
+| 7 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 10→10 |  |
+| 8 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 10→9 | M, X |
+| 9 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 9→9 | M, X |
+| 10 | Ralentissement | M | +1 PA | (-1,0) | (1,0) | 9→8 | M, X |
+| 11 | Ralentissement | M | +1 PA | (-1,0) | (1,0) | 8→7 | M, X |
+| 12 | Engrenage | (1,1) |  | (-1,0) | (1,2) | 7→4 | M, X |
+| 13 | Rouage | (0,1) | 1 échange ; +2 PA | (1,2) | (-1,0) | 4→2 | M, X |
+| 14 | Réfraction | M |  | (1,2) | (-1,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 5 949**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 5 824**, 0 PA restants. Statut : **simulé**.
 
 #### Équilibré · T2 burst à 23 PA ⚔ coup d'arme
 
-Départ : X (0,0), M (-2,0), X en Téléfrag (set-up).
+Départ : X (0,0), M (1,0), X en Téléfrag (set-up).
 
 | # | Sort | Cible | Effet | X | M | PA | TF |
 |---|---|---|---|---|---|---|---|
-| 1 | Engrenage | (-1,0) | 1 échange ; +2 PA | (-2,0) | (0,0) | 23→22 | M, X |
-| 2 | Sablier de Xélor | M |  | (-2,0) | (0,0) | 22→20 | M, X |
-| 3 | Horloge | M |  | (-2,0) | (0,0) | 20→16 | X |
-| 4 | Gelure | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 16→16 | M, X |
-| 5 | Rayon Obscur | M | Sablier explose | (0,0) | (-2,0) | 16→12 | X |
-| 6 | Sables du Temps | M | 1 échange ; +2 PA | (-2,0) | (0,0) | 12→10 | M, X |
-| 7 | Souvenir | M | 1 échange ; +2 PA | (0,0) | (-2,0) | 10→10 | M, X |
-| 8 | Marche (1 PM) | (-1,0) |  | (-1,0) | (-2,0) | 10→10 |  |
-| 9 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (-1,0) | (-2,0) | 10→6 | M, X |
-| 10 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (-1,0) | (-2,0) | 6→4 | M, X |
-| 11 | Horloge | M | Aiguille | (-1,0) | (-2,0) | 4→0 | X |
+| 1 | Coup d'arme (Katana de Spiritueur) | M | mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (1,0) | 23→19 | X |
+| 2 | Marche (1 PM) | (-1,0) |  | (-1,0) | (1,0) | 19→19 |  |
+| 3 | Engrenage | (0,0) | 1 échange ; +2 PA | (1,0) | (-1,0) | 19→18 | M, X |
+| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) | (1,0) | (-1,0) | 18→16 | M, X |
+| 5 | Réfraction | M | Aiguille | (1,0) | (-1,0) | 16→14 | X |
+| 6 | Souvenir | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 14→14 | M, X |
+| 7 | Ralentissement | M | +1 PA | (-1,0) | (1,0) | 14→13 | M, X |
+| 8 | Horloge | M |  | (-1,0) | (1,0) | 13→9 | X |
+| 9 | Sables du Temps | M | 1 échange ; +2 PA | (1,0) | (-1,0) | 9→7 | M, X |
+| 10 | Gelure | M | 1 échange ; +2 PA | (-1,0) | (1,0) | 7→7 | M, X |
+| 11 | Ralentissement | M | +1 PA | (-1,0) | (1,0) | 7→6 | M, X |
+| 12 | Horloge | M |  | (-1,0) | (1,0) | 6→2 | X |
+| 13 | Réfraction | M |  | (-1,0) | (1,0) | 2→0 | X |
 
-Total : **Équilibré ≈ 6 178**, 0 PA restants. Statut : **simulé**.
-
-#### Équilibré · Corps à corps, T1 à 12 PA
-
-Départ : X (0,0), M (1,0), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 12→10 | — |
-| 2 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 0,0, M 2,0) | (0,0) | (2,0) | 10→8 | — |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 8→9 | M, X |
-| 4 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→7 | M, X |
-| 5 | Régulateur | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 7→4 | M, X |
-| 6 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→4 | M, X |
-| 7 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 4→2 | M, X |
-| 8 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 2→2 | M, X |
-| 9 | Gousset | M | Sablier explose ; Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 2→0 | M, X |
-
-Total : **Équilibré ≈ 3 689**, 0 PA restants. Statut : **simulé**.
-
-⏳ En plus, hors du burst : Gousset ×1 : jusqu'à 481 dégâts Air (Équilibré) à la fin du prochain tour du Xélor, si le monstre est au centre de la zone (−10 % par case d'éloignement).
-
-#### Équilibré · Corps à corps, T2 à 22 PA ⚔ coup d'arme
-
-Départ : X (0,0), M (1,0), X en Téléfrag (set-up), position précédente de M en (2,0).
-
-| # | Sort | Cible | Effet | X | M | PA | TF |
-|---|---|---|---|---|---|---|---|
-| 1 | Espace-temps | M |  | (0,0) | (1,0) | 22→20 | X |
-| 2 | Coup d'arme (Katana de Spiritueur) | M | Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0 ; mêlée, cible à 1 case(s) (PO 1-1) | (0,0) | (2,0) | 20→16 | X |
-| 3 | Engrenage | (1,0) | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +4 PA | (2,0) | (0,0) | 16→17 | M, X |
-| 4 | Aiguille | M | Aiguille : poison au début du tour du monstre (compté dans le burst) ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 17→15 | M, X |
-| 5 | Sablier de Xélor | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 15→13 | M, X |
-| 6 | Horloge | M | Aiguille ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 13→9 | M, X |
-| 7 | Horloge | M | Sablier explose ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 9→5 | M, X |
-| 8 | Sables du Temps | M | 2 échanges ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 5→3 | M, X |
-| 9 | Souvenir | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 10 | Gelure | M | 1 échange ; Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) ; +2 PA | (2,0) | (0,0) | 3→3 | M, X |
-| 11 | Régulateur | M | Espace-temps : retour aux positions précédentes (X 2,0, M 0,0) | (2,0) | (0,0) | 3→0 | M, X |
-
-Total : **Équilibré ≈ 5 936**, 0 PA restants. Statut : **simulé**.
+Total : **Équilibré ≈ 6 049**, 0 PA restants. Statut : **simulé**.
 

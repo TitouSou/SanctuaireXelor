@@ -9,6 +9,9 @@
 // Usage :  node outils/publier_voies.mjs [--cible <dossier>]
 //          node outils/publier_voies.mjs --sans-sako   (28/11/2026) : stuffs sans Sakochère, de outils/resultats/voies-sans-sako/
 //          vers site/data/voies-sans-sako/ (mêmes règles, combos Terre-Feu vérifiés en jeu compris).
+//          node outils/publier_voies.mjs --source outils/resultats/voies-combos [--sans-sako]   (01/12/2026) : publie les
+//          combos de la recherche « combos seuls » (outils/pilote_voies.mjs --combos-seulement ; sans Sakochère : son
+//          sous-dossier sans-sako/). Plus de corps à corps (choix du joueur, 01/12/2026) : un résultat sans corpsACorps est publié sans.
 //          node outils/publier_voies.mjs --niveau 200   (01/12/2026) : stuffs et combos du niveau 200, de
 //          outils/resultats/voies-200/ vers site/data/voies-200/. Tous « simulés » : les combos Terre-Feu vérifiés en jeu
 //          sont ceux du niveau 199 (sans Glas), ils ne sont pas comparés ici. Le jeu « avec l'Abyssal » n'est pas publié
@@ -26,7 +29,8 @@ const iC = process.argv.indexOf('--cible'); // --cible <dossier> : publier aille
 const SANS_SAKO = process.argv.includes('--sans-sako'), iN = process.argv.indexOf('--niveau'), NIVEAU = iN > 0 ? +process.argv[iN + 1] : 199;
 if (![199, 200].includes(NIVEAU) || (SANS_SAKO && NIVEAU === 200)) { console.error('--niveau 199 ou 200 (sans --sans-sako au niveau 200)'); process.exit(1); }
 const NOM_DOSSIER = SANS_SAKO ? 'voies-sans-sako' : NIVEAU === 200 ? 'voies-200' : 'voies';
-const SOURCE = join(HERE, 'resultats', NOM_DOSSIER), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', NOM_DOSSIER);
+const iS = process.argv.indexOf('--source');
+const SOURCE = iS > 0 ? join(process.argv[iS + 1], SANS_SAKO ? 'sans-sako' : '') : join(HERE, 'resultats', NOM_DOSSIER), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', NOM_DOSSIER);
 mkdirSync(CIBLE, { recursive: true });
 const PROFILS = ['offensif', 'equilibre'];
 
@@ -51,7 +55,7 @@ function versFormat2(r) {
   const parStuff = (g) => Object.fromEntries(PROFILS.map((p) => [p, Object.fromEntries(Object.entries(r[g]).map(([k, f]) =>
     [k, { ...f, arme: null, coups: [], degats: { [p]: f.degats[p] } }]))]));
   return { ...r, format: 2, armes: { offensif: null, equilibre: null }, variantes: { offensif: r.variantes, equilibre: r.variantes },
-    combos: parStuff('combos'), corpsACorps: parStuff('corpsACorps') };
+    combos: parStuff('combos'), ...(r.corpsACorps ? { corpsACorps: parStuff('corpsACorps') } : {}) };
 }
 
 for (const f of readdirSync(SOURCE).filter((x) => x.endsWith('.json'))) {
@@ -62,7 +66,7 @@ for (const f of readdirSync(SOURCE).filter((x) => x.endsWith('.json'))) {
     delete r.variantesAbyssal; delete r.combosAbyssal; delete r.historique;
     r.niveau = 200;
   }
-  for (const p of PROFILS) for (const g of ['combos', 'corpsACorps']) for (const f2 of Object.values(r[g][p])) { f2.statut = 'simulé'; delete f2.verifieEnJeu; }
+  for (const p of PROFILS) for (const g of ['combos', 'corpsACorps']) for (const f2 of Object.values(r[g]?.[p] || {})) { f2.statut = 'simulé'; delete f2.verifieEnJeu; }
   if (r.voie === 'terre-feu' && NIVEAU === 199) {
     // Un seul jeu de variantes par stuff : on compare des jeux entiers. Les 4 combos T1 / T2 du pilote remplacent les
     // combos vérifiés seulement si leur moyenne fait mieux ; le corps à corps du pilote remplace le combo vérifié s'il
@@ -93,7 +97,7 @@ for (const f of readdirSync(SOURCE).filter((x) => x.endsWith('.json'))) {
         variantes = { ...variantes, ...variantesDe(f2.actions) };
       }
       if (nouveauJeu) { tousVerifies = false; console.log(`Terre-Feu ${p} : nouveaux combos T1 / T2 ${Math.round(moy((k) => r.combos[p][k].degats[p]))} contre ${Math.round(moy((k) => refs[k].degats[p]))} (vérifiés en jeu)`); }
-      for (const cle of ['CAC_T1', 'CAC_T2']) {
+      for (const cle of r.corpsACorps ? ['CAC_T1', 'CAC_T2'] : []) {
         const f2 = r.corpsACorps[p][cle], ref = refs[cle];
         if (f2.degats[p] > ref.degats[p] + 1 && compatibles(variantesDe(f2.actions), variantes)) {
           f2.verifieEnJeu = ref; tousVerifies = false;

@@ -67,6 +67,16 @@ Pour chaque sort : PA, portée (PO), limites par tour et par cible, éléments. 
 | **Gousset** | Consomme le Téléfrag. Si la cible était en Téléfrag : à la **fin du prochain tour du Xélor**, dégâts supplémentaires en cercle de 2 autour de la case visée, 30 à 32 Air (36 à 38 en crit), **−10 % par case** d'éloignement du centre. Hors du burst : **affichés à part**, pas comptés dans le combo (14/11/2026). |
 | **Clepsydre** | Consomme le Téléfrag. Si la cible était en Téléfrag : PA en plus au **tour suivant**, cumulable 3 fois. Hors du burst : **affiché à part** (14/11/2026). |
 
+### Dégressivité des zones ✅ règles du joueur (28/11 et 01/12/2026)
+
+- Un monstre touché par la **zone** d'un sort perd **10 % de dégâts par case** entre lui et le **centre de la zone**, **4 fois au plus** (−40 %). DofusDB : `damageDecreaseStepPercent` 10, `maxDamageDecreaseApplyCount` 4.
+- La réduction s'applique **avant les résistances** du monstre, au coup normal et au critique.
+- Distance comptée **en pas**, comme pour un cercle : dans le carré du Glas, une case en diagonale du centre est à 2 cases (−20 %).
+- **Dégressifs** : **Poussière** (✅ vérifié en jeu le 28/11/2026 : −10 % à 1 case du centre) ; **Réfraction** (zone autour d'une cible en Téléfrag ; dans nos combos, elle est toujours lancée sur le monstre : pleins dégâts) ; **Sablier de Xélor** (explosion, centrée sur le monstre qui porte l'état) ; **Pendule** (zone autour du lanceur ; l'ennemi ciblé prend toujours pleins dégâts) ; **Glas** (niveau 200) ; **Gousset** (dégâts différés, hors du burst, déjà comptés −10 % par case).
+- **Pleins dégâts** (DofusDB : 0 % ou forme sans centre utile) : **Rayon Obscur**, **Engrenage**, **Distorsion**, **Rouage** (anneau : toutes ses cases sont à la même distance du centre, choix du joueur).
+- Dans nos combos à un seul monstre, seule Poussière change quelque chose (lancée à 1 ou 2 cases du monstre). Les autres règles servent pour plus tard (plusieurs ennemis).
+- Moteur : option `degressivite` (vraie par défaut) ; la ligne de dégâts porte le nombre de cases (« Poussiere|0|1 »). Les combos et stuffs de référence (`docs/RESULTATS_REFERENCE.md`) ont été calculés sans : leurs tests la désactivent.
+
 ### Sorts modélisés d'après DofusDB 📘 (pas encore testés en jeu)
 
 - **Horloge** : +24 dégâts de base si la cible est en Téléfrag. Consomme le Téléfrag. ❓ Le bonus est compté seulement quand la cible est en Téléfrag au moment du lancer (cohérent avec les combos Terre-Feu vérifiés en jeu).
@@ -150,7 +160,15 @@ Stuffs de l'**arrivée au niveau 200**, pour les 11 voies, mêmes repères qu'au
 - ✅ **Nouveau profil Équilibré** (repères PvM du joueur, 16/11/2026), pour qu'il se distingue vraiment de l'Offensif : **12 PA / 6 PM** ; **3 500 à 4 500 PV** au total (en dessous, on est fragile en donjon 190+ ; au-dessus, on a pris trop de Vitalité au détriment des dégâts) ; **aucune résistance % négative** sur les cinq éléments (Terre, Feu, Eau, Air, Neutre) et **au moins 20 % de moyenne** sur les cinq (viser 20 à 30 % : on tient sans être un tank). Le reste ne change pas : le moins de dégâts perdus possible sur les combos de la voie. L'Offensif ne change pas. Précisions du 17/11/2026 : **4 500 PV est un repère, pas une limite** (seul le minimum de 3 500 PV est imposé) et la condition **« portée au moins +1 » est retirée**.
 - Le score d'un stuff est la moyenne des 4 combos T1 / T2 de la voie : les combos **au corps à corps n'y comptent pas** (choix du 13/11/2026).
 
+## Départ du monstre ✅ choix du joueur (01/12/2026)
+
+- Pour les combos T1 et T2, le monstre part **à 1, 2 ou 4 cases** du Xélor : pour des dégâts maximums, il est toujours à 2 ou 4 cases, et 1 case couvre le monstre collé. Le Xélor part du centre, sans historique : le plateau est symétrique, une case par forme suffit (`CASES_MONSTRE_DEPART` de `moteur/situations.mjs`) : (1,0) ; (2,0) en ligne et (1,1) en diagonale ; (4,0), (3,1) et (2,2).
+- Avant : les 32 cases à 4 cases au plus (`CASES_MONSTRE_4`, cases du prototype), gardées pour les tests de référence. Avec 6 départs au lieu de 32, la recherche des combos converge : sur Terre-Feu, un faisceau de 12 000 trouve les mêmes combos qu'un faisceau de 50 000.
+- Un combo publié avant le 01/12/2026 peut garder un départ à 3 cases s'il reste le plus fort (Terre-Eau, Feu-Eau Offensif).
+
 ## Situation « monstre au corps à corps au départ » ✅ choix du joueur, combos vérifiés en jeu (13/11/2026)
+
+**Retirée du site le 01/12/2026** (choix du joueur) : c'est le combo de la situation normale avec un Espace-temps en plus au début. Le moteur garde la situation et ses règles (tests), mais ses combos ne sont plus cherchés ni publiés.
 
 - **Tours calculés** : le monstre vient de frapper le Xélor, donc l'Ocre ne donne pas son PA de début de tour. On calcule le **T1 à 12 PA** (X pas en Téléfrag) et le **T2 à 22 PA** (X en Téléfrag grâce au set-up, Cadran inutilisé). 3 PM, comme dans les autres combos.
 - **Position** : M **collé en ligne** (une des 4 cases voisines, pas la diagonale). Dans le moteur : X en (0,0), M en (1,0).

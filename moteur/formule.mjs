@@ -11,9 +11,14 @@ export const DO = { T: 'doT', F: 'doF', E: 'doE', A: 'doA', N: 'doN' };
 // Niveau 200 seulement (29/11/2026, docs/MECANIQUES.md) : dm = % de dommages mêlée OU distance du coup (au lieu de la
 // moyenne des deux, règle 8) ; finaux = multiplicateur de dommages finaux (bonus additionnés), appliqué avant les
 // résistances. Sans ces options : la règle du niveau 199, inchangée.
-export function degatsLigne(el, n, c, cb, s, { extra = 0, resist = null, dm = null, finaux = 1 } = {}) {
+// degressif (01/12/2026, ✅ règle du joueur, docs/MECANIQUES.md) : nombre de cases entre la cible touchée et le centre de la
+// zone du sort ; −10 % par case, 4 fois au plus (DofusDB : damageDecreaseStepPercent 10, maxDamageDecreaseApplyCount 4),
+// appliqué avant les résistances, au coup normal et au critique. 0 : pleins dégâts.
+export const DEGRESSIVITE = { pas: 0.10, max: 4 };
+export const facteurDegressif = (cases) => 1 - DEGRESSIVITE.pas * Math.min(cases || 0, DEGRESSIVITE.max);
+export function degatsLigne(el, n, c, cb, s, { extra = 0, resist = null, dm = null, finaux = 1, degressif = 0 } = {}) {
   const m = 1 + (s[CARAC[el]] + (s.pui || 0)) / 100;
-  const mul = (1 + (s.sorts || 0) / 100) * (dm === null ? 1 + ((s.dist || 0) + (s.melee || 0)) / 200 : 1 + dm / 100) * finaux;
+  const mul = (1 + (s.sorts || 0) / 100) * (dm === null ? 1 + ((s.dist || 0) + (s.melee || 0)) / 200 : 1 + dm / 100) * finaux * facteurDegressif(degressif);
   const d = s[DO[el]] || 0;
   let normal = (((n[0] + n[1]) / 2 + extra) * m + d) * mul;
   let crit = (((c[0] + c[1]) / 2 + extra) * m + d + (s.doCrit || 0)) * mul;

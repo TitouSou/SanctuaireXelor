@@ -48,7 +48,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SP } from '../moteur/sorts.mjs';
-import { VOIES, combo, comboJeu, jouable, lignesComparables } from './degats.mjs';
+import { VOIES, combo, comboJeu, comboOrdonne, jouable, lignesComparables } from './degats.mjs';
 import { lireArme, degatsCoupArme, TYPES_ARMES } from '../moteur/armes.mjs';
 import { SITUATIONS_SCORE, SITUATIONS, departCombo } from '../moteur/situations.mjs';
 import { creerSimulateur } from '../moteur/simulateur.mjs';
@@ -59,6 +59,9 @@ const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 ? argv[i + 1] : d; };
 const EQ_SEUL = argv.includes('--equilibres-seulement'), OFF_SEUL = argv.includes('--offensifs-seulement');
 const AVEC_ARME = argv.includes('--avec-arme');
+// --combos-seulement (01/12/2026, demande du joueur) : nouvelle recherche des combos des stuffs publiés (Terre-Feu sans
+// Sakochère compris), sans toucher aux stuffs ; voir traiterVoieCombos.
+const COMBOS_SEULS = argv.includes('--combos-seulement');
 const PROFIL_SEUL = EQ_SEUL ? 'equilibre' : OFF_SEUL ? 'offensif' : null;
 if (EQ_SEUL && OFF_SEUL) { console.error('--equilibres-seulement et --offensifs-seulement : un seul à la fois'); process.exit(1); }
 // --niveau 200 (29/11/2026, demande du joueur : stuffs de l'arrivée au niveau 200) : Glas autorisé dans les combos,
@@ -68,11 +71,11 @@ const NIVEAU = +opt('niveau', 199);
 if (![199, 200].includes(NIVEAU)) { console.error(`Niveau inconnu : ${NIVEAU} (199 ou 200)`); process.exit(1); }
 const N200 = NIVEAU === 200;
 const CFG = {
-  voies: (opt('voies') || Object.keys(VOIES).filter((v) => PROFIL_SEUL || AVEC_ARME || v !== 'terre-feu').join(',')).split(','),
+  voies: (opt('voies') || Object.keys(VOIES).filter((v) => PROFIL_SEUL || AVEC_ARME || COMBOS_SEULS || v !== 'terre-feu').join(',')).split(','),
   armes: +opt('armes', 4), // --avec-arme : nombre d'armes essayées au départ (les meilleures en dégâts par PA)
   travailleurs: +opt('travailleurs', 7), beam: +opt('beam', 4000), beamFinal: +opt('beam-final', 12000),
   essais: +opt('essais', 16), iter: +opt('iter', 100000), tours: +opt('tours', 3), paires: +opt('paires', 12),
-  dossier: opt('dossier', join(HERE, 'resultats', N200 ? 'voies-200' : 'voies')),
+  dossier: opt('dossier', join(HERE, 'resultats', N200 ? 'voies-200' : COMBOS_SEULS ? 'voies-combos' : 'voies')),
   // --equilibres-seulement / --offensifs-seulement : passes jusqu'à convergence (voir recalculerProfil).
   passesMax: +opt('passes-max', 10), passesStables: +opt('passes-stables', 2), trouveMin: +opt('trouve-min', 3),
 };
@@ -137,7 +140,8 @@ async function tache(type, spec, lancer) {
 function recherche(stats, bannis, situation, beam, arme = null, abyssal = false) {
   // moteur : version des règles (2 = corrections du joueur du 14/11/2026) ; une nouvelle version refait les recherches.
   // Avec une arme (coup d'arme, 18/11/2026) : version 3, l'arme fait partie de la description.
-  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}), ...(N200 ? { niveau: 200 } : {}), ...(abyssal ? { abyssal: true } : {}) };
+  // zones : dégressivité des zones (01/12/2026) dans le moteur ; les recherches faites avant sont refaites.
+  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}), ...(N200 ? { niveau: 200 } : {}), ...(abyssal ? { abyssal: true } : {}), zones: 1, departs: 2 }; // departs 2 : monstre à 1, 2 ou 4 cases (01/12/2026)
   return tache('recherche', spec, async (cle, sortie) => {
     const f = join(CACHE, `recherche-${cle}.spec.json`);
     writeFileSync(f, JSON.stringify(spec));
@@ -642,6 +646,58 @@ async function traiterVoieArme(voie) {
   };
   writeFileSync(fichier, JSON.stringify(sortie, null, 1));
   journal(voie, `TERMINÉ (coup d'arme) : Offensif ${offA.score} → ${sortie.moyenne.offensif} (${off.objets.arme}), Équilibré ${sortie.moyenne.equilibre} ; corps à corps Offensif ${cacOff.fiches.CAC_T1.degats.offensif} / ${cacOff.fiches.CAC_T2.degats.offensif}`);
+}
+
+// ---------- Combos seuls (--combos-seulement, 01/12/2026) ----------
+// Pour chaque stuff publié (site/data/voies/, et site/data/voies-sans-sako/ s'il existe), on garde le stuff et son arme et on
+// cherche à nouveau ses 4 combos T1 / T2 (faisceau --beam-final), avec le moteur actuel : dégressivité des zones, monstre au
+// départ à 1, 2 ou 4 cases (moteur/situations.mjs). Un seul jeu de variantes par stuff (resoudre). Plus de corps à corps
+// (choix du joueur, 01/12/2026). Le jeu trouvé est comparé au jeu publié, rejoué avec le même moteur (Dofus Turquoise
+// compris) : on garde le plus fort. Résultats (format 2) : <dossier>/<voie>.json et <dossier>/sans-sako/<voie>.json, à
+// publier avec outils/publier_voies.mjs --source.
+async function traiterVoieCombos(voie) {
+  const V = VOIES[voie], base = V.sansPerturbation ? ['Perturbation'] : [], S = SITUATIONS_SCORE;
+  const versions = [['avec', join(HERE, '..', 'site', 'data', 'voies'), CFG.dossier],
+    ['sans', join(HERE, '..', 'site', 'data', 'voies-sans-sako'), join(CFG.dossier, 'sans-sako')]];
+  for (const [ver, source, cible] of versions) {
+    if (!existsSync(join(source, `${voie}.json`))) continue;
+    mkdirSync(cible, { recursive: true });
+    const pub = JSON.parse(readFileSync(join(source, `${voie}.json`), 'utf8'));
+    const sortie = { ...pub, date: new Date().toISOString().slice(0, 10), statut: 'simulé', combos: {}, variantes: {}, moyenne: {},
+      reglages: { ...pub.reglages, combosSeulement: { beam: CFG.beamFinal, departs: '1, 2 et 4 cases', zones: 'dégressives' } }, stuffs: { ...pub.stuffs } };
+    delete sortie.corpsACorps; delete sortie.avantArme;
+    for (const p of ['offensif', 'equilibre']) {
+      const st = pub.stuffs[p], A = pub.armes?.[p] || null, nom = `${voie}${ver === 'sans' ? ' (sans Sakochère)' : ''} ${NOM[p]}`;
+      const sim = creerSimulateur({ stats: st.stats, opt: { tacle: false }, arme: A });
+      const total = (s, c) => comboOrdonne(sim.sequenceCombo(departCombo(s, c.caseMonstre), c.actions), st.stats, null, A);
+      const R = await resoudre(nom, st.stats, base, S, CFG.beamFinal, {}, A);
+      const nouveaux = Object.fromEntries(S.map((s) => {
+        const r = R.res[s];
+        return [s, { caseMonstre: r.caseMonstre, actions: r.actions, lignes: r.lignes, paRestants: r.paRestants, journal: r.journal,
+          arme: r.arme || null, coups: r.coups || [], degats: { [p]: Math.round(total(s, r)) }, trouveAvec: 'recherche des combos seuls (01/12/2026)' }];
+      }));
+      // Jeu publié, rejoué avec le moteur actuel (et ses combos vérifiés en jeu gardés à côté, pour Terre-Feu).
+      const anciens = Object.fromEntries(S.map((s) => [s, { ...pub.combos[p][s], degats: { [p]: Math.round(total(s, pub.combos[p][s])) } }]));
+      const moy = (j) => S.reduce((a, s) => a + j[s].degats[p], 0) / S.length;
+      const garde = moy(nouveaux) >= moy(anciens) ? nouveaux : anciens;
+      journal(voie, `${ver === 'sans' ? 'sans Sakochère, ' : ''}${NOM[p]} : publié ${Math.round(moy(anciens))} → nouveau ${Math.round(moy(nouveaux))} `
+        + `(${S.map((s) => `${s} ${anciens[s].degats[p]} → ${nouveaux[s].degats[p]}`).join(', ')})${garde === anciens ? ' : on garde le publié' : ''}`);
+      sortie.combos[p] = garde;
+      sortie.variantes[p] = garde === nouveaux ? R.variantes : pub.variantes[p];
+      sortie.moyenne[p] = Math.round(moy(garde));
+      sortie.stuffs[p] = { ...st, score: sortie.moyenne[p], combos: Object.fromEntries(S.map((s) => [s, garde[s].degats[p]])) };
+    }
+    writeFileSync(join(cible, `${voie}.json`), JSON.stringify(sortie, null, 1));
+  }
+  journal(voie, 'TERMINÉ (combos seuls)');
+}
+
+if (COMBOS_SEULS) {
+  journal('pilote', `combos seuls : ${CFG.voies.join(', ')} ; ${CFG.travailleurs} processus ; faisceau ${CFG.beamFinal}`);
+  const echecs = [];
+  await Promise.all(CFG.voies.map((v) => traiterVoieCombos(v).catch((e) => { echecs.push(v); journal(v, `ERREUR : ${e.stack || e.message}`); })));
+  journal('pilote', echecs.length ? `fini avec des erreurs : ${echecs.join(', ')}` : 'toutes les voies sont terminées (combos seuls)');
+  process.exit(echecs.length ? 1 : 0);
 }
 
 if (AVEC_ARME) {

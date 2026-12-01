@@ -139,24 +139,25 @@ function etapes(cle, f, stats, arme, niveau = 199) {
 // Dégâts recalculés comme le fera le navigateur (site/js/voie.js), à partir des lignes des étapes et, si le stuff porte
 // le Dofus Turquoise, de l'ordre des coups (même règle : multiplicateursTurquoise de moteur/formule.mjs, copiée sur le site).
 // Coup d'arme et poussée : même code que le site (site/js/armes.mjs est une copie de moteur/armes.mjs).
+// Troisième champ d'une ligne de sort (01/12/2026) : cases jusqu'au centre de la zone (dégressivité).
 function ligneSite(k, stats, arme) {
-  const [nom, extra] = k.split('|'), d = sorts[nom];
+  const [nom, extra, cases] = k.split('|'), d = sorts[nom];
   if (nom === 'Arme') return { moyenne: ligneMoteur(k, stats, null, arme).moyenne, cc: arme.cc > 0 ? Math.min(100, arme.cc + (stats.crit || 0)) / 100 : 0 };
   if (nom === 'Poussee') return { moyenne: ligneMoteur(k, stats, null, arme).moyenne, cc: 0 };
-  return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra });
+  return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra, degressif: +cases || 0 });
 }
 // Niveau 200 (01/12/2026) : comme site/js/voie.js, chaque coup avec son % de dommages mêlée ou distance et ses dommages
 // finaux (Nébuleux en moyenne, Turquoise : finauxNiveau200, copiée sur le site) ; Glas : ses 4 lignes. Effets de l'Ébène et
 // du Domakuro, coup d'arme : pas encore affichés par le site (le build échoue si un stuff du niveau 200 en a besoin).
 function coupSite200(k, stats, melee, finaux) {
-  const [nom, extra] = k.split('|'), d = sorts[nom], dm = melee ? stats.melee || 0 : stats.dist || 0;
+  const [nom, extra, cases] = k.split('|'), d = sorts[nom], dm = melee ? stats.melee || 0 : stats.dist || 0;
   if (nom === 'Poussee') return { moyenne: degatsPoussee(stats, +extra, 200), cc: 0 };
   if (!d || nom === 'Arme') throw new Error(`niveau 200 : coup ${k} non prévu par le site`);
   if (d.els) {
-    const l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: d.parTF * +extra, dm, finaux }));
+    const l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: d.parTF * +extra, dm, finaux, degressif: +cases || 0 }));
     return { moyenne: l.reduce((a, x) => a + x.moyenne, 0), cc: l[0].cc };
   }
-  return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra, dm, finaux });
+  return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra, dm, finaux, degressif: +cases || 0 });
 }
 function totalSite200(ordre, stats) {
   const cc = ordre.map(([k, , m]) => coupSite200(k, stats, m === 1, 1).cc);
@@ -207,7 +208,7 @@ for (const version of VERSIONS) for (const voie of voies) {
     if (niveau === 200) for (const e of ['ebene', 'domakuro', 'abyssal']) if (r.stuffs[st].stats[e]) ko(`${tag} ${st} : effet « ${e} » pas encore affiché par le site`);
     if (niveau === 200 && r.armes[st]) ko(`${tag} ${st} : coup d'arme pas encore prévu au niveau 200`);
     pas.combos[st] = {};
-    for (const [cle, f] of Object.entries({ ...r.combos[st], ...r.corpsACorps[st] })) {
+    for (const [cle, f] of Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })) {
       const variantes = [['principal', f], ...(f.verifieEnJeu ? [['verifie', f.verifieEnJeu]] : [])];
       pas.combos[st][cle] = {};
       for (const [quoi, c] of variantes) {
@@ -222,7 +223,7 @@ for (const version of VERSIONS) for (const voie of voies) {
   ecrire(join(SITE, 'data', version.pas, `${voie}.json`), JSON.stringify(pas) + '\n');
   const resume = { statut: r.statut, date: r.date, moyenne: r.moyenne,
     pm: { offensif: r.stuffs.offensif.pm, equilibre: r.stuffs.equilibre.pm },
-    combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...r.corpsACorps[st] })
+    combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })
       .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) };
   if (!version.nom) index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, ...resume });
   else { const v = index.find((x) => x.id === voie); if (v) v[version.cle] = resume; }

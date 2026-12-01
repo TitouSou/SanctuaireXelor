@@ -317,7 +317,7 @@ function remplirInfo(i) {
   const pose = [combo.depart, ...combo.etapes.slice(0, i)].some((x) => x.sab !== null);
   $('sab').textContent = cur.sab === null ? (pose ? 'explosé' : 'pas posé') : `${cur.sab}/2 consommé${cur.sab > 1 ? 's' : ''}`;
   $('sabS').textContent = cur.aig ? 'monstre en état Aiguille' : ' ';
-  $('detail').innerHTML = d.detail.map((x) => `<span>${echap(x.nom)}${x.extra ? ` (+${x.extra} de base${SORTS[x.cle.split('|')[0]]?.els ? ' par ligne' : ''})` : ''}${x.nb > 1 ? ` ×${x.nb}` : ''}${x.melee === undefined ? '' : x.melee === 1 ? ' · mêlée' : ' · distance'} · normal ${nf(x.normal)} · critique ${nf(x.crit)} · moyenne ${nf(x.moyenne)} · ${Math.round(x.cc * 100)} % crit</span>`).join('')
+  $('detail').innerHTML = d.detail.map((x) => `<span>${echap(x.nom)}${x.extra ? ` (+${x.extra} de base${SORTS[x.cle.split('|')[0]]?.els ? ' par ligne' : ''})` : ''}${x.cases ? ` · à ${x.cases} case${x.cases > 1 ? 's' : ''} du centre de la zone (−${x.cases * 10} %)` : ''}${x.nb > 1 ? ` ×${x.nb}` : ''}${x.melee === undefined ? '' : x.melee === 1 ? ' · mêlée' : ' · distance'} · normal ${nf(x.normal)} · critique ${nf(x.crit)} · moyenne ${nf(x.moyenne)} · ${Math.round(x.cc * 100)} % crit</span>`).join('')
     + (Math.abs(d.nebuleux || 0) >= 0.5 ? `<span>Dofus Nébuleux · ${d.nebuleux > 0 ? '+' : '−'}${nf(Math.abs(d.nebuleux))} (${echap(CAS_NEBULEUX[nebuleux].toLowerCase())})</span>` : '')
     + (d.turquoise >= 0.5 ? `<span>Dofus Turquoise · +${nf(d.turquoise)} en moyenne (+1 % de dommages finaux par critique des coups précédents du combo)</span>` : '');
   const cum = DEG.slice(0, i).reduce((a, x) => a + x.total, 0), tot = DEG.reduce((a, x) => a + x.total, 0);

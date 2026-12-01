@@ -122,14 +122,14 @@ const md = [SANS_SAKO ? '# Résultats par voie, stuffs sans Sakochère (niveau 1
 const fichiers = existsSync(DOSSIER) ? readdirSync(DOSSIER).filter((f) => f.endsWith('.json')) : [];
 const voies = fichiers.map((f) => f.replace(/\.json$/, '')).sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
 md.push('## Sommaire', '', "Moyenne des 4 combos T1 / T2 de chaque stuff (avec ses propres combos), puis dégâts de chaque combo de l'Offensif (⚔ : avec coup d'arme). Dernière colonne : sorts dont l'effet vient de DofusDB et n'a pas encore été vérifié en jeu.", '',
-  '| Voie | Offensif | Équilibré | T1 13 | T1 12 | T2 22 | T2 23 | CàC T1 | CàC T2 | Sorts à vérifier en jeu |', '|---|---|---|---|---|---|---|---|---|---|');
+  '| Voie | Offensif | Équilibré | T1 13 | T1 12 | T2 22 | T2 23 | Sorts à vérifier en jeu |', '|---|---|---|---|---|---|---|---|');
 const corps = [];
 for (const voie of voies) {
   const r = JSON.parse(readFileSync(join(DOSSIER, `${voie}.json`), 'utf8'));
   if (r.format !== 2) { ko(`${voie} : format ${r.format || 1} (relancer outils/publier_voies.mjs)`); continue; }
-  const tousDe = (p) => ({ ...r.combos[p], ...r.corpsACorps[p] });
+  const tousDe = (p) => ({ ...r.combos[p], ...(r.corpsACorps?.[p] || {}) });
   const off = tousDe('offensif');
-  md.push(`| [${NOM_VOIE[voie]}](#${NOM_VOIE[voie].toLowerCase().replace(/[^a-zà-ÿ0-9]+/g, '-').replace(/-+$/, '')}) | ${nf(r.moyenne.offensif)} | ${nf(r.moyenne.equilibre)} | ${['T1_13', 'T1_12', 'T2_22', 'T2_23', 'CAC_T1', 'CAC_T2'].map((k) => `${nf(off[k].degats.offensif)}${off[k].arme ? ' ⚔' : ''}`).join(' | ')} | ${aVerifier(PROFILS.flatMap((p) => Object.values(tousDe(p)).flatMap((f) => f.actions))).join(', ') || 'aucun'} |`);
+  md.push(`| [${NOM_VOIE[voie]}](#${NOM_VOIE[voie].toLowerCase().replace(/[^a-zà-ÿ0-9]+/g, '-').replace(/-+$/, '')}) | ${nf(r.moyenne.offensif)} | ${nf(r.moyenne.equilibre)} | ${['T1_13', 'T1_12', 'T2_22', 'T2_23'].map((k) => `${nf(off[k].degats.offensif)}${off[k].arme ? ' ⚔' : ''}`).join(' | ')} | ${aVerifier(PROFILS.flatMap((p) => Object.values(tousDe(p)).flatMap((f) => f.actions))).join(', ') || 'aucun'} |`);
   corps.push(`## ${NOM_VOIE[voie]}`, '', `Éléments : ${r.elements.map((e) => NOM_EL[e]).join(', ')}. Calculé le ${r.date.split('-').reverse().join('/')}, statut : **${r.statut}**.`, '');
   if (r.offensifArme) {
     const o = r.offensifArme;

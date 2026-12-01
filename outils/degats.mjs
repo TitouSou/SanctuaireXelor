@@ -53,6 +53,8 @@ import { degatsLigneArme, puissanceMaitrise, degatsPoussee, comboJouableAvec } f
 // portée (arme du moteur, moteur/armes.mjs). Avec une autre arme que celle du combo (sans déplacement, voir
 // comboJouableAvec), toutes ses lignes sont à la distance de la première ligne du combo.
 // « Poussee|k » : dommages de poussée, k cases restantes.
+// Troisième champ d'une ligne de sort (01/12/2026) : cases entre le monstre et le centre de la zone (dégressivité,
+// « Poussiere|0|1 » : −10 %) ; absent = pleins dégâts.
 export function ligneMoteur(cle, s, resist = null, arme = null) {
   const [nom, x, y] = cle.split('|'), extra = +x || 0;
   if (nom === 'Arme') {
@@ -66,14 +68,14 @@ export function ligneMoteur(cle, s, resist = null, arme = null) {
   if (nom === 'Glas') {
     const k = extra; let tot = 0, normal = 0, crit = 0;
     for (const el of 'TFAE') {
-      const r = degatsLigne(el, [3 + 3 * k, 3 + 3 * k], [4 + 3 * k, 4 + 3 * k], 5, s, { resist });
+      const r = degatsLigne(el, [3 + 3 * k, 3 + 3 * k], [4 + 3 * k, 4 + 3 * k], 5, s, { resist, degressif: +y || 0 });
       tot += r.moyenne; normal += r.normal; crit += r.crit;
     }
     return { moyenne: tot, normal, crit };
   }
   if (!DMG[nom]) throw new Error(`Ligne de dégâts inconnue : ${cle}`);
   const [el, n, c] = DMG[nom];
-  return degatsLigne(el, n, c, SP[nom] ? SP[nom].cb : 5, s, { extra, resist });
+  return degatsLigne(el, n, c, SP[nom] ? SP[nom].cb : 5, s, { extra, resist, degressif: +y || 0 });
 }
 
 // Anciens combos (remplacés), gardés pour les tests de non-régression. Ils ne comptent pas dans le score des stuffs.
@@ -167,11 +169,11 @@ function coup200(cle, s2, { resist, arme, melee, finaux }) {
   const dm = melee ? s2.melee || 0 : s2.dist || 0;
   if (nom === 'Glas') {
     const b = [3 + 3 * extra, 3 + 3 * extra], bc = [4 + 3 * extra, 4 + 3 * extra];
-    return ['T', 'F', 'A', 'E'].reduce((a, el) => a + degatsLigne(el, b, bc, 5, s2, { resist, dm, finaux }).moyenne, 0);
+    return ['T', 'F', 'A', 'E'].reduce((a, el) => a + degatsLigne(el, b, bc, 5, s2, { resist, dm, finaux, degressif: +y || 0 }).moyenne, 0);
   }
   if (!DMG[nom]) throw new Error(`Ligne de dégâts inconnue : ${cle}`);
   const [el, n, c] = DMG[nom];
-  return degatsLigne(el, n, c, SP[nom] ? SP[nom].cb : 5, s2, { extra, resist, dm, finaux }).moyenne;
+  return degatsLigne(el, n, c, SP[nom] ? SP[nom].cb : 5, s2, { extra, resist, dm, finaux, degressif: +y || 0 }).moyenne;
 }
 // Poison de l'Ébène posé par l'attaque `cle`, dans son élément (Glas et « meilleur élément » : le plus fort).
 function poisonEbene(cle, s, resist, arme) {

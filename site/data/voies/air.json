@@ -3,7 +3,7 @@
  "elements": [
   "A"
  ],
- "date": "2026-11-29",
+ "date": "2026-12-01",
  "statut": "simulé",
  "format": 2,
  "reglages": {
@@ -14,7 +14,12 @@
   "armes": 4,
   "bannis": [
    "Glas"
-  ]
+  ],
+  "combosSeulement": {
+   "beam": 12000,
+   "departs": "1, 2 et 4 cases",
+   "zones": "dégressives"
+  }
  },
  "stuffs": {
   "offensif": {
@@ -86,17 +91,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4203,
-    "T1_12": 3903,
+    "T1_13": 4376,
+    "T1_12": 4181,
     "T2_22": 6399,
-    "T2_23": 6328
+    "T2_23": 6722
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5208,
+   "score": 5420,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -170,17 +175,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 3897,
-    "T1_12": 3632,
-    "T2_22": 5605,
-    "T2_23": 5876
+    "T1_13": 3889,
+    "T1_12": 3624,
+    "T2_22": 5613,
+    "T2_23": 5896
    },
    "combosRetenus": {
     "indice": 1,
     "nom": "combos publiés de l'Équilibré",
     "arme": null
    },
-   "score": 4753,
+   "score": 4756,
    "contraintesRespectees": true
   }
  },
@@ -266,6 +271,19 @@
  },
  "variantes": {
   "offensif": {
+   "P1": "Astrolabe",
+   "P10": "CompteGoutte",
+   "P12": "Distorsion",
+   "P17": "Gousset",
+   "P19": "Pendule",
+   "P22": "EspaceTemps",
+   "P3": "Souvenir",
+   "P4": "Fletrissement",
+   "P8": "Gelure",
+   "P9": "Ralentissement"
+  },
+  "equilibre": {
+   "P1": "Astrolabe",
    "P10": "Engrenage",
    "P12": "Distorsion",
    "P14": "Dessechement",
@@ -276,134 +294,130 @@
    "P4": "Fletrissement",
    "P8": "Gelure",
    "P9": "Ralentissement"
-  },
-  "equilibre": {
-   "P10": "Engrenage",
-   "P12": "Distorsion",
-   "P14": "Dessechement",
-   "P17": "Gousset",
-   "P19": "Pendule",
-   "P22": "EspaceTemps",
-   "P3": "Souvenir",
-   "P4": "Fletrissement",
-   "P8": "Gelure",
-   "P9": "Ralentissement",
-   "P1": "Astrolabe"
   }
  },
  "combos": {
   "offensif": {
    "T1_13": {
     "caseMonstre": [
-     -2,
+     1,
      0
     ],
     "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
      {
       "sort": "EspaceTemps",
       "cible": "M"
      },
      {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
+      "sort": "Arme",
+      "cible": "M"
      },
      {
       "sort": "Souvenir",
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
      },
      {
       "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Ralentissement",
+      "sort": "Fletrissement",
       "cible": "M"
      },
      {
-      "sort": "Ralentissement",
+      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
-      "sort": "Gousset",
+      "sort": "Fletrissement",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
+     "Arme|111|0": 1,
      "Souvenir|0": 1,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
+     "Distorsion|0": 1,
      "Gelure|0": 1,
-     "Ralentissement|0": 2,
-     "Gousset|0": 1
+     "Fletrissement|0": 1,
+     "CompteGoutte|0": 1,
+     "Fletrissement|6": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 11 TF[] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 7 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +0\nEspaceTemps -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +0\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[M, X] +1164\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[M, X] +391\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +740\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGelure -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +246\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +663\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nCompteGoutte -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[M, X] +314\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +753\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)",
+    "arme": "Katana de Spiritueur",
+    "coups": [
+     {
+      "pa": 4,
+      "X": [
+       1,
+       0
+      ],
+      "M": [
+       0,
+       0
+      ],
+      "et": true,
+      "nbLignes": 3,
+      "deplace": false,
+      "contacts": [
+       1,
+       1,
+       1
+      ]
+     }
+    ],
     "degats": {
-     "offensif": 4203
+     "offensif": 4376
     },
-    "trouveAvec": "Katana de Spiritueur (faisceau 4000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T1_12": {
     "caseMonstre": [
-     -2,
+     1,
      0
     ],
     "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
      {
       "sort": "EspaceTemps",
       "cible": "M"
      },
      {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
+      "sort": "Arme",
+      "cible": "M"
      },
      {
       "sort": "Souvenir",
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
      },
      {
       "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -411,57 +425,81 @@
       "cible": "M"
      },
      {
-      "sort": "Gousset",
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
+     "Arme|111|0": 1,
      "Souvenir|0": 1,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
+     "Distorsion|0": 1,
      "Gelure|0": 1,
-     "Ralentissement|0": 1,
-     "Gousset|0": 1
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 10 TF[] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +0\nEspaceTemps -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +1164\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +391\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +740\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGelure -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +246\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nCompteGoutte -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +314\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +278\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[M, X] +278\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +663\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)",
+    "arme": "Katana de Spiritueur",
+    "coups": [
+     {
+      "pa": 4,
+      "X": [
+       1,
+       0
+      ],
+      "M": [
+       0,
+       0
+      ],
+      "et": true,
+      "nbLignes": 3,
+      "deplace": false,
+      "contacts": [
+       1,
+       1,
+       1
+      ]
+     }
+    ],
     "degats": {
-     "offensif": 3903
+     "offensif": 4181
     },
-    "trouveAvec": "Katana de Spiritueur (faisceau 4000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     -2,
+     1,
      0
     ],
     "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
      {
       "sort": "EspaceTemps",
       "cible": "M"
      },
      {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
+      "sort": "Arme",
+      "cible": "M"
      },
      {
       "sort": "Souvenir",
       "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
      },
      {
       "sort": "Fletrissement",
@@ -480,7 +518,11 @@
       "cible": "M"
      },
      {
-      "sort": "Dessechement",
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -488,36 +530,30 @@
       "cible": "M"
      },
      {
-      "marche": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Arme",
+      "sort": "Souvenir",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Engrenage|0": 1,
+     "Arme|111|0": 1,
+     "Souvenir|0": 2,
      "Distorsion|0": 1,
-     "Souvenir|0": 1,
      "Fletrissement|0": 1,
      "Fletrissement|6": 1,
      "Pendule|0": 1,
      "Gelure|0": 1,
-     "Dessechement|0": 1,
-     "Ralentissement|0": 1,
-     "Arme|111|0": 1
+     "Gousset|0": 1,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 20 TF[X] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 16 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nPendule -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +830\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDessechement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +792\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nMarche -> (-1, 0) (1 PM) [X(-1, 0) M(0, 0) KNone]\nArme -> M  [X(-2, 0) M(-1, 0) KNone] PA 0 TF[M, X] +1017\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X -2,0, M -1,0",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 22 TF[M, X] +0\nEspaceTemps -> M  [X(1, 0) M(0, 0) KNone] PA 20 TF[M, X] +0\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +1164\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X 1,0, M 0,0\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +391\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +740\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +663\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +753\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nPendule -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +814\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGelure -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +246\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGousset -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +421\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nCompteGoutte -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[M, X] +314\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +278\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +391\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
       "pa": 4,
       "X": [
-       -1,
+       1,
        0
       ],
       "M": [
@@ -537,549 +573,39 @@
     "degats": {
      "offensif": 6399
     },
-    "trouveAvec": "Katana de Spiritueur (faisceau 4000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_23": {
-    "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Pendule",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Dessechement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
-     "Souvenir|0": 2,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
-     "Pendule|0": 1,
-     "Gelure|0": 1,
-     "Dessechement|0": 1,
-     "Ralentissement|0": 2,
-     "Gousset|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 23\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 21 TF[X] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 22 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 17 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 14 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nPendule -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +830\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDessechement -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +792\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
-    "degats": {
-     "offensif": 6328
-    },
-    "trouveAvec": "Katana de Spiritueur (faisceau 4000)",
-    "statut": "simulé"
-   }
-  },
-  "equilibre": {
-   "T1_13": {
-    "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
-     "Souvenir|0": 1,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
-     "Gelure|0": 1,
-     "Ralentissement|0": 2,
-     "Gousset|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 11 TF[] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 7 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
-    "degats": {
-     "equilibre": 3897
-    },
-    "trouveAvec": "offensif",
-    "statut": "simulé"
-   },
-   "T1_12": {
-    "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
-     "Souvenir|0": 1,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
-     "Gelure|0": 1,
-     "Ralentissement|0": 1,
-     "Gousset|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 10 TF[] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
-    "degats": {
-     "equilibre": 3632
-    },
-    "trouveAvec": "offensif",
-    "statut": "simulé"
-   },
-   "T2_22": {
-    "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Pendule",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Dessechement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
-     "Souvenir|0": 2,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
-     "Pendule|0": 1,
-     "Gelure|0": 1,
-     "Dessechement|0": 1,
-     "Ralentissement|0": 1,
-     "Gousset|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 20 TF[X] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 16 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nPendule -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +830\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDessechement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +792\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
-    "degats": {
-     "equilibre": 5605
-    },
-    "trouveAvec": "offensif",
-    "statut": "simulé"
-   },
-   "T2_23": {
-    "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       -1,
-       -1
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Pendule",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Dessechement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
-     "Souvenir|0": 2,
-     "Fletrissement|0": 1,
-     "Fletrissement|6": 1,
-     "Pendule|0": 1,
-     "Gelure|0": 1,
-     "Dessechement|0": 1,
-     "Ralentissement|0": 2,
-     "Gousset|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 23\nEspaceTemps -> M  [X(0, 0) M(-2, 0) KNone] PA 21 TF[X] +0\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 22 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDistorsion -> (-1, -1)  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 17 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nFletrissement -> M  [X(-2, 0) M(0, 0) KNone] PA 14 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nPendule -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +830\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nDessechement -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +792\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nGousset -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X -2,0, M 0,0)",
-    "arme": null,
-    "coups": [],
-    "degats": {
-     "equilibre": 5876
-    },
-    "trouveAvec": "offensif",
-    "statut": "simulé"
-   }
-  }
- },
- "corpsACorps": {
-  "offensif": {
-   "CAC_T1": {
     "caseMonstre": [
      1,
      0
     ],
     "actions": [
      {
-      "sort": "EspaceTemps",
+      "sort": "Arme",
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
+      "sort": "Astrolabe",
       "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       1,
-       0
-      ]
      },
      {
       "sort": "Souvenir",
       "cible": "M"
      },
      {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
       "sort": "Distorsion",
       "cible": [
-       1,
-       -1
-      ]
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "marche": [
-       1,
-       0
-      ]
-     },
-     {
-      "sort": "Arme",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Fletrissement|0": 1,
-     "Engrenage|0": 1,
-     "Souvenir|0": 1,
-     "Distorsion|0": 1,
-     "Gelure|0": 1,
-     "Ralentissement|0": 2,
-     "Arme|111|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +0\nFletrissement -> M  [X(0, 0) M(2, 0) KNone] PA 7 TF[] +675\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(2, 0) M(1, 0) KNone] PA 0 TF[M, X] +1017\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X 2,0, M 1,0",
-    "arme": "Katana de Spiritueur",
-    "coups": [
-     {
-      "pa": 4,
-      "X": [
-       1,
-       0
-      ],
-      "M": [
        0,
-       0
-      ],
-      "et": true,
-      "nbLignes": 3,
-      "deplace": false,
-      "contacts": [
-       1,
-       1,
-       1
-      ]
-     }
-    ],
-    "degats": {
-     "offensif": 4199
-    },
-    "trouveAvec": "corps à corps (Katana de Spiritueur)",
-    "statut": "simulé"
-   },
-   "CAC_T2": {
-    "caseMonstre": [
-     1,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "EspaceTemps",
-      "cible": "M"
-     },
-     {
-      "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       1,
-       0
-      ]
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Pendule",
-      "cible": "M"
-     },
-     {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Distorsion",
-      "cible": [
-       1,
        -1
       ]
      },
@@ -1088,11 +614,27 @@
       "cible": "M"
      },
      {
-      "sort": "Ralentissement",
+      "sort": "Fletrissement",
       "cible": "M"
      },
      {
       "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Pendule",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
@@ -1102,18 +644,18 @@
     ],
     "lignes": {
      "Arme|111|0": 1,
-     "Engrenage|0": 1,
      "Souvenir|0": 2,
-     "Gelure|0": 1,
-     "Pendule|0": 1,
-     "Fletrissement|0": 1,
+     "CompteGoutte|0": 1,
      "Distorsion|0": 1,
+     "Fletrissement|0": 1,
      "Fletrissement|6": 1,
-     "Ralentissement|0": 1,
-     "Gousset|0": 1
+     "Gousset|0": 1,
+     "Pendule|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[X] +0\nArme -> M  [X(0, 0) M(2, 0) KNone] PA 16 TF[X] +1017\n  -> Espace-temps × 3 (une fois par ligne de l'arme) : X 0,0, M 2,0\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nPendule -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +830\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 23\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[X] +1164\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 19 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[M, X] +391\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 17 TF[M, X] +0\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +314\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +740\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +663\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +753\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGousset -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +421\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nPendule -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +814\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGelure -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +246\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[M, X] +278\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[M, X] +278\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +391\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
@@ -1126,7 +668,7 @@
        1,
        0
       ],
-      "et": true,
+      "et": false,
       "nbLignes": 3,
       "deplace": false,
       "contacts": [
@@ -1137,16 +679,16 @@
      }
     ],
     "degats": {
-     "offensif": 6417
+     "offensif": 6722
     },
-    "trouveAvec": "corps à corps (Katana de Spiritueur)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    }
   },
   "equilibre": {
-   "CAC_T1": {
+   "T1_13": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
@@ -1167,11 +709,8 @@
       "cible": "M"
      },
      {
-      "sort": "Engrenage",
-      "cible": [
-       1,
-       0
-      ]
+      "sort": "Fletrissement",
+      "cible": "M"
      },
      {
       "sort": "Distorsion",
@@ -1181,11 +720,18 @@
       ]
      },
      {
-      "sort": "Fletrissement",
+      "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Gelure",
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
@@ -1200,46 +746,43 @@
     "lignes": {
      "Souvenir|0": 1,
      "Fletrissement|0": 1,
-     "Engrenage|0": 1,
-     "Distorsion|0": 1,
      "Fletrissement|6": 1,
+     "Distorsion|0": 1,
      "Gelure|0": 1,
-     "Ralentissement|0": 1,
+     "Engrenage|0": 1,
+     "Ralentissement|0": 2,
      "Gousset|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +0\nEspaceTemps -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nSouvenir -> M  [X(1, 0) M(2, 0) KNone] PA 10 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 2,0)\nFletrissement -> M  [X(0, 0) M(2, 0) KNone] PA 7 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 13\nAstrolabe -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +0\nEspaceTemps -> M  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +0\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +620\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 7 TF[M, X] +705\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +691\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +216\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nEngrenage -> (1, 0)  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +300\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 2 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nGousset -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[M, X] +391\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0)\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)",
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 3631
+     "equilibre": 3889
     },
-    "trouveAvec": "offensif",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
-   "CAC_T2": {
+   "T1_12": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
      {
       "sort": "EspaceTemps",
       "cible": "M"
      },
      {
-      "sort": "Pendule",
+      "sort": "Souvenir",
       "cible": "M"
      },
      {
-      "sort": "Engrenage",
-      "cible": [
-       1,
-       0
-      ]
-     },
-     {
-      "sort": "Gelure",
+      "sort": "Fletrissement",
       "cible": "M"
      },
      {
@@ -1254,11 +797,71 @@
       ]
      },
      {
-      "sort": "Souvenir",
+      "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Dessechement",
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Souvenir|0": 1,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "Distorsion|0": 1,
+     "Gelure|0": 1,
+     "Engrenage|0": 1,
+     "Ralentissement|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 12\nAstrolabe -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +0\nEspaceTemps -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[M, X] +620\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +705\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +691\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +216\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nEngrenage -> (1, 0)  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +300\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 2 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nGousset -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[M, X] +391\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0)\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)",
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 3624
+    },
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
       "cible": "M"
      },
      {
@@ -1266,7 +869,23 @@
       "cible": "M"
      },
      {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Pendule",
+      "cible": "M"
+     },
+     {
       "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Dessechement",
       "cible": "M"
      },
      {
@@ -1279,32 +898,119 @@
      }
     ],
     "lignes": {
-     "Pendule|0": 1,
      "Engrenage|0": 1,
-     "Gelure|0": 1,
-     "Fletrissement|0": 1,
      "Distorsion|0": 1,
      "Souvenir|0": 2,
-     "Dessechement|0": 1,
+     "Fletrissement|0": 1,
      "Fletrissement|6": 1,
+     "Gelure|0": 1,
+     "Pendule|0": 1,
      "Ralentissement|0": 1,
+     "Dessechement|0": 1,
      "Gousset|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[X] +0\nPendule -> M  [X(0, 0) M(2, 0) KNone] PA 16 TF[X] +830\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +324\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +262\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[M, X] +675\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +754\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDessechement -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +792\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +769\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +299\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +424\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +392\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(2, 0) KNone] PA 20 TF[X] +0\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 21 TF[M, X] +300\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 19 TF[M, X] +691\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 19 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 16 TF[M, X] +620\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +705\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +216\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nPendule -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[M, X] +761\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDessechement -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +726\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +391\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5607
+     "equilibre": 5613
     },
-    "trouveAvec": "offensif",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Dessechement",
+      "cible": "M"
+     },
+     {
+      "sort": "Pendule",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Distorsion|0": 1,
+     "Souvenir|0": 2,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Dessechement|0": 1,
+     "Pendule|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 23\nEspaceTemps -> M  [X(0, 0) M(2, 0) KNone] PA 21 TF[X] +0\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 22 TF[M, X] +300\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDistorsion -> (1, -1)  [X(2, 0) M(0, 0) KNone] PA 20 TF[M, X] +691\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 20 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +620\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nFletrissement -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[M, X] +705\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[M, X] +216\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +247\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nDessechement -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +726\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nPendule -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +761\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +363\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +391\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5896
+    },
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    }
   }
  },
  "moyenne": {
-  "offensif": 5208,
-  "equilibre": 4753
+  "offensif": 5420,
+  "equilibre": 4756
  },
  "offensifArme": {
   "date": "2026-11-19",

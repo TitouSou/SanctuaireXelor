@@ -189,13 +189,14 @@ export function ligne(sorts, cle, stats, resist, arme = null, opts = null) {
       normal: somme('normal'), crit: somme('crit'), moyenne: somme('moyenne'), cc };
   }
   if (nom === 'Poussee') { const v = degatsPoussee(stats, +extra, stats.niveau ?? 199); return { nom: 'Dommages de poussée', el: 'N', extra: 0, normal: v, crit: v, moyenne: v, cc: 0 }; }
-  const d = sorts[nom], o = opts ? { dm: opts.dm, finaux: opts.finaux } : {};
+  // Troisième champ (01/12/2026) : cases entre le monstre et le centre de la zone, −10 % par case (dégressivité).
+  const d = sorts[nom], o = { ...(opts ? { dm: opts.dm, finaux: opts.finaux } : {}), degressif: +m || 0 };
   if (d.els) {
     const ex = d.parTF * (+extra || 0), l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: ex, resist, ...o }));
     const somme = (k) => l.reduce((a, x) => a + x[k], 0);
-    return { nom: d.nom, el: d.el, extra: ex, normal: somme('normal'), crit: somme('crit'), moyenne: somme('moyenne'), cc: l[0].cc };
+    return { nom: d.nom, el: d.el, extra: ex, cases: +m || 0, normal: somme('normal'), crit: somme('crit'), moyenne: somme('moyenne'), cc: l[0].cc };
   }
-  return { nom: d.nom, el: d.el, extra: +extra || 0, ...degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra || 0, resist, ...o }) };
+  return { nom: d.nom, el: d.el, extra: +extra || 0, cases: +m || 0, ...degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra || 0, resist, ...o }) };
 }
 
 // ---------- Résistances du monstre ----------

@@ -1,6 +1,12 @@
 // Situations de combo (CLAUDE.md) et leurs états de départ, partagées par la recherche et le pilote des voies.
-// X est toujours en (0,0). Pour T1 et T2, le monstre part de toutes les cases à 4 cases au plus (CASES_MONSTRE_4).
-import { etatInitial, departsT2, departCorpsACorps, CASES_MONSTRE_4 } from './simulateur.mjs';
+// X est toujours en (0,0). Pour T1 et T2, le monstre part d'une des cases de CASES_MONSTRE_DEPART.
+import { etatInitial, departsT2, departCorpsACorps } from './simulateur.mjs';
+
+// Cases de départ du monstre (01/12/2026, choix du joueur) : à 1, 2 ou 4 cases du Xélor. Le Xélor part du centre sans
+// historique : le plateau est symétrique (rotations, miroirs), une case par forme suffit. 1 case : (1,0) ; 2 cases :
+// (2,0) en ligne, (1,1) en diagonale ; 4 cases : (4,0), (3,1), (2,2). Avant : les 32 cases à 4 cases au plus, avec au
+// plus 2 lignes d'écart (CASES_MONSTRE_4, cases du prototype), gardées pour les tests de référence.
+export const CASES_MONSTRE_DEPART = [[1, 0], [2, 0], [1, 1], [4, 0], [3, 1], [2, 2]];
 
 export const SITUATIONS = {
   T1_13: { type: 'T1', pa: 13, nom: 'T1 burst à 13 PA (Ocre actif)' },
@@ -22,8 +28,8 @@ const t1 = (pa, mp, pm = 3) => etatInitial({ pos: { X: [0, 0], M: mp }, tf: [], 
 // Tous les départs d'une recherche.
 export function departsSituation(cle, { abyssal = false } = {}) {
   const s = SITUATIONS[cle];
-  if (s.type === 'T1') return CASES_MONSTRE_4.map((mp) => t1(s.pa, mp, abyssal ? 4 : 3));
-  if (s.type === 'T2') return departsT2(s.pa, CASES_MONSTRE_4, abyssal ? 4 : 3);
+  if (s.type === 'T1') return CASES_MONSTRE_DEPART.map((mp) => t1(s.pa, mp, abyssal ? 4 : 3));
+  if (s.type === 'T2') return departsT2(s.pa, CASES_MONSTRE_DEPART, abyssal ? 4 : 3);
   return [departCorpsACorps(s.pa + (abyssal ? 1 : 0), { t2: s.type === 'CAC_T2' })];
 }
 // Le départ d'un combo trouvé (case du monstre donnée), pour le rejouer.

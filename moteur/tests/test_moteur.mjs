@@ -5,9 +5,9 @@
 //  3. avec --recherche : relance la recherche T2 (≈ 25 s par recherche) et retrouve les combos du prototype.
 // Usage :  node moteur/tests/test_moteur.mjs [--recherche]
 import { creerSimulateur, etatInitial, departsT2, departCorpsACorps, CASES_MONSTRE_4 } from '../simulateur.mjs';
-import { STATS_PROTOTYPE, SYNCHRO_DEGATS, degatsSynchro, multiplicateursTurquoise } from '../formule.mjs';
+import { STATS_PROTOTYPE, SYNCHRO_DEGATS, degatsSynchro, multiplicateursTurquoise, degatsLigne } from '../formule.mjs';
 import { STUFFS_REFERENCE, ANCIENS_STUFFS } from '../stuffs_reference.mjs';
-import { SP, BANNIS_T2_TERRE_FEU } from '../sorts.mjs';
+import { SP, DMG, BANNIS_T2_TERRE_FEU } from '../sorts.mjs';
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -98,11 +98,14 @@ const COMBOS = {
   },
 };
 
+// Les combos de référence (docs/RESULTATS_REFERENCE.md) ont été calculés sans la dégressivité des zones (01/12/2026) :
+// leurs rejeux la désactivent, pour rester des tests de non-régression. La dégressivité a son test plus bas.
+const REF = { degressivite: false };
 const STATS = { ...STUFFS_REFERENCE, ancien_offensif: ANCIENS_STUFFS.offensif, ancien_equilibre: ANCIENS_STUFFS.equilibre, prototype: STATS_PROTOTYPE };
 console.log('Combos de référence rejoués pas à pas');
 for (const [nom, c] of Object.entries(COMBOS)) {
   for (const [stuff, attendu] of Object.entries(c.attendu)) {
-    const sim = creerSimulateur({ stats: STATS[stuff] });
+    const sim = creerSimulateur({ stats: STATS[stuff], opt: REF });
     let s;
     try { s = sim.rejouer(c.depart(), c.actions); } catch (e) { verif(`${nom} ${stuff}`, false, e.message); continue; }
     const pas = s.log.filter((l) => l.type === 'sort').map((l) => l.pa);
@@ -112,7 +115,7 @@ for (const [nom, c] of Object.entries(COMBOS)) {
 }
 // Raison de la dissociation : le T1 à 13 PA ne passe pas en entier à 12 PA (il bloque après le Rayon Obscur).
 {
-  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif });
+  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF });
   const d = COMBOS.T1_13.depart(); d.pa = 12;
   let ok = false;
   try { sim.rejouer(d, COMBOS.T1_13.actions); } catch { ok = true; }
@@ -123,7 +126,7 @@ for (const [nom, c] of Object.entries(COMBOS)) {
 // grille du prototype. L'ancienne grille ignorait la téléportation, puis le « retour à la position précédente »
 // renvoyait X sur M : faux échange, +2 PA. Avec la grande grille : X revient en (0,0), aucun échange.
 {
-  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif });
+  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF });
   const d = departsT2(23, [[0, -2]])[0];
   const avant = [
     { sort: 'Poussiere', cible: [0, -1] }, { sort: 'Sablier', cible: 'M' }, { sort: 'Rayon', cible: 'M' },
@@ -140,7 +143,7 @@ for (const [nom, c] of Object.entries(COMBOS)) {
 // ---------- Espace-temps et Désynchronisation (règles décrites par le joueur le 13/11/2026) ----------
 console.log('\nEspace-temps et Désynchronisation');
 {
-  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif });
+  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF });
   const nbEchanges = (s) => s.log.filter((l) => l.type === 'sort').reduce((a, l) => a + l.echanges.length, 0);
   const evts = (s, mot) => s.log.filter((l) => l.type === 'evenement' && l.texte.includes(mot)).length;
 
@@ -192,7 +195,7 @@ console.log('\nEspace-temps et Désynchronisation');
 // ---------- Corrections du joueur (14/11/2026) : Compte-goutte, Régulateur, Aiguille, Gousset, Clepsydre ----------
 console.log('\nCorrections du joueur (14/11/2026)');
 {
-  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif });
+  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF });
   const S = (sort, cible = 'M') => ({ sort, cible });
   const evts = (s, mot) => s.log.filter((l) => l.type === 'evenement' && l.texte.includes(mot));
 
@@ -260,7 +263,7 @@ console.log('\nCorps à corps au départ');
   };
   for (const [nom, c] of Object.entries(CAC)) {
     for (const [stuff, attendu] of Object.entries(c.attendu)) {
-      const sim = creerSimulateur({ stats: STUFFS_REFERENCE[stuff], opt: { tacle: true } });
+      const sim = creerSimulateur({ stats: STUFFS_REFERENCE[stuff], opt: { ...REF, tacle: true } });
       let s;
       try { s = sim.rejouer(departCorpsACorps(c.pa0, { t2: c.t2 }), c.actions); } catch (e) { verif(`cac ${nom} ${stuff}`, false, e.message); continue; }
       const pas = s.log.filter((l) => l.type === 'sort').map((l) => l.pa);
@@ -271,13 +274,13 @@ console.log('\nCorps à corps au départ');
   }
 
   // Position précédente du monstre : Souvenir le renvoie sur (2,0), à l'opposé du Xélor.
-  const simT = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: { tacle: true } });
+  const simT = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: { ...REF, tacle: true } });
   const s = simT.rejouer(departCorpsACorps(12), [S('Souvenir')]);
   verif('Corps à corps : Souvenir renvoie M sur sa case précédente (2,0)', egal(s.pos.M, [2, 0]) && s.pa === 10, `M ${s.pos.M}, PA ${s.pa}`);
 
   // Tacle : collé au monstre, aucune marche ; sans l'option, la marche est possible ; Intaclable après Momification.
   verif('Tacle : aucune marche quand X est collé à M', simT.walks(departCorpsACorps(12)).length === 0);
-  const simSans = creerSimulateur({ stats: STUFFS_REFERENCE.offensif });
+  const simSans = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF });
   verif('Sans tacle : marche possible même collé', simSans.walks(departCorpsACorps(12)).length > 0);
   const momi = simT.rejouer(departCorpsACorps(12), [S('Momification', 'X')]);
   verif('Tacle : Momification rend Intaclable, la marche redevient possible', simT.walks(momi).length > 0);
@@ -289,23 +292,41 @@ console.log('\nCorps à corps au départ');
   verif('Tacle : on ne repart pas d\'une case collée au monstre', !cases(simT).includes('3,1') && cases(simSans).includes('3,1'));
 }
 
+// ---------- Dégressivité des zones (01/12/2026, règles du joueur) ----------
+// T1 à 13 PA : une Poussière lancée à 1 case du monstre. Avec la dégressivité, elle perd exactement 10 % (avant les
+// résistances), la ligne devient « Poussiere|0|1 » ; rien d'autre ne change (Engrenage, Rayon Obscur : pleins dégâts).
+console.log('\nDégressivité des zones');
+{
+  const st = STUFFS_REFERENCE.offensif;
+  const sans = creerSimulateur({ stats: st, opt: REF }), avec = creerSimulateur({ stats: st });
+  const a = sans.rejouer(COMBOS.T1_13.depart(), COMBOS.T1_13.actions), b = avec.rejouer(COMBOS.T1_13.depart(), COMBOS.T1_13.actions);
+  const [el, nn, c] = DMG.Poussiere, pous = degatsLigne(el, nn, c, SP.Poussiere.cb, st).moyenne;
+  verif('Poussière à 1 case : −10 % de sa ligne', Math.abs((a.dmg - b.dmg) - 0.1 * pous) < 1e-6, `${Math.round(a.dmg)} → ${Math.round(b.dmg)}`);
+  const lignes = avec.lignesCombo(COMBOS.T1_13.depart(), COMBOS.T1_13.actions);
+  verif('Ligne « Poussiere|0|1 » dans le combo', lignes['Poussiere|0|1'] === 1 && !lignes['Poussiere|0'], JSON.stringify(lignes));
+  const RT = { F: { pct: 20, fixe: 10 } };
+  const r1 = degatsLigne(el, nn, c, SP.Poussiere.cb, st, { resist: RT, degressif: 1 }).normal, r0 = degatsLigne(el, nn, c, SP.Poussiere.cb, st).normal;
+  verif('Dégressivité avant les résistances', Math.abs(r1 - Math.max(0, (r0 * 0.9 - 10) * 0.8)) < 1e-9, `${r1.toFixed(2)}`);
+  verif('Plafond de 4 cases (−40 %)', Math.abs(degatsLigne(el, nn, c, SP.Poussiere.cb, st, { degressif: 6 }).normal - r0 * 0.6) < 1e-9);
+}
+
 // ---------- Résistances du monstre ----------
 // Le moteur (combo rejoué pas à pas) doit donner les mêmes chiffres que outils/test_reference.mjs :
 // monstre à 20 % et 10 fixes en Terre et en Feu, stuff Offensif. Le T1 au corps à corps a les mêmes lignes que le T1 à 12 PA.
 console.log('\nRésistances du monstre (moteur)');
 {
   const RT = { T: { pct: 20, fixe: 10 }, F: { pct: 20, fixe: 10 } };
-  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, resist: RT });
+  const sim = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, resist: RT, opt: REF });
   for (const [nom, attendu] of [['T1_13', 3383], ['T1_12', 3078], ['T2_22', 4730], ['T2_23', 4964]]) {
     const s = sim.rejouer(COMBOS[nom].depart(), COMBOS[nom].actions);
     verif(`${nom.padEnd(12)} avec résistances`, Math.abs(s.dmg - attendu) <= 1, `${Math.round(s.dmg)} (attendu ${attendu})`);
   }
-  const simCac = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, resist: RT, opt: { tacle: true } });
+  const simCac = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, resist: RT, opt: { ...REF, tacle: true } });
   const t1 = simCac.rejouer(departCorpsACorps(12), [{ sort: 'EspaceTemps', cible: 'M' }, { sort: 'Sablier', cible: 'M' },
     { sort: 'Engrenage', cible: [1, 0] }, { sort: 'Sables', cible: 'M' }, { sort: 'Poussiere', cible: [1, 0] },
     { sort: 'Souvenir', cible: 'M' }, { sort: 'Refraction', cible: 'M' }, { sort: 'Refraction', cible: 'M' }]);
   verif('T1 corps à corps avec résistances (= T1 à 12 PA)', Math.abs(t1.dmg - 3078) <= 1, `${Math.round(t1.dmg)}`);
-  const sansRes = creerSimulateur({ stats: STUFFS_REFERENCE.offensif }).rejouer(COMBOS.T1_13.depart(), COMBOS.T1_13.actions);
+  const sansRes = creerSimulateur({ stats: STUFFS_REFERENCE.offensif, opt: REF }).rejouer(COMBOS.T1_13.depart(), COMBOS.T1_13.actions);
   const rayon = (s) => s.log.find((l) => l.type === 'sort' && l.sort === 'Rayon').gain;
   const avecRes = sim.rejouer(COMBOS.T1_13.depart(), COMBOS.T1_13.actions);
   verif('Rayon Obscur +12 : la résistance s\'applique après le bonus de base', Math.abs(rayon(avecRes) - (rayon(sansRes) - 10) * 0.8) < 1e-6,
@@ -395,7 +416,7 @@ if (process.argv.includes('--recherche')) {
   // Mêmes sorts que le prototype : sans Désynchronisation ni Espace-temps (ajoutés après lui).
   const sorts = Object.keys(SP).filter((k) => !BANNIS_T2_TERRE_FEU.includes(k) && !['Paradoxe', 'Faille', 'Desynchronisation', 'EspaceTemps'].includes(k));
   for (const [pa, cle] of [[22, 'ancien_T2_22'], [23, 'ancien_T2_23']]) {
-    const sim = creerSimulateur({ stats: STATS_PROTOTYPE, sorts });
+    const sim = creerSimulateur({ stats: STATS_PROTOTYPE, sorts, opt: REF });
     const best = sim.search(departsT2(pa, CASES_MONSTRE_4), { beam: 4000 });
     const seq = best.log.filter((l) => l.type === 'sort').map((l) => l.sort);
     const ref = COMBOS[cle].actions.map((a) => a.sort);

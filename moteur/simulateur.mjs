@@ -40,6 +40,13 @@ export const OPT_DEFAUT = {
   //  - Aiguille : pas de dégâts au lancer ; le poison du début du tour du monstre compte dans le burst (le monstre
   //    n'a pas encore joué), en plus de l'activation par la consommation du Téléfrag (une fois par tour).
   corrections_sorts: true,
+  // ✅ Dégressivité des zones (01/12/2026, règles du joueur, docs/MECANIQUES.md) : −10 % par case entre le monstre et le
+  // centre de la zone (4 fois au plus), avant les résistances. Poussière, Réfraction (zone autour d'une cible en Téléfrag),
+  // Sablier (explosion, centrée sur le monstre), Pendule (zone autour du lanceur ; la cible du sort prend toujours pleins
+  // dégâts), Glas (carré, distance en pas : une diagonale compte 2 cases) ; pas Rayon Obscur, Engrenage, Distorsion, Rouage.
+  // La ligne de dégâts porte alors le nombre de cases : « Poussiere|0|1 ». Faux = règles du prototype et des combos de
+  // référence (docs/RESULTATS_REFERENCE.md, calculés sans).
+  degressivite: true,
 };
 
 // ---------- Géométrie ----------
@@ -181,14 +188,16 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
   // voisine du Xélor au moment du coup, 0 sinon), pour l'Ébène et les % mêlée / distance coup par coup.
   let courant = null;
   const contactCourant = () => (courant && courant.pos.M && dist(courant.pos.X, courant.pos.M) === 1 ? 1 : 0);
-  function sd(name, extra = 0) {
-    const k = name + '|' + extra;
+  // cases : distance entre le monstre et le centre de la zone du sort (dégressivité, 0 = pleins dégâts).
+  function sd(name, extra = 0, cases = 0) {
+    const dg = OPT.degressivite ? cases : 0;
+    const k = name + '|' + extra + (dg ? '|' + dg : '');
     if (traceur) traceur(k, contactCourant());
     let v = memo.get(k);
     if (v === undefined) {
       const [el, n, c] = DMG[name];
       const cb = SP[name] ? SP[name].cb : 5;
-      v = degatsLigne(el, n, c, cb, stats, { extra, resist }).moyenne;
+      v = degatsLigne(el, n, c, cb, stats, { extra, resist, degressif: dg }).moyenne;
       memo.set(k, v);
     }
     return v;
@@ -204,11 +213,12 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
     }
     return v;
   }
-  function glas(k) {
+  function glas(k, cases = 0) {
     k = Math.min(k, OPT.glas_cap);
-    if (traceur) traceur('Glas|' + k, contactCourant());
+    const dg = OPT.degressivite ? cases : 0;
+    if (traceur) traceur('Glas|' + k + (dg ? '|' + dg : ''), contactCourant());
     let tot = 0;
-    for (const el of 'TFAE') tot += degatsLigne(el, [3 + 3 * k, 3 + 3 * k], [4 + 3 * k, 4 + 3 * k], 5, stats, { resist }).moyenne;
+    for (const el of 'TFAE') tot += degatsLigne(el, [3 + 3 * k, 3 + 3 * k], [4 + 3 * k, 4 + 3 * k], 5, stats, { resist, degressif: dg }).moyenne;
     return tot;
   }
   const enLigne = (sp, nom) => sp.line || (OPT.ligne_dofusdb && ['Horloge', 'Aiguille', 'Regulateur'].includes(nom));
@@ -402,9 +412,10 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
       case 'Pendule': {
         if (tgt === undefined || tgt === 'X') return null;
         teleport(n, 'X', sym(X, t), ev);
-        let hit = tgt === 'M';
-        for (const p of zone(n.pos.X, 'R', 2)) if (occ(n).get(ck(p)) === 'M') hit = true;
-        if (hit) n.dmg += sd('Pendule');
+        // La cible prend toujours pleins dégâts ; un monstre pris dans la zone autour du lanceur, selon sa distance.
+        let hit = tgt === 'M', casesP = 0;
+        if (!hit) for (const p of zone(n.pos.X, 'R', 2)) if (occ(n).get(ck(p)) === 'M') { hit = true; casesP = dist(p, n.pos.X); }
+        if (hit) n.dmg += sd('Pendule', 0, casesP);
         const pv = prev(n, 'X');
         if (pv) teleport(n, 'X', pv, ev, true);
         break;
@@ -448,7 +459,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
         if (tgt === 'M' && !was) n.dmg += sd(spell);
         consume(n, tgt);
         if (was) {
-          if (dist(M(), t) <= 2) n.dmg += sd(spell);
+          if (dist(M(), t) <= 2) n.dmg += sd(spell, 0, dist(M(), t));
           if (OPT.propag) {
             for (const p of zone(t, 'C', 2)) { const e = occ(n).get(ck(p)); if (e !== undefined) n.tf.add(e); }
             gen(n, spell);
@@ -464,7 +475,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
       }
       case 'Poussiere': {
         const z = zone(t, 'C', 2); ev.push(...symzone(n, spell, z, t, !OPT.pous_caster));
-        if (inZone(M(), zone(t, 'C', 2))) n.dmg += sd(spell);
+        if (inZone(M(), zone(t, 'C', 2))) n.dmg += sd(spell, 0, dist(M(), t));
         break;
       }
       case 'Sablier': {
@@ -559,7 +570,7 @@ export function creerSimulateur({ stats, sorts = Object.keys(SP), resist = null,
       }
       case 'Glas': {
         if (n.k < 1) return null;
-        if (inZone(M(), zone(t, 'G', 1))) n.dmg += glas(n.k);
+        if (inZone(M(), zone(t, 'G', 1))) n.dmg += glas(n.k, dist(M(), t));
         n.k = 0;
         break;
       }

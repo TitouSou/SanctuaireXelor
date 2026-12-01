@@ -11,6 +11,8 @@
 //   site/data/objets.json      les objets des stuffs (effets au jet max) et les bonus des panoplies actives ;
 //   site/data/pas-sans-sako/<voie>.json  (28/11/2026) les étapes des combos des stuffs sans Sakochère
 //                              (site/data/voies-sans-sako/, publiés par outils/publier_voies.mjs --sans-sako), s'ils existent ;
+//   site/data/pas-200/<voie>.json  (01/12/2026) les étapes des combos du niveau 200 (site/data/voies-200/, publiés par
+//                              outils/publier_voies.mjs --niveau 200), s'ils existent ;
 //   site/js/formule.mjs        la formule des dégâts, copiée telle quelle ;
 //   site/js/armes.mjs          le coup d'arme (moteur/armes.mjs), copié tel quel ;
 //   site/mecaniques.html       docs/MECANIQUES.md mis en page.
@@ -24,9 +26,9 @@ import { fileURLToPath } from 'node:url';
 import { SP, DMG } from '../moteur/sorts.mjs';
 import { creerSimulateur, zone } from '../moteur/simulateur.mjs';
 import { SITUATIONS, SITUATIONS_SCORE, departCombo } from '../moteur/situations.mjs';
-import { degatsLigne, SYNCHRO_DEGATS, multiplicateursTurquoise } from '../moteur/formule.mjs';
+import { degatsLigne, SYNCHRO_DEGATS, multiplicateursTurquoise, finauxNiveau200 } from '../moteur/formule.mjs';
 import { VOIES, ligneMoteur } from '../outils/degats.mjs';
-import { MAITRISE } from '../moteur/armes.mjs';
+import { MAITRISE, degatsPoussee } from '../moteur/armes.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(HERE, '..'), SITE = join(RACINE, 'site');
@@ -48,6 +50,9 @@ for (const [k, [el, n, c]] of Object.entries(DMG)) sorts[k] = { nom: SP[k] ? SP[
 sorts.SablierBoom.nom = 'Explosion du Sablier';
 // Gousset sur cible en Téléfrag (✅ 14/11/2026) : dégâts différés, hors du burst, −10 % par case d'éloignement.
 sorts.GoussetDiffere = { nom: 'Gousset (dégâts différés)', el: 'A', n: [30, 32], c: [36, 38], cb: SP.Gousset.cb, pa: null };
+// Glas (niveau 200, 01/12/2026) : 4 lignes Terre, Feu, Air, Eau à 3 (4 en critique), +parTF à chaque ligne par Téléfrag
+// consommé (« Glas|k » : k Téléfrags) ; même calcul que coup200 de outils/degats.mjs.
+sorts.Glas = { nom: SP.Glas.nom, el: 'multi', els: ['T', 'F', 'A', 'E'], n: [3, 3], c: [4, 4], parTF: 3, cb: SP.Glas.cb, pa: SP.Glas.pa };
 const NOMS_AUTRES = Object.fromEntries(Object.entries(SP).filter(([k]) => !DMG[k]).map(([k, v]) => [k, v.nom]));
 ecrire(join(SITE, 'data', 'sorts.json'), JSON.stringify({ sorts, autres: NOMS_AUTRES, synchro: SYNCHRO_DEGATS }, null, 1) + '\n');
 
@@ -81,7 +86,7 @@ const diffLignes = (a, b) => Object.fromEntries(Object.entries(b).map(([k, v]) =
 
 const nomAction = (sort, arme) => (sort === 'Arme' ? `Coup d'arme (${arme.nom})` : sort === 'MaitriseArme' ? "Maîtrise d'Arme" : SP[sort].nom);
 const coutAction = (sort, arme) => (sort === 'Arme' ? arme.pa : sort === 'MaitriseArme' ? MAITRISE.pa : SP[sort].pa);
-function etapes(cle, f, stats, arme) {
+function etapes(cle, f, stats, arme, niveau = 199) {
   const sit = SITUATIONS[cle], sim = creerSimulateur({ stats, opt: { tacle: !!sit.tacle }, arme });
   let s = departCombo(cle, f.caseMonstre), lignesAvant = {};
   const depart = instantane(s), liste = [];
@@ -115,11 +120,15 @@ function etapes(cle, f, stats, arme) {
   // coup est rangé dans la première étape qui a encore cette ligne (le poison de l'Aiguille, compté en fin de combo,
   // reste ainsi dans l'étape de l'Aiguille).
   const restant = liste.map((e) => ({ ...e.lignes }));
-  const ordre = sim.sequenceCombo(departCombo(cle, f.caseMonstre), f.actions).map((k) => {
+  // Niveau 200 (01/12/2026) : chaque coup a aussi son « mêlée » (1) ou « distance » (0) : [ligne, étape, mêlée].
+  const det = niveau === 200 ? sim.sequenceDetaillee(departCombo(cle, f.caseMonstre), f.actions) : null;
+  if (det && f.sequence && det.sequence.join() !== f.sequence.join()) throw new Error(`${cle} : ordre des coups différent de celui du pilote`);
+  if (det && f.melee && det.melee.join() !== f.melee.join()) throw new Error(`${cle} : coups en mêlée différents de ceux du pilote`);
+  const ordre = (det ? det.sequence : sim.sequenceCombo(departCombo(cle, f.caseMonstre), f.actions)).map((k, j) => {
     const i = restant.findIndex((r) => r[k] > 0);
     if (i < 0) throw new Error(`${cle} : coup ${k} sans étape`);
     restant[i][k]--;
-    return [k, i];
+    return det ? [k, i, det.melee[j]] : [k, i];
   });
   if (restant.some((r) => Object.values(r).some((v) => v))) throw new Error(`${cle} : lignes sans coup dans l'ordre des coups`);
   return { depart, etapes: liste, ordre, dmgFin: s.dmg };
@@ -133,6 +142,24 @@ function ligneSite(k, stats, arme) {
   if (nom === 'Arme') return { moyenne: ligneMoteur(k, stats, null, arme).moyenne, cc: arme.cc > 0 ? Math.min(100, arme.cc + (stats.crit || 0)) / 100 : 0 };
   if (nom === 'Poussee') return { moyenne: ligneMoteur(k, stats, null, arme).moyenne, cc: 0 };
   return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra });
+}
+// Niveau 200 (01/12/2026) : comme site/js/voie.js, chaque coup avec son % de dommages mêlée ou distance et ses dommages
+// finaux (Nébuleux en moyenne, Turquoise : finauxNiveau200, copiée sur le site) ; Glas : ses 4 lignes. Effets de l'Ébène et
+// du Domakuro, coup d'arme : pas encore affichés par le site (le build échoue si un stuff du niveau 200 en a besoin).
+function coupSite200(k, stats, melee, finaux) {
+  const [nom, extra] = k.split('|'), d = sorts[nom], dm = melee ? stats.melee || 0 : stats.dist || 0;
+  if (nom === 'Poussee') return { moyenne: degatsPoussee(stats, +extra, 200), cc: 0 };
+  if (!d || nom === 'Arme') throw new Error(`niveau 200 : coup ${k} non prévu par le site`);
+  if (d.els) {
+    const l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: d.parTF * +extra, dm, finaux }));
+    return { moyenne: l.reduce((a, x) => a + x.moyenne, 0), cc: l[0].cc };
+  }
+  return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra, dm, finaux });
+}
+function totalSite200(ordre, stats) {
+  const cc = ordre.map(([k, , m]) => coupSite200(k, stats, m === 1, 1).cc);
+  const fin = finauxNiveau200(ordre.map(([k], i) => ({ pc: cc[i], bonus: !k.startsWith('Poussee|') })), stats, 'moyenne');
+  return ordre.reduce((a, [k, , m], i) => a + coupSite200(k, stats, m === 1, fin[i]).moyenne, 0);
 }
 function totalSite(liste, ordre, stats, arme) {
   if (stats.turquoise) {
@@ -149,12 +176,14 @@ function totalSite(liste, ordre, stats, arme) {
 // Deux versions des stuffs (28/11/2026) : les stuffs publiés (avec Sakochère, site/data/voies/) et, s'ils existent, les stuffs
 // sans Sakochère (site/data/voies-sans-sako/, Terre-Feu seulement depuis le 29/11/2026), avec leurs combos. Chacune a ses
 // étapes (pas/ et pas-sans-sako/) ; index.json donne la liste des voies qui ont la version sans Sakochère (voiesSansSako).
-const DOSSIER = join(SITE, 'data', 'voies'), DOSSIER_SANS = join(SITE, 'data', 'voies-sans-sako');
+const DOSSIER = join(SITE, 'data', 'voies'), DOSSIER_SANS = join(SITE, 'data', 'voies-sans-sako'), DOSSIER_200 = join(SITE, 'data', 'voies-200');
 const listeVoies = (d) => readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, ''))
   .sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
 const voies = listeVoies(DOSSIER);
-const VERSIONS = [{ nom: '', dossier: DOSSIER, pas: 'pas' }, ...(existsSync(DOSSIER_SANS) ? [{ nom: 'sans Sakochère', dossier: DOSSIER_SANS, pas: 'pas-sans-sako' }] : [])];
-if (VERSIONS.length > 1) {
+// Niveau 200 (01/12/2026) : site/data/voies-200/ et pas-200/ ; index.json donne son résumé dans niveau200.
+const VERSIONS = [{ nom: '', dossier: DOSSIER, pas: 'pas' }, ...(existsSync(DOSSIER_SANS) ? [{ nom: 'sans Sakochère', dossier: DOSSIER_SANS, pas: 'pas-sans-sako', cle: 'sansSako' }] : []),
+  ...(existsSync(DOSSIER_200) ? [{ nom: 'niveau 200', dossier: DOSSIER_200, pas: 'pas-200', cle: 'niveau200', niveau: 200 }] : [])];
+if (existsSync(DOSSIER_SANS)) {
   const sans = listeVoies(DOSSIER_SANS);
   // Terre-Feu seulement depuis le 29/11/2026 (choix du joueur) : chaque voie sans Sakochère doit aussi être publiée avec.
   const orphelines = sans.filter((v) => !voies.includes(v));
@@ -169,15 +198,19 @@ for (const version of VERSIONS) for (const voie of voies) {
   const tag = version.nom ? `${voie} (${version.nom})` : voie;
   if (r.format !== 2) { ko(`${tag} : format ${r.format || 1} (relancer outils/publier_voies.mjs)`); continue; }
   // Format 2 : chaque stuff a ses combos et son arme.
+  const niveau = version.niveau || 199;
+  if ((r.niveau || 199) !== niveau) ko(`${tag} : niveau ${r.niveau || 199} au lieu de ${niveau}`);
   const pas = { voie, armes: r.armes, combos: {} };
   for (const st of ['offensif', 'equilibre']) {
+    if (niveau === 200) for (const e of ['ebene', 'domakuro', 'abyssal']) if (r.stuffs[st].stats[e]) ko(`${tag} ${st} : effet « ${e} » pas encore affiché par le site`);
+    if (niveau === 200 && r.armes[st]) ko(`${tag} ${st} : coup d'arme pas encore prévu au niveau 200`);
     pas.combos[st] = {};
     for (const [cle, f] of Object.entries({ ...r.combos[st], ...r.corpsACorps[st] })) {
       const variantes = [['principal', f], ...(f.verifieEnJeu ? [['verifie', f.verifieEnJeu]] : [])];
       pas.combos[st][cle] = {};
       for (const [quoi, c] of variantes) {
-        const e = etapes(cle, c, r.stuffs[st].stats, r.armes[st]);
-        const site = totalSite(e.etapes, e.ordre, r.stuffs[st].stats, r.armes[st]);
+        const e = etapes(cle, c, r.stuffs[st].stats, r.armes[st], niveau);
+        const site = niveau === 200 ? totalSite200(e.ordre, r.stuffs[st].stats) : totalSite(e.etapes, e.ordre, r.stuffs[st].stats, r.armes[st]);
         if (Math.abs(site - c.degats[st]) > 1) ko(`${tag} ${st} ${cle} ${quoi} : le site calcule ${Math.round(site)} au lieu de ${c.degats[st]}`);
         pas.combos[st][cle][quoi] = { caseMonstre: c.caseMonstre, statut: c.statut, degats: c.degats, arme: c.arme || null, paRestants: e.etapes.at(-1).pa,
           depart: e.depart, etapes: e.etapes, ordre: e.ordre };
@@ -190,10 +223,11 @@ for (const version of VERSIONS) for (const voie of voies) {
     combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...r.corpsACorps[st] })
       .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) };
   if (!version.nom) index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, ...resume });
-  else { const v = index.find((x) => x.id === voie); if (v) v.sansSako = resume; }
+  else { const v = index.find((x) => x.id === voie); if (v) v[version.cle] = resume; }
 }
 ecrire(join(SITE, 'data', 'index.json'), JSON.stringify({
   situations: SITUATIONS, score: SITUATIONS_SCORE, voies: index, voiesSansSako: index.filter((v) => v.sansSako).map((v) => v.id),
+  ...(existsSync(DOSSIER_200) ? { voiesNiveau200: index.filter((v) => v.niveau200).map((v) => v.id) } : {}),
 }, null, 1) + '\n');
 
 // ---------- Objets des stuffs (page Stuffs) ----------
@@ -310,4 +344,4 @@ for (const [chemin, contenu] of sorties) {
   else { mkdirSync(dirname(chemin), { recursive: true }); writeFileSync(chemin, contenu); console.log(`Écrit : ${chemin.slice(RACINE.length + 1)}`); }
 }
 if (erreurs || perimes) { console.log(`\n${erreurs} écart(s) de dégâts, ${perimes} fichier(s) périmé(s).`); process.exit(1); }
-console.log(`\nSite à jour : ${voies.length} voies${VERSIONS.length > 1 ? ' (avec et sans Sakochère)' : ''}, dégâts recalculés par le site identiques aux dégâts publiés.`);
+console.log(`\nSite à jour : ${voies.length} voies${VERSIONS.length > 1 ? ` (versions : ${VERSIONS.map((v) => v.nom || 'avec Sakochère').join(', ')})` : ''}, dégâts recalculés par le site identiques aux dégâts publiés.`);

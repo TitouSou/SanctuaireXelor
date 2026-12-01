@@ -17,7 +17,7 @@
 
   <section class="heros">
     <div>
-      <span class="eyebrow">Dofus 3 · Xélor niveau 199 · PvM</span>
+      <span class="eyebrow">Dofus 3 · Xélor niveaux 199 et 200 · PvM</span>
       <h1 style="margin-top:6px">Sanctuaire Xélor</h1>
       <p class="sub">Les combos les plus forts pour chaque voie élémentaire, pas à pas sur le plateau, avec leurs stuffs. Choisis ton stuff et les résistances du monstre : les dégâts se recalculent.</p>
       <p style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0"><a class="btn primaire" href="stuffs.html" style="text-decoration:none">Voir les stuffs</a><a class="btn" href="#voies" style="text-decoration:none">Voir les combos par voie</a></p>
@@ -41,6 +41,7 @@
   </section>
 
   <section id="voies">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px"><span class="eyebrow">Stuffs et combos du</span><div id="niveau"></div></div>
     <h2>Voies bi-éléments</h2>
     <div class="grille-cartes" id="bi"><p class="muted">Chargement…</p></div>
   </section>
@@ -65,20 +66,28 @@
   <p class="muted" style="font-size:13px;margin:0">Données des objets et des sorts : DofusDB. Jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin). Site fait par un joueur. Seules les images des objets viennent d'Ankama (via DofusDB) ; le plateau, les sorts et les autres visuels sont faits maison.</p>
 </div>
 <script type="module">
-import { $, nf, entete, charger, statutHTML, pastillesElements, echap, aSansSako } from './js/commun.js';
+import { $, nf, entete, charger, statutHTML, pastillesElements, echap, aSansSako, niveauChoisi, basculeNiveau } from './js/commun.js';
 entete('index.html');
 try {
   const idx = await charger('data/index.json');
-  // Moyennes des stuffs avec Sakochère ; Terre-Feu (seule voie qui a la version sans Sakochère, 29/11/2026) affiche aussi
-  // celles des stuffs sans Sakochère.
-  for (const f of ['bi', 'mono', 'multi']) {
-    $(f).innerHTML = idx.voies.filter((x) => x.famille === f).map((v) => `<a class="carte" href="voie.html?v=${v.id}">
+  let niveau = (idx.voiesNiveau200 || []).length ? niveauChoisi() : 199;
+  // Niveau 199 : moyennes des stuffs avec Sakochère ; Terre-Feu (seule voie qui a la version sans Sakochère, 29/11/2026)
+  // affiche aussi celles des stuffs sans Sakochère. Niveau 200 (01/12/2026) : moyennes des stuffs du niveau 200.
+  const cartes = () => {
+    for (const f of ['bi', 'mono', 'multi']) {
+      $(f).innerHTML = idx.voies.filter((x) => x.famille === f).map((v) => {
+        const r = niveau === 200 && v.niveau200 ? v.niveau200 : v;
+        return `<a class="carte" href="voie.html?v=${v.id}${r === v ? '' : '&n=200'}">
       <div class="titre"><b>${echap(v.nom)}</b>${pastillesElements(v.elements)}</div>
-      <div>${statutHTML(v.statut)}</div>
-      <div class="chiffres"><div><div class="k">Offensif</div><div class="v">${nf(v.moyenne.offensif)}</div></div><div><div class="k">Équilibré</div><div class="v">${nf(v.moyenne.equilibre)}</div></div></div>
-      ${aSansSako(v.id) && v.sansSako ? `<span class="muted num" style="font-size:12.5px">Sans Sakochère : Offensif ${nf(v.sansSako.moyenne.offensif)} · Équilibré ${nf(v.sansSako.moyenne.equilibre)}</span>` : ''}
-      <span class="muted num" style="font-size:12.5px">Offensif : 13 PA ${nf(v.combos.offensif.T1_13.degats)} · 23 PA ${nf(v.combos.offensif.T2_23.degats)}${Object.values(v.combos.offensif).some((c) => c.arme) ? ' · avec coup d\'arme' : ''}</span></a>`).join('');
-  }
+      <div>${statutHTML(r.statut)}${r === v ? '' : ' <span class="muted" style="font-size:12.5px">niveau 200</span>'}</div>
+      <div class="chiffres"><div><div class="k">Offensif</div><div class="v">${nf(r.moyenne.offensif)}</div></div><div><div class="k">Équilibré</div><div class="v">${nf(r.moyenne.equilibre)}</div></div></div>
+      ${r === v && aSansSako(v.id) && v.sansSako ? `<span class="muted num" style="font-size:12.5px">Sans Sakochère : Offensif ${nf(v.sansSako.moyenne.offensif)} · Équilibré ${nf(v.sansSako.moyenne.equilibre)}</span>` : ''}
+      <span class="muted num" style="font-size:12.5px">Offensif : 13 PA ${nf(r.combos.offensif.T1_13.degats)} · 23 PA ${nf(r.combos.offensif.T2_23.degats)}${Object.values(r.combos.offensif).some((c) => c.arme) ? ' · avec coup d\'arme' : ''}</span></a>`;
+      }).join('');
+    }
+  };
+  if ((idx.voiesNiveau200 || []).length) basculeNiveau($('niveau'), niveau, (n) => { niveau = n; cartes(); });
+  cartes();
 } catch (e) { $('bi').innerHTML = `<p class="muted">${echap(e.message)}</p>`; }
 </script>
 </body>

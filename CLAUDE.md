@@ -13,7 +13,7 @@ Ce fichier est le point d'entrée. Lis aussi, avant de coder :
 
 ## Le joueur
 
-- Le propriétaire du site joue un Xélor niveau **199**, serveur Pionnier, monocompte, en PvM. Le niveau 200 sera ajouté plus tard.
+- Le propriétaire du site joue un Xélor niveau **199**, serveur Pionnier, monocompte, en PvM. **Depuis le 01/12/2026, le site montre aussi les stuffs et combos de l'arrivée au niveau 200** (bascule « Niveau 199 / Niveau 200 » sur l'accueil, la page Stuffs et les pages de voie, 199 par défaut ; choix du cas du Dofus Nébuleux sur les pages de voie ; règles dans `docs/MECANIQUES.md` et `docs/ROADMAP.md`). Les règles ci-dessous sont celles du niveau 199.
 - C'est lui qui **valide chaque combo en jeu**. Il teste toujours avec son propre stuff : il vérifie que l'enchaînement est réalisable et le plus fort pour la voie, pas les chiffres exacts.
 - Il est sur **Windows** et connaît Claude Code.
 - Écris l'interface et les messages en **français**.
@@ -35,7 +35,7 @@ Ce fichier est le point d'entrée. Lis aussi, avant de coder :
 | Visuel | On garde le style du prototype : horlogerie, laiton, plateau en **vue Dofus** (losanges à 45°) avec option vue plate, pas à pas. **Aucun visuel ni icône d'Ankama** : uniquement des visuels faits maison. **Exception décidée le 20/11/2026** : la page Stuffs et la liste du stuff des pages de voie affichent les **sprites officiels des objets** (56 px sur la page Stuffs, 28 px sur les pages de voie ; case vide en pointillés laiton si l'image ne se charge pas). **Option retenue par le joueur (20/11/2026) : site public avec crédits Ankama**, comme les sites de fans existants (Dofusbook, Solomonk, Xixou). Mention en pied de **toutes les pages** (`CREDITS` dans `site/js/commun.js`) : « Sanctuaire Xélor est un site de fan non officiel, sans lien avec Ankama Games. Dofus, ses noms et ses visuels, dont les images des objets, sont la propriété d'Ankama Games. Images et données des objets : DofusDB. Site sans but commercial (ni publicité ni dons) ; les visuels seront retirés si Ankama le demande. » Aucun but commercial, pas d'imitation d'un site officiel. Les CGU de Dofus tolèrent les sites de fans à la discrétion d'Ankama, ce n'est pas un droit. Les images sont **chargées depuis DofusDB** (champ `img` des objets, par exemple `https://api.dofusdb.fr/img/items/16349.png`), jamais copiées dans le dépôt. Le plateau, les sorts et le reste du site restent faits maison |
 | Hébergement | GitHub Pages, site statique. Les calculs lourds sont faits à l'avance (build) et publiés en JSON |
 | Mises à jour du jeu | Un script récupère les données DofusDB, **montre les différences**, et **le joueur décide** s'il les applique (voir `data/README.md`) |
-| Plus tard | Contributions de visiteurs ; saisie de son propre stuff ; placement libre du monstre avec recherche en direct ; simulateur libre des sorts Xélor ; niveau 200 (Glas) ; PvP éventuel |
+| Plus tard | Contributions de visiteurs ; saisie de son propre stuff ; placement libre du monstre avec recherche en direct ; simulateur libre des sorts Xélor ; niveau 200 : coup d'arme, stuffs à 5 PM, page des dégâts des sorts ; PvP éventuel |
 
 ## Règles de calcul (tests de non-régression : ne pas les modifier sans accord)
 

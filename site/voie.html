@@ -40,7 +40,9 @@
         <button data-stuff="offensif">Offensif</button>
         <button data-stuff="equilibre">Équilibré</button>
       </div>
+      <div id="niveau"></div>
       <div id="sako"></div>
+      <div id="nebuleux" hidden></div>
       <span class="muted num" style="font-size:12.5px" id="resumeStuff"></span>
     </div>
     <div id="resist"></div>
@@ -106,7 +108,7 @@
       <h2>Hypothèses du calcul</h2>
       <ul>
         <li>Dégâts moyens, crits compris : (1 − chance de crit) × coup normal + chance de crit × coup critique.</li>
-        <li>Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 199 (pas de Glas).</li>
+        <li id="hypNiveau">Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 199 (pas de Glas).</li>
         <li>Résistances du monstre : la fixe est retirée d'abord, puis le % s'applique, sur le coup normal et sur le critique.</li>
         <li>Chaque sort qui fait échanger deux entités génère un Téléfrag et rend 2 PA, une fois par sort et par tour.</li>
         <li>Statut « simulé » : calculé par le moteur, pas encore testé en jeu. « Vérifié en jeu » : testé par le joueur.</li>

@@ -9,6 +9,10 @@
 // Usage :  node outils/publier_voies.mjs [--cible <dossier>]
 //          node outils/publier_voies.mjs --sans-sako   (28/11/2026) : stuffs sans Sakochère, de outils/resultats/voies-sans-sako/
 //          vers site/data/voies-sans-sako/ (mêmes règles, combos Terre-Feu vérifiés en jeu compris).
+//          node outils/publier_voies.mjs --niveau 200   (01/12/2026) : stuffs et combos du niveau 200, de
+//          outils/resultats/voies-200/ vers site/data/voies-200/. Tous « simulés » : les combos Terre-Feu vérifiés en jeu
+//          sont ceux du niveau 199 (sans Glas), ils ne sont pas comparés ici. Le jeu « avec l'Abyssal » n'est pas publié
+//          (aucun stuff ne porte l'Abyssal ; le script s'arrête si l'un d'eux le porte).
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,7 +23,9 @@ import { SP } from '../moteur/sorts.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const iC = process.argv.indexOf('--cible'); // --cible <dossier> : publier ailleurs (essais)
-const SANS_SAKO = process.argv.includes('--sans-sako'), NOM_DOSSIER = SANS_SAKO ? 'voies-sans-sako' : 'voies';
+const SANS_SAKO = process.argv.includes('--sans-sako'), iN = process.argv.indexOf('--niveau'), NIVEAU = iN > 0 ? +process.argv[iN + 1] : 199;
+if (![199, 200].includes(NIVEAU) || (SANS_SAKO && NIVEAU === 200)) { console.error('--niveau 199 ou 200 (sans --sans-sako au niveau 200)'); process.exit(1); }
+const NOM_DOSSIER = SANS_SAKO ? 'voies-sans-sako' : NIVEAU === 200 ? 'voies-200' : 'voies';
 const SOURCE = join(HERE, 'resultats', NOM_DOSSIER), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', NOM_DOSSIER);
 mkdirSync(CIBLE, { recursive: true });
 const PROFILS = ['offensif', 'equilibre'];
@@ -51,8 +57,13 @@ function versFormat2(r) {
 for (const f of readdirSync(SOURCE).filter((x) => x.endsWith('.json'))) {
   const r = versFormat2(JSON.parse(readFileSync(join(SOURCE, f), 'utf8')));
   delete r.avantArme; // état d'avant le coup d'arme : gardé dans outils/resultats seulement
+  if (NIVEAU === 200) {
+    for (const p of PROFILS) if (r.stuffs[p].stats.abyssal) throw new Error(`${r.voie} ${p} : stuff avec l'Abyssal, son jeu de combos n'est pas encore publié`);
+    delete r.variantesAbyssal; delete r.combosAbyssal; delete r.historique;
+    r.niveau = 200;
+  }
   for (const p of PROFILS) for (const g of ['combos', 'corpsACorps']) for (const f2 of Object.values(r[g][p])) { f2.statut = 'simulé'; delete f2.verifieEnJeu; }
-  if (r.voie === 'terre-feu') {
+  if (r.voie === 'terre-feu' && NIVEAU === 199) {
     // Un seul jeu de variantes par stuff : on compare des jeux entiers. Les 4 combos T1 / T2 du pilote remplacent les
     // combos vérifiés seulement si leur moyenne fait mieux ; le corps à corps du pilote remplace le combo vérifié s'il
     // fait mieux et reste dans le jeu de variantes publié.

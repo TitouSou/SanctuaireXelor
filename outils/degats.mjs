@@ -86,7 +86,7 @@ export const ANCIENS_COMBOS = {
 };
 
 // La formule est partagée avec le moteur de combat : moteur/formule.mjs.
-import { degatsLigne, CARAC, DO, TURQUOISE, multiplicateursTurquoise } from '../moteur/formule.mjs';
+import { degatsLigne, CARAC, DO, TURQUOISE, multiplicateursTurquoise, NEBULEUX, finauxNiveau200 } from '../moteur/formule.mjs';
 export { CARAC, DO };
 
 // s : stats finales { fo, int, cha, agi, pui, doT, doF, doE, doA, doN, crit, doCrit, sorts, dist, melee }
@@ -149,7 +149,7 @@ export function comboOrdonne(sequence, s, resist = null, arme = null) {
 //    l'élément, sans critique ni multiplicateur, puis résistances (une fois par combo, relance de 2 tours) ;
 //  - chaque coup reçoit son % de dommages mêlée ou distance (au lieu de la moyenne des deux, règle 8).
 // Les dégâts déclenchés (explosion du Sablier, poison de l'Aiguille, poussée) ne sont pas des attaques pour l'Ébène.
-export const NEBULEUX = { impair: 0.20, pair: -0.10, moyenne: 0.05, aucun: 0 };
+export { NEBULEUX }; // défini dans moteur/formule.mjs (copié sur le site, 01/12/2026)
 export const EFFETS_200 = { domakuro: 16, ebeneParCumul: 2, ebeneCumulsMax: 5, poisonEbene: 16 };
 const SITUATIONS_T2 = new Set(['T2_22', 'T2_23', 'CAC_T2']);
 const DECLENCHES = new Set(['Poussee', 'SablierBoom', 'Aiguille']);
@@ -192,14 +192,13 @@ export function combo200(c, s, { resist = null, arme = null, situation = null } 
   if (!c.sequence) throw new Error("Niveau 200 : il faut l'ordre des coups du combo (sequence)");
   const seq = c.sequence, mel = c.melee || seq.map(() => 0);
   const st = s.domakuro && SITUATIONS_T2.has(situation) ? avecDommages(s, EFFETS_200.domakuro) : s;
-  const neb = s.nebuleux ? (NEBULEUX[s.nebuleuxCas || 'moyenne'] ?? NEBULEUX.moyenne) : 0;
-  const turq = s.turquoise ? multiplicateursTurquoise(seq.map((k) => ({ pc: probaCritique(k, st, arme), bonus: !k.startsWith('Poussee|') }))) : null;
+  const fin = finauxNiveau200(seq.map((k) => ({ pc: probaCritique(k, st, arme), bonus: !k.startsWith('Poussee|') })), s, s.nebuleuxCas || 'moyenne');
   const max = EFFETS_200.ebeneParCumul * EFFETS_200.ebeneCumulsMax;
   let bm = 0, bd = 0, aMelee = false, aDist = false, pret = false, pose = false, total = 0;
   seq.forEach((k, i) => {
     const melee = mel[i] === 1;
     const s2 = s.ebene ? { ...st, melee: (st.melee || 0) + bm, dist: (st.dist || 0) + bd } : st;
-    total += coup200(k, s2, { resist, arme, melee, finaux: 1 + neb + (turq && !k.startsWith('Poussee|') ? turq[i] - 1 : 0) });
+    total += coup200(k, s2, { resist, arme, melee, finaux: fin[i] });
     if (!s.ebene || !estAttaque(k)) return;
     if (pret && !pose) { total += poisonEbene(k, st, resist, arme); pose = true; }
     if (melee) { bd = Math.min(max, bd + EFFETS_200.ebeneParCumul); aMelee = true; } else { bm = Math.min(max, bm + EFFETS_200.ebeneParCumul); aDist = true; }

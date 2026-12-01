@@ -225,6 +225,96 @@
       }
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-29",
+    "moyenne": {
+     "offensif": 7548,
+     "equilibre": 7388
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 6041,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 6041,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8933,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9176,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 6062,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 9013,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5934,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5934,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8719,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8964,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 6007,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8876,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   },
   {
@@ -320,6 +410,96 @@
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Serpe Aigrie"
+     }
+    }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7338,
+     "equilibre": 7338
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 6025,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5769,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8636,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8921,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 6007,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8514,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 6025,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5769,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8636,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8921,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 6007,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8514,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
      }
     }
    }
@@ -419,6 +599,96 @@
       "arme": "Katana de Spiritueur"
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7323,
+     "equilibre": 7323
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5933,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5676,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8708,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8975,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5675,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8725,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5933,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5676,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8708,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8975,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5675,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8725,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   },
   {
@@ -514,6 +784,96 @@
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
+     }
+    }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7257,
+     "equilibre": 7137
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5885,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5885,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8466,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8792,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5853,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8574,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5769,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5769,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8380,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8631,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5740,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8481,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
      }
     }
    }
@@ -613,6 +973,96 @@
       "arme": "Canne Harr"
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7619,
+     "equilibre": 7487
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 6106,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 6106,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8995,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9270,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 6067,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 9090,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 6002,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 6002,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8837,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9106,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5990,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8956,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   },
   {
@@ -708,6 +1158,96 @@
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
+     }
+    }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7040,
+     "equilibre": 7040
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5854,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5828,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8092,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8384,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5702,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8317,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5854,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5828,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8092,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8384,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5702,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8317,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
      }
     }
    }
@@ -806,6 +1346,96 @@
       "arme": "Serpe Aigrie"
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7306,
+     "equilibre": 7306
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5833,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5502,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8854,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9037,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5626,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8684,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5833,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5502,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8854,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9037,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5626,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8684,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   },
   {
@@ -900,6 +1530,96 @@
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
+     }
+    }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7315,
+     "equilibre": 7233
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5656,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5814,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8832,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8957,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5817,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 9221,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5696,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5506,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8706,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 9025,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5509,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8618,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
      }
     }
    }
@@ -998,6 +1718,96 @@
       "arme": "Tonfas de Barbéryl"
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7308,
+     "equilibre": 7308
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5994,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5884,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8612,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8741,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5868,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8515,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5994,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5884,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8612,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8741,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5868,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8515,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   },
   {
@@ -1092,6 +1902,96 @@
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
+     }
+    }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7018,
+     "equilibre": 6895
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5689,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5666,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8299,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8419,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5667,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8412,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5595,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5562,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8158,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8265,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5562,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8247,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
      }
     }
    }
@@ -1193,10 +2093,113 @@
       "arme": "Katana de Spiritueur"
      }
     }
+   },
+   "niveau200": {
+    "statut": "simulé",
+    "date": "2026-11-30",
+    "moyenne": {
+     "offensif": 7196,
+     "equilibre": 7196
+    },
+    "pm": {
+     "offensif": 6,
+     "equilibre": 6
+    },
+    "combos": {
+     "offensif": {
+      "T1_13": {
+       "degats": 5917,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5922,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8306,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8637,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5688,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8430,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     },
+     "equilibre": {
+      "T1_13": {
+       "degats": 5917,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T1_12": {
+       "degats": 5922,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_22": {
+       "degats": 8306,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "T2_23": {
+       "degats": 8637,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T1": {
+       "degats": 5688,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      },
+      "CAC_T2": {
+       "degats": 8430,
+       "statut": "simulé",
+       "aVerifie": false,
+       "arme": null
+      }
+     }
+    }
    }
   }
  ],
  "voiesSansSako": [
   "terre-feu"
+ ],
+ "voiesNiveau200": [
+  "terre-feu",
+  "terre-eau",
+  "terre-air",
+  "feu-eau",
+  "feu-air",
+  "eau-air",
+  "terre",
+  "feu",
+  "eau",
+  "air",
+  "multi"
  ]
 }

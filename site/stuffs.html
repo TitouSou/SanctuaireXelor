@@ -15,7 +15,7 @@
 <div class="wrap">
   <header id="entete"></header>
   <section>
-    <span class="eyebrow">Niveau 199 · jets max · parchemins 100</span>
+    <span class="eyebrow" id="surTitre">Niveau 199 · jets max · parchemins 100</span>
     <h1 style="margin-top:4px">Stuffs</h1>
     <p class="sub">Pour chaque voie, deux stuffs : l'<b>Offensif</b> fait le plus de dégâts sur les combos de la voie ; l'<b>Équilibré</b> garde au moins 3 500 PV, aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre), en perdant le moins de dégâts possible.</p>
   </section>
@@ -34,6 +34,11 @@
         </div>
       </div>
       <p class="muted" id="profilTexte" style="margin:0;max-width:52ch;font-size:14px;align-self:flex-end"></p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <span class="eyebrow">Niveau</span>
+      <div id="niveau"></div>
+      <p class="muted" style="margin:0;max-width:70ch;font-size:13.5px">Niveau 200 (01/12/2026) : stuffs de l'arrivée au niveau 200, avec le Glas et les effets des Dofus. Combos simulés, pas encore testés en jeu ; pas encore de coup d'arme.</p>
     </div>
     <div id="texteSako" style="display:flex;flex-direction:column;gap:8px">
       <span class="eyebrow">Version</span>
@@ -79,6 +84,7 @@
         <li>Mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni). Depuis le 28/11/2026, aucun malus de résistance distance ou mêlée : Pugiliste, Impétueux, Barbare et Ciseaux du Destin sont bannis aussi.</li>
         <li>Version « sans Sakochère » (28/11/2026, Terre-Feu seulement) : en plus, ni Sakochère, ni Kwaltess, Kougnard, Monture du Vénérable ; montures autorisées dans la case du familier. Même règle des 5 PM, par rapport au meilleur stuff à 6 PM sans Sakochère.</li>
         <li>Trophées à condition autorisés si une seule panoplie a un bonus actif.</li>
+        <li id="regles200" hidden>Niveau 200 (01/12/2026) : PV = 1 050 + 100 + Vitalité du stuff, 995 points de caractéristiques. Objets légendaires interdits, ainsi que Dolmanax, Vulbis, Argenté Scintillant, Sylvestre et Tacheté ; Dofus des Glaces, montures, montiliers, Sakochère et prysmaradites (caractéristiques permanentes seulement) autorisés ; un seul trophée à malus de résistance % (Arcaniste, Pugiliste, Impétueux, Barbare) par stuff. Effets des Dofus comptés : Turquoise, et Nébuleux à +5 % (moyenne d'un tour impair à +20 % et d'un tour pair à −10 %). Chaque coup reçoit son % de dommages mêlée ou distance. Mêmes repères pour l'Équilibré qu'au niveau 199.</li>
         <li>Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 PV est un repère, pas une limite), aucune résistance % négative, au moins 20 % de résistance moyenne sur les cinq éléments (viser 20 à 30 %).</li>
         <li>Dégâts : moyenne des 4 combos de la voie (12, 13, 22 et 23 PA), crits compris, sur un monstre sans résistance. Effet du Dofus Turquoise estimé : +1 % de dommages finaux par coup critique déjà porté dans le combo (10 au plus), en partant de 0 à chaque combo.</li>
       </ul>

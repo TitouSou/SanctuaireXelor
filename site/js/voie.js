@@ -2,10 +2,11 @@
 // Les étapes viennent de site/data/pas/<voie>.json (rejouées par le moteur au build) ; seuls les dégâts sont
 // recalculés ici, avec la formule du moteur (js/formule.mjs).
 import { $, nf, echap, entete, lire, garder, charger, statutHTML, ligne, panneauResist, pastillesElements, COULEUR_EL, NOM_EL, spriteObjet, activerInfobulles,
-  versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako } from './commun.js';
+  versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau,
+  CAS_NEBULEUX, casNebuleux } from './commun.js';
 import { creerPlateau } from './plateau.js';
 import { hauteurFixe, clavierLecteur } from './lecteur.js';
-import { multiplicateursTurquoise } from './formule.mjs';
+import { multiplicateursTurquoise, finauxNiveau200 } from './formule.mjs';
 
 entete('');
 const COURT = { T1_13: '13 PA', T1_12: '12 PA', T2_22: '22 PA', T2_23: '23 PA', CAC_T1: 'Corps à corps · 12 PA', CAC_T2: 'Corps à corps · 22 PA' };
@@ -19,26 +20,31 @@ const TEXTE_SITUATION = {
 };
 const FAMILLE = { bi: 'Voie bi-élément', mono: 'Voie mono-élément', multi: 'Voie multi-élément (4 éléments)' };
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
-  arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier', dofus1: 'Dofus', dofus2: 'Dofus', dofus3: 'Dofus', dofus4: 'Dofus', dofus5: 'Dofus', dofus6: 'Dofus' };
+  arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier', prysmaradite: 'Prysmaradite', dofus1: 'Dofus', dofus2: 'Dofus', dofus3: 'Dofus', dofus4: 'Dofus', dofus5: 'Dofus', dofus6: 'Dofus' };
 const CARAC = { fo: 'Force', int: 'Intelligence', cha: 'Chance', agi: 'Agilité' };
 const P = (p) => (p ? `(${p[0]},${p[1]})` : '—');
 
 const params = new URLSearchParams(location.search);
 const idVoie = params.get('v') || 'terre-feu';
 let etat = { situation: params.get('s') || 'T1_13', version: params.get('c') || 'principal', stuff: lire('stuff', 'offensif'), i: 0 };
-let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie);
+let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie), niveau = niveauChoisi(), nebuleux = casNebuleux();
+// Données affichées : niveau 200 (01/12/2026), sinon stuffs avec ou sans Sakochère.
+const version = () => versionDonnees(idVoie, niveau, sako);
+const chargerVoie = () => Promise.all([charger(`${dossierVoies(version())}/${idVoie}.json`), charger(`${dossierPas(version())}/${idVoie}.json`)]);
 
 async function init() {
+  let idx;
   try {
     let SD;
-    [V, PAS, SD] = await Promise.all([charger(`${dossierVoies(sako)}/${idVoie}.json`), charger(`${dossierPas(sako)}/${idVoie}.json`), charger('data/sorts.json')]);
+    idx = await charger('data/index.json');
+    if (niveau === 200 && !(idx.voiesNiveau200 || []).includes(idVoie)) niveau = 199;
+    [[V, PAS], SD] = await Promise.all([chargerVoie(), charger('data/sorts.json')]);
     SORTS = SD.sorts; AUTRES = SD.autres;
   } catch (e) {
     $('titre').textContent = 'Voie introuvable';
     $('sousTitre').innerHTML = `${echap(e.message)}. <a href="index.html">Retour à l'accueil</a>.`;
     return;
   }
-  const idx = await charger('data/index.json');
   // Sprites des objets du stuff (site/data/objets.json) : la page marche sans, avec des cases vides.
   OBJETS = (await charger('data/objets.json').catch(() => ({ objets: {} }))).objets;
   activerInfobulles(OBJETS);
@@ -48,12 +54,9 @@ async function init() {
   $('titre').textContent = info.nom;
   $('elements').innerHTML = pastillesElements(V.elements);
   majEntete();
-  // Stuffs avec ou sans Sakochère (28/11/2026 ; Terre-Feu seulement depuis le 29/11/2026) : chaque stuff a ses combos.
-  basculeSako($('sako'), sako, async (v) => {
-    sako = v;
-    [V, PAS] = await Promise.all([charger(`${dossierVoies(sako)}/${idVoie}.json`), charger(`${dossierPas(sako)}/${idVoie}.json`)]);
-    etat.i = 0; majEntete(); changerCombo(); majStuff();
-  }, idVoie);
+  // Niveau 199 / 200 (01/12/2026) : chaque niveau a ses stuffs et ses combos.
+  if ((idx.voiesNiveau200 || []).includes(idVoie)) basculeNiveau($('niveau'), niveau, (n) => { niveau = n; recharger(); });
+  majReglages();
   if (!['offensif', 'equilibre'].includes(etat.stuff)) etat.stuff = 'offensif';
   if (!PAS.combos[etat.stuff][etat.situation]) etat.situation = 'T1_13';
   $('situations').innerHTML = Object.keys(COURT).filter((k) => PAS.combos[etat.stuff][k]).map((k) => `<button data-s="${k}">${COURT[k]}</button>`).join('') +
@@ -71,9 +74,30 @@ async function init() {
   changerCombo();
   majStuff();
 }
+async function recharger() {
+  [V, PAS] = await chargerVoie();
+  etat.i = 0; majEntete(); majReglages(); changerCombo(); majStuff();
+}
 function majEntete() {
   $('statutVoie').innerHTML = statutHTML(V.statut);
-  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. Chaque stuff a ses propres combos.${aSansSako(idVoie) ? ` Stuffs ${texteSako(sako)}.` : ''} Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance.`;
+  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. ${niveau === 200 ? 'Niveau 200 : Glas et effets des Dofus comptés. ' : ''}Chaque stuff a ses propres combos.${niveau === 199 && aSansSako(idVoie) ? ` Stuffs ${texteSako(sako)}.` : ''} Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance${niveau === 200 ? ', Dofus Nébuleux compté en moyenne (+5 %) dans les stuffs qui le portent' : ''}.`;
+  $('hypNiveau').textContent = niveau === 200
+    ? 'Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 200 : Glas, objets légendaires interdits. Effets des Dofus Turquoise et Nébuleux comptés en dommages finaux (additionnés, avant les résistances) ; chaque coup reçoit son % de dommages mêlée ou distance. Pas encore de coup d\'arme au niveau 200.'
+    : 'Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 199 (pas de Glas).';
+}
+// Bascule Sakochère (niveau 199, Terre-Feu seulement) et choix du cas du Dofus Nébuleux (niveau 200).
+function majReglages() {
+  if (niveau === 200) { $('sako').hidden = true; $('sako').innerHTML = ''; }
+  else basculeSako($('sako'), sako, (v) => { sako = v; recharger(); }, idVoie);
+  majNebuleux();
+}
+function majNebuleux() {
+  const c = $('nebuleux'), montre = niveau === 200 && !!V.stuffs[etat.stuff]?.stats.nebuleux;
+  c.hidden = !montre;
+  if (!montre) { c.innerHTML = ''; return; }
+  c.innerHTML = `<div class="bascule petite" role="group" aria-label="Dofus Nébuleux"><span class="muted" style="font-size:12px;align-self:center;padding:0 6px">Nébuleux</span>${Object.entries(CAS_NEBULEUX)
+    .map(([k, t]) => `<button data-neb="${k}" aria-pressed="${k === nebuleux}">${t}</button>`).join('')}</div>`;
+  c.querySelectorAll('[data-neb]').forEach((b) => b.addEventListener('click', () => { nebuleux = b.dataset.neb; garder('nebuleux', nebuleux); majNebuleux(); majDegats(); }));
 }
 const nomAutre = (s) => AUTRES[s] || s;
 const nomSort = (s) => SORTS[s]?.nom || nomAutre(s);
@@ -84,7 +108,26 @@ function arme() { return PAS.armes[etat.stuff]; }
 // Dégâts de chaque étape d'un combo : somme de ses lignes, avec le stuff (et son arme) et les résistances choisis.
 // Dofus Turquoise (stats.turquoise) : chaque coup reçoit +1 % par critique des coups précédents du combo (10 au plus),
 // en moyenne, dans l'ordre des coups (cb.ordre, rejoué par le moteur au build) ; même règle que le moteur (js/formule.mjs).
+// Niveau 200 (01/12/2026) : coup par coup (cb.ordre : [ligne, étape, mêlée]), avec le % de dommages mêlée ou distance du
+// coup et les dommages finaux (Nébuleux selon le cas choisi, Turquoise ; finauxNiveau200 de js/formule.mjs, comme le
+// moteur). Le détail donne chaque ligne sans effet des Dofus, puis la part du Nébuleux et celle du Turquoise.
+function degatsCombo200(cb) {
+  const s = stats(), A = arme();
+  const res = cb.etapes.map(() => ({ total: 0, detail: [], turquoise: 0, nebuleux: 0 }));
+  const dm = (m) => (m === 1 ? s.melee || 0 : s.dist || 0);
+  const base = cb.ordre.map(([k, , m]) => ligne(SORTS, k, s, resist, A, { dm: dm(m), finaux: 1 }));
+  const coups = cb.ordre.map(([k], j) => ({ pc: base[j].cc, bonus: !k.startsWith('Poussee|') }));
+  const finN = finauxNiveau200(coups, { ...s, turquoise: 0 }, nebuleux), finT = finauxNiveau200(coups, s, nebuleux);
+  cb.ordre.forEach(([k, i, m], j) => {
+    const avecN = ligne(SORTS, k, s, resist, A, { dm: dm(m), finaux: finN[j] }).moyenne, tout = ligne(SORTS, k, s, resist, A, { dm: dm(m), finaux: finT[j] }).moyenne;
+    const r = res[i], d = r.detail.find((x) => x.cle === k && x.melee === m);
+    if (d) d.nb++; else r.detail.push({ cle: k, nb: 1, melee: m, ...base[j] });
+    r.total += tout; r.nebuleux += avecN - base[j].moyenne; r.turquoise += tout - avecN;
+  });
+  return res;
+}
 function degatsCombo(cb) {
+  if (niveau === 200) return degatsCombo200(cb);
   const s = stats(), A = arme();
   const res = cb.etapes.map((e) => {
     const detail = Object.entries(e.lignes || {}).map(([k, nb]) => ({ cle: k, nb, ...ligne(SORTS, k, s, resist, A) }));
@@ -105,7 +148,9 @@ function changerCombo() {
   if (!c[etat.version]) etat.version = 'principal';
   combo = c[etat.version];
   const url = new URL(location.href);
-  url.searchParams.set('v', idVoie); url.searchParams.set('s', etat.situation); if (aSansSako(idVoie)) url.searchParams.set('k', sako);
+  url.searchParams.set('v', idVoie); url.searchParams.set('s', etat.situation);
+  if (niveau === 199 && aSansSako(idVoie)) url.searchParams.set('k', sako); else url.searchParams.delete('k');
+  if (niveau === 200) url.searchParams.set('n', '200'); else url.searchParams.delete('n');
   if (etat.version === 'verifie') url.searchParams.set('c', 'verifie'); else url.searchParams.delete('c');
   history.replaceState(null, '', url);
   $('situations').querySelectorAll('[data-s]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === etat.situation)));
@@ -124,7 +169,7 @@ function majStuff() {
   document.querySelectorAll('[data-stuff]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stuff === etat.stuff)));
   const st = V.stuffs[etat.stuff], s = st.stats;
   $('resumeStuff').textContent = `${nf(st.pv)} PV · ${st.pa} PA / ${st.pm} PM${st.pm === 5 ? ' (stuff à 5 PM)' : ''} · PO ${st.po >= 0 ? '+' : ''}${st.po} · ${s.crit} % crit · ${s.doCrit} Do crit`;
-  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
+  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${niveau === 200 ? ' · niveau 200' : aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
   $('objets').innerHTML = Object.entries(st.objets).filter(([, v]) => v).map(([k, v]) => `<li style="display:contents"><span class="slot">${SLOT[k] || k}</span><span class="obj"${OBJETS[v] ? ` data-objet="${echap(v)}" tabindex="0"` : ""}>${spriteObjet(OBJETS[v]?.img, 28)}<span>${echap(v)}</span></span></li>`).join('');
   $('variantes').innerHTML = Object.entries(V.variantes[etat.stuff]).sort((a, b) => +a[0].slice(1) - +b[0].slice(1))
     .map(([p, s]) => `<li><b>${echap(SORTS[s]?.nom || nomAutre(s))}</b> <span class="muted">(paire ${p.slice(1)})</span></li>`).join('');
@@ -138,11 +183,13 @@ function majStuff() {
     `<li><b>Panoplies :</b> ${echap(st.panoplies.join(', ') || 'aucune')}</li>`,
     `<li><b>Caractéristiques :</b> Force ${nf(s.fo)}, Intelligence ${nf(s.int)}, Chance ${nf(s.cha)}, Agilité ${nf(s.agi)}, Puissance ${s.pui}</li>`,
     `<li><b>Dommages :</b> Terre ${s.doT}, Feu ${s.doF}, Eau ${s.doE}, Air ${s.doA}, Neutre ${s.doN} ; ${s.crit} % de crit, ${s.doCrit} Do crit, +${s.sorts} % aux sorts${s.armes ? `, +${s.armes} % aux armes` : ''}</li>`,
-    `<li><b>Coup d'arme :</b> ${texteArme}</li>`,
+    `<li><b>Coup d'arme :</b> ${niveau === 200 ? "pas encore modélisé au niveau 200" : texteArme}</li>`,
+    niveau === 200 ? `<li><b>Effets des Dofus comptés :</b> ${[s.turquoise ? 'Turquoise (+1 % de dommages finaux par critique des coups précédents du combo, 10 au plus)' : '', s.nebuleux ? `Nébuleux (${CAS_NEBULEUX[nebuleux].toLowerCase()})` : ''].filter(Boolean).join(' ; ') || 'aucun'} ; % de dommages distance ${s.dist || 0}, mêlée ${s.melee || 0}, appliqués coup par coup</li>` : '',
     st.resistancesPct ? `<li><b>Résistances % :</b> Terre ${st.resistancesPct.terre}, Feu ${st.resistancesPct.feu}, Eau ${st.resistancesPct.eau}, Air ${st.resistancesPct.air}, Neutre ${st.resistancesPct.neutre} (moyenne ${String(st.resistancesPct.moyenne).replace('.', ',')} %)</li>` : '',
     st.ecartElements && st.ecartElements.includes('/') ? `<li><b>Équilibre :</b> ${echap(st.ecartElements)}</li>` : '',
     `<li><b>Contrainte :</b> ${etat.stuff === 'equilibre' ? 'au moins 3 500 PV, aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible' : 'le plus de dégâts possible'}</li>`,
   ].join('');
+  majNebuleux();
   majDegats();
 }
 
@@ -178,6 +225,7 @@ const elementEtape = (e) => {
   const nom = cles[0].split('|')[0];
   if (nom === 'Arme') { const el = arme().effets.find((x) => x.type === 'degats').el; return ['Arme', COULEUR_EL[el] || 'var(--neutre)']; }
   const el = SORTS[nom]?.el || 'N';
+  if (SORTS[nom]?.els) return ['Quatre éléments', 'var(--brass)']; // Glas (niveau 200)
   return [NOM_EL[el], COULEUR_EL[el]];
 };
 
@@ -255,7 +303,7 @@ function remplirInfo(i) {
   $('pips').innerHTML = Array.from({ length: max }, (_, k) => `<span class="pip${k < garde ? ' on' : k < garde + gain ? ' gain' : ''}"></span>`).join('');
   $('paLigne').textContent = !e ? `${cur.pa} PA au départ` : e.type === 'marche' ? `${cur.pa} PA · ${avant.pm} → ${cur.pm} PM` : `${paAvant} PA → ${cur.pa} PA   (−${cout}${gain ? ` puis +${gain}` : ''})`;
   // Dégâts
-  const d = e ? DEG[i - 1] : { total: 0, detail: [], turquoise: 0 };
+  const d = e ? DEG[i - 1] : { total: 0, detail: [], turquoise: 0, nebuleux: 0 };
   $('dmg').textContent = d.total ? `+${nf(d.total)}` : '0';
   $('dmg').style.color = d.total ? coul : 'var(--muted)';
   const boom = d.detail.find((x) => x.cle === 'SablierBoom|0');
@@ -265,7 +313,8 @@ function remplirInfo(i) {
   const pose = [combo.depart, ...combo.etapes.slice(0, i)].some((x) => x.sab !== null);
   $('sab').textContent = cur.sab === null ? (pose ? 'explosé' : 'pas posé') : `${cur.sab}/2 consommé${cur.sab > 1 ? 's' : ''}`;
   $('sabS').textContent = cur.aig ? 'monstre en état Aiguille' : ' ';
-  $('detail').innerHTML = d.detail.map((x) => `<span>${echap(x.nom)}${x.extra ? ` (+${x.extra} de base)` : ''}${x.nb > 1 ? ` ×${x.nb}` : ''} · normal ${nf(x.normal)} · critique ${nf(x.crit)} · moyenne ${nf(x.moyenne)} · ${Math.round(x.cc * 100)} % crit</span>`).join('')
+  $('detail').innerHTML = d.detail.map((x) => `<span>${echap(x.nom)}${x.extra ? ` (+${x.extra} de base${SORTS[x.cle.split('|')[0]]?.els ? ' par ligne' : ''})` : ''}${x.nb > 1 ? ` ×${x.nb}` : ''}${x.melee === undefined ? '' : x.melee === 1 ? ' · mêlée' : ' · distance'} · normal ${nf(x.normal)} · critique ${nf(x.crit)} · moyenne ${nf(x.moyenne)} · ${Math.round(x.cc * 100)} % crit</span>`).join('')
+    + (Math.abs(d.nebuleux || 0) >= 0.5 ? `<span>Dofus Nébuleux · ${d.nebuleux > 0 ? '+' : '−'}${nf(Math.abs(d.nebuleux))} (${echap(CAS_NEBULEUX[nebuleux].toLowerCase())})</span>` : '')
     + (d.turquoise >= 0.5 ? `<span>Dofus Turquoise · +${nf(d.turquoise)} en moyenne (+1 % de dommages finaux par critique des coups précédents du combo)</span>` : '');
   const cum = DEG.slice(0, i).reduce((a, x) => a + x.total, 0), tot = DEG.reduce((a, x) => a + x.total, 0);
   $('cumul').textContent = nf(cum);

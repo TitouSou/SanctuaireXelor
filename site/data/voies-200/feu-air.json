@@ -1,0 +1,1476 @@
+{
+ "voie": "feu-air",
+ "elements": [
+  "F",
+  "A"
+ ],
+ "date": "2026-11-30",
+ "statut": "simulé",
+ "reglages": {
+  "beam": 4000,
+  "beamFinal": 12000,
+  "essais": 16,
+  "iter": 100000,
+  "bannis": []
+ },
+ "variantes": {
+  "offensif": {
+   "P1": "Astrolabe",
+   "P10": "Engrenage",
+   "P12": "Sables",
+   "P14": "Rayon",
+   "P16": "Glas",
+   "P17": "Gousset",
+   "P2": "Perturbation",
+   "P3": "Souvenir",
+   "P4": "Aiguille",
+   "P6": "Refraction",
+   "P8": "Gelure",
+   "P9": "Sablier",
+   "P22": "EspaceTemps"
+  },
+  "equilibre": {
+   "P1": "Astrolabe",
+   "P10": "Engrenage",
+   "P12": "Sables",
+   "P14": "Rayon",
+   "P16": "Glas",
+   "P17": "Gousset",
+   "P2": "Perturbation",
+   "P3": "Souvenir",
+   "P4": "Aiguille",
+   "P6": "Refraction",
+   "P8": "Gelure",
+   "P9": "Sablier",
+   "P22": "EspaceTemps"
+  }
+ },
+ "stuffs": {
+  "offensif": {
+   "voie": "feu-air",
+   "mode": "n200",
+   "contraintes": {
+    "pvMin": 0,
+    "poMin": 0
+   },
+   "resistances": null,
+   "objets": {
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Amulette du Strigide",
+    "anneau1": "Anneau du Cycloïde",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Ceinture du Strigide",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Fût d'Aspiratueur",
+    "arme": "Katana de Spiritueur",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Sakochère",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Impétueux",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Puissant majeur",
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Dofus Nébuleux",
+    "prysmaradite": "Pryssion Mate"
+   },
+   "panoplies": [
+    "Panoplie de Padgref 2",
+    "Panoplie du Strigide 2",
+    "Panoplie du Cycloïde 3",
+    "Panoplie des Spiritueurs 2"
+   ],
+   "points": {
+    "int": 345,
+    "agi": 157
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3650,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 29,
+    "feu": 6,
+    "eau": 16,
+    "air": 35,
+    "neutre": 8,
+    "min": 6,
+    "moyenne": 18.8
+   },
+   "ecartElements": "F/A : 9 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 410,
+    "int": 905,
+    "cha": 100,
+    "agi": 717,
+    "pui": 220,
+    "doT": 79,
+    "doF": 96,
+    "doE": 35,
+    "doA": 96,
+    "doN": 79,
+    "crit": 84,
+    "doCrit": 187,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "armes": 0,
+    "doPou": -71,
+    "turquoise": 1,
+    "niveau": 200,
+    "nebuleux": 1
+   },
+   "combos": {
+    "T1_13": 6106,
+    "T1_12": 6106,
+    "T2_22": 8995,
+    "T2_23": 9270
+   },
+   "combosRetenus": {
+    "indice": 0,
+    "nom": "combos",
+    "arme": null
+   },
+   "score": 7619,
+   "contraintesRespectees": true
+  },
+  "equilibre": {
+   "voie": "feu-air",
+   "mode": "n200",
+   "contraintes": {
+    "pvMin": 3500,
+    "poMin": 0,
+    "resMin": 0,
+    "resMoy": 20
+   },
+   "resistances": null,
+   "objets": {
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Collier Rhoarim",
+    "anneau1": "Anneau du Cycloïde",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Pagne Rhoarim",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Fût d'Aspiratueur",
+    "arme": "Katana de Spiritueur",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Sakochère",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus des Glaces",
+    "dofus3": "Puissant majeur",
+    "dofus4": "Arcaniste",
+    "dofus5": "Dofus Nébuleux",
+    "dofus6": "Dofus Turquoise",
+    "prysmaradite": "Pryssion Mate"
+   },
+   "panoplies": [
+    "Panoplie de Padgref 2",
+    "Panoplie Rhoarim 2",
+    "Panoplie du Cycloïde 3",
+    "Panoplie des Spiritueurs 2"
+   ],
+   "points": {
+    "int": 345,
+    "agi": 157
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3550,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 21,
+    "feu": 21,
+    "eau": 31,
+    "air": 27,
+    "neutre": 0,
+    "min": 0,
+    "moyenne": 20
+   },
+   "ecartElements": "F/A : 10 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 530,
+    "int": 1025,
+    "cha": 220,
+    "agi": 837,
+    "pui": 70,
+    "doT": 89,
+    "doF": 106,
+    "doE": 45,
+    "doA": 106,
+    "doN": 69,
+    "crit": 87,
+    "doCrit": 167,
+    "sorts": 6,
+    "dist": 0,
+    "melee": 0,
+    "armes": 0,
+    "doPou": -71,
+    "turquoise": 1,
+    "niveau": 200,
+    "nebuleux": 1
+   },
+   "combos": {
+    "T1_13": 6002,
+    "T1_12": 6002,
+    "T2_22": 8837,
+    "T2_23": 9106
+   },
+   "combosRetenus": {
+    "indice": 0,
+    "nom": "combos",
+    "arme": null
+   },
+   "score": 7487,
+   "contraintesRespectees": true
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 1,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +498\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +433\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 8 TF[X] +510\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 8 TF[M, X] +409\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[X] +1118\n  -> Sablier explose\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +781\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +265\nGlas -> M  [X(0, 0) M(-2, 0) KNone] PA 1 TF[M, X] +1359",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Sables|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 6106
+    },
+    "trouveAvec": "equilibre",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +498\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +433\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 7 TF[X] +510\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 7 TF[M, X] +409\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[X] +1118\n  -> Sablier explose\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +781\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[M, X] +265\nGlas -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[M, X] +1359",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Sables|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 6106
+    },
+    "trouveAvec": "equilibre",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|2": 1,
+     "Souvenir|0": 2,
+     "Aiguille|0": 2,
+     "Gelure|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +467\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +443\nRayon -> M  [X(-2, 0) M(0, 0) KNone] PA 15 TF[X] +932\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[M, X] +812\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 11 TF[X] +1153\n  -> Sablier explose\nGlas -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 8 TF[X] +1348\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 8 TF[M, X] +416\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[X] +883\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +267\nGousset -> M  [X(0, 0) M(-2, 0) KNone] PA 2 TF[X] +438\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (-2,0)\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +416",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Glas|2",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Gousset|0",
+     "Souvenir|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 8995
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|2": 1,
+     "Souvenir|0": 1,
+     "Aiguille|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 23\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 22 TF[M, X] +467\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +443\nRayon -> M  [X(-2, 0) M(0, 0) KNone] PA 16 TF[X] +932\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 14 TF[M, X] +812\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 12 TF[X] +1153\n  -> Sablier explose\nGlas -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 9 TF[X] +1348\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[M, X] +416\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 7 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[X] +883\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[M, X] +267\nPerturbation -> M  [X(0, 0) M(2, 0) KNone] PA 2 TF[M, X] +648\nGousset -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +438\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0)",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Glas|2",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 9270
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 1,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +498\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +433\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 8 TF[X] +510\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 8 TF[M, X] +409\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[X] +1118\n  -> Sablier explose\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +781\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +265\nGlas -> M  [X(0, 0) M(-2, 0) KNone] PA 1 TF[M, X] +1359",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Sables|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 6002
+    },
+    "trouveAvec": "equilibre",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +498\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 9 TF[M, X] +433\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 7 TF[X] +510\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 7 TF[M, X] +409\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[X] +1118\n  -> Sablier explose\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +781\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[M, X] +265\nGlas -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[M, X] +1359",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Sables|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 6002
+    },
+    "trouveAvec": "equilibre",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|2": 1,
+     "Souvenir|0": 2,
+     "Aiguille|0": 2,
+     "Gelure|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +467\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +443\nRayon -> M  [X(-2, 0) M(0, 0) KNone] PA 15 TF[X] +932\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[M, X] +812\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 11 TF[X] +1153\n  -> Sablier explose\nGlas -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 8 TF[X] +1348\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 8 TF[M, X] +416\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[X] +883\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +267\nGousset -> M  [X(0, 0) M(-2, 0) KNone] PA 2 TF[X] +438\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (-2,0)\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +416",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Glas|2",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Gousset|0",
+     "Souvenir|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 8837
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|2": 1,
+     "Souvenir|0": 1,
+     "Aiguille|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 1,
+     "Gousset|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(-2, 0)  PA 23\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 22 TF[M, X] +467\nSablier -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +443\nRayon -> M  [X(-2, 0) M(0, 0) KNone] PA 16 TF[X] +932\nSables -> M  [X(-2, 0) M(0, 0) KNone] PA 14 TF[M, X] +812\nRefraction -> M  [X(-2, 0) M(0, 0) KNone] PA 12 TF[X] +1153\n  -> Sablier explose\nGlas -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 9 TF[X] +1348\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[M, X] +416\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 7 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[X] +883\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[M, X] +267\nPerturbation -> M  [X(0, 0) M(2, 0) KNone] PA 2 TF[M, X] +648\nGousset -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +438\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (2,0)",
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Glas|2",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 9106
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   }
+  }
+ },
+ "corpsACorps": {
+  "offensif": {
+   "CAC_T1": {
+    "caseMonstre": [
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Engrenage|0": 1,
+     "Sables|0": 1,
+     "Refraction|0": 2,
+     "SablierBoom|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +0\nSablier -> M  [X(0, 0) M(2, 0) KNone] PA 8 TF[] +443\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 9 TF[M, X] +467\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 7 TF[M, X] +812\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +524\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +1153\n  -> Sablier explose\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +267\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGlas -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +1348\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "sequence": [
+     "Sablier|0",
+     "Engrenage|0",
+     "Sables|0",
+     "Refraction|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 6067
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "CAC_T2": {
+    "caseMonstre": [
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Engrenage|0": 1,
+     "Rayon|12": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|3": 1,
+     "Sables|0": 1,
+     "Aiguille|0": 2,
+     "Gousset|0": 1,
+     "Souvenir|0": 2,
+     "Gelure|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[X] +0\nSablier -> M  [X(0, 0) M(2, 0) KNone] PA 18 TF[X] +443\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 19 TF[M, X] +467\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRayon -> M  [X(2, 0) M(0, 0) KNone] PA 15 TF[M, X] +932\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +1153\n  -> Sablier explose\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +524\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGlas -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +1454\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +812\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +796\n  -> Aiguille\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +267\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "sequence": [
+     "Sablier|0",
+     "Engrenage|0",
+     "Rayon|12",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Refraction|0",
+     "Glas|3",
+     "Sables|0",
+     "Aiguille|0",
+     "Gousset|0",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Souvenir|0"
+    ],
+    "melee": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "offensif": 9090
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "CAC_T1": {
+    "caseMonstre": [
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Engrenage|0": 1,
+     "Sables|0": 1,
+     "Refraction|0": 2,
+     "SablierBoom|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Glas|2": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +0\nSablier -> M  [X(0, 0) M(2, 0) KNone] PA 8 TF[] +443\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 9 TF[M, X] +467\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 7 TF[M, X] +812\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[M, X] +524\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +1153\n  -> Sablier explose\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 3 TF[M, X] +267\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGlas -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +1348\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "sequence": [
+     "Sablier|0",
+     "Engrenage|0",
+     "Sables|0",
+     "Refraction|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Glas|2"
+    ],
+    "melee": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 5990
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   },
+   "CAC_T2": {
+    "caseMonstre": [
+     1,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Glas",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Engrenage|0": 1,
+     "Rayon|12": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Glas|3": 1,
+     "Sables|0": 1,
+     "Aiguille|0": 2,
+     "Gousset|0": 1,
+     "Souvenir|0": 2,
+     "Gelure|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[X] +0\nSablier -> M  [X(0, 0) M(2, 0) KNone] PA 18 TF[X] +443\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 19 TF[M, X] +467\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRayon -> M  [X(2, 0) M(0, 0) KNone] PA 15 TF[M, X] +932\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[M, X] +1153\n  -> Sablier explose\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +524\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGlas -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +1454\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +812\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +359\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGousset -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +796\n  -> Aiguille\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 2 TF[M, X] +267\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nSouvenir -> M  [X(2, 0) M(0, 0) KNone] PA 0 TF[M, X] +416\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)",
+    "sequence": [
+     "Sablier|0",
+     "Engrenage|0",
+     "Rayon|12",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Refraction|0",
+     "Glas|3",
+     "Sables|0",
+     "Aiguille|0",
+     "Gousset|0",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Souvenir|0"
+    ],
+    "melee": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "degats": {
+     "equilibre": 8956
+    },
+    "trouveAvec": "offensif",
+    "arme": null,
+    "coups": [],
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 7619,
+  "equilibre": 7487
+ },
+ "format": 2,
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "niveau": 200
+}

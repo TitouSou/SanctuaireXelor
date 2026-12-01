@@ -51,6 +51,19 @@ export function multiplicateursTurquoise(coups) {
   });
 }
 
+// Niveau 200 : Dofus Nébuleux (✅ règle du joueur, 29/11/2026, docs/MECANIQUES.md) : +20 % de dommages finaux aux tours
+// impairs, −10 % aux tours pairs ; +5 % en moyenne pour la recherche des stuffs. Le site laisse choisir le cas.
+export const NEBULEUX = { impair: 0.20, pair: -0.10, moyenne: 0.05, aucun: 0 };
+// Multiplicateurs de dommages finaux de chaque coup d'un combo au niveau 200 : bonus additionnés (Nébuleux, Turquoise).
+// coups : [{ pc, bonus }] dans l'ordre (bonus = false pour les dommages de poussée, qui n'en reçoivent pas) ; s.nebuleux et
+// s.turquoise : le stuff porte le Dofus ; cas : cas du Nébuleux (« moyenne » par défaut).
+// Partagé par outils/degats.mjs (combo200) et par le site (site/js/voie.js).
+export function finauxNiveau200(coups, s, cas = 'moyenne') {
+  const neb = s.nebuleux ? (NEBULEUX[cas] ?? NEBULEUX.moyenne) : 0;
+  const turq = s.turquoise ? multiplicateursTurquoise(coups) : null;
+  return coups.map((c, i) => 1 + neb + (turq && c.bonus !== false ? turq[i] - 1 : 0));
+}
+
 // Synchro (✅ valeurs données par le joueur le 15/11/2026) : dégâts Air de l'explosion selon son niveau, pour un
 // monstre à 0 % de résistance Air. Pas de crit, pas de dégressivité (cercle de rayon 3), indépendants des stats du
 // lanceur. Elle gagne au plus un niveau par tour et explose au moins au niveau 1. Ordre : 366 × (2 × niveau − 1).

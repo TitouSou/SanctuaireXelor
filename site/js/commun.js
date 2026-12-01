@@ -106,8 +106,35 @@ export function versionSako(voie = null) {
   const v = VERSIONS_SAKO[k] ? k : lire('sako', 'sans');
   return VERSIONS_SAKO[v] ? v : 'sans';
 }
-export const dossierVoies = (v) => (v === 'avec' ? 'data/voies' : 'data/voies-sans-sako');
-export const dossierPas = (v) => (v === 'avec' ? 'data/pas' : 'data/pas-sans-sako');
+// Dossiers des données : « avec » / « sans » (Sakochère, niveau 199) ou « 200 » (stuffs du niveau 200, 01/12/2026).
+export const dossierVoies = (v) => (v === '200' ? 'data/voies-200' : v === 'avec' ? 'data/voies' : 'data/voies-sans-sako');
+export const dossierPas = (v) => (v === '200' ? 'data/pas-200' : v === 'avec' ? 'data/pas' : 'data/pas-sans-sako');
+
+// Niveau des stuffs et des combos (01/12/2026, choix du joueur) : 199 par défaut, 200 pour l'arrivée au niveau 200 (Glas,
+// effets des Dofus). Le paramètre d'adresse « n » l'emporte sur la préférence gardée. Au niveau 200, une seule version
+// des stuffs (pas de version sans Sakochère).
+export const NIVEAUX = { 199: 'Niveau 199', 200: 'Niveau 200' };
+export function niveauChoisi() {
+  const n = +new URLSearchParams(location.search).get('n') || lire('niveau', 199);
+  return NIVEAUX[n] ? n : 199;
+}
+// Données à charger pour une voie : niveau 200, sinon la version avec / sans Sakochère.
+export const versionDonnees = (voie, niveau, sako) => (niveau === 200 ? '200' : aSansSako(voie) ? sako : 'avec');
+// Boutons « Niveau 199 / Niveau 200 » dans `conteneur` ; `surChangement(n)` est appelé au clic.
+export function basculeNiveau(conteneur, n, surChangement) {
+  conteneur.innerHTML = `<div class="bascule petite" role="group" aria-label="Niveau">${Object.entries(NIVEAUX)
+    .map(([k, t]) => `<button data-niveau="${k}" aria-pressed="${+k === n}">${t}</button>`).join('')}</div>`;
+  conteneur.querySelectorAll('[data-niveau]').forEach((b) => b.addEventListener('click', () => {
+    conteneur.querySelectorAll('[data-niveau]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const v = +b.dataset.niveau;
+    garder('niveau', v);
+    const url = new URL(location.href); if (v === 200) url.searchParams.set('n', '200'); else url.searchParams.delete('n'); history.replaceState(null, '', url);
+    surChangement(v);
+  }));
+}
+// Dofus Nébuleux (niveau 200, ✅ règle du joueur, 29/11/2026) : le visiteur choisit le cas (moyenne par défaut).
+export const CAS_NEBULEUX = { moyenne: 'Moyenne (+5 %)', impair: 'Tour impair (+20 %)', pair: 'Tour pair (−10 %)', aucun: 'Non équipé' };
+export function casNebuleux() { const c = lire('nebuleux', 'moyenne'); return CAS_NEBULEUX[c] ? c : 'moyenne'; }
 // Boutons « Sans Sakochère / Avec Sakochère » dans `conteneur` ; `surChangement(v)` est appelé au clic.
 // Avec `voie` : rien n'est affiché si la voie n'a pas de version sans Sakochère.
 export function basculeSako(conteneur, v, surChangement, voie = null) {
@@ -138,7 +165,9 @@ export function statutHTML(statut) {
 // Une ligne « Sort|bonus » de la table site/data/sorts.json, calculée avec le stuff et les résistances choisis.
 // Coup d'arme (18/11/2026) : « Arme|<contact par ligne>|<Maîtrise d'Arme> », calculé avec l'arme du stuff (js/armes.mjs,
 // copie de moteur/armes.mjs) ; « Poussee|k » : dommages de poussée.
-export function ligne(sorts, cle, stats, resist, arme = null) {
+// Niveau 200 (01/12/2026) : opts = { dm, finaux } : % de dommages mêlée ou distance du coup et multiplicateur de dommages
+// finaux (même calcul que coup200 de outils/degats.mjs) ; « Glas|k » : ses 4 lignes, +parTF de base par Téléfrag consommé.
+export function ligne(sorts, cle, stats, resist, arme = null, opts = null) {
   const [nom, extra, m] = cle.split('|');
   if (nom === 'Arme') {
     const pArme = m === '1' ? puissanceMaitrise(stats) : 0, lignes = arme.effets.filter((e) => e.type === 'degats');
@@ -148,9 +177,14 @@ export function ligne(sorts, cle, stats, resist, arme = null) {
     return { nom: `Coup d'arme (${arme.nom})${m === '1' ? " avec Maîtrise d'Arme" : ''}`, el: parLigne[0]?.el || 'N', extra: 0,
       normal: somme('normal'), crit: somme('crit'), moyenne: somme('moyenne'), cc };
   }
-  if (nom === 'Poussee') { const v = degatsPoussee(stats, +extra); return { nom: 'Dommages de poussée', el: 'N', extra: 0, normal: v, crit: v, moyenne: v, cc: 0 }; }
-  const d = sorts[nom];
-  return { nom: d.nom, el: d.el, extra: +extra || 0, ...degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra || 0, resist }) };
+  if (nom === 'Poussee') { const v = degatsPoussee(stats, +extra, stats.niveau ?? 199); return { nom: 'Dommages de poussée', el: 'N', extra: 0, normal: v, crit: v, moyenne: v, cc: 0 }; }
+  const d = sorts[nom], o = opts ? { dm: opts.dm, finaux: opts.finaux } : {};
+  if (d.els) {
+    const ex = d.parTF * (+extra || 0), l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: ex, resist, ...o }));
+    const somme = (k) => l.reduce((a, x) => a + x[k], 0);
+    return { nom: d.nom, el: d.el, extra: ex, normal: somme('normal'), crit: somme('crit'), moyenne: somme('moyenne'), cc: l[0].cc };
+  }
+  return { nom: d.nom, el: d.el, extra: +extra || 0, ...degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra || 0, resist, ...o }) };
 }
 
 // ---------- Résistances du monstre ----------

@@ -3,7 +3,7 @@
 // recalculés ici, avec la formule du moteur (js/formule.mjs).
 import { $, nf, echap, entete, lire, garder, charger, statutHTML, ligne, panneauResist, pastillesElements, COULEUR_EL, NOM_EL, spriteObjet, activerInfobulles,
   versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau,
-  CAS_NEBULEUX, casNebuleux } from './commun.js';
+  CAS_NEBULEUX, casNebuleux, boutonDofusbook, noteDofusbook } from './commun.js';
 import { creerPlateau } from './plateau.js';
 import { hauteurFixe, clavierLecteur } from './lecteur.js';
 import { multiplicateursTurquoise, finauxNiveau200 } from './formule.mjs';
@@ -27,7 +27,7 @@ const P = (p) => (p ? `(${p[0]},${p[1]})` : '—');
 const params = new URLSearchParams(location.search);
 const idVoie = params.get('v') || 'terre-feu';
 let etat = { situation: params.get('s') || 'T1_13', version: params.get('c') || 'principal', stuff: lire('stuff', 'offensif'), i: 0 };
-let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie), niveau = niveauChoisi(), nebuleux = casNebuleux();
+let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, DB = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie), niveau = niveauChoisi(), nebuleux = casNebuleux();
 // Données affichées : niveau 200 (01/12/2026), sinon stuffs avec ou sans Sakochère.
 const version = () => versionDonnees(idVoie, niveau, sako);
 const chargerVoie = () => Promise.all([charger(`${dossierVoies(version())}/${idVoie}.json`), charger(`${dossierPas(version())}/${idVoie}.json`)]);
@@ -47,6 +47,7 @@ async function init() {
   }
   // Sprites des objets du stuff (site/data/objets.json) : la page marche sans, avec des cases vides.
   OBJETS = (await charger('data/objets.json').catch(() => ({ objets: {} }))).objets;
+  DB = await charger('data/dofusbook.json').catch(() => ({}));
   activerInfobulles(OBJETS);
   const info = INFO = idx.voies.find((v) => v.id === idVoie);
   document.title = `${info.nom} · Sanctuaire Xélor`;
@@ -169,6 +170,9 @@ function majStuff() {
   document.querySelectorAll('[data-stuff]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stuff === etat.stuff)));
   const st = V.stuffs[etat.stuff], s = st.stats;
   $('resumeStuff').textContent = `${nf(st.pv)} PV · ${st.pa} PA / ${st.pm} PM${st.pm === 5 ? ' (stuff à 5 PM)' : ''} · PO ${st.po >= 0 ? '+' : ''}${st.po} · ${s.crit} % crit · ${s.doCrit} Do crit`;
+  // Lien d'import Dofusbook (01/12/2026).
+  const lienDB = DB[version()]?.[idVoie]?.[etat.stuff];
+  $('dofusbook').innerHTML = lienDB ? `<div>${boutonDofusbook(lienDB)}</div><span class="muted" style="font-size:13px">${noteDofusbook(lienDB)}</span>` : '';
   $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${niveau === 200 ? ' · niveau 200' : aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
   $('objets').innerHTML = Object.entries(st.objets).filter(([, v]) => v).map(([k, v]) => `<li style="display:contents"><span class="slot">${SLOT[k] || k}</span><span class="obj"${OBJETS[v] ? ` data-objet="${echap(v)}" tabindex="0"` : ""}>${spriteObjet(OBJETS[v]?.img, 28)}<span>${echap(v)}</span></span></li>`).join('');
   $('variantes').innerHTML = Object.entries(V.variantes[etat.stuff]).sort((a, b) => +a[0].slice(1) - +b[0].slice(1))

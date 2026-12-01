@@ -1,6 +1,6 @@
 // Page « Stuffs » : le stuff Offensif ou Équilibré de chaque voie, objet par objet.
 import { $, nf, echap, entete, lire, garder, charger, statutHTML, pastillesElements, spriteObjet, activerInfobulles,
-  versionSako, dossierVoies, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau } from './commun.js';
+  versionSako, dossierVoies, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau, boutonDofusbook, noteDofusbook } from './commun.js';
 
 entete('stuffs.html');
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
@@ -36,12 +36,12 @@ function differences(a, b) {
 }
 
 const params = new URLSearchParams(location.search);
-let IDX, OBJ, V, voie = params.get('v') || lire('voie', 'terre-feu'), profil = params.get('p') || lire('stuff', 'offensif'), sako = versionSako(), niveau = niveauChoisi();
+let IDX, OBJ, DB = {}, V, voie = params.get('v') || lire('voie', 'terre-feu'), profil = params.get('p') || lire('stuff', 'offensif'), sako = versionSako(), niveau = niveauChoisi();
 const cache = new Map();
 const chargerVoie = async (v, k) => { const c = `${k}/${v}`; if (!cache.has(c)) cache.set(c, await charger(`${dossierVoies(k)}/${v}.json`)); return cache.get(c); };
 
 async function init() {
-  [IDX, OBJ] = await Promise.all([charger('data/index.json'), charger('data/objets.json')]);
+  [IDX, OBJ, DB] = await Promise.all([charger('data/index.json'), charger('data/objets.json'), charger('data/dofusbook.json').catch(() => ({}))]);
   activerInfobulles(OBJ.objets);
   if (!IDX.voies.some((v) => v.id === voie)) voie = 'terre-feu';
   if (!NOM_PROFIL[profil]) profil = 'offensif';
@@ -83,6 +83,10 @@ async function maj() {
   $('statut').innerHTML = statutHTML(V.statut);
   $('lienCombos').href = `voie.html?v=${voie}${n200 ? '&n=200' : sakoVisible ? `&k=${k}` : ''}`;
   $('lienCombos').onclick = () => garder('stuff', profil);
+  // Lien d'import Dofusbook (01/12/2026).
+  const lienDB = DB[k]?.[voie]?.[profil];
+  $('lienDofusbook').innerHTML = boutonDofusbook(lienDB);
+  $('noteDofusbook').textContent = noteDofusbook(lienDB);
   const s = st.stats, rp = st.resistancesPct, rpA = autre.resistancesPct;
   const cle = (k, v, sous = '') => `<div class="cle"><div class="k">${k}</div><div class="v">${v}</div>${sous ? `<div class="s">${sous}</div>` : ''}</div>`;
   $('cles').innerHTML = [

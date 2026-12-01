@@ -9,6 +9,7 @@
 //   site/data/pas/<voie>.json  les étapes des combos de chaque stuff (et du combo vérifié en jeu quand il est gardé à
 //                              côté), avec l'arme de chaque stuff (coup d'arme, 18/11/2026) ;
 //   site/data/objets.json      les objets des stuffs (effets au jet max) et les bonus des panoplies actives ;
+//   site/data/dofusbook.json   (01/12/2026) l'adresse d'import Dofusbook de chaque stuff (outils/lien_dofusbook.mjs) ;
 //   site/data/pas-sans-sako/<voie>.json  (28/11/2026) les étapes des combos des stuffs sans Sakochère
 //                              (site/data/voies-sans-sako/, publiés par outils/publier_voies.mjs --sans-sako), s'ils existent ;
 //   site/data/pas-200/<voie>.json  (01/12/2026) les étapes des combos du niveau 200 (site/data/voies-200/, publiés par
@@ -29,6 +30,7 @@ import { SITUATIONS, SITUATIONS_SCORE, departCombo } from '../moteur/situations.
 import { degatsLigne, SYNCHRO_DEGATS, multiplicateursTurquoise, finauxNiveau200 } from '../moteur/formule.mjs';
 import { VOIES, ligneMoteur } from '../outils/degats.mjs';
 import { MAITRISE, degatsPoussee } from '../moteur/armes.mjs';
+import { lienDofusbook } from '../outils/lien_dofusbook.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const RACINE = join(HERE, '..'), SITE = join(RACINE, 'site');
@@ -274,6 +276,26 @@ for (const version of VERSIONS) for (const voie of voies) {
   }
 }
 ecrire(join(SITE, 'data', 'objets.json'), JSON.stringify({ objets, panoplies }, null, 1) + '\n');
+
+// ---------- Liens Dofusbook (01/12/2026, choix du joueur : liens d'import directs) ----------
+// Pour chaque stuff publié : l'adresse qui l'ouvre sur Dofusbook en brouillon (Xélor féminin, jets max, parchemins 100,
+// mêmes points), fabriquée par outils/lien_dofusbook.mjs. Toujours à jour : refaite à chaque build. Clés : « avec », « sans »
+// (sans Sakochère) et « 200 » (niveau 200 ; l'adresse n'a pas de case pour la prysmaradite : sansPrysmaradite).
+const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
+const liensDofusbook = {};
+for (const version of VERSIONS) for (const voie of voies) {
+  if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
+  const r = JSON.parse(readFileSync(join(version.dossier, `${voie}.json`), 'utf8'));
+  const cle = version.niveau === 200 ? '200' : version.cle === 'sansSako' ? 'sans' : 'avec';
+  const aSans = existsSync(join(DOSSIER_SANS, `${voie}.json`));
+  ((liensDofusbook[cle] ||= {})[voie] = {});
+  for (const p of ['offensif', 'equilibre']) {
+    const nom = `${NOM_VOIE[voie]} ${NOM_PROFIL[p]}${cle === '200' ? ' niveau 200' : cle === 'avec' && aSans ? ' avec Sakochère' : ''}`;
+    liensDofusbook[cle][voie][p] = { url: lienDofusbook(r.stuffs[p], objets, { niveau: version.niveau || 199, nom }),
+      ...(r.stuffs[p].objets.prysmaradite ? { sansPrysmaradite: r.stuffs[p].objets.prysmaradite } : {}) };
+  }
+}
+ecrire(join(SITE, 'data', 'dofusbook.json'), JSON.stringify(liensDofusbook, null, 1) + '\n');
 
 // ---------- Formule ----------
 const formule = readFileSync(join(RACINE, 'moteur', 'formule.mjs'), 'utf8');

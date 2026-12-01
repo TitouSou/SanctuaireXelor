@@ -75,6 +75,10 @@ Fait (26/11/2026) : **Dofus Turquoise autorisé, Arcaniste banni, stuffs à 5 PM
 - Les 4 Offensifs avec Sakochère qui portaient le Pugiliste, à 6 PM : Feu-Eau 5 554 (−0,2 %), Feu-Air 5 878 (−0,5 %), Eau-Air 5 309 (−0,4 %), Multi 5 488 (0 %). PV, résistances et PM inchangés ; aucun 5 PM ne passe le seuil. L'affinage 6 PM de ces 4 Offensifs (H3) est sauté (choix du joueur).
 - Site : la bascule « Sans / Avec Sakochère » n'apparaît que sur Terre-Feu (`VOIES_SANS_SAKO` de `site/js/commun.js`, vérifiée par le build) ; la carte Terre-Feu de l'accueil donne aussi les moyennes sans Sakochère.
 
+## Fait (01/12/2026) : liens Dofusbook
+
+Demande du joueur : un lien vers Dofusbook sur chaque stuff. Essai sur Terre-Feu (199, sans Sakochère), dans son compte, dossier « Sanctuaire », corps féminin : à la main, environ 6 min et deux ratés ; par adresse d'import, 1 à 2 min. Choix du joueur : **liens d'import directs**, sans rien enregistrer sur son compte. Dofusbook importe un stuff depuis une adresse au format RoxxSolver (`/equipement/roxx-solver/objets?stuff=…`, format relevé dans la page de RoxxSolver, décrit dans `outils/lien_dofusbook.mjs`) ; le build écrit l'adresse de chaque stuff dans `site/data/dofusbook.json`, toujours à jour ; bouton « Ouvrir dans Dofusbook ↗ » sur la page Stuffs et les pages de voie. Le stuff s'ouvre en brouillon (Xélor féminin, jets max, parchemins 100, mêmes points). Limites : pas de case pour la prysmaradite (niveau 200 : la page le dit) ; dépend du format d'import de Dofusbook. Stuffs « Terre-Feu Offensif » et « Terre-Feu Équilibré » de l'essai : restés dans le compte du joueur.
+
 ## En cours (29/11/2026) : stuffs du niveau 200
 
 Demande du joueur : des stuffs pour **l'arrivée au niveau 200**, pour les **11 voies** (6 bi-éléments, 4 mono, multi), sans objets interdits. Décisions du joueur :

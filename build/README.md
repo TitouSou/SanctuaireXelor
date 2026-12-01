@@ -10,6 +10,7 @@
 | `site/data/pas-sans-sako/<voie>.json` | (28/11/2026) Même format, pour les stuffs sans Sakochère (`site/data/voies-sans-sako/`, Terre-Feu seulement) |
 | `site/data/pas-200/<voie>.json` | (01/12/2026) Même format, pour les stuffs du niveau 200 (`site/data/voies-200/`, `outils/publier_voies.mjs --niveau 200`) ; chaque coup de l'ordre des coups porte aussi « mêlée » (1) ou « distance » (0). Le build recalcule les dégâts comme le site (Glas, % mêlée ou distance du coup, Nébuleux en moyenne et Turquoise) et échoue s'ils diffèrent des dégâts publiés, ou si un stuff porte un effet que le site n'affiche pas encore (Ébène, Domakuro, Abyssal, coup d'arme) |
 | `site/data/objets.json` | Pour chaque objet des stuffs publiés : niveau, type, panoplie, adresse du sprite (`img`, telle que DofusDB la donne, 20/11/2026 ; le build échoue si un objet n'en a pas), effets au jet max (même règle que l'optimiseur) ; bonus des panoplies actives (page Stuffs) |
+| `site/data/dofusbook.json` | (01/12/2026) L'adresse d'import Dofusbook de chaque stuff (`outils/lien_dofusbook.mjs`), par version (`avec`, `sans`, `200`) |
 | `site/js/formule.mjs` | Copie de `moteur/formule.mjs` |
 | `site/mecaniques.html` | `docs/MECANIQUES.md` mis en page (gabarit : `gabarit_mecaniques.html`) |
 

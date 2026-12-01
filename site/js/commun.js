@@ -150,6 +150,17 @@ export function basculeSako(conteneur, v, surChangement, voie = null) {
   }));
 }
 
+// Lien Dofusbook d'un stuff (01/12/2026) : l'adresse d'import de site/data/dofusbook.json, qui ouvre le stuff en brouillon
+// sur Dofusbook. `lien` : { url, sansPrysmaradite? } ou rien (pas de bouton).
+export function boutonDofusbook(lien) {
+  if (!lien) return '';
+  return `<a class="btn" href="${echap(lien.url)}" target="_blank" rel="noopener" style="text-decoration:none">Ouvrir dans Dofusbook ↗</a>`;
+}
+export function noteDofusbook(lien) {
+  if (!lien) return '';
+  return `Le stuff s'ouvre sur Dofusbook en brouillon (Xélor, jets max, parchemins 100, mêmes points)${lien.sansPrysmaradite ? `, sans la prysmaradite (${echap(lien.sansPrysmaradite)}) : Dofusbook ne la prend pas à l'import, ajoute-la à la main` : ''}. Dofusbook calcule ses propres dégâts, sans nos combos.`;
+}
+
 export async function charger(url) {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`Impossible de charger ${url} (${r.status})`);

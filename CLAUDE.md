@@ -13,7 +13,7 @@ Ce fichier est le point d'entrée. Lis aussi, avant de coder :
 
 ## Le joueur
 
-- Le propriétaire du site joue un Xélor niveau **199**, serveur Pionnier, monocompte, en PvM. **Depuis le 01/12/2026, le site montre aussi les stuffs et combos de l'arrivée au niveau 200** (bascule « Niveau 199 / Niveau 200 » sur l'accueil, la page Stuffs et les pages de voie, 199 par défaut ; choix du cas du Dofus Nébuleux sur les pages de voie ; règles dans `docs/MECANIQUES.md` et `docs/ROADMAP.md`). Les règles ci-dessous sont celles du niveau 199.
+- Le propriétaire du site joue un Xélor niveau **199**, serveur Pionnier, monocompte, en PvM. Le niveau 200 a été calculé puis **retiré du site le 01/12/2026** : la prysmaradite prend une case Dofus / trophées (une au plus), le calcul lui avait donné une case à part ; les 22 stuffs sont à refaire, le joueur relancera le calcul plus tard (voir `docs/ROADMAP.md`). Le code du site (bascule « Niveau 199 / Niveau 200 », choix du Nébuleux) reste en place et réapparaît dès que `site/data/voies-200/` est republié. Les règles ci-dessous sont celles du niveau 199.
 - C'est lui qui **valide chaque combo en jeu**. Il teste toujours avec son propre stuff : il vérifie que l'enchaînement est réalisable et le plus fort pour la voie, pas les chiffres exacts.
 - Il est sur **Windows** et connaît Claude Code.
 - Écris l'interface et les messages en **français**.

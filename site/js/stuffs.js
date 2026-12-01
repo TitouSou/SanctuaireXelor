@@ -46,8 +46,9 @@ async function init() {
   if (!IDX.voies.some((v) => v.id === voie)) voie = 'terre-feu';
   if (!NOM_PROFIL[profil]) profil = 'offensif';
   // Niveau 199 / 200 (01/12/2026) : chaque niveau a ses stuffs.
+  // Niveau 200 retiré du site le 01/12/2026 (stuffs à recalculer) : le choix du niveau n'apparaît que s'il est publié.
   if (!(IDX.voiesNiveau200 || []).length) niveau = 199;
-  else basculeNiveau($('niveau'), niveau, (n) => { niveau = n; maj(); });
+  else { $('blocNiveau').style.display = 'flex'; basculeNiveau($('niveau'), niveau, (n) => { niveau = n; maj(); }); }
   $('voies').innerHTML = FAMILLES.map(([f, nom]) => `<div class="groupe-voies"><span class="muted">${nom}</span><div class="bascule petite" role="group" aria-label="Voies ${nom}">${
     IDX.voies.filter((v) => v.famille === f).map((v) => `<button data-voie="${v.id}">${pastillesElements(v.elements)} ${echap(v.nom)}</button>`).join('')}</div></div>`).join('');
   $('voies').querySelectorAll('[data-voie]').forEach((b) => b.addEventListener('click', () => { voie = b.dataset.voie; maj(); }));

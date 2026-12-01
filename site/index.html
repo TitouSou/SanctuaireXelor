@@ -17,7 +17,7 @@
 
   <section class="heros">
     <div>
-      <span class="eyebrow">Dofus 3 · Xélor niveaux 199 et 200 · PvM</span>
+      <span class="eyebrow">Dofus 3 · Xélor niveau 199 · PvM</span>
       <h1 style="margin-top:6px">Sanctuaire Xélor</h1>
       <p class="sub">Les combos les plus forts pour chaque voie élémentaire, pas à pas sur le plateau, avec leurs stuffs. Choisis ton stuff et les résistances du monstre : les dégâts se recalculent.</p>
       <p style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0"><a class="btn primaire" href="stuffs.html" style="text-decoration:none">Voir les stuffs</a><a class="btn" href="#voies" style="text-decoration:none">Voir les combos par voie</a></p>
@@ -41,7 +41,7 @@
   </section>
 
   <section id="voies">
-    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px"><span class="eyebrow">Stuffs et combos du</span><div id="niveau"></div></div>
+    <div id="choixNiveau" hidden style="align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px"><span class="eyebrow">Stuffs et combos du</span><div id="niveau"></div></div>
     <h2>Voies bi-éléments</h2>
     <div class="grille-cartes" id="bi"><p class="muted">Chargement…</p></div>
   </section>
@@ -86,7 +86,9 @@ try {
       }).join('');
     }
   };
-  if ((idx.voiesNiveau200 || []).length) basculeNiveau($('niveau'), niveau, (n) => { niveau = n; cartes(); });
+  // Niveau 200 retiré du site le 01/12/2026 (prysmaradite mal placée, stuffs à recalculer) : la bascule ne s'affiche que
+  // si des voies du niveau 200 sont publiées.
+  if ((idx.voiesNiveau200 || []).length) { $('choixNiveau').hidden = false; $('choixNiveau').style.display = 'flex'; basculeNiveau($('niveau'), niveau, (n) => { niveau = n; cartes(); }); }
   cartes();
 } catch (e) { $('bi').innerHTML = `<p class="muted">${echap(e.message)}</p>`; }
 </script>

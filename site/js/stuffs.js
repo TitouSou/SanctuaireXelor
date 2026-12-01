@@ -49,7 +49,7 @@ async function init() {
   if (!(IDX.voiesNiveau200 || []).length) niveau = 199;
   else basculeNiveau($('niveau'), niveau, (n) => { niveau = n; maj(); });
   $('voies').innerHTML = FAMILLES.map(([f, nom]) => `<div class="groupe-voies"><span class="muted">${nom}</span><div class="bascule petite" role="group" aria-label="Voies ${nom}">${
-    IDX.voies.filter((v) => v.famille === f).map((v) => `<button data-voie="${v.id}">${pastillesElements(v.elements)} ${echap(v.nom)}<span class="tag-5pm" hidden>5 PM</span></button>`).join('')}</div></div>`).join('');
+    IDX.voies.filter((v) => v.famille === f).map((v) => `<button data-voie="${v.id}">${pastillesElements(v.elements)} ${echap(v.nom)}</button>`).join('')}</div></div>`).join('');
   $('voies').querySelectorAll('[data-voie]').forEach((b) => b.addEventListener('click', () => { voie = b.dataset.voie; maj(); }));
   document.querySelectorAll('[data-profil]').forEach((b) => b.addEventListener('click', () => { profil = b.dataset.profil; maj(); }));
   await maj();
@@ -69,12 +69,9 @@ async function maj() {
   if (sakoVisible) url.searchParams.set('k', sako); else url.searchParams.delete('k');
   if (n200) url.searchParams.set('n', '200'); else url.searchParams.delete('n');
   history.replaceState(null, '', url);
-  $('voies').querySelectorAll('[data-voie]').forEach((b) => {
-    b.setAttribute('aria-pressed', String(b.dataset.voie === voie));
-    // Stuffs à 5 PM (24/11/2026) : marqués dans la liste des voies, pour le profil affiché.
-    const iv = IDX.voies.find((v) => v.id === b.dataset.voie);
-    b.querySelector('.tag-5pm').hidden = (n200 ? iv?.niveau200 : aSansSako(b.dataset.voie) && sako === 'sans' ? iv?.sansSako : iv)?.pm?.[profil] !== 5;
-  });
+  // Pas d'étiquette « 5 PM » sur les boutons des voies (01/12/2026, choix du joueur : elle décalait les boutons) ; un stuff
+  // à 5 PM est signalé dans ses chiffres clés (PA / PM).
+  $('voies').querySelectorAll('[data-voie]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.voie === voie)));
   document.querySelectorAll('[data-profil]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.profil === profil)));
   $('profilTexte').textContent = TEXTE_PROFIL[profil];
   V = await chargerVoie(voie, k);

@@ -1,0 +1,96 @@
+{
+  "niveau": 140,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 1
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque d'Ali Grothor (niv. 132)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Anneau du Chêne Mou (niv. 139)",
+    "anneau2": "Anneau Cérémonial du Seigneur des Rats (niv. 131)",
+    "ceinture": "Ceinture Cérémoniale du Seigneur des Rats (niv. 133)",
+    "bottes": "Tongues du dimanche du Chêne Mou (niv. 136)",
+    "cape": "Cape Cérémoniale du Seigneur des Rats (niv. 130)",
+    "arme": "Vieille Branche du Chêne Mou (niv. 140)",
+    "bouclier": "Bouclier de Boufbowler Bontarien (niv. 135)",
+    "familier": "Muldo Corail et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Saccageur Feu (niv. 100)",
+    "dofus4": "Robuste (niv. 100)",
+    "dofus5": "Dofus Pourpre (niv. 110)",
+    "dofus6": "Savant (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie d'Ali Grothor (2)",
+    "Panoplie du Chêne Mou (3)",
+    "Panoplie Cérémoniale (3)"
+  ],
+  "points": {
+    "int": 200,
+    "vit": 395,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3365,
+  "pvEffectifs": 5352,
+  "resistancesPct": {
+    "terre": 27,
+    "feu": 30,
+    "eau": 36,
+    "air": 39,
+    "neutre": 21
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 31,
+    "feu": 34,
+    "eau": 40,
+    "air": 43,
+    "neutre": 25
+  },
+  "resistancesFixes": {
+    "terre": 7,
+    "feu": 13,
+    "eau": 10,
+    "air": 6,
+    "neutre": 20
+  },
+  "tacle": 125,
+  "fuite": 5,
+  "frappe": {
+    "caracteristique": 550,
+    "puissance": 180,
+    "dommagesElement": 49,
+    "dommages": 38,
+    "critiquePct": 5,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 287.7
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 15,
+    "esquivePA": 7,
+    "esquivePM": 7,
+    "sagesse": 300,
+    "initiative": 900,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 240,
+    "int": 550,
+    "cha": 100,
+    "agi": 255,
+    "vit": 2615,
+    "sag": 300,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 15.455,
+  "contraintesRespectees": true
+}

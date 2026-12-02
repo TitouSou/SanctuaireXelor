@@ -1,0 +1,94 @@
+{
+  "niveau": 140,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.25
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau du Chêne Mou (niv. 139)",
+    "ceinture": "Pagniglou (niv. 137)",
+    "bottes": "Sandales Humeuses (niv. 116)",
+    "cape": "Cape d'Ali Grothor (niv. 126)",
+    "arme": "Bâton Fracass (niv. 126)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Platypus (niv. 20)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Obstructeur (niv. 100)",
+    "dofus4": "Remueur (niv. 100)",
+    "dofus5": "Miraculé (niv. 100)",
+    "dofus6": "Dofus Pourpre (niv. 110)"
+  },
+  "panoplies": [
+    "Panoplie d'Ali Grothor (2)"
+  ],
+  "points": {
+    "cha": 100,
+    "vit": 595,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3845,
+  "pvEffectifs": 6942,
+  "resistancesPct": {
+    "terre": 39,
+    "feu": 46,
+    "eau": 33,
+    "air": 37,
+    "neutre": 44
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 43,
+    "feu": 50,
+    "eau": 37,
+    "air": 41,
+    "neutre": 48
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 10,
+    "air": 10,
+    "neutre": 0
+  },
+  "tacle": 127,
+  "fuite": 5,
+  "frappe": {
+    "caracteristique": 335,
+    "puissance": 125,
+    "dommagesElement": 22,
+    "dommages": 6,
+    "critiquePct": 11,
+    "dommagesCritiques": 10,
+    "sortFictifMoyen": 167
+  },
+  "autres": {
+    "resCritiquesFixe": 30,
+    "resPousseeFixe": 30,
+    "esquivePA": 3,
+    "esquivePM": 7,
+    "sagesse": 290,
+    "initiative": 1400,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 130,
+    "int": 130,
+    "cha": 335,
+    "agi": 100,
+    "vit": 3095,
+    "sag": 290,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 11.3359,
+  "contraintesRespectees": true
+}

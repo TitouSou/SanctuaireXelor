@@ -1,0 +1,94 @@
+{
+  "niveau": 140,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 1
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Anneau du Meulou (niv. 126)",
+    "anneau2": "Anneau du Chêne Mou (niv. 139)",
+    "ceinture": "Ceinture Claire en Abrakleur (niv. 126)",
+    "bottes": "Bottes du Meulou (niv. 131)",
+    "cape": "Cape du Meulou (niv. 139)",
+    "arme": "Les Dagues du Bouwin (niv. 134)",
+    "bouclier": "Bouclier de Boufbowler Bontarien (niv. 135)",
+    "familier": "Muldo Ambre et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Remueur (niv. 100)",
+    "dofus3": "Dofus Pourpre (niv. 110)",
+    "dofus4": "Miraculé (niv. 100)",
+    "dofus5": "Bloqueur (niv. 100)",
+    "dofus6": "Enragé (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie du Meulou (3)"
+  ],
+  "points": {
+    "fo": 200,
+    "vit": 395,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3365,
+  "pvEffectifs": 5742,
+  "resistancesPct": {
+    "terre": 15,
+    "feu": 46,
+    "eau": 35,
+    "air": 32,
+    "neutre": 46
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 19,
+    "feu": 50,
+    "eau": 39,
+    "air": 36,
+    "neutre": 50
+  },
+  "resistancesFixes": {
+    "terre": 8,
+    "feu": 8,
+    "eau": 8,
+    "air": 18,
+    "neutre": 24
+  },
+  "tacle": 100,
+  "fuite": 10,
+  "frappe": {
+    "caracteristique": 665,
+    "puissance": 150,
+    "dommagesElement": 30,
+    "dommages": 28,
+    "critiquePct": 8,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 280.4
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 15,
+    "esquivePA": 7,
+    "esquivePM": 7,
+    "sagesse": 255,
+    "initiative": 2000,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 665,
+    "int": 130,
+    "cha": 100,
+    "agi": 205,
+    "vit": 2615,
+    "sag": 255,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 15.4444,
+  "contraintesRespectees": true
+}

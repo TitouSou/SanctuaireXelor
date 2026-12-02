@@ -1,0 +1,94 @@
+{
+  "niveau": 140,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.25
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Anneau du Chêne Mou (niv. 139)",
+    "anneau2": "Anneau Cérémonial du Seigneur des Rats (niv. 131)",
+    "ceinture": "Ceinture Cérémoniale du Seigneur des Rats (niv. 133)",
+    "bottes": "Bottes Cérémoniales du Seigneur des Rats (niv. 134)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Glaive Icération (niv. 130)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Muldo Corail et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Obstructeur (niv. 100)",
+    "dofus4": "Dofus Pourpre (niv. 110)",
+    "dofus5": "Remueur (niv. 100)",
+    "dofus6": "Miraculé (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie Cérémoniale (3)"
+  ],
+  "points": {
+    "int": 100,
+    "vit": 595,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3345,
+  "pvEffectifs": 6655,
+  "resistancesPct": {
+    "terre": 38,
+    "feu": 45,
+    "eau": 48,
+    "air": 37,
+    "neutre": 42
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 42,
+    "feu": 49,
+    "eau": 50,
+    "air": 41,
+    "neutre": 46
+  },
+  "resistancesFixes": {
+    "terre": 22,
+    "feu": 22,
+    "eau": 25,
+    "air": 15,
+    "neutre": 31
+  },
+  "tacle": 132,
+  "fuite": 22,
+  "frappe": {
+    "caracteristique": 315,
+    "puissance": 150,
+    "dommagesElement": 30,
+    "dommages": 29,
+    "critiquePct": 6,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 195.8
+  },
+  "autres": {
+    "resCritiquesFixe": 15,
+    "resPousseeFixe": 30,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 205,
+    "initiative": 1200,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 180,
+    "int": 315,
+    "cha": 100,
+    "agi": 320,
+    "vit": 2595,
+    "sag": 205,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 11.3432,
+  "contraintesRespectees": true
+}

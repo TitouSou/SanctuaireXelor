@@ -1,0 +1,94 @@
+{
+  "niveau": 140,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 1
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Bague Moutheuze (niv. 121)",
+    "ceinture": "Pagniglou (niv. 137)",
+    "bottes": "Sandales Titude (niv. 122)",
+    "cape": "Cape d'Ali Grothor (niv. 126)",
+    "arme": "Bâton Fracass (niv. 126)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Remueur (niv. 100)",
+    "dofus3": "Dofus Pourpre (niv. 110)",
+    "dofus4": "Obstructeur (niv. 100)",
+    "dofus5": "Bloqueur (niv. 100)",
+    "dofus6": "Chanceux (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie d'Ali Grothor (2)"
+  ],
+  "points": {
+    "cha": 250,
+    "vit": 245,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3360,
+  "pvEffectifs": 5649,
+  "resistancesPct": {
+    "terre": 35,
+    "feu": 35,
+    "eau": 28,
+    "air": 32,
+    "neutre": 45
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 39,
+    "feu": 39,
+    "eau": 32,
+    "air": 36,
+    "neutre": 49
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 10,
+    "air": 25,
+    "neutre": 0
+  },
+  "tacle": 92,
+  "fuite": 10,
+  "frappe": {
+    "caracteristique": 685,
+    "puissance": 195,
+    "dommagesElement": 32,
+    "dommages": 0,
+    "critiquePct": 14,
+    "dommagesCritiques": 10,
+    "sortFictifMoyen": 275.3
+  },
+  "autres": {
+    "resCritiquesFixe": 30,
+    "resPousseeFixe": 40,
+    "esquivePA": 3,
+    "esquivePM": 7,
+    "sagesse": 285,
+    "initiative": 1400,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 100,
+    "int": 100,
+    "cha": 685,
+    "agi": 150,
+    "vit": 2610,
+    "sag": 285,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 15.3875,
+  "contraintesRespectees": true
+}

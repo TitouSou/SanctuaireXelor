@@ -1,0 +1,96 @@
+{
+  "niveau": 140,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 1
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque d'Ali Grothor (niv. 132)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau du Chêne Mou (niv. 139)",
+    "ceinture": "Ceinture du Meulou (niv. 125)",
+    "bottes": "Tongues du dimanche du Chêne Mou (niv. 136)",
+    "cape": "Cape du Meulou (niv. 139)",
+    "arme": "Vieille Branche du Chêne Mou (niv. 140)",
+    "bouclier": "Bouclier de Boufbowler Bontarien (niv. 135)",
+    "familier": "Dragodinde Ivoire et Pourpre (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Fugitif (niv. 100)",
+    "dofus4": "Furibond (niv. 100)",
+    "dofus5": "Saccageur Terre (niv. 100)",
+    "dofus6": "Dofus Pourpre (niv. 110)"
+  },
+  "panoplies": [
+    "Panoplie d'Ali Grothor (2)",
+    "Panoplie du Chêne Mou (3)",
+    "Panoplie du Meulou (2)"
+  ],
+  "points": {
+    "fo": 205,
+    "vit": 280,
+    "agi": 100
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3620,
+  "pvEffectifs": 5341,
+  "resistancesPct": {
+    "terre": 27,
+    "feu": 27,
+    "eau": 32,
+    "air": 21,
+    "neutre": 32
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 31,
+    "feu": 31,
+    "eau": 36,
+    "air": 25,
+    "neutre": 36
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 10
+  },
+  "tacle": 90,
+  "fuite": 0,
+  "frappe": {
+    "caracteristique": 705,
+    "puissance": 205,
+    "dommagesElement": 19,
+    "dommages": 29,
+    "critiquePct": 10,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 294.4
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 15,
+    "esquivePA": 7,
+    "esquivePM": 17,
+    "sagesse": 325,
+    "initiative": 1300,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 705,
+    "int": 240,
+    "cha": 100,
+    "agi": 200,
+    "vit": 2870,
+    "sag": 325,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 15.3933,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,93 @@
+{
+  "niveau": 140,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 1
+  },
+  "bellaura": 4,
+  "coupReference": 300,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Gruchette (niv. 131)",
+    "anneau1": "Anneau Cérémonial du Seigneur des Rats (niv. 131)",
+    "anneau2": "Anneau du Chêne Mou (niv. 139)",
+    "ceinture": "Ceinture Cérémoniale du Seigneur des Rats (niv. 133)",
+    "bottes": "Bottes Cérémoniales du Seigneur des Rats (niv. 134)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Glaive Icération (niv. 130)",
+    "bouclier": "Bouclier de Boufbowler Bontarien (niv. 135)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Dofus Pourpre (niv. 110)",
+    "dofus3": "Remueur (niv. 100)",
+    "dofus4": "Nomade (niv. 100)",
+    "dofus5": "Miraculé (niv. 100)",
+    "dofus6": "Cascadeur (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie Cérémoniale (3)"
+  ],
+  "points": {
+    "agi": 300,
+    "vit": 95
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3195,
+  "pvEffectifs": 6241,
+  "resistancesPct": {
+    "terre": 45,
+    "feu": 42,
+    "eau": 41,
+    "air": 33,
+    "neutre": 42
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 49,
+    "feu": 46,
+    "eau": 45,
+    "air": 37,
+    "neutre": 46
+  },
+  "resistancesFixes": {
+    "terre": 22,
+    "feu": 22,
+    "eau": 25,
+    "air": 15,
+    "neutre": 31
+  },
+  "tacle": 91,
+  "fuite": 91,
+  "frappe": {
+    "caracteristique": 810,
+    "puissance": 220,
+    "dommagesElement": 10,
+    "dommages": 29,
+    "critiquePct": 10,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 314.7
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 12,
+    "esquivePM": 7,
+    "sagesse": 200,
+    "initiative": 700,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 180,
+    "int": 215,
+    "cha": 100,
+    "agi": 810,
+    "vit": 2445,
+    "sag": 200,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 15.6182,
+  "contraintesRespectees": true
+}

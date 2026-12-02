@@ -8,10 +8,14 @@ const ICONES = {
   aig: '<svg viewBox="0 0 20 26" aria-label="Aiguille"><path d="M5 23 15 3" stroke="var(--terre)" stroke-width="2.6" stroke-linecap="round"/><circle cx="14" cy="5" r="2.2" fill="none" stroke="var(--terre)" stroke-width="1.6"/></svg>',
   // Coup d'arme (fait maison) : une lame, une garde et un pommeau en laiton.
   arme: '<svg viewBox="0 0 22 22" aria-label="Coup d\'arme"><path d="M5 17 16.5 5.5" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/><path d="M16.5 5.5 18 4" stroke="var(--ink)" stroke-width="1.4" stroke-linecap="round"/><path d="M4.2 12.8 9.2 17.8" stroke="var(--brass)" stroke-width="2.4" stroke-linecap="round"/><circle cx="3.9" cy="18.1" r="1.8" fill="var(--brass)"/></svg>',
+  // Paradoxe (fait maison, 02/12/2026) : l'entité sera renvoyée en symétrie au début du tour de l'invocation.
+  par: '<svg viewBox="0 0 22 22" aria-label="Paradoxe"><path d="M11 2v18" stroke="var(--violet)" stroke-width="1.8" stroke-dasharray="2.5 2"/><path d="M8 6 3 11l5 5M14 6l5 5-5 5" fill="none" stroke="var(--violet)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   et: '<svg viewBox="0 0 22 22" aria-label="Espace-temps"><circle cx="11" cy="11" r="8.5" fill="none" stroke="var(--violet)" stroke-width="2.2"/><path d="M11 6v5l3.5 2.5" fill="none" stroke="var(--violet)" stroke-width="2.2" stroke-linecap="round"/></svg>',
 };
 
-export function creerPlateau(conteneur, { entites = ['X', 'M'] } = {}) {
+// carte (optionnelle, 02/12/2026) : liste des cases de la carte. Le plateau couvre alors toute la carte, les cases hors
+// de la carte sont masquées et, en vue Dofus, la carte remplit le cadre (page Mécaniques complexes).
+export function creerPlateau(conteneur, { entites = ['X', 'M'], carte = null } = {}) {
   conteneur.innerHTML = `<div class="plateau-haut">
       <div class="bascule petite" role="group" aria-label="Vue du plateau"><button data-vue="iso">Vue Dofus</button><button data-vue="plate">Vue plate</button></div>
       <div class="legende">
@@ -35,11 +39,22 @@ export function creerPlateau(conteneur, { entites = ['X', 'M'] } = {}) {
   let iso = lire('vue', 'iso') !== 'plate';
   let B = { x0: -2, y0: -1, nc: 5, nr: 3 };
   let dernier = null;
+  const surCarte = carte && new Set(carte.map((p) => p.join(',')));
 
   function dimensionner() {
     arene.classList.toggle('iso', iso);
     const { nc, nr } = B;
-    if (iso) { const k = Math.SQRT2 / (nc + nr); arene.style.aspectRatio = '2 / 1'; couche.style.width = `${nc * k * 100}%`; couche.style.height = `${nr * k * 200}%`; }
+    couche.style.left = ''; couche.style.top = '';
+    if (iso && carte) {
+      // Cases de côté 1 ; vue Dofus : rotation de 45° puis hauteur divisée par 2. On cadre sur la carte elle-même.
+      const r2 = Math.SQRT2, ecran = carte.map(([x, y]) => { const dx = x - B.x0 + 0.5 - nc / 2, dy = y - B.y0 + 0.5 - nr / 2; return [(dx - dy) / r2, (dx + dy) / (2 * r2)]; });
+      const sx = ecran.map((e) => e[0]), sy = ecran.map((e) => e[1]);
+      const x0 = Math.min(...sx) - 1 / r2, x1 = Math.max(...sx) + 1 / r2, y0 = Math.min(...sy) - 0.5 / r2, y1 = Math.max(...sy) + 0.5 / r2;
+      const W = x1 - x0, H = y1 - y0;
+      arene.style.aspectRatio = `${W} / ${H}`;
+      couche.style.width = `${(nc / W) * 100}%`; couche.style.height = `${(nr / H) * 100}%`;
+      couche.style.left = `${50 - (((x0 + x1) / 2) / W) * 100}%`; couche.style.top = `${50 - (((y0 + y1) / 2) / H) * 100}%`;
+    } else if (iso) { const k = Math.SQRT2 / (nc + nr); arene.style.aspectRatio = '2 / 1'; couche.style.width = `${nc * k * 100}%`; couche.style.height = `${nr * k * 200}%`; }
     else { arene.style.aspectRatio = `${nc} / ${nr}`; couche.style.width = '100%'; couche.style.height = '100%'; }
     conteneur.querySelectorAll('[data-vue]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.vue === 'iso') === iso)));
   }
@@ -47,13 +62,15 @@ export function creerPlateau(conteneur, { entites = ['X', 'M'] } = {}) {
 
   // Cadre le plateau sur toutes les cases utiles d'un combo (au moins 5 × 3, une case de marge).
   function cadrer(liste) {
-    const xs = liste.map((p) => p[0]), ys = liste.map((p) => p[1]);
-    let x0 = Math.min(...xs) - 1, x1 = Math.max(...xs) + 1, y0 = Math.min(...ys) - 1, y1 = Math.max(...ys) + 1;
+    if (carte) liste = carte;
+    const xs = liste.map((p) => p[0]), ys = liste.map((p) => p[1]), m = carte ? 0 : 1;
+    let x0 = Math.min(...xs) - m, x1 = Math.max(...xs) + m, y0 = Math.min(...ys) - m, y1 = Math.max(...ys) + m;
     while (x1 - x0 + 1 < 5) { x0--; if (x1 - x0 + 1 < 5) x1++; }
     while (y1 - y0 + 1 < 3) { y0--; if (y1 - y0 + 1 < 3) y1++; }
     B = { x0, y0, nc: x1 - x0 + 1, nr: y1 - y0 + 1 };
     cases.style.gridTemplateColumns = `repeat(${B.nc},1fr)`; cases.style.gridTemplateRows = `repeat(${B.nr},1fr)`;
     cases.innerHTML = Array.from({ length: B.nc * B.nr }, () => '<div class="case"></div>').join('');
+    cases.classList.toggle('sur-carte', !!carte); arene.classList.toggle('sur-carte', !!carte);
     svg.setAttribute('viewBox', `0 0 ${B.nc * 100} ${B.nr * 100}`);
     for (const el of [...Object.values(pions), ...Object.values(precs)]) { el.style.width = `${100 / B.nc}%`; el.style.height = `${100 / B.nr}%`; }
     dimensionner();
@@ -68,7 +85,8 @@ export function creerPlateau(conteneur, { entites = ['X', 'M'] } = {}) {
     return `<path d="M${xa + ux * r + nx * 14},${ya + uy * r + ny * 14} Q${mx + nx * h},${my + ny * h} ${xb - ux * r + nx * 14},${yb - uy * r + ny * 14}" fill="none" stroke="var(--violet)" stroke-width="3" marker-end="url(#${pointe})" vector-effect="non-scaling-stroke"/>`;
   };
 
-  // etat : { pos, prec, tf, sab, aig, et, pieges, visee, zone, mouvements, glyphe, premonition, origine, explose }
+  // etat : { pos, prec, tf, sab, aig, et, pieges, visee, zone, mouvements, glyphe, premonition, origine, explose,
+  //          marques: { entité: [icônes] }, obstacles }
   function afficher(etat) {
     dernier = etat;
     const occupees = new Set(Object.values(etat.pos).filter(Boolean).map((p) => p.join(',')));
@@ -83,14 +101,16 @@ export function creerPlateau(conteneur, { entites = ['X', 'M'] } = {}) {
       if (montrer) placer(precs[e], pr);
       const st = [];
       if (e === 'M') { if (etat.arme) st.push(ICONES.arme); if (etat.sab !== null && etat.sab !== undefined) st.push(ICONES.sab); if (etat.aig) st.push(ICONES.aig); if (etat.et) st.push(ICONES.et); }
+      for (const n of etat.marques?.[e] || []) st.push(ICONES[n]);
       pion.querySelector('.etats').innerHTML = st.join('');
       pion.classList.remove('explose');
       if (e === 'M' && etat.explose) { void pion.offsetWidth; pion.classList.add('explose'); }
     }
     const cs = cases.children;
-    for (const c of cs) c.className = 'case';
+    for (let k = 0; k < cs.length; k++) cs[k].className = surCarte && !surCarte.has(`${B.x0 + (k % B.nc)},${B.y0 + Math.floor(k / B.nc)}`) ? 'case hors' : 'case';
     const marquer = (liste, cls) => (liste || []).forEach((p) => { const i = idx(p); if (i >= 0) cs[i].classList.add(cls); });
     marquer(etat.glyphe, 'glyphe');
+    marquer(etat.obstacles, 'obstacle');
     marquer(etat.pieges, 'piege');
     marquer(etat.zone, 'zone');
     marquer(etat.visee ? [etat.visee] : [], etat.arme ? 'visee-arme' : 'visee');

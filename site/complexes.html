@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mécaniques complexes · Sanctuaire Xélor</title>
+<meta name="description" content="Des sorts Xélor aux mécaniques complexes, expliqués pas à pas : Paradoxe pour envoyer un monstre à l'autre bout de la carte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/sanctuaire.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="wrap">
+  <header id="entete"></header>
+  <section>
+    <span class="eyebrow">Mécaniques complexes</span>
+    <h1>Des sorts à part, pas à pas</h1>
+    <p class="sub">Des sorts qui ne servent pas à faire des dégâts, ou qui demandent de bien comprendre leur mécanique. Chaque sort a ses règles, puis un exemple sur une carte vide de la taille d'une carte Dofus (560 cases).</p>
+  </section>
+
+  <section id="paradoxe">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px"><h2 style="margin:0">Paradoxe : envoyer un monstre à l'autre bout de la carte</h2><span class="statut simule">simulé</span></div>
+    <p class="sub">Avec un Cadran posé au milieu de la carte, Paradoxe et Perturbation, le monstre collé à toi finit 14 cases plus loin, de l'autre côté de la carte. Il te reste 4 PA. Technique montrée par INFI dans sa série de vidéos sur le Xélor (en Kolizéum) ; ici, appliquée en PvM.</p>
+  </section>
+
+  <div class="notes">
+    <section>
+      <h2>Le sort</h2>
+      <ul>
+        <li><b>2 PA</b>, niveau 198. Lancé sur toi, il agit autour de ton Cadran ou de ton Complice (les deux marchent pareil).</li>
+        <li>Pas au premier tour, puis <b>un tour sur deux</b>.</li>
+        <li>Le Cadran devient <b>Indéplaçable</b>. Le temps de relance du Cadran et du Complice passe à <b>1 tour</b> : le Cadran (3 tours d'habitude) se relance au tour suivant.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Les deux symétries</h2>
+      <ul>
+        <li><b>Au lancer</b> : chaque entité dans un <b>cercle de 4 cases</b> autour de l'invocation, alliée ou ennemie, passe à la case symétrique par rapport à elle. Ni toi ni la Synchro ne bougez.</li>
+        <li><b>Au début du tour de l'invocation</b>, qui joue juste après toi : les entités déplacées par le lancer, et seulement elles, sont renvoyées en symétrie, <b>même si elles sont maintenant à plus de 4 cases</b>. C'est tout l'intérêt du sort.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Cases d'arrivée</h2>
+      <ul>
+        <li>Case occupée par une entité, toi et la Synchro compris : <b>échange</b> (Téléfrag). La Synchro peut donc exploser.</li>
+        <li>Deux entités symétriques l'une de l'autre n'échangent leurs places qu'une fois.</li>
+        <li>Case hors de la carte ou bloquée (obstacle, trou) : l'entité <b>ne bouge pas</b>.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="plateau-commandes" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 10px">
+    <div class="bascule" role="group" aria-label="Exemple">
+      <button data-scenario="libre" aria-pressed="true">Case d'arrivée libre</button>
+      <button data-scenario="bloquee" aria-pressed="false">Case d'arrivée bloquée</button>
+    </div>
+  </div>
+
+  <div class="combo-principal">
+    <div class="panneau plateau" id="plateau"></div>
+    <div class="panneau info" aria-live="polite">
+      <div class="info-texte">
+        <div>
+          <div class="etape-tete"><span class="etape-no" id="etapeNo"></span><span class="puce" id="puce"></span></div>
+          <h2 class="sort-nom" id="sortNom"></h2>
+        </div>
+        <p class="quoi" id="quoi"></p>
+      </div>
+      <div class="pa">
+        <span class="eyebrow">PA du tour</span>
+        <div class="pips" id="pips"></div>
+        <span class="pa-ligne" id="paLigne"></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="k">Toi ↔ monstre</div><div class="v" id="dX" style="color:var(--violet)">–</div><div class="s">cases</div></div>
+        <div class="stat"><div class="k">Cadran ↔ monstre</div><div class="v" id="dK">–</div><div class="s">cases</div></div>
+        <div class="stat"><div class="k">PM</div><div class="v" id="pm">–</div><div class="s">restants</div></div>
+      </div>
+      <div class="cumul">
+        <div class="cumul-ligne"><span class="eyebrow">Distance au monstre</span><b id="cumul">–</b></div>
+        <div class="barre"><div id="barre" style="background:linear-gradient(90deg,var(--brass),var(--violet))"></div></div>
+      </div>
+      <div class="commandes">
+        <button class="btn" id="prec">← Précédent</button>
+        <button class="btn primaire" id="suiv">Suivant →</button>
+        <div class="points" id="points" aria-label="Aller à une étape"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="table">
+    <table>
+      <thead><tr><th class="n">#</th><th>Étape</th><th>Effet</th><th class="n">PA</th><th class="n">Toi ↔ monstre</th></tr></thead>
+      <tbody id="lignes"></tbody>
+    </table>
+  </div>
+
+  <div class="notes">
+    <section>
+      <h2>À vérifier avant de lancer</h2>
+      <ul>
+        <li>La case où le monstre doit finir (sa symétrique par rapport au Cadran, après Perturbation) doit être <b>libre</b> : dans la carte, sans obstacle ni trou. Sinon il reste près de toi (exemple « case d'arrivée bloquée »).</li>
+        <li>Recule <b>avant</b> Paradoxe : après, le monstre atterrit tout près de toi et, avec 80 de fuite ou moins, tu serais taclé.</li>
+        <li>Ne te place pas sur la case symétrique du monstre : Paradoxe vous échangerait.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Pour aller plus loin</h2>
+      <ul>
+        <li>Plus tu es loin du Cadran au moment de Perturbation, plus le monstre part loin.</li>
+        <li>Frappe de Xélor fait le même déplacement que Perturbation, mais à 3 cases au plus et pas seulement en ligne.</li>
+        <li>Les 4 PA restants peuvent servir à frapper.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Statut</h2>
+      <ul>
+        <li>Règles du sort données par le joueur (02/12/2026).</li>
+        <li>Exemple <b>simulé</b> sur une carte vide : à tester en jeu.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+<script type="module" src="js/complexes.js"></script>
+</body>
+</html>

@@ -45,6 +45,19 @@ for (const [voie, el, ecart] of [
   ['terre', 'T', 0], ['feu', 'F', 0], ['eau', 'E', 0], ['air', 'A', 0], ['multi', 'TFEA', 20],
 ]) VOIES[voie] = { combos: null, elementsPoints: [...el], ecart, sansPerturbation: false };
 
+// Variantes de l'élément de la voie (✅ règle du joueur, 01/12/2026) : dans une paire de variantes dont un sort tape dans
+// un élément de la voie et l'autre non, on garde celui de la voie, même s'il fait moins de dégâts (Terre-Feu : Poussière
+// et pas Gelure). Une paire dont les deux sorts sont dans la voie, ou tous deux hors de la voie, reste libre. Multi : rien.
+// Renvoie les sorts à bannir de la recherche des combos.
+export function bannisHorsVoie(voie) {
+  const els = new Set(VOIES[voie].elementsPoints), parPaire = {};
+  for (const [k, s] of Object.entries(SP)) if (DMG[k]) (parPaire[s.p] ||= []).push(k);
+  return Object.values(parPaire).flatMap((l) => {
+    const dans = l.filter((k) => els.has(DMG[k][0]));
+    return dans.length && dans.length < l.length ? l.filter((k) => !els.has(DMG[k][0])) : [];
+  });
+}
+
 // Lignes de dégâts du moteur de combat : « Sort|bonus de base », par exemple « Horloge|24 » ou « SablierBoom|0 »
 // (voir lignesCombo dans moteur/simulateur.mjs). Mêmes bases et bonus de crit que le moteur.
 import { SP, DMG } from '../moteur/sorts.mjs';

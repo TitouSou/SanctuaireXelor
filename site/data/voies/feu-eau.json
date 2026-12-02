@@ -93,17 +93,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4689,
-    "T1_12": 4232,
-    "T2_22": 6574,
-    "T2_23": 6719
+    "T1_13": 4367,
+    "T1_12": 3911,
+    "T2_22": 6335,
+    "T2_23": 6568
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5554,
+   "score": 5295,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -177,17 +177,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4248,
-    "T1_12": 3832,
-    "T2_22": 5867,
-    "T2_23": 6010
+    "T1_13": 3959,
+    "T1_12": 3557,
+    "T2_22": 5672,
+    "T2_23": 5793
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 4989,
+   "score": 4745,
    "contraintesRespectees": true
   }
  },
@@ -295,14 +295,12 @@
    "P10": "CompteGoutte",
    "P12": "Sables",
    "P14": "Rayon",
-   "P17": "Gousset",
    "P2": "Perturbation",
-   "P3": "Souvenir",
+   "P3": "Permutation",
    "P4": "Aiguille",
    "P6": "Refraction",
    "P8": "Gelure",
-   "P9": "Sablier",
-   "P22": "EspaceTemps"
+   "P9": "Sablier"
   },
   "equilibre": {
    "P1": "Astrolabe",
@@ -310,7 +308,7 @@
    "P12": "Sables",
    "P14": "Rayon",
    "P2": "Perturbation",
-   "P3": "Souvenir",
+   "P3": "Permutation",
    "P4": "Aiguille",
    "P6": "Refraction",
    "P8": "Gelure",
@@ -321,20 +319,20 @@
   "offensif": {
    "T1_13": {
     "caseMonstre": [
-     -1,
+     1,
      0
     ],
     "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
      {
       "sort": "Astrolabe",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Arme",
+      "sort": "Refraction",
       "cible": "M"
      },
      {
@@ -342,15 +340,11 @@
       "cible": "M"
      },
      {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
       "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -358,32 +352,31 @@
       "cible": "M"
      },
      {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
-     "Arme|111|0": 1,
-     "Sables|0": 1,
-     "Gelure|0": 1,
      "Sablier|0": 1,
      "Refraction|0": 2,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Gelure|0": 1,
      "CompteGoutte|0": 1,
-     "SablierBoom|0": 1
+     "Arme|111|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-1, 0)  PA 13\nAstrolabe -> M  [X(-1, 0) M(0, 0) KNone] PA 13 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(-1, 0) KNone] PA 13 TF[M, X] +325\nArme -> M  [X(0, 0) M(-1, 0) KNone] PA 9 TF[M, X] +1068\nSables -> M  [X(-1, 0) M(0, 0) KNone] PA 7 TF[M, X] +692\nGelure -> M  [X(0, 0) M(-1, 0) KNone] PA 7 TF[M, X] +322\nSablier -> M  [X(0, 0) M(-1, 0) KNone] PA 5 TF[M, X] +355\nRefraction -> M  [X(0, 0) M(-1, 0) KNone] PA 3 TF[X] +430\nCompteGoutte -> M  [X(-1, 0) M(0, 0) KNone] PA 2 TF[M, X] +431\nRefraction -> M  [X(-1, 0) M(0, 0) KNone] PA 0 TF[X] +958\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 11 TF[] +350\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[X] +422\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +671\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[X] +937\n  -> Sablier explose\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +319\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +423\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +1090",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
       "pa": 4,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       -1,
+       0,
        0
       ],
       "et": false,
@@ -397,35 +390,31 @@
      }
     ],
     "degats": {
-     "offensif": 4689
+     "offensif": 4367
     },
-    "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T1_12": {
     "caseMonstre": [
-     -1,
+     1,
      0
     ],
     "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
      {
       "sort": "Astrolabe",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Arme",
+      "sort": "Refraction",
       "cible": "M"
      },
      {
       "sort": "Sables",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
       "cible": "M"
      },
      {
@@ -437,21 +426,20 @@
       "cible": "M"
      },
      {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
-     "Arme|111|0": 1,
-     "Sables|0": 1,
      "Sablier|0": 1,
      "Refraction|0": 2,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
      "Gelure|0": 1,
-     "SablierBoom|0": 1
+     "Arme|111|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-1, 0)  PA 12\nAstrolabe -> M  [X(-1, 0) M(0, 0) KNone] PA 12 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(-1, 0) KNone] PA 12 TF[M, X] +325\nArme -> M  [X(0, 0) M(-1, 0) KNone] PA 8 TF[M, X] +1068\nSables -> M  [X(-1, 0) M(0, 0) KNone] PA 6 TF[M, X] +692\nSablier -> M  [X(-1, 0) M(0, 0) KNone] PA 4 TF[M, X] +355\nRefraction -> M  [X(-1, 0) M(0, 0) KNone] PA 2 TF[X] +430\nGelure -> M  [X(0, 0) M(-1, 0) KNone] PA 2 TF[M, X] +322\nRefraction -> M  [X(0, 0) M(-1, 0) KNone] PA 0 TF[X] +958\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +350\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[X] +422\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +671\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[X] +937\n  -> Sablier explose\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +319\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +1090",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
@@ -461,7 +449,7 @@
        0
       ],
       "M": [
-       -1,
+       1,
        0
       ],
       "et": false,
@@ -475,19 +463,19 @@
      }
     ],
     "degats": {
-     "offensif": 4232
+     "offensif": 3911
     },
-    "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     -1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Arme",
+      "sort": "Permutation",
       "cible": "M"
      },
      {
@@ -495,7 +483,7 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
+      "sort": "Aiguille",
       "cible": "M"
      },
      {
@@ -511,15 +499,13 @@
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
+      "marche": [
+       1,
+       0
+      ]
      },
      {
-      "sort": "Aiguille",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      },
      {
@@ -536,30 +522,30 @@
      }
     ],
     "lignes": {
-     "Arme|111|0": 1,
+     "Permutation|0": 1,
      "Sablier|0": 1,
+     "Aiguille|0": 2,
      "Rayon|12": 1,
      "Sables|0": 1,
      "SablierBoom|0": 1,
-     "Refraction|0": 2,
-     "Souvenir|0": 1,
-     "Aiguille|0": 2,
+     "Refraction|0": 1,
+     "Arme|111|0": 1,
      "CompteGoutte|0": 1,
      "Gelure|0": 1,
      "Perturbation|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-1, 0)  PA 22\nArme -> M  [X(0, 0) M(-1, 0) KNone] PA 18 TF[X] +1068\nSablier -> M  [X(0, 0) M(-1, 0) KNone] PA 16 TF[X] +355\nAstrolabe -> M  [X(-1, 0) M(0, 0) KNone] PA 16 TF[M, X] +0\nRayon -> M  [X(-1, 0) M(0, 0) KNone] PA 12 TF[X] +805\nSables -> M  [X(-1, 0) M(0, 0) KNone] PA 10 TF[M, X] +692\nRefraction -> M  [X(-1, 0) M(0, 0) KNone] PA 8 TF[X] +958\n  -> Sablier explose\nSouvenir -> M  [X(0, 0) M(-1, 0) KNone] PA 8 TF[M, X] +325\nAiguille -> M  [X(0, 0) M(-1, 0) KNone] PA 6 TF[M, X] +221\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-1, 0) KNone] PA 4 TF[X] +651\n  -> Aiguille\nCompteGoutte -> M  [X(-1, 0) M(0, 0) KNone] PA 3 TF[M, X] +431\nGelure -> M  [X(0, 0) M(-1, 0) KNone] PA 3 TF[M, X] +322\nPerturbation -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +543",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 22\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 20 TF[M, X] +465\nSablier -> M  [X(2, 0) M(0, 0) KNone] PA 18 TF[M, X] +350\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 16 TF[M, X] +223\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRayon -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[X] +1000\n  -> Aiguille\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +671\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[X] +937\n  -> Sablier explose\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[X] +1090\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 3 TF[M, X] +423\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 3 TF[M, X] +319\nPerturbation -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +530",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
       "pa": 4,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       -1,
+       0,
        0
       ],
       "et": false,
@@ -573,19 +559,19 @@
      }
     ],
     "degats": {
-     "offensif": 6574
+     "offensif": 6335
     },
-    "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_23": {
     "caseMonstre": [
-     -1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Arme",
+      "sort": "Permutation",
       "cible": "M"
      },
      {
@@ -593,7 +579,7 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
+      "sort": "Aiguille",
       "cible": "M"
      },
      {
@@ -609,15 +595,13 @@
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
+      "marche": [
+       1,
+       0
+      ]
      },
      {
-      "sort": "Aiguille",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      },
      {
@@ -629,39 +613,38 @@
       "cible": "M"
      },
      {
-      "sort": "Gousset",
+      "sort": "Refraction",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
+      "sort": "Gelure",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Arme|111|0": 1,
+     "Permutation|0": 1,
      "Sablier|0": 1,
+     "Aiguille|0": 2,
      "Rayon|12": 1,
      "Sables|0": 1,
      "SablierBoom|0": 1,
      "Refraction|0": 2,
-     "Souvenir|0": 2,
-     "Aiguille|0": 2,
+     "Arme|111|0": 1,
      "CompteGoutte|0": 1,
-     "Gelure|0": 1,
-     "Gousset|0": 1
+     "Gelure|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-1, 0)  PA 23\nArme -> M  [X(0, 0) M(-1, 0) KNone] PA 19 TF[X] +1068\nSablier -> M  [X(0, 0) M(-1, 0) KNone] PA 17 TF[X] +355\nAstrolabe -> M  [X(-1, 0) M(0, 0) KNone] PA 17 TF[M, X] +0\nRayon -> M  [X(-1, 0) M(0, 0) KNone] PA 13 TF[X] +805\nSables -> M  [X(-1, 0) M(0, 0) KNone] PA 11 TF[M, X] +692\nRefraction -> M  [X(-1, 0) M(0, 0) KNone] PA 9 TF[X] +958\n  -> Sablier explose\nSouvenir -> M  [X(0, 0) M(-1, 0) KNone] PA 9 TF[M, X] +325\nAiguille -> M  [X(0, 0) M(-1, 0) KNone] PA 7 TF[M, X] +221\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(-1, 0) KNone] PA 5 TF[X] +651\n  -> Aiguille\nCompteGoutte -> M  [X(-1, 0) M(0, 0) KNone] PA 4 TF[M, X] +431\nGelure -> M  [X(0, 0) M(-1, 0) KNone] PA 4 TF[M, X] +322\nGousset -> M  [X(0, 0) M(-1, 0) KNone] PA 2 TF[X] +345\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (-1,0)\nSouvenir -> M  [X(0, 0) M(-1, 0) KNone] PA 0 TF[X] +325",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 23\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 21 TF[M, X] +465\nSablier -> M  [X(2, 0) M(0, 0) KNone] PA 19 TF[M, X] +350\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 17 TF[M, X] +223\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRayon -> M  [X(2, 0) M(0, 0) KNone] PA 13 TF[X] +1000\n  -> Aiguille\nSables -> M  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +671\nRefraction -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[X] +937\n  -> Sablier explose\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[X] +1090\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 4 TF[M, X] +423\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 4 TF[M, X] +319\nRefraction -> M  [X(1, 0) M(2, 0) KNone] PA 2 TF[X] +422\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[X] +319",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
       "pa": 4,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       -1,
+       0,
        0
       ],
       "et": false,
@@ -675,9 +658,9 @@
      }
     ],
     "degats": {
-     "offensif": 6719
+     "offensif": 6568
     },
-    "trouveAvec": "tour 1 : Katana de Spiritueur (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    }
   },
@@ -689,11 +672,15 @@
     ],
     "actions": [
      {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
       "sort": "Astrolabe",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
+      "sort": "Refraction",
       "cible": "M"
      },
      {
@@ -701,19 +688,11 @@
       "cible": "M"
      },
      {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
       "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -721,32 +700,31 @@
       "cible": "M"
      },
      {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
-     "Sables|0": 1,
-     "Gelure|0": 1,
-     "Arme|111|0": 1,
      "Sablier|0": 1,
      "Refraction|0": 2,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Gelure|0": 1,
      "CompteGoutte|0": 1,
-     "SablierBoom|0": 1
+     "Arme|111|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 13 TF[M, X] +283\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +609\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 11 TF[M, X] +274\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 7 TF[M, X] +1071\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +301\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[X] +370\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[M, X] +374\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[X] +829\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 11 TF[] +301\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[X] +370\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +609\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[X] +829\n  -> Sablier explose\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +274\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +374\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +1071",
     "arme": "Marteau des Anciens Steamers",
     "coups": [
      {
       "pa": 4,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -760,7 +738,7 @@
      }
     ],
     "degats": {
-     "equilibre": 4248
+     "equilibre": 3959
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -772,7 +750,7 @@
     ],
     "actions": [
      {
-      "sort": "Arme",
+      "sort": "Sablier",
       "cible": "M"
      },
      {
@@ -780,11 +758,7 @@
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
+      "sort": "Refraction",
       "cible": "M"
      },
      {
@@ -800,21 +774,20 @@
       "cible": "M"
      },
      {
-      "sort": "Refraction",
+      "sort": "Arme",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Arme|111|0": 1,
-     "Souvenir|0": 1,
      "Sablier|0": 1,
-     "Sables|0": 1,
      "Refraction|0": 2,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
      "Gelure|0": 1,
-     "SablierBoom|0": 1
+     "Arme|111|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[] +1071\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[M, X] +283\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[M, X] +301\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +609\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[X] +370\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +274\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +829\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +301\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[X] +370\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +609\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[X] +829\n  -> Sablier explose\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +274\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +1071",
     "arme": "Marteau des Anciens Steamers",
     "coups": [
      {
@@ -838,17 +811,126 @@
      }
     ],
     "degats": {
-     "equilibre": 3832
+     "equilibre": 3557
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Arme",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "CompteGoutte|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Arme|111|0": 1,
+     "Gelure|0": 1,
+     "Sables|0": 1,
+     "Perturbation|0": 1
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 22\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 20 TF[M, X] +416\nSablier -> M  [X(2, 0) M(0, 0) KNone] PA 18 TF[M, X] +301\nRayon -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[X] +711\nCompteGoutte -> M  [X(0, 0) M(2, 0) KNone] PA 13 TF[M, X] +374\nRefraction -> M  [X(0, 0) M(2, 0) KNone] PA 11 TF[X] +829\n  -> Sablier explose\nMarche -> (1, 0) (1 PM) [X(1, 0) M(2, 0) KNone]\nArme -> M  [X(1, 0) M(2, 0) KNone] PA 7 TF[X] +1071\nAstrolabe -> M  [X(2, 0) M(1, 0) KNone] PA 7 TF[M, X] +0\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 7 TF[M, X] +274\nRefraction -> M  [X(1, 0) M(2, 0) KNone] PA 5 TF[X] +370\nSables -> M  [X(2, 0) M(1, 0) KNone] PA 3 TF[M, X] +609\nPerturbation -> M  [X(2, 0) M(3, 0) KNone] PA 0 TF[M, X] +473",
+    "arme": "Marteau des Anciens Steamers",
+    "coups": [
+     {
+      "pa": 4,
+      "X": [
+       1,
+       0
+      ],
+      "M": [
+       2,
+       0
+      ],
+      "et": false,
+      "nbLignes": 3,
+      "deplace": false,
+      "contacts": [
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "degats": {
+     "equilibre": 5672
+    },
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       1,
+       0
+      ]
+     },
      {
       "sort": "Arme",
       "cible": "M"
@@ -858,23 +940,15 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "M"
-     },
-     {
       "sort": "Rayon",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
+      "sort": "Sables",
       "cible": "M"
      },
      {
       "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Sables",
       "cible": "M"
      },
      {
@@ -894,132 +968,34 @@
       "cible": "M"
      },
      {
-      "sort": "Perturbation",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Arme|111|0": 1,
-     "Sablier|0": 1,
-     "Rayon|12": 1,
-     "Souvenir|0": 1,
-     "SablierBoom|0": 1,
-     "Refraction|0": 2,
-     "Sables|0": 1,
-     "Gelure|0": 1,
-     "Aiguille|0": 2,
-     "CompteGoutte|0": 1,
-     "Perturbation|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[X] +1071\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[X] +301\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +0\nRayon -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[X] +711\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 12 TF[M, X] +283\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[X] +829\n  -> Sablier explose\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +609\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[M, X] +274\nAiguille -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[M, X] +166\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[X] +536\n  -> Aiguille\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[M, X] +374\nPerturbation -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[M, X] +473",
-    "arme": "Marteau des Anciens Steamers",
-    "coups": [
-     {
-      "pa": 4,
-      "X": [
-       0,
-       0
-      ],
-      "M": [
-       1,
-       0
-      ],
-      "et": false,
-      "nbLignes": 3,
-      "deplace": false,
-      "contacts": [
-       1,
-       1,
-       1
-      ]
-     }
-    ],
-    "degats": {
-     "equilibre": 5867
-    },
-    "trouveAvec": "recherche des combos seuls (01/12/2026)",
-    "statut": "simulé"
-   },
-   "T2_23": {
-    "caseMonstre": [
-     1,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
-      "sort": "Astrolabe",
-      "cible": "M"
-     },
-     {
-      "sort": "Rayon",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Sables",
-      "cible": "M"
-     },
-     {
       "sort": "Gelure",
       "cible": "M"
-     },
-     {
-      "sort": "CompteGoutte",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Perturbation",
-      "cible": "M"
-     },
-     {
-      "sort": "Perturbation",
-      "cible": "M"
      }
     ],
     "lignes": {
+     "Permutation|0": 1,
      "Arme|111|0": 1,
      "Sablier|0": 1,
      "Rayon|12": 1,
-     "Souvenir|0": 1,
+     "Sables|0": 1,
      "SablierBoom|0": 1,
      "Refraction|0": 2,
-     "Sables|0": 1,
-     "Gelure|0": 1,
-     "CompteGoutte|0": 1,
-     "Perturbation|0": 2
+     "Gelure|0": 2,
+     "Aiguille|0": 2,
+     "CompteGoutte|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 23\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[X] +1071\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 17 TF[X] +301\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +0\nRayon -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[X] +711\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 13 TF[M, X] +283\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 11 TF[X] +829\n  -> Sablier explose\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[M, X] +609\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 9 TF[M, X] +274\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +374\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[X] +370\nPerturbation -> M  [X(1, 0) M(2, 0) KNone] PA 3 TF[X] +473\nPerturbation -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[X] +473",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 23\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 21 TF[M, X] +416\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +1071\nSablier -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +301\nRayon -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[X] +711\nSables -> M  [X(2, 0) M(1, 0) KNone] PA 9 TF[M, X] +609\nRefraction -> M  [X(2, 0) M(1, 0) KNone] PA 7 TF[X] +829\n  -> Sablier explose\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 7 TF[M, X] +274\nAiguille -> M  [X(1, 0) M(2, 0) KNone] PA 5 TF[M, X] +166\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRefraction -> M  [X(1, 0) M(2, 0) KNone] PA 3 TF[X] +536\n  -> Aiguille\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 2 TF[M, X] +374\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[M, X] +274",
     "arme": "Marteau des Anciens Steamers",
     "coups": [
      {
       "pa": 4,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -1033,7 +1009,7 @@
      }
     ],
     "degats": {
-     "equilibre": 6010
+     "equilibre": 5793
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -1041,8 +1017,8 @@
   }
  },
  "moyenne": {
-  "offensif": 5554,
-  "equilibre": 4989
+  "offensif": 5295,
+  "equilibre": 4745
  },
  "offensifArme": {
   "date": "2026-11-19",

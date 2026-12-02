@@ -13,7 +13,9 @@ const spec = JSON.parse(readFileSync(fSpec, 'utf8'));
 const sit = SITUATIONS[spec.situation];
 // Glas (niveau 200) : banni au niveau 199 ; autorisé si spec.niveau vaut 200 (29/11/2026, outils/pilote_voies.mjs --niveau 200).
 const bannis = new Set([...(spec.bannis || []), 'Paradoxe', 'Faille', ...(spec.niveau === 200 ? [] : ['Glas'])]); // sans Cadran sur le plateau
-const sim = creerSimulateur({ stats: spec.stats, sorts: Object.keys(SP).filter((k) => !bannis.has(k)), opt: { tacle: !!sit.tacle }, arme: spec.arme || null });
+const sim = creerSimulateur({ stats: spec.stats, sorts: Object.keys(SP).filter((k) => !bannis.has(k)), opt: { tacle: !!(spec.tacle || sit.tacle) }, arme: spec.arme || null });
+// spec.tacle (01/12/2026) : stuff à 80 de fuite ou moins (outils/fuite.mjs) : le Xélor ne quitte pas à pied une case
+// voisine du monstre, sauf Intaclable (Momification).
 const t0 = Date.now();
 // Abyssal (niveau 200, 29/11/2026) : spec.abyssal → 4 PM (combos notés) ou +1 PA (corps à corps).
 const AB = { abyssal: !!spec.abyssal };

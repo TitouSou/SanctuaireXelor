@@ -180,13 +180,14 @@ Stuffs de l'**arrivée au niveau 200**, pour les 11 voies, mêmes repères qu'au
 - ✅ Toutes les variantes sont autorisées (sauf Glas, niveau 200), à condition de garder **le même choix de variantes à 22 et à 23 PA**.
 - ✅ Plus largement (choix du 13/11/2026) : **un seul jeu de variantes par voie**, pour tous ses combos (T1 à 13 et 12 PA, T2 à 22 et 23 PA, corps à corps), car on ne change pas de variante en plein combat.
 - ✅ **Depuis le 18/11/2026 : un jeu de variantes par stuff.** Les combos dépendent du stuff (son arme peut entrer dans les combos) : l'Offensif et l'Équilibré d'une voie ont chacun leurs combos et leur jeu de variantes, qui peuvent différer. Les Équilibrés gardent leur stuff (17-18/11/2026) : seuls leurs combos sont recherchés, avec ou sans coup d'arme. Terre-Feu : un nouveau stuff Offensif peut changer les dégâts affichés, et un combo plus fort est publié « simulé » à côté du combo vérifié en jeu (accord du joueur). Objectif : l'Offensif qui fait le plus de dégâts possible ; pour chaque Équilibré, les combos qui font le plus de dégâts avec son stuff. Fait le 19/11/2026 pour les 11 voies (statut « simulé », à tester en jeu).
+- ✅ **Variantes de l'élément de la voie** (règle du joueur, 01/12/2026) : dans une paire de variantes dont un sort tape dans un élément de la voie et l'autre non, on garde celui de la voie, **même si les combos sont moins forts** (Terre-Feu : Poussière et pas Gelure, Eau). Une paire dont les deux sorts sont dans la voie (Terre-Feu : Réfraction / Régulateur) ou tous deux hors de la voie (Terre-Feu : Souvenir / Permutation, Pétrification / Gousset) reste libre. La Multi n'est pas concernée. Code : `bannisHorsVoie` de `outils/degats.mjs`.
 - ✅ **Perturbation** est exclue en Terre-Feu seulement (le joueur y garde Rouage) ; elle est autorisée dans les autres voies.
 
 ### Hypothèses encore ouvertes ❓
 
 - **Ligne de vue** : approchée par une ligne entre les centres des cases. Les entités bloquent la vue.
 - **Rebond de Sables du Temps ou de Dessèchement** quand deux entités sont à égale distance : non modélisé (cas évité).
-- **Tacle** : ignoré pour les déplacements à pied, sauf dans la situation « corps à corps » (voir plus haut).
+- ✅ **Tacle et fuite** (règle du joueur, 01/12/2026) : avec **80 de fuite ou moins**, le Xélor ne peut pas quitter à pied une case voisine (en ligne) du monstre, sauf s'il est Intaclable (Momification lancée ce tour) ; au-dessus de 80, il marche librement. **Fuite = Agilité / 10 + fuite des objets et des panoplies** (caractéristique DofusDB 78 ; effets 752 et 754, par exemple Katana de Spiritueur −20). Vérifié par le joueur sur Dofusbook : Terre-Feu Offensif sans Sakochère 41, Air Offensif 94, Air Équilibré 116. Code : `outils/fuite.mjs`. Au 01/12/2026, seuls les deux stuffs Air dépassent 80.
 - **Glas** (pour le niveau 200) : +3 de base à chacune de ses 4 lignes par Téléfrag consommé depuis son dernier lancer, au plus 6 (✅ joueur, 29/11/2026 ; voir le tableau des sorts).
 
 ## Paires de variantes (une seule variante par paire en combat ; on ne change pas en plein combat)

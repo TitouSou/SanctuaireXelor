@@ -93,17 +93,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4527,
-    "T1_12": 4058,
-    "T2_22": 6311,
-    "T2_23": 6562
+    "T1_13": 4414,
+    "T1_12": 4157,
+    "T2_22": 6208,
+    "T2_23": 6459
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5365,
+   "score": 5310,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -182,7 +182,7 @@
    "combos": {
     "T1_13": 4433,
     "T1_12": 4260,
-    "T2_22": 6113,
+    "T2_22": 6117,
     "T2_23": 6342
    },
    "combosRetenus": {
@@ -190,7 +190,7 @@
     "nom": "combos publiés de l'Offensif",
     "arme": "Katana de Spiritueur"
    },
-   "score": 5287,
+   "score": 5288,
    "contraintesRespectees": true
   }
  },
@@ -296,14 +296,15 @@
   "offensif": {
    "P1": "Astrolabe",
    "P10": "CompteGoutte",
-   "P12": "Sables",
+   "P12": "Distorsion",
    "P17": "Gousset",
    "P2": "Perturbation",
+   "P22": "EspaceTemps",
    "P3": "Souvenir",
    "P4": "Fletrissement",
    "P6": "Refraction",
    "P8": "Gelure",
-   "P9": "Sablier"
+   "P9": "Ralentissement"
   },
   "equilibre": {
    "P1": "Astrolabe",
@@ -327,11 +328,19 @@
     ],
     "actions": [
      {
+      "sort": "Arme",
+      "cible": "M"
+     },
+     {
       "sort": "Astrolabe",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "EspaceTemps",
       "cible": "M"
      },
      {
@@ -339,23 +348,26 @@
       "cible": "M"
      },
      {
-      "sort": "Sablier",
+      "sort": "Souvenir",
       "cible": "M"
      },
      {
-      "sort": "Arme",
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
+     },
+     {
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
-      "sort": "Sables",
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
       "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -364,27 +376,26 @@
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
-     "CompteGoutte|0": 1,
-     "Sablier|0": 1,
      "Arme|111|0": 1,
-     "Sables|0": 1,
-     "Refraction|0": 2,
      "Gelure|0": 1,
-     "SablierBoom|0": 1
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Distorsion|0": 1,
+     "Ralentissement|0": 2,
+     "Refraction|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 13 TF[M, X] +346\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +415\nSablier -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +330\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +1096\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +611\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[X] +393\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +309\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +867\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 9 TF[] +1096\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 9 TF[M, X] +309\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 7 TF[M, X] +0\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +415\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +346\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +604\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
       "pa": 4,
       "X": [
-       1,
+       0,
        0
       ],
       "M": [
-       0,
+       1,
        0
       ],
       "et": false,
@@ -398,7 +409,7 @@
      }
     ],
     "degats": {
-     "offensif": 4527
+     "offensif": 4414
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -418,41 +429,52 @@
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Sables",
-      "cible": "M"
-     },
-     {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
       "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Refraction",
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
       "cible": "M"
      }
     ],
     "lignes": {
      "Arme|111|0": 1,
-     "Souvenir|0": 1,
-     "Sables|0": 1,
-     "Sablier|0": 1,
-     "Refraction|0": 2,
      "Gelure|0": 1,
-     "SablierBoom|0": 1
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Distorsion|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[] +1096\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[M, X] +346\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +611\nSablier -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +330\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[X] +393\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +309\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +867\n  -> Sablier explose",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[] +1096\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[M, X] +309\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[M, X] +0\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +415\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +346\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +604\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +548\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
@@ -476,7 +498,7 @@
      }
     ],
     "degats": {
-     "offensif": 4058
+     "offensif": 4157
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -492,27 +514,7 @@
       "cible": "M"
      },
      {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
       "sort": "Astrolabe",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -520,7 +522,30 @@
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
@@ -528,7 +553,15 @@
       "cible": "M"
      },
      {
-      "sort": "Sables",
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
       "cible": "M"
      },
      {
@@ -538,19 +571,18 @@
     ],
     "lignes": {
      "Arme|111|0": 1,
-     "Sablier|0": 1,
-     "Refraction|0": 2,
-     "Souvenir|0": 1,
-     "SablierBoom|0": 1,
-     "CompteGoutte|0": 1,
      "Gelure|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Distorsion|0": 1,
+     "Ralentissement|0": 2,
      "Fletrissement|0": 1,
      "Fletrissement|6": 1,
-     "Sables|0": 1,
+     "Refraction|0": 2,
      "Perturbation|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[X] +1096\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[X] +330\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[X] +393\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 14 TF[M, X] +346\nRefraction -> M  [X(0, 0) M(1, 0) KNone] PA 12 TF[X] +867\n  -> Sablier explose\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +415\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 11 TF[M, X] +309\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 8 TF[M, X] +548\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +613\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[M, X] +611\nPerturbation -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[M, X] +487",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[X] +1096\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[M, X] +309\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[M, X] +0\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +415\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +346\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +604\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +548\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +613\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nPerturbation -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +487\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 1,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
@@ -574,7 +606,7 @@
      }
     ],
     "degats": {
-     "offensif": 6311
+     "offensif": 6208
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -590,27 +622,7 @@
       "cible": "M"
      },
      {
-      "sort": "Sablier",
-      "cible": "M"
-     },
-     {
       "sort": "Astrolabe",
-      "cible": "M"
-     },
-     {
-      "sort": "Refraction",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Gousset",
-      "cible": "M"
-     },
-     {
-      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -618,7 +630,30 @@
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       0,
+       -1
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
@@ -626,7 +661,15 @@
       "cible": "M"
      },
      {
-      "sort": "Sables",
+      "sort": "Gousset",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
       "cible": "M"
      },
      {
@@ -640,19 +683,18 @@
     ],
     "lignes": {
      "Arme|111|0": 1,
-     "Sablier|0": 1,
-     "Refraction|0": 2,
-     "Souvenir|0": 2,
-     "Gousset|0": 1,
-     "SablierBoom|0": 1,
-     "CompteGoutte|0": 1,
      "Gelure|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 2,
+     "Distorsion|0": 1,
+     "Ralentissement|0": 2,
      "Fletrissement|0": 1,
+     "Gousset|0": 1,
      "Fletrissement|6": 1,
-     "Sables|0": 1
+     "Refraction|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 23\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[X] +1096\nSablier -> M  [X(0, 0) M(1, 0) KNone] PA 17 TF[X] +330\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +0\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[X] +393\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 15 TF[M, X] +346\nGousset -> M  [X(0, 0) M(1, 0) KNone] PA 13 TF[X] +842\n  -> Sablier explose\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0)\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +415\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 12 TF[M, X] +309\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 9 TF[M, X] +548\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[M, X] +613\nSables -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +611\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[X] +393\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +346",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 23\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[X] +1096\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 19 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[M, X] +309\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 17 TF[M, X] +0\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +415\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +346\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nDistorsion -> (0, -1)  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +604\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +361\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +548\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGousset -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[M, X] +368\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (0,0)\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nFletrissement -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +613\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nRefraction -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[M, X] +393\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nSouvenir -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +346\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)",
     "arme": "Katana de Spiritueur",
     "coups": [
      {
@@ -676,7 +718,7 @@
      }
     ],
     "degats": {
-     "offensif": 6562
+     "offensif": 6459
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -900,6 +942,14 @@
       "cible": "M"
      },
      {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
       "sort": "CompteGoutte",
       "cible": "M"
      },
@@ -915,15 +965,7 @@
       "cible": "M"
      },
      {
-      "sort": "Fletrissement",
-      "cible": "M"
-     },
-     {
       "sort": "Gousset",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
       "cible": "M"
      }
     ],
@@ -933,13 +975,13 @@
      "CompteGoutte|0": 2,
      "Ralentissement|0": 2,
      "Gelure|0": 1,
-     "Distorsion|0": 1,
      "Fletrissement|0": 1,
+     "Distorsion|0": 1,
      "Fletrissement|6": 1,
      "Gousset|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[X] +1229\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[M, X] +335\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +422\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +369\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[M, X] +317\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 15 TF[M, X] +369\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +422\nDistorsion -> (0, -1)  [X(0, 0) M(1, 0) KNone] PA 10 TF[M, X] +586\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 7 TF[M, X] +530\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +594\nGousset -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[X] +356\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0)\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +335",
+    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[X] +1229\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 18 TF[M, X] +335\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +422\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +369\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[M, X] +317\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 15 TF[M, X] +369\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 12 TF[M, X] +530\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[M, X] +335\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +422\nDistorsion -> (0, -1)  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +586\nFletrissement -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +594\nGousset -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +356\n  -> Gousset : dégâts différés à la fin du prochain tour du Xélor, en cercle de 2 autour de (1,0)",
     "arme": "Marteau des Anciens Steamers",
     "coups": [
      {
@@ -963,7 +1005,7 @@
      }
     ],
     "degats": {
-     "equilibre": 6113
+     "equilibre": 6117
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -1079,8 +1121,8 @@
   }
  },
  "moyenne": {
-  "offensif": 5365,
-  "equilibre": 5287
+  "offensif": 5310,
+  "equilibre": 5288
  },
  "offensifArme": {
   "date": "2026-11-19",

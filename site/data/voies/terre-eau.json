@@ -93,17 +93,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4274,
-    "T1_12": 3979,
-    "T2_22": 6360,
-    "T2_23": 6585
+    "T1_13": 4122,
+    "T1_12": 3817,
+    "T2_22": 6296,
+    "T2_23": 6608
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Serpe Aigrie"
    },
-   "score": 5300,
+   "score": 5211,
    "contraintesRespectees": true
   },
   "equilibre": {
@@ -178,17 +178,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4219,
-    "T1_12": 3928,
-    "T2_22": 6277,
-    "T2_23": 6498
+    "T1_13": 4058,
+    "T1_12": 3766,
+    "T2_22": 6202,
+    "T2_23": 6544
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Serpe Aigrie"
    },
-   "score": 5231,
+   "score": 5143,
    "contraintesRespectees": true
   }
  },
@@ -292,42 +292,38 @@
  },
  "variantes": {
   "offensif": {
-   "P1": "Astrolabe",
    "P10": "Engrenage",
    "P18": "Horloge",
    "P2": "Rouage",
-   "P3": "Souvenir",
+   "P3": "Permutation",
    "P4": "Aiguille",
    "P6": "Regulateur",
    "P8": "Gelure",
-   "P9": "Ralentissement",
-   "P22": "EspaceTemps"
+   "P9": "Ralentissement"
   },
   "equilibre": {
-   "P1": "Astrolabe",
    "P10": "Engrenage",
    "P18": "Horloge",
    "P2": "Rouage",
-   "P3": "Souvenir",
+   "P3": "Permutation",
    "P4": "Aiguille",
    "P6": "Regulateur",
    "P8": "Gelure",
-   "P9": "Ralentissement",
-   "P22": "EspaceTemps"
+   "P9": "Ralentissement"
   }
  },
  "combos": {
   "offensif": {
    "T1_13": {
     "caseMonstre": [
-     -2,
+     2,
      0
     ],
     "actions": [
      {
       "sort": "Engrenage",
       "cible": [
-       -1,
+       1,
        0
       ]
      },
@@ -352,14 +348,6 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
       "sort": "Horloge",
       "cible": "M"
      }
@@ -369,188 +357,84 @@
      "Aiguille|0": 2,
      "Horloge|24": 2,
      "Gelure|0": 1,
-     "Ralentissement|0": 2,
-     "Souvenir|0": 1
+     "Ralentissement|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +538\nAiguille -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[X] +1254\n  -> Aiguille\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[M, X] +324\nRalentissement -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[M, X] +386\nRalentissement -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +386\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +906",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 13\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +522\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +343\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[X] +1212\n  -> Aiguille\nGelure -> M  [X(0, 0) M(2, 0) KNone] PA 6 TF[M, X] +318\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 5 TF[M, X] +376\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +376\nHorloge -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +869",
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4274
+     "offensif": 4122
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T1_12": {
     "caseMonstre": [
-     -2,
+     2,
      0
     ],
     "actions": [
      {
       "sort": "Engrenage",
       "cible": [
-       -1,
+       1,
        0
       ]
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
      },
      {
       "sort": "Aiguille",
       "cible": "M"
      },
      {
-      "sort": "Regulateur",
-      "cible": "M"
-     },
-     {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
       "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
       "cible": "M"
      }
     ],
     "lignes": {
      "Engrenage|0": 1,
-     "Gelure|0": 1,
      "Aiguille|0": 2,
-     "Regulateur|0": 1,
+     "Horloge|24": 1,
+     "Gelure|0": 1,
      "Ralentissement|0": 2,
-     "Souvenir|0": 1,
-     "Horloge|24": 1
+     "Regulateur|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +538\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 11 TF[M, X] +324\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRegulateur -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[X] +945\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +0\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +386\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +906",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 12\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +522\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[M, X] +343\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(2, 0) M(0, 0) KNone] PA 5 TF[X] +1212\n  -> Aiguille\nGelure -> M  [X(0, 0) M(2, 0) KNone] PA 5 TF[M, X] +318\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +376\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +376\nRegulateur -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +579",
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 3979
+     "offensif": 3817
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     -2,
-     0
-    ],
-    "actions": [
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Aiguille",
-      "cible": "M"
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
-     },
-     {
-      "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Regulateur",
-      "cible": "M"
-     }
-    ],
-    "lignes": {
-     "Engrenage|0": 1,
-     "Ralentissement|0": 2,
-     "Aiguille|0": 2,
-     "Horloge|24": 2,
-     "Souvenir|0": 1,
-     "Arme|000|0": 1,
-     "Gelure|0": 1,
-     "Regulateur|0": 1
-    },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +538\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +386\nAiguille -> M  [X(-2, 0) M(0, 0) KNone] PA 17 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[X] +1254\n  -> Aiguille\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 13 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[X] +906\nArme -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[X] +1337\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[M, X] +324\nRegulateur -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +597",
-    "arme": "Serpe Aigrie",
-    "coups": [
-     {
-      "pa": 6,
-      "X": [
-       0,
-       0
-      ],
-      "M": [
-       -2,
-       0
-      ],
-      "et": false,
-      "nbLignes": 3,
-      "deplace": false,
-      "contacts": [
-       0,
-       0,
-       0
-      ]
-     }
-    ],
-    "degats": {
-     "offensif": 6360
-    },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
-    "statut": "simulé"
-   },
-   "T2_23": {
-    "caseMonstre": [
-     -4,
+     4,
      0
     ],
     "actions": [
      {
       "sort": "Rouage",
       "cible": [
-       -2,
+       2,
        0
       ]
      },
@@ -564,28 +448,28 @@
      },
      {
       "marche": [
-       -2,
+       2,
        0
       ]
-     },
-     {
-      "sort": "Engrenage",
-      "cible": [
-       -1,
-       0
-      ]
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
      },
      {
       "sort": "Arme",
       "cible": "M"
      },
      {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
       "sort": "Gelure",
       "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
      },
      {
       "sort": "Ralentissement",
@@ -596,40 +480,33 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
+      "sort": "Regulateur",
       "cible": "M"
      }
     ],
     "lignes": {
      "Rouage|0": 1,
      "Aiguille|0": 2,
-     "Horloge|24": 2,
-     "Engrenage|0": 1,
+     "Horloge|24": 1,
      "Arme|000|0": 1,
-     "Gelure|0": 2,
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Engrenage|0": 1,
      "Ralentissement|0": 2,
-     "Souvenir|0": 1
+     "Regulateur|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-4, 0)  PA 23\nRouage -> (-2, 0)  [X(-4, 0) M(0, 0) KNone] PA 21 TF[M, X] +512\nAiguille -> M  [X(-4, 0) M(0, 0) KNone] PA 19 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-4, 0) M(0, 0) KNone] PA 15 TF[X] +1254\n  -> Aiguille\nMarche -> (-2, 0) (2 PM) [X(-2, 0) M(0, 0) KNone]\nEngrenage -> (-1, 0)  [X(0, 0) M(-2, 0) KNone] PA 14 TF[M, X] +538\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 10 TF[X] +906\nArme -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[X] +1337\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +324\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +386\nAstrolabe -> X  [X(0, 0) M(-2, 0) KNone] PA 2 TF[M, X] +0\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +137\nGelure -> M  [X(-2, 0) M(-4, 0) KNone] PA 0 TF[M, X] +324",
+    "journal": "Départ : X(0, 0) M(4, 0)  PA 22\nRouage -> (2, 0)  [X(4, 0) M(0, 0) KNone] PA 20 TF[M, X] +497\nAiguille -> M  [X(4, 0) M(0, 0) KNone] PA 18 TF[M, X] +343\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(4, 0) M(0, 0) KNone] PA 14 TF[X] +1212\n  -> Aiguille\nMarche -> (2, 0) (2 PM) [X(2, 0) M(0, 0) KNone]\nArme -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[X] +1382\nPermutation -> M  [X(0, 0) M(2, 0) KNone] PA 6 TF[M, X] +478\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +318\nEngrenage -> (1, 0)  [X(0, 0) M(2, 0) KNone] PA 5 TF[M, X] +522\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +376\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +376\nRegulateur -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +579",
     "arme": "Serpe Aigrie",
     "coups": [
      {
       "pa": 6,
       "X": [
-       0,
+       2,
        0
       ],
       "M": [
-       -2,
+       0,
        0
       ],
       "et": false,
@@ -643,29 +520,124 @@
      }
     ],
     "degats": {
-     "offensif": 6585
+     "offensif": 6296
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     4,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Rouage",
+      "cible": [
+       2,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       2,
+       0
+      ]
+     },
+     {
+      "sort": "Arme",
+      "cible": "M"
+     },
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Rouage|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 2,
+     "Arme|000|0": 1,
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Engrenage|0": 1,
+     "Ralentissement|0": 2
+    },
+    "paRestants": 0,
+    "journal": "Départ : X(0, 0) M(4, 0)  PA 23\nRouage -> (2, 0)  [X(4, 0) M(0, 0) KNone] PA 21 TF[M, X] +497\nAiguille -> M  [X(4, 0) M(0, 0) KNone] PA 19 TF[M, X] +343\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(4, 0) M(0, 0) KNone] PA 15 TF[X] +1212\n  -> Aiguille\nMarche -> (2, 0) (2 PM) [X(2, 0) M(0, 0) KNone]\nArme -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[X] +1382\nPermutation -> M  [X(0, 0) M(2, 0) KNone] PA 7 TF[M, X] +478\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 7 TF[M, X] +318\nEngrenage -> (1, 0)  [X(0, 0) M(2, 0) KNone] PA 6 TF[M, X] +522\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 5 TF[M, X] +376\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +376\nHorloge -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +869",
+    "arme": "Serpe Aigrie",
+    "coups": [
+     {
+      "pa": 6,
+      "X": [
+       2,
+       0
+      ],
+      "M": [
+       0,
+       0
+      ],
+      "et": false,
+      "nbLignes": 3,
+      "deplace": false,
+      "contacts": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "degats": {
+     "offensif": 6608
+    },
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    }
   },
   "equilibre": {
    "T1_13": {
     "caseMonstre": [
-     -2,
+     2,
      0
     ],
     "actions": [
      {
       "sort": "Engrenage",
       "cible": [
-       -1,
+       1,
        0
       ]
-     },
-     {
-      "sort": "Aiguille",
-      "cible": "M"
      },
      {
       "sort": "Horloge",
@@ -684,11 +656,7 @@
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Souvenir",
+      "sort": "Aiguille",
       "cible": "M"
      },
      {
@@ -698,163 +666,159 @@
     ],
     "lignes": {
      "Engrenage|0": 1,
-     "Aiguille|0": 2,
      "Horloge|24": 2,
      "Gelure|0": 1,
      "Ralentissement|0": 2,
-     "Souvenir|0": 1
+     "Aiguille|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +538\nAiguille -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[X] +1254\n  -> Aiguille\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[M, X] +324\nRalentissement -> M  [X(0, 0) M(-2, 0) KNone] PA 5 TF[M, X] +386\nRalentissement -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +386\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +906",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 13\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +515\nHorloge -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[X] +859\nGelure -> M  [X(0, 0) M(2, 0) KNone] PA 8 TF[M, X] +313\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 7 TF[M, X] +371\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 6 TF[M, X] +371\nAiguille -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +338\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +1196\n  -> Aiguille",
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4219
+     "equilibre": 4058
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T1_12": {
     "caseMonstre": [
-     -2,
+     2,
      0
     ],
     "actions": [
      {
       "sort": "Engrenage",
       "cible": [
-       -1,
+       1,
        0
       ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
      },
      {
       "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Aiguille",
+      "sort": "Ralentissement",
       "cible": "M"
      },
      {
       "sort": "Regulateur",
       "cible": "M"
-     },
-     {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
      }
     ],
     "lignes": {
      "Engrenage|0": 1,
-     "Gelure|0": 1,
-     "Aiguille|0": 2,
-     "Regulateur|0": 1,
      "Ralentissement|0": 2,
-     "Souvenir|0": 1,
-     "Horloge|24": 1
+     "Aiguille|0": 2,
+     "Horloge|24": 1,
+     "Gelure|0": 1,
+     "Regulateur|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +538\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 11 TF[M, X] +324\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRegulateur -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[X] +945\n  -> Aiguille\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +0\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +386\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +906",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 12\nEngrenage -> (1, 0)  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +515\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +371\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +338\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[X] +1196\n  -> Aiguille\nGelure -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +313\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +371\nRegulateur -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +571",
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 3928
+     "equilibre": 3766
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     -2,
+     4,
      0
     ],
     "actions": [
      {
-      "sort": "Engrenage",
+      "sort": "Rouage",
       "cible": [
-       -1,
+       2,
        0
       ]
      },
      {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Aiguille",
-      "cible": "M"
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Horloge",
-      "cible": "M"
+      "marche": [
+       2,
+       0
+      ]
      },
      {
       "sort": "Arme",
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "X"
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
      },
      {
       "sort": "Gelure",
       "cible": "M"
      },
      {
-      "sort": "Regulateur",
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
       "cible": "M"
      }
     ],
     "lignes": {
+     "Rouage|0": 1,
+     "Arme|000|0": 1,
+     "Aiguille|0": 2,
+     "Regulateur|0": 1,
      "Engrenage|0": 1,
      "Ralentissement|0": 2,
-     "Aiguille|0": 2,
-     "Horloge|24": 2,
-     "Souvenir|0": 1,
-     "Arme|000|0": 1,
      "Gelure|0": 1,
-     "Regulateur|0": 1
+     "Permutation|0": 1,
+     "Horloge|24": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nEngrenage -> (-1, 0)  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +538\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 19 TF[M, X] +386\nAiguille -> M  [X(-2, 0) M(0, 0) KNone] PA 17 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[X] +1254\n  -> Aiguille\nSouvenir -> M  [X(0, 0) M(-2, 0) KNone] PA 13 TF[M, X] +137\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 9 TF[X] +906\nArme -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[X] +1337\nAstrolabe -> X  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +0\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 3 TF[M, X] +324\nRegulateur -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[X] +597",
+    "journal": "Départ : X(0, 0) M(4, 0)  PA 22\nRouage -> (2, 0)  [X(4, 0) M(0, 0) KNone] PA 20 TF[M, X] +490\nMarche -> (2, 0) (2 PM) [X(2, 0) M(0, 0) KNone]\nArme -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[M, X] +1362\nAiguille -> M  [X(2, 0) M(0, 0) KNone] PA 12 TF[M, X] +338\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nRegulateur -> M  [X(2, 0) M(0, 0) KNone] PA 9 TF[X] +909\n  -> Aiguille\nEngrenage -> (1, 0)  [X(0, 0) M(2, 0) KNone] PA 8 TF[M, X] +515\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 7 TF[M, X] +371\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 7 TF[M, X] +313\nRalentissement -> M  [X(2, 0) M(0, 0) KNone] PA 6 TF[M, X] +371\nPermutation -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[M, X] +471\nHorloge -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +859",
     "arme": "Serpe Aigrie",
     "coups": [
      {
       "pa": 6,
       "X": [
-       0,
+       2,
        0
       ],
       "M": [
-       -2,
+       0,
        0
       ],
       "et": false,
@@ -868,26 +832,34 @@
      }
     ],
     "degats": {
-     "equilibre": 6277
+     "equilibre": 6202
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_23": {
     "caseMonstre": [
-     -4,
+     4,
      0
     ],
     "actions": [
      {
       "sort": "Rouage",
       "cible": [
-       -2,
+       2,
        0
       ]
      },
      {
       "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -896,47 +868,31 @@
      },
      {
       "marche": [
-       -2,
+       2,
        0
       ]
      },
      {
       "sort": "Engrenage",
       "cible": [
-       -1,
+       3,
        0
       ]
      },
      {
-      "sort": "Horloge",
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Permutation",
       "cible": "M"
      },
      {
       "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Astrolabe",
-      "cible": "X"
-     },
-     {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
       "cible": "M"
      }
     ],
@@ -944,24 +900,24 @@
      "Rouage|0": 1,
      "Aiguille|0": 2,
      "Horloge|24": 2,
+     "Gelure|0": 1,
      "Engrenage|0": 1,
-     "Arme|000|0": 1,
-     "Gelure|0": 2,
      "Ralentissement|0": 2,
-     "Souvenir|0": 1
+     "Permutation|0": 1,
+     "Arme|000|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(-4, 0)  PA 23\nRouage -> (-2, 0)  [X(-4, 0) M(0, 0) KNone] PA 21 TF[M, X] +512\nAiguille -> M  [X(-4, 0) M(0, 0) KNone] PA 19 TF[M, X] +349\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(-4, 0) M(0, 0) KNone] PA 15 TF[X] +1254\n  -> Aiguille\nMarche -> (-2, 0) (2 PM) [X(-2, 0) M(0, 0) KNone]\nEngrenage -> (-1, 0)  [X(0, 0) M(-2, 0) KNone] PA 14 TF[M, X] +538\nHorloge -> M  [X(0, 0) M(-2, 0) KNone] PA 10 TF[X] +906\nArme -> M  [X(0, 0) M(-2, 0) KNone] PA 4 TF[X] +1337\nGelure -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +324\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +386\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +386\nAstrolabe -> X  [X(0, 0) M(-2, 0) KNone] PA 2 TF[M, X] +0\nSouvenir -> M  [X(-2, 0) M(0, 0) KNone] PA 2 TF[M, X] +137\nGelure -> M  [X(-2, 0) M(-4, 0) KNone] PA 0 TF[M, X] +324",
+    "journal": "Départ : X(0, 0) M(4, 0)  PA 23\nRouage -> (2, 0)  [X(4, 0) M(0, 0) KNone] PA 21 TF[M, X] +490\nAiguille -> M  [X(4, 0) M(0, 0) KNone] PA 19 TF[M, X] +338\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nHorloge -> M  [X(4, 0) M(0, 0) KNone] PA 15 TF[X] +1196\n  -> Aiguille\nGelure -> M  [X(0, 0) M(4, 0) KNone] PA 15 TF[M, X] +313\nHorloge -> M  [X(0, 0) M(4, 0) KNone] PA 11 TF[X] +859\nMarche -> (2, 0) (2 PM) [X(2, 0) M(4, 0) KNone]\nEngrenage -> (3, 0)  [X(4, 0) M(2, 0) KNone] PA 10 TF[M, X] +515\nRalentissement -> M  [X(4, 0) M(2, 0) KNone] PA 9 TF[M, X] +371\nRalentissement -> M  [X(4, 0) M(2, 0) KNone] PA 8 TF[M, X] +371\nPermutation -> M  [X(2, 0) M(4, 0) KNone] PA 6 TF[M, X] +471\nArme -> M  [X(2, 0) M(4, 0) KNone] PA 0 TF[M, X] +1362",
     "arme": "Serpe Aigrie",
     "coups": [
      {
       "pa": 6,
       "X": [
-       0,
+       2,
        0
       ],
       "M": [
-       -2,
+       4,
        0
       ],
       "et": false,
@@ -975,16 +931,16 @@
      }
     ],
     "degats": {
-     "equilibre": 6498
+     "equilibre": 6544
     },
-    "trouveAvec": "tour 1 : Serpe Aigrie (faisceau 12000)",
+    "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    }
   }
  },
  "moyenne": {
-  "offensif": 5300,
-  "equilibre": 5231
+  "offensif": 5211,
+  "equilibre": 5143
  },
  "offensifArme": {
   "date": "2026-11-20",

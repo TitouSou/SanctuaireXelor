@@ -48,7 +48,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SP } from '../moteur/sorts.mjs';
-import { VOIES, combo, comboJeu, comboOrdonne, jouable, lignesComparables } from './degats.mjs';
+import { VOIES, combo, comboJeu, comboOrdonne, jouable, lignesComparables, bannisHorsVoie } from './degats.mjs';
+import { fuiteStuff, FUITE_SANS_TACLE } from './fuite.mjs';
 import { lireArme, degatsCoupArme, TYPES_ARMES } from '../moteur/armes.mjs';
 import { SITUATIONS_SCORE, SITUATIONS, departCombo } from '../moteur/situations.mjs';
 import { creerSimulateur } from '../moteur/simulateur.mjs';
@@ -137,11 +138,11 @@ async function tache(type, spec, lancer) {
 
 // Recherche d'un combo (outils/tache_recherche.mjs).
 // abyssal (niveau 200) : départs d'un stuff qui porte le Dofus Abyssal (4 PM, ou +1 PA au corps à corps).
-function recherche(stats, bannis, situation, beam, arme = null, abyssal = false) {
+function recherche(stats, bannis, situation, beam, arme = null, abyssal = false, tacle = false) {
   // moteur : version des règles (2 = corrections du joueur du 14/11/2026) ; une nouvelle version refait les recherches.
   // Avec une arme (coup d'arme, 18/11/2026) : version 3, l'arme fait partie de la description.
   // zones : dégressivité des zones (01/12/2026) dans le moteur ; les recherches faites avant sont refaites.
-  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}), ...(N200 ? { niveau: 200 } : {}), ...(abyssal ? { abyssal: true } : {}), zones: 1, departs: 2 }; // departs 2 : monstre à 1, 2 ou 4 cases (01/12/2026)
+  const spec = { situation, stats, bannis: [...new Set(bannis)].sort(), beam, moteur: 2, ...(arme ? { moteur: 3, arme } : {}), ...(N200 ? { niveau: 200 } : {}), ...(abyssal ? { abyssal: true } : {}), zones: 1, departs: 2, ...(tacle ? { tacle: true } : {}) }; // departs 2 : monstre à 1, 2 ou 4 cases (01/12/2026) ; tacle : stuff à 80 de fuite ou moins (01/12/2026)
   return tache('recherche', spec, async (cle, sortie) => {
     const f = join(CACHE, `recherche-${cle}.spec.json`);
     writeFileSync(f, JSON.stringify(spec));
@@ -192,9 +193,9 @@ const variantesDe = (res) => Object.fromEntries(Object.values(res).flatMap((r) =
 const moyenneRes = (res, sits) => sits.reduce((a, s) => a + res[s].degats, 0) / sits.length;
 
 // Recherche des combos des situations « sits », puis résolution des conflits de variantes, paire par paire.
-async function resoudre(voie, stats, base, sits, beam, fixes = {}, arme = null, abyssal = false) {
+async function resoudre(voie, stats, base, sits, beam, fixes = {}, arme = null, abyssal = false, tacle = false) {
   const lancer = async (fx, garder = {}) => Object.fromEntries(await Promise.all(sits.map(async (s) =>
-    [s, garder[s] || await recherche(stats, bannisDe(base, fx), s, beam, arme, abyssal)])));
+    [s, garder[s] || await recherche(stats, bannisDe(base, fx), s, beam, arme, abyssal, tacle)])));
   let res = await lancer(fixes);
   for (let n = 0; n < 20; n++) {
     const c = conflits(res);
@@ -652,11 +653,12 @@ async function traiterVoieArme(voie) {
 // Pour chaque stuff publié (site/data/voies/, et site/data/voies-sans-sako/ s'il existe), on garde le stuff et son arme et on
 // cherche à nouveau ses 4 combos T1 / T2 (faisceau --beam-final), avec le moteur actuel : dégressivité des zones, monstre au
 // départ à 1, 2 ou 4 cases (moteur/situations.mjs). Un seul jeu de variantes par stuff (resoudre). Plus de corps à corps
-// (choix du joueur, 01/12/2026). Le jeu trouvé est comparé au jeu publié, rejoué avec le même moteur (Dofus Turquoise
-// compris) : on garde le plus fort. Résultats (format 2) : <dossier>/<voie>.json et <dossier>/sans-sako/<voie>.json, à
+// (choix du joueur, 01/12/2026). Règles du joueur du 01/12/2026 : variantes de l'élément de la voie (bannisHorsVoie) ;
+// tacle si le stuff a 80 de fuite ou moins (outils/fuite.mjs). Le jeu trouvé est comparé au jeu publié, rejoué avec le
+// même moteur (Dofus Turquoise compris) : on garde le plus fort, si le jeu publié respecte ces règles. Résultats (format 2) : <dossier>/<voie>.json et <dossier>/sans-sako/<voie>.json, à
 // publier avec outils/publier_voies.mjs --source.
 async function traiterVoieCombos(voie) {
-  const V = VOIES[voie], base = V.sansPerturbation ? ['Perturbation'] : [], S = SITUATIONS_SCORE;
+  const V = VOIES[voie], base = [...(V.sansPerturbation ? ['Perturbation'] : []), ...bannisHorsVoie(voie)], S = SITUATIONS_SCORE;
   const versions = [['avec', join(HERE, '..', 'site', 'data', 'voies'), CFG.dossier],
     ['sans', join(HERE, '..', 'site', 'data', 'voies-sans-sako'), join(CFG.dossier, 'sans-sako')]];
   for (const [ver, source, cible] of versions) {
@@ -668,18 +670,25 @@ async function traiterVoieCombos(voie) {
     delete sortie.corpsACorps; delete sortie.avantArme;
     for (const p of ['offensif', 'equilibre']) {
       const st = pub.stuffs[p], A = pub.armes?.[p] || null, nom = `${voie}${ver === 'sans' ? ' (sans Sakochère)' : ''} ${NOM[p]}`;
-      const sim = creerSimulateur({ stats: st.stats, opt: { tacle: false }, arme: A });
+      const fuite = fuiteStuff(st), tacle = fuite <= FUITE_SANS_TACLE;
+      const sim = creerSimulateur({ stats: st.stats, opt: { tacle }, arme: A });
       const total = (s, c) => comboOrdonne(sim.sequenceCombo(departCombo(s, c.caseMonstre), c.actions), st.stats, null, A);
-      const R = await resoudre(nom, st.stats, base, S, CFG.beamFinal, {}, A);
+      journal(voie, `${ver === 'sans' ? 'sans Sakochère, ' : ''}${NOM[p]} : fuite ${fuite}${tacle ? ' : taclé au contact' : ' : peut quitter le contact à pied'}`);
+      const R = await resoudre(nom, st.stats, base, S, CFG.beamFinal, {}, A, false, tacle);
       const nouveaux = Object.fromEntries(S.map((s) => {
         const r = R.res[s];
         return [s, { caseMonstre: r.caseMonstre, actions: r.actions, lignes: r.lignes, paRestants: r.paRestants, journal: r.journal,
           arme: r.arme || null, coups: r.coups || [], degats: { [p]: Math.round(total(s, r)) }, trouveAvec: 'recherche des combos seuls (01/12/2026)' }];
       }));
       // Jeu publié, rejoué avec le moteur actuel (et ses combos vérifiés en jeu gardés à côté, pour Terre-Feu).
-      const anciens = Object.fromEntries(S.map((s) => [s, { ...pub.combos[p][s], degats: { [p]: Math.round(total(s, pub.combos[p][s])) } }]));
+      // Un combo publié qui ne respecte plus les règles (variante hors voie, marche taclée) ne peut pas être gardé.
+      const interdit = (c) => c.actions.some((a) => base.includes(a.sort)) ? 'variante hors voie' : null;
+      const noter = (s, c) => { if (interdit(c)) return 0; try { return Math.round(total(s, c)); } catch { return 0; } };
+      const anciens = Object.fromEntries(S.map((s) => [s, { ...pub.combos[p][s], degats: { [p]: noter(s, pub.combos[p][s]) } }]));
       const moy = (j) => S.reduce((a, s) => a + j[s].degats[p], 0) / S.length;
-      const garde = moy(nouveaux) >= moy(anciens) ? nouveaux : anciens;
+      const anciensValides = S.every((s) => anciens[s].degats[p] > 0);
+      if (!anciensValides) journal(voie, `  publié non gardé (${S.filter((s) => !anciens[s].degats[p]).map((s) => `${s} ${interdit(pub.combos[p][s]) || 'marche taclée'}`).join(', ')})`);
+      const garde = !anciensValides || moy(nouveaux) >= moy(anciens) ? nouveaux : anciens;
       journal(voie, `${ver === 'sans' ? 'sans Sakochère, ' : ''}${NOM[p]} : publié ${Math.round(moy(anciens))} → nouveau ${Math.round(moy(nouveaux))} `
         + `(${S.map((s) => `${s} ${anciens[s].degats[p]} → ${nouveaux[s].degats[p]}`).join(', ')})${garde === anciens ? ' : on garde le publié' : ''}`);
       sortie.combos[p] = garde;

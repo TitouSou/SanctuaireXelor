@@ -177,17 +177,17 @@
     "turquoise": 1
    },
    "combos": {
-    "T1_13": 4499,
-    "T1_12": 4242,
-    "T2_22": 6337,
-    "T2_23": 6476
+    "T1_13": 4503,
+    "T1_12": 4092,
+    "T2_22": 6303,
+    "T2_23": 6531
    },
    "combosRetenus": {
     "indice": 0,
     "nom": "combos publiés de l'Offensif",
     "arme": "Tonfas de Barbéryl"
    },
-   "score": 5389,
+   "score": 5357,
    "contraintesRespectees": true
   }
  },
@@ -282,11 +282,11 @@
    "P9": "Ralentissement"
   },
   "equilibre": {
-   "P1": "Astrolabe",
    "P10": "CompteGoutte",
    "P17": "Petrification",
    "P18": "Clepsydre",
-   "P3": "Souvenir",
+   "P3": "Permutation",
+   "P4": "Aiguille",
    "P8": "Gelure",
    "P9": "Ralentissement"
   }
@@ -713,24 +713,26 @@
   "equilibre": {
    "T1_13": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Arme",
+      "sort": "Permutation",
       "cible": "M"
+     },
+     {
+      "marche": [
+       1,
+       0
+      ]
      },
      {
       "sort": "Arme",
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
+      "sort": "Arme",
       "cible": "M"
      },
      {
@@ -738,11 +740,7 @@
       "cible": "M"
      },
      {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Souvenir",
+      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -750,30 +748,33 @@
       "cible": "M"
      },
      {
-      "sort": "Clepsydre",
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
       "cible": "M"
      }
     ],
     "lignes": {
+     "Permutation|0": 1,
      "Arme|11|0": 2,
-     "Gelure|0": 1,
      "CompteGoutte|0": 1,
-     "Ralentissement|0": 2,
-     "Souvenir|0": 1,
-     "Clepsydre|0": 1
+     "Gelure|0": 2,
+     "Ralentissement|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 13\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 10 TF[] +812\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 7 TF[] +812\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 7 TF[M, X] +388\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +515\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +452\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 5 TF[M, X] +191\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +452\nClepsydre -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[X] +757\n  -> Clepsydre : PA en plus au tour suivant (cumulable 3 fois)",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 13\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 11 TF[M, X] +567\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[M, X] +812\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +812\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 4 TF[M, X] +515\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 4 TF[M, X] +388\nRalentissement -> M  [X(1, 0) M(2, 0) KNone] PA 3 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(2, 0) KNone] PA 2 TF[M, X] +452\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[M, X] +388",
     "arme": "Tonfas de Barbéryl",
     "coups": [
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -787,11 +788,11 @@
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -804,27 +805,37 @@
      }
     ],
     "degats": {
-     "equilibre": 4499
+     "equilibre": 4503
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T1_12": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Arme",
+      "sort": "Permutation",
       "cible": "M"
+     },
+     {
+      "marche": [
+       1,
+       0
+      ]
      },
      {
       "sort": "Arme",
       "cible": "M"
      },
      {
-      "sort": "Astrolabe",
+      "sort": "Arme",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -832,45 +843,33 @@
       "cible": "M"
      },
      {
-      "sort": "CompteGoutte",
-      "cible": "M"
-     },
-     {
       "sort": "Ralentissement",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
-     },
-     {
       "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "CompteGoutte",
       "cible": "M"
      }
     ],
     "lignes": {
+     "Permutation|0": 1,
      "Arme|11|0": 2,
+     "CompteGoutte|0": 1,
      "Gelure|0": 1,
-     "CompteGoutte|0": 2,
-     "Ralentissement|0": 2,
-     "Souvenir|0": 1
+     "Ralentissement|0": 2
     },
-    "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 9 TF[] +812\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[] +812\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[M, X] +0\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 6 TF[M, X] +388\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[M, X] +515\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +452\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 4 TF[M, X] +191\nRalentissement -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[M, X] +452\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +515",
+    "paRestants": 1,
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 12\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 10 TF[M, X] +567\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[M, X] +812\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 4 TF[M, X] +812\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 3 TF[M, X] +515\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 3 TF[M, X] +388\nRalentissement -> M  [X(1, 0) M(2, 0) KNone] PA 2 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(2, 0) KNone] PA 1 TF[M, X] +452",
     "arme": "Tonfas de Barbéryl",
     "coups": [
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -884,11 +883,11 @@
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -901,24 +900,26 @@
      }
     ],
     "degats": {
-     "equilibre": 4242
+     "equilibre": 4092
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_22": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Astrolabe",
+      "sort": "Permutation",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
+      "marche": [
+       1,
+       0
+      ]
      },
      {
       "sort": "Arme",
@@ -926,6 +927,18 @@
      },
      {
       "sort": "Arme",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
       "cible": "M"
      },
      {
@@ -933,11 +946,7 @@
       "cible": "M"
      },
      {
-      "sort": "Ralentissement",
-      "cible": "M"
-     },
-     {
-      "sort": "Ralentissement",
+      "sort": "Gelure",
       "cible": "M"
      },
      {
@@ -947,41 +956,29 @@
      {
       "sort": "Clepsydre",
       "cible": "M"
-     },
-     {
-      "sort": "Petrification",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
-     },
-     {
-      "sort": "Gelure",
-      "cible": "M"
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
+     "Permutation|0": 1,
      "Arme|11|0": 2,
-     "CompteGoutte|0": 1,
      "Ralentissement|0": 2,
      "Petrification|0": 2,
-     "Clepsydre|0": 1,
-     "Gelure|0": 2
+     "CompteGoutte|0": 1,
+     "Gelure|0": 1,
+     "Clepsydre|0": 1
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 22 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 22 TF[M, X] +191\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 19 TF[M, X] +812\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 16 TF[M, X] +812\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +515\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +452\nPetrification -> M  [X(1, 0) M(0, 0) KNone] PA 9 TF[X] +656\nClepsydre -> M  [X(1, 0) M(0, 0) KNone] PA 5 TF[X] +757\nPetrification -> M  [X(1, 0) M(0, 0) KNone] PA 2 TF[X] +656\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 2 TF[M, X] +388\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 0 TF[M, X] +388",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 22\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 20 TF[M, X] +567\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 17 TF[M, X] +812\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +812\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +452\nPetrification -> M  [X(1, 0) M(0, 0) KNone] PA 8 TF[X] +656\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 7 TF[M, X] +515\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 7 TF[M, X] +388\nPetrification -> M  [X(1, 0) M(2, 0) KNone] PA 4 TF[X] +656\nClepsydre -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[X] +757",
     "arme": "Tonfas de Barbéryl",
     "coups": [
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -995,11 +992,11 @@
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -1012,24 +1009,26 @@
      }
     ],
     "degats": {
-     "equilibre": 6337
+     "equilibre": 6303
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
    },
    "T2_23": {
     "caseMonstre": [
-     1,
+     2,
      0
     ],
     "actions": [
      {
-      "sort": "Astrolabe",
+      "sort": "Permutation",
       "cible": "M"
      },
      {
-      "sort": "Souvenir",
-      "cible": "M"
+      "marche": [
+       1,
+       0
+      ]
      },
      {
       "sort": "Arme",
@@ -1037,10 +1036,6 @@
      },
      {
       "sort": "Arme",
-      "cible": "M"
-     },
-     {
-      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -1052,7 +1047,7 @@
       "cible": "M"
      },
      {
-      "sort": "Petrification",
+      "sort": "Aiguille",
       "cible": "M"
      },
      {
@@ -1060,7 +1055,11 @@
       "cible": "M"
      },
      {
-      "sort": "Petrification",
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
       "cible": "M"
      },
      {
@@ -1068,31 +1067,31 @@
       "cible": "M"
      },
      {
-      "sort": "CompteGoutte",
+      "sort": "Gelure",
       "cible": "M"
      }
     ],
     "lignes": {
-     "Souvenir|0": 1,
+     "Permutation|0": 1,
      "Arme|11|0": 2,
-     "CompteGoutte|0": 2,
      "Ralentissement|0": 2,
-     "Petrification|0": 2,
-     "Clepsydre|0": 1,
-     "Gelure|0": 1
+     "Aiguille|0": 2,
+     "Clepsydre|0": 2,
+     "CompteGoutte|0": 1,
+     "Gelure|0": 2
     },
     "paRestants": 0,
-    "journal": "Départ : X(0, 0) M(1, 0)  PA 23\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 23 TF[M, X] +0\nSouvenir -> M  [X(0, 0) M(1, 0) KNone] PA 23 TF[M, X] +191\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[M, X] +812\nArme -> M  [X(0, 0) M(1, 0) KNone] PA 17 TF[M, X] +812\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 16 TF[M, X] +515\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +452\nPetrification -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[X] +656\nClepsydre -> M  [X(1, 0) M(0, 0) KNone] PA 6 TF[X] +757\nPetrification -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[X] +656\nGelure -> M  [X(0, 0) M(1, 0) KNone] PA 3 TF[M, X] +388\nCompteGoutte -> M  [X(1, 0) M(0, 0) KNone] PA 0 TF[M, X] +515",
+    "journal": "Départ : X(0, 0) M(2, 0)  PA 23\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 21 TF[M, X] +567\nMarche -> (1, 0) (1 PM) [X(1, 0) M(0, 0) KNone]\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 18 TF[M, X] +812\nArme -> M  [X(1, 0) M(0, 0) KNone] PA 15 TF[M, X] +812\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 14 TF[M, X] +452\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 13 TF[M, X] +452\nAiguille -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +180\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nClepsydre -> M  [X(1, 0) M(0, 0) KNone] PA 7 TF[X] +937\n  -> Aiguille\n  -> Clepsydre : PA en plus au tour suivant (cumulable 3 fois)\nClepsydre -> M  [X(1, 0) M(0, 0) KNone] PA 3 TF[X] +757\nCompteGoutte -> M  [X(2, 0) M(1, 0) KNone] PA 2 TF[M, X] +515\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 2 TF[M, X] +388\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 0 TF[M, X] +388",
     "arme": "Tonfas de Barbéryl",
     "coups": [
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -1106,11 +1105,11 @@
      {
       "pa": 3,
       "X": [
-       0,
+       1,
        0
       ],
       "M": [
-       1,
+       0,
        0
       ],
       "et": false,
@@ -1123,7 +1122,7 @@
      }
     ],
     "degats": {
-     "equilibre": 6476
+     "equilibre": 6531
     },
     "trouveAvec": "recherche des combos seuls (01/12/2026)",
     "statut": "simulé"
@@ -1132,7 +1131,7 @@
  },
  "moyenne": {
   "offensif": 5600,
-  "equilibre": 5389
+  "equilibre": 5357
  },
  "offensifArme": {
   "date": "2026-11-19",

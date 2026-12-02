@@ -51,8 +51,8 @@
    "statut": "simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5661,
-    "equilibre": 5020
+    "offensif": 5575,
+    "equilibre": 4940
    },
    "pm": {
     "offensif": 6,
@@ -61,25 +61,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4725,
+      "degats": 4531,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4175,
+      "degats": 3992,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6723,
+      "degats": 6750,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 7020,
+      "degats": 7025,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
@@ -87,25 +87,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4140,
-      "statut": "simulé",
-      "aVerifie": true,
-      "arme": "Katana de Spiritueur"
-     },
-     "T1_12": {
-      "degats": 3653,
+      "degats": 4039,
       "statut": "simulé",
       "aVerifie": true,
       "arme": null
      },
+     "T1_12": {
+      "degats": 3511,
+      "statut": "simulé",
+      "aVerifie": true,
+      "arme": "Katana de Spiritueur"
+     },
      "T2_22": {
-      "degats": 6006,
+      "degats": 5974,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 6280,
+      "degats": 6237,
       "statut": "simulé",
       "aVerifie": true,
       "arme": "Katana de Spiritueur"
@@ -116,8 +116,8 @@
     "statut": "simulé (de nouveaux combos font mieux que ceux vérifiés en jeu, à tester)",
     "date": "2026-12-01",
     "moyenne": {
-     "offensif": 5411,
-     "equilibre": 5069
+     "offensif": 5336,
+     "equilibre": 5012
     },
     "pm": {
      "offensif": 6,
@@ -126,25 +126,25 @@
     "combos": {
      "offensif": {
       "T1_13": {
-       "degats": 4489,
+       "degats": 4325,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Katana de Spiritueur"
       },
       "T1_12": {
-       "degats": 3977,
+       "degats": 3807,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Katana de Spiritueur"
       },
       "T2_22": {
-       "degats": 6469,
+       "degats": 6468,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Katana de Spiritueur"
       },
       "T2_23": {
-       "degats": 6707,
+       "degats": 6745,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Katana de Spiritueur"
@@ -152,25 +152,25 @@
      },
      "equilibre": {
       "T1_13": {
-       "degats": 4193,
+       "degats": 4159,
        "statut": "simulé",
        "aVerifie": true,
        "arme": null
       },
       "T1_12": {
-       "degats": 3778,
+       "degats": 3582,
        "statut": "simulé",
        "aVerifie": true,
        "arme": null
       },
       "T2_22": {
-       "degats": 6023,
+       "degats": 6061,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Pelle du Professeur Xa"
       },
       "T2_23": {
-       "degats": 6281,
+       "degats": 6244,
        "statut": "simulé",
        "aVerifie": true,
        "arme": "Pelle du Professeur Xa"
@@ -190,8 +190,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5300,
-    "equilibre": 5231
+    "offensif": 5211,
+    "equilibre": 5143
    },
    "pm": {
     "offensif": 6,
@@ -200,25 +200,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4274,
+      "degats": 4122,
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
      },
      "T1_12": {
-      "degats": 3979,
+      "degats": 3817,
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
      },
      "T2_22": {
-      "degats": 6360,
+      "degats": 6296,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Serpe Aigrie"
      },
      "T2_23": {
-      "degats": 6585,
+      "degats": 6608,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Serpe Aigrie"
@@ -226,25 +226,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4219,
+      "degats": 4058,
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
      },
      "T1_12": {
-      "degats": 3928,
+      "degats": 3766,
       "statut": "simulé",
       "aVerifie": false,
       "arme": null
      },
      "T2_22": {
-      "degats": 6277,
+      "degats": 6202,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Serpe Aigrie"
      },
      "T2_23": {
-      "degats": 6498,
+      "degats": 6544,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Serpe Aigrie"
@@ -263,8 +263,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5765,
-    "equilibre": 5238
+    "offensif": 5755,
+    "equilibre": 5261
    },
    "pm": {
     "offensif": 5,
@@ -273,25 +273,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4612,
+      "degats": 4605,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4340,
+      "degats": 4333,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 7032,
+      "degats": 7007,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 7075,
+      "degats": 7076,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -305,19 +305,19 @@
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 3990,
+      "degats": 4032,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6265,
+      "degats": 6267,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 6410,
+      "degats": 6456,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -336,8 +336,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5554,
-    "equilibre": 4989
+    "offensif": 5295,
+    "equilibre": 4745
    },
    "pm": {
     "offensif": 6,
@@ -346,25 +346,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4689,
+      "degats": 4367,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4232,
+      "degats": 3911,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6574,
+      "degats": 6335,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 6719,
+      "degats": 6568,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -372,25 +372,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4248,
+      "degats": 3959,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
      },
      "T1_12": {
-      "degats": 3832,
+      "degats": 3557,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
      },
      "T2_22": {
-      "degats": 5867,
+      "degats": 5672,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
      },
      "T2_23": {
-      "degats": 6010,
+      "degats": 5793,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
@@ -409,8 +409,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5893,
-    "equilibre": 5377
+    "offensif": 5718,
+    "equilibre": 5243
    },
    "pm": {
     "offensif": 6,
@@ -419,25 +419,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4911,
+      "degats": 4653,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4564,
+      "degats": 4301,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6959,
+      "degats": 6883,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 7139,
+      "degats": 7036,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -445,25 +445,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4493,
+      "degats": 4260,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Canne Harr"
      },
      "T1_12": {
-      "degats": 4192,
+      "degats": 3968,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Canne Harr"
      },
      "T2_22": {
-      "degats": 6304,
+      "degats": 6301,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Canne Harr"
      },
      "T2_23": {
-      "degats": 6520,
+      "degats": 6444,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Canne Harr"
@@ -482,8 +482,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5365,
-    "equilibre": 5287
+    "offensif": 5310,
+    "equilibre": 5288
    },
    "pm": {
     "offensif": 6,
@@ -492,25 +492,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 4527,
+      "degats": 4414,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4058,
+      "degats": 4157,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6311,
+      "degats": 6208,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 6562,
+      "degats": 6459,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -530,7 +530,7 @@
       "arme": "Marteau des Anciens Steamers"
      },
      "T2_22": {
-      "degats": 6113,
+      "degats": 6117,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Marteau des Anciens Steamers"
@@ -626,7 +626,7 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 6028,
+    "offensif": 5873,
     "equilibre": 5391
    },
    "pm": {
@@ -636,25 +636,25 @@
    "combos": {
     "offensif": {
      "T1_13": {
-      "degats": 5003,
+      "degats": 4731,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 4636,
+      "degats": 4391,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 7135,
+      "degats": 7102,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 7337,
+      "degats": 7267,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -699,7 +699,7 @@
    "date": "2026-12-01",
    "moyenne": {
     "offensif": 5600,
-    "equilibre": 5389
+    "equilibre": 5357
    },
    "pm": {
     "offensif": 5,
@@ -734,25 +734,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4499,
+      "degats": 4503,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Tonfas de Barbéryl"
      },
      "T1_12": {
-      "degats": 4242,
+      "degats": 4092,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Tonfas de Barbéryl"
      },
      "T2_22": {
-      "degats": 6337,
+      "degats": 6303,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Tonfas de Barbéryl"
      },
      "T2_23": {
-      "degats": 6476,
+      "degats": 6531,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Tonfas de Barbéryl"
@@ -845,8 +845,8 @@
    "statut": "simulé",
    "date": "2026-12-01",
    "moyenne": {
-    "offensif": 5502,
-    "equilibre": 5000
+    "offensif": 5503,
+    "equilibre": 5003
    },
    "pm": {
     "offensif": 6,
@@ -867,7 +867,7 @@
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 6534,
+      "degats": 6539,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
@@ -881,25 +881,25 @@
     },
     "equilibre": {
      "T1_13": {
-      "degats": 4217,
+      "degats": 4142,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T1_12": {
-      "degats": 3908,
+      "degats": 3649,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_22": {
-      "degats": 5824,
+      "degats": 5984,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"
      },
      "T2_23": {
-      "degats": 6049,
+      "degats": 6236,
       "statut": "simulé",
       "aVerifie": false,
       "arme": "Katana de Spiritueur"

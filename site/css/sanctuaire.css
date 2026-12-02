@@ -138,6 +138,7 @@ details.repli[open]>summary{margin-bottom:12px}
 .arene.iso .cases.sur-carte{gap:1px}
 .cases.sur-carte .case{border-radius:2px}
 .case.obstacle{background:repeating-linear-gradient(45deg,var(--muted) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 2px var(--muted)}
+.arene.sur-carte{overflow:hidden}
 .arene.sur-carte .pion .disque{width:88%;font-size:12px}
 .arene.sur-carte.iso .pion .disque{width:80%}
 .arene.sur-carte .etats{transform:scale(.75);top:-12px}

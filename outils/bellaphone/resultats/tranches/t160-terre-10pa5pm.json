@@ -1,0 +1,106 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 169,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 358,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Anneau Tabéné (niv. 166)",
+    "anneau2": "Veranneau (niv. 169)",
+    "ceinture": "Ceinture Claire en Abrakleur (niv. 126)",
+    "bottes": "Bottines en bois d'abrakleur (niv. 135)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Branche de l'Abrakleur clair (niv. 132)",
+    "bouclier": "Cadran de Terre (niv. 165)",
+    "familier": "Muldo Ambre et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Obstructeur majeur (niv. 150)",
+    "dofus3": "Remueur (niv. 100)",
+    "dofus4": "Bloqueur majeur (niv. 150)",
+    "dofus5": "Miraculé majeur (niv. 150)",
+    "dofus6": "Enragé majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie Claire (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "fo": 100,
+    "vit": 740,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3775,
+  "pvEffectifs": 7175,
+  "resistancesPct": {
+    "terre": 35,
+    "feu": 43,
+    "eau": 33,
+    "air": 38,
+    "neutre": 41
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 39,
+    "feu": 47,
+    "eau": 37,
+    "air": 42,
+    "neutre": 45
+  },
+  "resistancesFixes": {
+    "terre": 63,
+    "feu": 15,
+    "eau": 35,
+    "air": 15,
+    "neutre": 35
+  },
+  "tacle": 142,
+  "fuite": -13,
+  "frappe": {
+    "caracteristique": 585,
+    "puissance": 80,
+    "dommagesElement": 57,
+    "dommages": 18,
+    "critiquePct": 7,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 260.6
+  },
+  "autres": {
+    "resCritiquesFixe": 20,
+    "resPousseeFixe": 0,
+    "esquivePA": 5,
+    "esquivePM": 0,
+    "sagesse": 305,
+    "initiative": 300,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 585,
+    "int": 50,
+    "cha": 90,
+    "agi": 225,
+    "vit": 2880,
+    "sag": 305,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.8997,
+  "contraintesRespectees": true
+}

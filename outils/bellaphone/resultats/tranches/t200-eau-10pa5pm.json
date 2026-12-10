@@ -1,0 +1,109 @@
+{
+  "tranche": 200,
+  "niveauObjetsMax": 200,
+  "niveauPerso": 200,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 420,
+  "objets": {
+    "coiffe": "Visage de Mureine (niv. 200)",
+    "amulette": "Collier Rophante (niv. 200)",
+    "anneau1": "Anneau Toriété (niv. 200)",
+    "anneau2": "Bracelet des Fonds marins (niv. 200)",
+    "ceinture": "Ceinture des Chocomanciens (niv. 200)",
+    "bottes": "Sandales des Fonds marins (niv. 200)",
+    "cape": "Dorsale de Willorque (niv. 200)",
+    "arme": "Lancepince d'Exécrabe (niv. 200)",
+    "bouclier": "Bouclier des Chocomanciens (niv. 200)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Carapace Terre majeure (niv. 150)",
+    "dofus3": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus4": "Turbulent (niv. 100)",
+    "dofus5": "Dofus Ivoire (niv. 180)",
+    "dofus6": "Bloqueur majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie du Gouffre (3)",
+    "Panoplie Noyée (2)",
+    "Panoplie des Fonds marins (2)",
+    "Panoplie des Chocomanciens (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 200,
+    "vit": 695,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 6695,
+  "pvEffectifs": 12217,
+  "resistancesPct": {
+    "terre": 47,
+    "feu": 38,
+    "eau": 48,
+    "air": 45,
+    "neutre": 31
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 50,
+    "feu": 42,
+    "eau": 50,
+    "air": 49,
+    "neutre": 35
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 198,
+  "fuite": -42,
+  "frappe": {
+    "caracteristique": 940,
+    "puissance": 130,
+    "dommagesElement": 69,
+    "dommages": 25,
+    "critiquePct": 30,
+    "dommagesCritiques": 55,
+    "sortFictifMoyen": 412
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": -20,
+    "esquivePA": -10,
+    "esquivePM": 12,
+    "sagesse": 450,
+    "initiative": -900,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 180,
+    "int": 180,
+    "cha": 940,
+    "agi": 130,
+    "vit": 5645,
+    "sag": 450,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 13.7432,
+  "contraintesRespectees": true
+}

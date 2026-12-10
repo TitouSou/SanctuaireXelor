@@ -39,15 +39,27 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, t) => (x.startsWith('--') ? [...a, [x.slice(2), t[i + 1]?.startsWith('--') || t[i + 1] === undefined ? true : t[i + 1]]] : a), []));
 const ELEMENTS = { terre: 'fo', feu: 'int', eau: 'cha', air: 'agi' };
 const [wE, wT, wF] = String(args.poids || '1,0.25,0.5').split(',').map(Number);
+// Tranches de niveau (✅ joueur, 10/12/2026) : --tranche N. Objets de niveau ≤ N + 9 (≤ 200 pour la tranche 200) ; le
+// personnage est calculé au niveau de l'objet le plus haut du stuff (Dofus, trophées et familiers compris), jamais sous N :
+// points de caractéristiques, PV, PA de base (6 avant le niveau 100, 7 ensuite) et coup de référence (2 × niveau + 20,
+// soit 300 au niveau 140) en dépendent. Dofus Émeraude imposé à partir de la tranche 100. Sans --tranche : niveau fixe
+// (--niveau, 140 par défaut), 7 PA de base, coup de 300, comme les calculs du 02/12/2026.
+const TRANCHE = args.tranche ? +args.tranche : null;
 const CFG = {
-  element: args.element || 'air', niveau: +(args.niveau || 140), paMin: +(args.pa || 10), pmMin: +(args.pm || 5),
+  element: args.element || 'air', niveau: args['niveau-objets'] ? +args['niveau-objets'] : TRANCHE ? Math.min(200, TRANCHE >= 200 ? 200 : TRANCHE + 9) : +(args.niveau || 140), paMin: +(args.pa || 10), pmMin: +(args.pm || 5),
   bellaura: +(args.bellaura ?? 4), coup: +(args.coup || 300), plafondRes: 50,
   essais: +(args.essais || 6), iter: +(args.iter || 40000), ils: +(args.ils || 300), graine: +(args.graine || 1),
   impose: args.impose ? String(args.impose).split(';') : [],
 };
 if (!ELEMENTS[CFG.element]) { console.error('Élément : terre, feu, eau ou air'); process.exit(1); }
 const CAR = ELEMENTS[CFG.element];
-const POINTS = 5 * (CFG.niveau - 1);
+// Niveau du personnage pour le stuff évalué (fixé au début de evaluer) et ce qui en dépend.
+let NIV = CFG.niveau, POINTS = 5 * (NIV - 1), COUP = CFG.coup, PA_BASE = 7;
+function fixerNiveau(etat) {
+  if (!TRANCHE) return;
+  NIV = Math.min(200, Math.max(TRANCHE, ...etat.map((x) => x?.niveau || 0)));
+  POINTS = 5 * (NIV - 1); PA_BASE = NIV >= 100 ? 7 : 6; COUP = args.coup ? CFG.coup : 2 * NIV + 20;
+}
 // Parchemins (✅ joueur, 02/12/2026) : 50 Vitalité et 50 Agilité, rien ailleurs. --parchemins "vit:50,agi:50,fo:0,…"
 const PARCH = { fo: 0, int: 0, cha: 0, agi: 0, vit: 0, sag: 0, ...Object.fromEntries(String(args.parchemins || "vit:50,agi:50").split(",").map((x) => x.split(":")).map(([k, v]) => [k, +v])) };
 
@@ -55,7 +67,8 @@ const PARCH = { fo: 0, int: 0, cha: 0, agi: 0, vit: 0, sag: 0, ...Object.fromEnt
 const lire = (f) => JSON.parse(readFileSync(f, 'utf8')).data;
 const CUR = join(HERE, '..', '..', 'data', 'current'), BAS = join(HERE, 'donnees');
 const TYPES_AUTRES = [18, 121, 23, 151, 331, 332, 333];
-const ITEMS = [...lire(join(BAS, 'items.json')), ...lire(join(CUR, 'items.json')).filter((i) => TYPES_AUTRES.includes(i.typeId))];
+// Équipements : niveau ≤ 159 dans outils/bellaphone/donnees/ (recuperer.mjs --niveau-max 159), 160 à 200 dans data/current/.
+const ITEMS = [...lire(join(BAS, 'items.json')), ...lire(join(CUR, 'items.json')).filter((i) => TYPES_AUTRES.includes(i.typeId) || i.level >= 160)];
 const SETS = new Map(lire(join(BAS, 'item-sets.json')).map((s) => [s.id, s]));
 const EFFECTS = new Map(lire(join(CUR, 'effects.json')).map((e) => [e.id, e]));
 const nom = (o) => (o?.name?.fr ?? o?.name ?? `#${o?.id}`);
@@ -76,9 +89,23 @@ function valeur(e) {
   const hi = Math.max(e.from || 0, e.to || 0), mags = [e.from, e.to].filter(Boolean).map(Math.abs);
   return [k, neg ? -(mags.length ? Math.min(...mags) : 0) : hi];
 }
+// Effet 2897 « #2 #1 max. » (10/12/2026) : plafond d'une caractéristique tant que l'objet est porté ; from = −(id de la
+// caractéristique), to = −(maximum). Parure de Mandragon et Parure d'Ombrâme : 7 PA max (✅ joueur : « PA <= 7 » en jeu,
+// Dofusbook affiche à tort des PM) ; Sandales Thalassydres et Ailes de Zéphyvernes : 4 PM max.
+// Panoplie Malédiction de Cire Momore (niveau 200) : PM, Portée et Invocation max. selon le nombre d'objets ; seuls les
+// plafonds de PA et de PM changent le score (Portée et Invocation : gardés, sans effet).
+const PLAFONDS = { 1: 'capPA', 23: 'capPM', 19: 'capPO', 26: 'capInvo' };
+const EST_PLAFOND = (k) => k.startsWith('cap');
 function stats(effects) {
   const s = {};
-  for (const e of effects || []) { const v = valeur(e); if (v) s[v[0]] = (s[v[0]] || 0) + v[1]; }
+  for (const e of effects || []) {
+    if (e.effectId === 2897) {
+      const k = PLAFONDS[-e.from];
+      if (!k) throw new Error(`Plafond (effet 2897) sur une caractéristique non gérée : ${-e.from}`);
+      s[k] = Math.min(s[k] ?? Infinity, -e.to); continue;
+    }
+    const v = valeur(e); if (v) s[v[0]] = (s[v[0]] || 0) + v[1];
+  }
   return s;
 }
 
@@ -94,6 +121,8 @@ const famille = (s) => s.replace(/\d$/, '');
 const COND_STAT = { CS: 'fo', CI: 'int', CC: 'cha', CA: 'agi', CV: 'vit', CW: 'sag', CP: 'pa', CM: 'pm' };
 const EXCLUS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste|Pugiliste|Impétueux|Barbare|Ciseaux du Destin/i;
 const EXCLUS_SAKO = /^(Sakochère|Kwaltess|Kougnard|Monture du Vénérable)$/;
+// Objets retirés du jeu (✅ joueur, 10/12/2026) : le Platypus n'est plus disponible.
+const RETIRES = /^(Platypus)$/;
 const exclusions = {};
 function exclu(it) {
   if (it.level > CFG.niveau) return 'niveau';
@@ -101,6 +130,7 @@ function exclu(it) {
   const cle = atomes(parseCond(it.criterions || '')).find((a) => !COND_STAT[a.cle] && a.cle !== 'pk');
   if (cle) return `condition ${cle.cle}`;
   if (EXCLUS.test(nom(it))) return 'mode sans';
+  if (RETIRES.test(nom(it))) return 'retiré du jeu';
   if (EXCLUS_SAKO.test(nom(it)) || ([331, 332, 333].includes(it.typeId) && /Sauvage/i.test(nom(it)))) return 'sans Sakochère';
   return null;
 }
@@ -120,12 +150,18 @@ for (const it of ITEMS) {
 // joueur a un Gelano avec un exo PM jouable, soit +1 PA +1 PM. Il remplace le Gelano normal (même id : un seul porté).
 const GELANO = CAND.anneau.find((c) => c?.id === 2469);
 if (GELANO && !args['sans-gelano-exo']) { GELANO.nom = 'Gelano (exo PM)'; GELANO.s = { ...GELANO.s, pm: (GELANO.s.pm || 0) + 1 }; }
+// Broche Céleste forgemagée du joueur (✅ 10/12/2026) : DofusDB (La Broche Céleste, id 159, niveau 40) donne +1 PA, −20
+// Vitalité, −300 Initiative ; celle du joueur a +1 PA, +130 Vitalité, −300 Initiative. Elle remplace la broche normale.
+const BROCHE = CAND.amulette.find((c) => c?.id === 159);
+if (BROCHE && !args['sans-broche-fm']) { BROCHE.nom = 'La Broche Céleste (forgemagée)'; BROCHE.s = { ...BROCHE.s, vit: 130 }; }
 const EMERAUDE = CAND.dofus.find((c) => c?.nom === 'Dofus Émeraude');
-if (!EMERAUDE) { console.error('Dofus Émeraude introuvable'); process.exit(1); }
+const EMERAUDE_IMPOSE = !TRANCHE || TRANCHE >= 100;
+if (EMERAUDE_IMPOSE && !EMERAUDE) { console.error('Dofus Émeraude introuvable'); process.exit(1); }
 const tous = Object.values(CAND).flat().filter(Boolean);
 const IMPOSES = CFG.impose.map((n) => tous.find((c) => c.nom === n) || (console.error(`Objet imposé introuvable : ${n}`), process.exit(1)));
 const candidats = (i) => {
-  if (SLOTS[i] === 'dofus1') return [EMERAUDE];
+  if (SLOTS[i] === 'dofus1' && EMERAUDE_IMPOSE) return [EMERAUDE];
+  if (args['sans-familier'] && famille(SLOTS[i]) === 'familier') return [null]; // --sans-familier : case vide (10/12/2026)
   const imp = IMPOSES.find((c) => SLOTS[i] === (famille(SLOTS[i]) === 'anneau' ? 'anneau1' : famille(SLOTS[i])) && CAND[famille(SLOTS[i])].includes(c));
   return imp ? [imp] : CAND[famille(SLOTS[i])];
 };
@@ -143,7 +179,7 @@ function assembler(etat) {
   const t = Object.fromEntries(KEYS.map((k) => [k, 0]));
   const parSet = new Map();
   for (const it of etat) if (it) {
-    for (const k in it.s) t[k] += it.s[k];
+    for (const k in it.s) if (EST_PLAFOND(k)) t[k] = Math.min(t[k] ?? Infinity, it.s[k]); else t[k] += it.s[k];
     if (it.set) parSet.set(it.set, (parSet.get(it.set) || 0) + 1);
   }
   let setsActifs = 0; const detailSets = [];
@@ -152,7 +188,7 @@ function assembler(etat) {
     const lignes = Array.isArray(bonus) ? bonus.filter(Boolean) : [];
     if (n >= 2 && lignes.length) {
       setsActifs++; detailSets.push(`${nom(SETS.get(id))} (${n})`);
-      const s = stats(lignes); for (const k in s) t[k] += s[k];
+      const s = stats(lignes); for (const k in s) if (EST_PLAFOND(k)) t[k] = Math.min(t[k] ?? Infinity, s[k]); else t[k] += s[k];
     }
   }
   return { t, setsActifs, detailSets };
@@ -162,11 +198,11 @@ const DO_EL = { fo: 'doT', int: 'doF', cha: 'doE', agi: 'doA' };
 const ELEM_MOTEUR = { fo: 'T', int: 'F', cha: 'E', agi: 'A' };
 // Indicateurs d'un stuff (t) et d'une répartition (r : points ajoutés).
 function indicateurs(t, r) {
-  const pv = 50 + 5 * CFG.niveau + PARCH.vit + t.vit + (r.vit || 0);
+  const pv = 50 + 5 * NIV + PARCH.vit + t.vit + (r.vit || 0);
   let facteur = 0; const resEff = [];
   for (let k = 0; k < 5; k++) {
     const pct = Math.min(CFG.plafondRes, t[RES[k]] + CFG.bellaura); resEff.push(pct);
-    facteur += (1 - pct / 100) * Math.max(0, CFG.coup - t[FIX[k]]) / CFG.coup;
+    facteur += (1 - pct / 100) * Math.max(0, COUP - t[FIX[k]]) / COUP;
   }
   facteur /= 5;
   const ehp = pv / Math.max(facteur, 1e-3);
@@ -207,21 +243,34 @@ function repartir(t) {
   return r;
 }
 function evaluer(etat) {
+  fixerNiveau(etat);
   const { t, setsActifs, detailSets } = assembler(etat);
   let pen = 0;
   const ids = etat.filter(Boolean).map((x) => x.id);
   if (new Set(ids).size !== ids.length) pen += 1e6;
+  // Deux objets du même nom (10/12/2026) : DofusDB a deux « Dofus Cacao » (ids 20833 et 20987), on n'en porte qu'un.
+  const noms = etat.filter(Boolean).map((x) => x.nom);
+  if (new Set(noms).size !== noms.length) pen += 1e6;
   if (etat.some((x) => x?.pk) && setsActifs > 1) pen += 1e6;
-  const pa = 7 + t.pa, pm = 3 + t.pm;
+  // --panos-max N (✅ joueur, 10/12/2026, tranche 40) : au plus N panoplies à bonus actif. Avec 1, le stuff de niveau 49 garde
+  // la place des trophées à condition (pk<2 : une seule panoplie active) que le joueur ajoute au niveau 50.
+  if (args['panos-max'] !== undefined && setsActifs > +args['panos-max']) pen += 1 + (setsActifs - +args['panos-max']);
+  const pa = Math.min(PA_BASE + t.pa, t.capPA ?? Infinity), pm = Math.min(3 + t.pm, t.capPM ?? Infinity);
   pen += 3 * Math.max(0, CFG.paMin - pa) + 3 * Math.max(0, CFG.pmMin - pm); // en unités de score (ln) : 1 PA manquant ≈ ×20
   const r = repartir(t);
   const ind = indicateurs(t, r);
+  // Aucune résistance % négative (✅ joueur, 10/12/2026), Bellaura comprise : chaque point manquant coûte 0,1 (en ln), plus
+  // 0,5 dès qu'il en manque un (le recuit garde une pente, le résultat final doit être à 0). --res-negatives : sans contrainte.
+  if (!args['res-negatives']) {
+    const manque = ind.resEff.reduce((m, x) => m + Math.max(0, -x), 0);
+    if (manque > 0) pen += 0.5 + 0.1 * manque;
+  }
   const total = { fo: t.fo + PARCH.fo + (r.fo || 0), int: t.int + PARCH.int + (r.int || 0), cha: t.cha + PARCH.cha + (r.cha || 0), agi: ind.agi,
     vit: PARCH.vit + t.vit + (r.vit || 0), sag: PARCH.sag + t.sag, pa, pm };
   const conds = etat.filter((x) => x?.cond);
   if (!conds.every((x) => evalCond(x.cond, (a) => (COND_STAT[a.cle] ? comparer(total[COND_STAT[a.cle]], a.op, +a.val) : true)))) pen += 5;
   const brut = scoreInd(ind);
-  return { score: brut - pen, brut, pen, t, r, ind, pa: Math.min(12, pa), pm: Math.min(6, pm), detailSets, total };
+  return { score: brut - pen, brut, pen, t, r, ind, pa: Math.min(12, pa), pm: Math.min(6, pm), detailSets, total, niveauPerso: NIV, coup: COUP };
 }
 
 // ---------- Recherche (recuit + descente + recherche locale itérée, comme l'optimiseur Xélor) ----------
@@ -251,7 +300,7 @@ function mouvementPanoplie(etat, r) {
   if (choisis.length < 2) return null;
   const avant = etat.slice(), pris = new Set();
   for (const [it, sl] of choisis) {
-    const libres = sl.filter((i) => !pris.has(i) && !(SLOTS[i] === 'dofus1'));
+    const libres = sl.filter((i) => !pris.has(i) && !(SLOTS[i] === 'dofus1' && EMERAUDE_IMPOSE));
     if (!libres.length) continue;
     const i = libres[Math.floor(r() * libres.length)]; etat[i] = it; pris.add(i);
   }
@@ -321,6 +370,24 @@ if (args.evaluer) {
     if (!c) { console.error(`Objet introuvable : ${o[sl]}`); process.exit(1); }
     return c;
   });
+  // --ajouter "a;b;…" (avec --evaluer, 10/12/2026) : objets ajoutés au stuff, chacun dans une case libre de son type ; s'il
+  // n'y en a plus, il prend la place de l'objet du stuff d'origine (pas d'un objet ajouté) dont le retrait coûte le moins.
+  // Exemple : le stuff de niveau 49 au niveau 50 avec des trophées mineurs (--niveau-objets 50).
+  const ajoutes = new Set();
+  for (const n of String(args.ajouter || '').split(';').map((x) => x.trim()).filter(Boolean)) {
+    const it = tous.find((c) => c.nom === n);
+    if (!it) { console.error(`Objet à ajouter introuvable ou exclu : ${n}`); process.exit(1); }
+    const places = SLOTS.map((_, i) => i).filter((i) => candidats(i).includes(it) && !ajoutes.has(i));
+    const libre = places.find((i) => !etat[i]);
+    let i = libre;
+    if (i === undefined) {
+      let best = -Infinity;
+      for (const k of places) { const g = etat[k]; etat[k] = it; const sc = evaluer(etat).score; etat[k] = g; if (sc > best) { best = sc; i = k; } }
+    }
+    if (i === undefined) { console.error(`Plus de place pour : ${n}`); process.exit(1); }
+    if (etat[i]) console.log(`  ${n} remplace ${etat[i].nom}`);
+    etat[i] = it; ajoutes.add(i);
+  }
   meilleur = { etat, ev: evaluer(etat) };
   CFG.essais = 0;
 }
@@ -331,7 +398,8 @@ for (let e = 0; e < CFG.essais; e++) {
 }
 const { etat, ev } = meilleur, t = ev.t, ind = ev.ind;
 const sortie = {
-  niveau: CFG.niveau, element: CFG.element, poids: { pvEffectifs: wE, tacle: wT, frappe: wF }, bellaura: CFG.bellaura, coupReference: CFG.coup,
+  ...(TRANCHE ? { tranche: TRANCHE, niveauObjetsMax: CFG.niveau, niveauPerso: ev.niveauPerso, paMin: CFG.paMin, pmMin: CFG.pmMin } : { niveau: CFG.niveau }),
+  element: CFG.element, poids: { pvEffectifs: wE, tacle: wT, frappe: wF }, bellaura: CFG.bellaura, coupReference: ev.coup,
   objets: Object.fromEntries(SLOTS.map((s, i) => [s, etat[i] ? `${etat[i].nom} (niv. ${etat[i].niveau})` : null])),
   panoplies: ev.detailSets, parchemins: PARCH, points: ev.r, pa: ev.pa, pm: ev.pm, pv: ind.pv, pvEffectifs: Math.round(ind.ehp),
   resistancesPct: Object.fromEntries(NOMS_EL.map((n, k) => [n, t[RES[k]]])),
@@ -343,8 +411,8 @@ const sortie = {
   totaux: ev.total, score: Math.round(ev.brut * 10000) / 10000, contraintesRespectees: ev.pen === 0,
 };
 console.log('\n' + JSON.stringify(sortie, null, 2));
-const dossier = join(HERE, 'resultats'); mkdirSync(dossier, { recursive: true });
-const f = args.sortie || join(dossier, `tank-${CFG.niveau}-${CFG.element}-${[wE, wT, wF].join('_')}${IMPOSES.length ? '-impose' : ''}.json`);
+const dossier = join(HERE, 'resultats'); mkdirSync(join(dossier, 'tranches'), { recursive: true });
+const f = args.sortie || (TRANCHE ? join(dossier, 'tranches', `t${TRANCHE}-${CFG.element}-${CFG.paMin}pa${CFG.pmMin}pm.json`) : null) || join(dossier, `tank-${CFG.niveau}-${CFG.element}-${[wE, wT, wF].join('_')}${IMPOSES.length ? '-impose' : ''}.json`);
 writeFileSync(f, JSON.stringify(sortie, null, 2));
 console.log(`\nÉcrit : ${f}`);
 if (ev.pen) console.log('ATTENTION : contraintes non respectées.');

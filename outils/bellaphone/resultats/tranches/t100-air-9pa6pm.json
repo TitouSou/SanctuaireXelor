@@ -1,0 +1,105 @@
+{
+  "tranche": 100,
+  "niveauObjetsMax": 109,
+  "niveauPerso": 109,
+  "paMin": 9,
+  "pmMin": 6,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 238,
+  "objets": {
+    "coiffe": "Coiffe du Gaddie (niv. 106)",
+    "amulette": "Collier du Rat Noir (niv. 103)",
+    "anneau1": "Gant du Rat Noir (niv. 98)",
+    "anneau2": "Bracelet Tmotiv (niv. 104)",
+    "ceinture": "Ceinture du Rat Noir (niv. 101)",
+    "bottes": "Bottes du Rat Noir (niv. 101)",
+    "cape": "Cape de Flèche Mauve (niv. 109)",
+    "arme": "Dagues du Rat Noir (niv. 108)",
+    "bouclier": "Coupe de Dragokart (niv. 100)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé (niv. 100)",
+    "dofus3": "Cascadeur (niv. 100)",
+    "dofus4": "Obstructeur (niv. 100)",
+    "dofus5": "Nomade (niv. 100)",
+    "dofus6": "Bloqueur (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie du Rat Noir (5)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 240
+  },
+  "pa": 9,
+  "pm": 6,
+  "pv": 3075,
+  "pvEffectifs": 3582,
+  "resistancesPct": {
+    "terre": 7,
+    "feu": 7,
+    "eau": 10,
+    "air": 0,
+    "neutre": 20
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 11,
+    "feu": 11,
+    "eau": 14,
+    "air": 4,
+    "neutre": 24
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 10,
+    "air": 0,
+    "neutre": 10
+  },
+  "tacle": 123,
+  "fuite": 64,
+  "frappe": {
+    "caracteristique": 640,
+    "puissance": 130,
+    "dommagesElement": 32,
+    "dommages": 0,
+    "critiquePct": 10,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 244.3
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 16,
+    "esquivePM": 22,
+    "sagesse": 190,
+    "initiative": 300,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 290,
+    "int": 50,
+    "cha": 50,
+    "agi": 640,
+    "vit": 2480,
+    "sag": 190,
+    "pa": 9,
+    "pm": 6
+  },
+  "score": 12.136,
+  "contraintesRespectees": true
+}

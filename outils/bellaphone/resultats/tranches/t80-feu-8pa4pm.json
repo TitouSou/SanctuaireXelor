@@ -1,0 +1,108 @@
+{
+  "tranche": 80,
+  "niveauObjetsMax": 89,
+  "niveauPerso": 88,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 196,
+  "objets": {
+    "coiffe": "Couronne du Wa Wabbit (niv. 60)",
+    "amulette": "Collier Rouge de Daïgoro (niv. 86)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau Riktus (niv. 88)",
+    "ceinture": "Pagne de Daïgoro (niv. 82)",
+    "bottes": "Sandales Adin (niv. 76)",
+    "cape": "Voile de Musha (niv. 85)",
+    "arme": "Bâton du Wa Wabbit (niv. 60)",
+    "bouclier": "Boucliœil de Musha (niv. 87)",
+    "familier": "Dragodinde Ivoire et Orchidée (niv. 60)",
+    "dofus1": "Engourdisseur mineur (niv. 50)",
+    "dofus2": "Adamantin mineur (niv. 50)",
+    "dofus3": "Fugitif mineur (niv. 50)",
+    "dofus4": "Bloqueur mineur (niv. 50)",
+    "dofus5": "Tacleur mineur (niv. 50)",
+    "dofus6": "Dofus Cacao (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie du Wa (2)",
+    "Panoplie de Daïgoro (2)",
+    "Panoplie de Musha (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 100,
+    "vit": 335,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 2145,
+  "pvEffectifs": 2987,
+  "resistancesPct": {
+    "terre": 26,
+    "feu": 29,
+    "eau": 32,
+    "air": 12,
+    "neutre": 22
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 30,
+    "feu": 33,
+    "eau": 36,
+    "air": 16,
+    "neutre": 26
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 68,
+  "fuite": 7,
+  "frappe": {
+    "caracteristique": 310,
+    "puissance": 135,
+    "dommagesElement": 16,
+    "dommages": 26,
+    "critiquePct": -18,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 168.1
+  },
+  "autres": {
+    "resCritiquesFixe": 12,
+    "resPousseeFixe": 27,
+    "esquivePA": 8,
+    "esquivePM": 18,
+    "sagesse": 170,
+    "initiative": 0,
+    "portee": 4
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 310,
+    "cha": 80,
+    "agi": 50,
+    "vit": 1655,
+    "sag": 170,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 11.6194,
+  "contraintesRespectees": true
+}

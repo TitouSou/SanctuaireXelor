@@ -1,0 +1,105 @@
+{
+  "tranche": 120,
+  "niveauObjetsMax": 129,
+  "niveauPerso": 129,
+  "paMin": 12,
+  "pmMin": 5,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 278,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette du Dragoeuf (niv. 124)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau Moutheur (niv. 127)",
+    "ceinture": "Ceinture du Dragoeuf (niv. 126)",
+    "bottes": "Sandales Titude (niv. 122)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Dagues du Dragoeuf (niv. 128)",
+    "bouclier": "Lotus de Nenufor (niv. 127)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Cascadeur (niv. 100)",
+    "dofus4": "Obstructeur (niv. 100)",
+    "dofus5": "Remueur (niv. 100)",
+    "dofus6": "Miraculé (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie du Dragoeuf Vagabond (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 340
+  },
+  "pa": 12,
+  "pm": 5,
+  "pv": 2980,
+  "pvEffectifs": 4840,
+  "resistancesPct": {
+    "terre": 41,
+    "feu": 26,
+    "eau": 30,
+    "air": 26,
+    "neutre": 20
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 45,
+    "feu": 30,
+    "eau": 34,
+    "air": 30,
+    "neutre": 24
+  },
+  "resistancesFixes": {
+    "terre": 15,
+    "feu": 25,
+    "eau": 40,
+    "air": 25,
+    "neutre": 15
+  },
+  "tacle": 102,
+  "fuite": 42,
+  "frappe": {
+    "caracteristique": 625,
+    "puissance": 120,
+    "dommagesElement": 27,
+    "dommages": 0,
+    "critiquePct": 8,
+    "dommagesCritiques": 20,
+    "sortFictifMoyen": 236
+  },
+  "autres": {
+    "resCritiquesFixe": 10,
+    "resPousseeFixe": 0,
+    "esquivePA": 6,
+    "esquivePM": 0,
+    "sagesse": 150,
+    "initiative": 350,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 130,
+    "int": 125,
+    "cha": 155,
+    "agi": 625,
+    "vit": 2285,
+    "sag": 150,
+    "pa": 12,
+    "pm": 5
+  },
+  "score": 12.3741,
+  "contraintesRespectees": true
+}

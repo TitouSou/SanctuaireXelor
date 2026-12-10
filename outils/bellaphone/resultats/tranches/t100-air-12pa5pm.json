@@ -1,0 +1,105 @@
+{
+  "tranche": 100,
+  "niveauObjetsMax": 109,
+  "niveauPerso": 109,
+  "paMin": 12,
+  "pmMin": 5,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 238,
+  "objets": {
+    "coiffe": "Coiffe du Gaddie (niv. 106)",
+    "amulette": "Collier du Rat Noir (niv. 103)",
+    "anneau1": "Gant du Rat Noir (niv. 98)",
+    "anneau2": "Gelano (exo PM) (niv. 60)",
+    "ceinture": "Ceinture du Rat Noir (niv. 101)",
+    "bottes": "Bottes du Rat Noir (niv. 101)",
+    "cape": "Cape de Flèche Mauve (niv. 109)",
+    "arme": "Dagues du Rat Noir (niv. 108)",
+    "bouclier": "Bouclier Aerdala (niv. 65)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Remueur (niv. 100)",
+    "dofus3": "Miraculé (niv. 100)",
+    "dofus4": "Turbulent (niv. 100)",
+    "dofus5": "Cascadeur (niv. 100)",
+    "dofus6": "Bloqueur (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie du Rat Noir (5)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 240
+  },
+  "pa": 12,
+  "pm": 5,
+  "pv": 2925,
+  "pvEffectifs": 3387,
+  "resistancesPct": {
+    "terre": 7,
+    "feu": 7,
+    "eau": 10,
+    "air": 7,
+    "neutre": 10
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 11,
+    "feu": 11,
+    "eau": 14,
+    "air": 11,
+    "neutre": 14
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 10,
+    "air": 0,
+    "neutre": 10
+  },
+  "tacle": 107,
+  "fuite": 58,
+  "frappe": {
+    "caracteristique": 680,
+    "puissance": 70,
+    "dommagesElement": 26,
+    "dommages": 0,
+    "critiquePct": 9,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 233
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 16,
+    "esquivePM": 12,
+    "sagesse": 180,
+    "initiative": 300,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 290,
+    "int": 50,
+    "cha": 50,
+    "agi": 680,
+    "vit": 2330,
+    "sag": 180,
+    "pa": 12,
+    "pm": 5
+  },
+  "score": 12.0215,
+  "contraintesRespectees": true
+}

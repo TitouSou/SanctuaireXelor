@@ -1,0 +1,105 @@
+{
+  "tranche": 80,
+  "niveauObjetsMax": 89,
+  "niveauPerso": 88,
+  "paMin": 8,
+  "pmMin": 3,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 196,
+  "objets": {
+    "coiffe": "Coiffe de Daïgoro (niv. 83)",
+    "amulette": "Collier Rouge de Daïgoro (niv. 86)",
+    "anneau1": "Anneau K'Tuelle (niv. 88)",
+    "anneau2": "Justanneau (niv. 60)",
+    "ceinture": "Pagne de Daïgoro (niv. 82)",
+    "bottes": "Sandales Adin (niv. 76)",
+    "cape": "Craquelocape Légendaire (niv. 84)",
+    "arme": "Bâton de Daïgoro (niv. 88)",
+    "bouclier": "Bouclier Aerdala (niv. 65)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Bloqueur mineur (niv. 50)",
+    "dofus2": "Dofus Cacao (niv. 50)",
+    "dofus3": "Miraculé mineur (niv. 50)",
+    "dofus4": "Cascadeur mineur (niv. 50)",
+    "dofus5": "Obstructeur mineur (niv. 50)",
+    "dofus6": "Survivant mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie de Daïgoro (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 100,
+    "vit": 335
+  },
+  "pa": 8,
+  "pm": 3,
+  "pv": 2305,
+  "pvEffectifs": 2625,
+  "resistancesPct": {
+    "terre": 6,
+    "feu": 8,
+    "eau": 6,
+    "air": 15,
+    "neutre": 6
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 10,
+    "feu": 12,
+    "eau": 10,
+    "air": 19,
+    "neutre": 10
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 96,
+  "fuite": 55,
+  "frappe": {
+    "caracteristique": 440,
+    "puissance": 200,
+    "dommagesElement": 14,
+    "dommages": 9,
+    "critiquePct": 30,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 210.2
+  },
+  "autres": {
+    "resCritiquesFixe": 20,
+    "resPousseeFixe": 20,
+    "esquivePA": 12,
+    "esquivePM": 12,
+    "sagesse": 180,
+    "initiative": 0,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 90,
+    "int": 80,
+    "cha": 110,
+    "agi": 440,
+    "vit": 1815,
+    "sag": 180,
+    "pa": 8,
+    "pm": 3
+  },
+  "score": 11.6881,
+  "contraintesRespectees": true
+}

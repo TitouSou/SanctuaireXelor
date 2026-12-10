@@ -1,0 +1,105 @@
+{
+  "tranche": 60,
+  "niveauObjetsMax": 69,
+  "niveauPerso": 65,
+  "paMin": 9,
+  "pmMin": 3,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 150,
+  "objets": {
+    "coiffe": "Couronne du Wa Wabbit (niv. 60)",
+    "amulette": "La Broche Céleste (forgemagée) (niv. 40)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Justanneau (niv. 60)",
+    "ceinture": "Ceinture de Mirh (niv. 55)",
+    "bottes": "Moon Boutse (niv. 62)",
+    "cape": "Cape du Wa Wabbit (niv. 60)",
+    "arme": "Bâton du Wa Wabbit (niv. 60)",
+    "bouclier": "Bouclier Aerdala (niv. 65)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Miraculé mineur (niv. 50)",
+    "dofus2": "Cascadeur mineur (niv. 50)",
+    "dofus3": "Dofus Cacao (niv. 50)",
+    "dofus4": "Bloqueur mineur (niv. 50)",
+    "dofus5": "Obstructeur mineur (niv. 50)",
+    "dofus6": "Survivant mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie du Wa (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 100,
+    "vit": 220
+  },
+  "pa": 9,
+  "pm": 4,
+  "pv": 1925,
+  "pvEffectifs": 2303,
+  "resistancesPct": {
+    "terre": 10,
+    "feu": 10,
+    "eau": 10,
+    "air": 22,
+    "neutre": 10
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 14,
+    "feu": 14,
+    "eau": 14,
+    "air": 26,
+    "neutre": 14
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 100,
+  "fuite": 42,
+  "frappe": {
+    "caracteristique": 430,
+    "puissance": 110,
+    "dommagesElement": 9,
+    "dommages": 0,
+    "critiquePct": 12,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 165.7
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 10,
+    "sagesse": 110,
+    "initiative": -300,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 30,
+    "cha": 50,
+    "agi": 430,
+    "vit": 1550,
+    "sag": 110,
+    "pa": 9,
+    "pm": 4
+  },
+  "score": 11.4483,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,106 @@
+{
+  "tranche": 200,
+  "niveauObjetsMax": 200,
+  "niveauPerso": 200,
+  "paMin": 12,
+  "pmMin": 5,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 420,
+  "objets": {
+    "coiffe": "Heaume de Guerre (niv. 200)",
+    "amulette": "Amour d'Helséphine (niv. 200)",
+    "anneau1": "Anneau de Pol Ouatnos (niv. 200)",
+    "anneau2": "Ceste de Guerre (niv. 200)",
+    "ceinture": "Ceintacé (niv. 200)",
+    "bottes": "Solerets de Guerre (niv. 200)",
+    "cape": "Bravoure de Rykke Errel (niv. 200)",
+    "arme": "Hachebarde de Guerre (niv. 200)",
+    "bouclier": "Forteresse de Guerre (niv. 200)",
+    "familier": "Dragodinde en armure (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur majeur (niv. 150)",
+    "dofus3": "Miraculé majeur (niv. 150)",
+    "dofus4": "Dofus Ivoire (niv. 180)",
+    "dofus5": "Obstructeur majeur (niv. 150)",
+    "dofus6": "Dofus Ocre (niv. 160)"
+  },
+  "panoplies": [
+    "Panoplie de Guerre (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 165,
+    "vit": 765,
+    "agi": 0
+  },
+  "pa": 12,
+  "pm": 5,
+  "pv": 5935,
+  "pvEffectifs": 10560,
+  "resistancesPct": {
+    "terre": 42,
+    "feu": 43,
+    "eau": 35,
+    "air": 39,
+    "neutre": 40
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 46,
+    "feu": 47,
+    "eau": 39,
+    "air": 43,
+    "neutre": 44
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 200,
+  "fuite": -65,
+  "frappe": {
+    "caracteristique": 675,
+    "puissance": 360,
+    "dommagesElement": 45,
+    "dommages": 10,
+    "critiquePct": 41,
+    "dommagesCritiques": 70,
+    "sortFictifMoyen": 402.6
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 20,
+    "esquivePA": 0,
+    "esquivePM": 27,
+    "sagesse": 420,
+    "initiative": 900,
+    "portee": -5
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 675,
+    "cha": 50,
+    "agi": 50,
+    "vit": 4885,
+    "sag": 420,
+    "pa": 12,
+    "pm": 5
+  },
+  "score": 13.5885,
+  "contraintesRespectees": true
+}

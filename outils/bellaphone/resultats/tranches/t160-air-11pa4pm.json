@@ -1,0 +1,105 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 160,
+  "paMin": 11,
+  "pmMin": 4,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 340,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Willkillsano (niv. 150)",
+    "anneau2": "Anneau Cérémonial du Seigneur des Rats (niv. 131)",
+    "ceinture": "Ceinture Cérémoniale du Seigneur des Rats (niv. 133)",
+    "bottes": "Bottes Cérémoniales du Seigneur des Rats (niv. 134)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Sabre de Ben le Ripate (niv. 152)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Obstructeur majeur (niv. 150)",
+    "dofus3": "Miraculé majeur (niv. 150)",
+    "dofus4": "Remueur (niv. 100)",
+    "dofus5": "Dofus Ocre (niv. 160)",
+    "dofus6": "Cascadeur majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie Cérémoniale (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 495
+  },
+  "pa": 11,
+  "pm": 4,
+  "pv": 4005,
+  "pvEffectifs": 7501,
+  "resistancesPct": {
+    "terre": 32,
+    "feu": 42,
+    "eau": 38,
+    "air": 40,
+    "neutre": 39
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 36,
+    "feu": 46,
+    "eau": 42,
+    "air": 44,
+    "neutre": 43
+  },
+  "resistancesFixes": {
+    "terre": 22,
+    "feu": 22,
+    "eau": 25,
+    "air": 30,
+    "neutre": 31
+  },
+  "tacle": 129,
+  "fuite": 80,
+  "frappe": {
+    "caracteristique": 740,
+    "puissance": 215,
+    "dommagesElement": 20,
+    "dommages": 33,
+    "critiquePct": 12,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 311.4
+  },
+  "autres": {
+    "resCritiquesFixe": 25,
+    "resPousseeFixe": 15,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 190,
+    "initiative": 750,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 185,
+    "cha": 50,
+    "agi": 740,
+    "vit": 3155,
+    "sag": 190,
+    "pa": 11,
+    "pm": 4
+  },
+  "score": 13.0082,
+  "contraintesRespectees": true
+}

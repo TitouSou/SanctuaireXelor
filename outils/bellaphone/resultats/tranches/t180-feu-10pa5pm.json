@@ -1,0 +1,106 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 187,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 394,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Collier Debruk'Sayl (niv. 185)",
+    "anneau1": "Alliance de Guten Tak (niv. 173)",
+    "anneau2": "Anneau Debruk'Sayl (niv. 187)",
+    "ceinture": "Ceinture Toré (niv. 181)",
+    "bottes": "Bottes de Dremoan (niv. 180)",
+    "cape": "Cape Debruk'Sayl (niv. 183)",
+    "arme": "Rod Gerse (niv. 176)",
+    "bouclier": "Roncier (niv. 180)",
+    "familier": "Muldo Corail et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé majeur (niv. 150)",
+    "dofus3": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus4": "Obstructeur majeur (niv. 150)",
+    "dofus5": "Remueur (niv. 100)",
+    "dofus6": "Bloqueur majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie du Shushu Debruk'Sayl (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 200,
+    "vit": 630,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 4815,
+  "pvEffectifs": 8836,
+  "resistancesPct": {
+    "terre": 47,
+    "feu": 36,
+    "eau": 45,
+    "air": 38,
+    "neutre": 35
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 50,
+    "feu": 40,
+    "eau": 49,
+    "air": 42,
+    "neutre": 39
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 20,
+    "eau": 0,
+    "air": 20,
+    "neutre": 10
+  },
+  "tacle": 174,
+  "fuite": -28,
+  "frappe": {
+    "caracteristique": 580,
+    "puissance": 40,
+    "dommagesElement": 90,
+    "dommages": 15,
+    "critiquePct": 15,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 282.3
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 15,
+    "esquivePA": 20,
+    "esquivePM": 0,
+    "sagesse": 280,
+    "initiative": 0,
+    "portee": 3
+  },
+  "totaux": {
+    "fo": 220,
+    "int": 580,
+    "cha": 100,
+    "agi": 220,
+    "vit": 3830,
+    "sag": 280,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 13.1978,
+  "contraintesRespectees": true
+}

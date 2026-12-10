@@ -1,0 +1,107 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 187,
+  "paMin": 12,
+  "pmMin": 4,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 394,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Collier Debruk'Sayl (niv. 185)",
+    "anneau1": "Anneau de XLII (niv. 171)",
+    "anneau2": "Anneau Debruk'Sayl (niv. 187)",
+    "ceinture": "Ceinture de XLII (niv. 170)",
+    "bottes": "Bottes de XLII (niv. 176)",
+    "cape": "Cape Debruk'Sayl (niv. 183)",
+    "arme": "Dard du Supervizœuf (niv. 181)",
+    "bouclier": "Blindage du Supervizœuf (niv. 182)",
+    "familier": "Volkorne Doré et Ébène (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Dofus Ivoire (niv. 180)",
+    "dofus3": "Acrobate majeur (niv. 150)",
+    "dofus4": "Dofus Ocre (niv. 160)",
+    "dofus5": "Bloqueur majeur (niv. 150)",
+    "dofus6": "Dofus Argenté Scintillant (niv. 180)"
+  },
+  "panoplies": [
+    "Panoplie du Shushu Debruk'Sayl (3)",
+    "Panoplie de XLII (3)",
+    "Panoplie du Supervizœuf (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 630
+  },
+  "pa": 12,
+  "pm": 4,
+  "pv": 4495,
+  "pvEffectifs": 8890,
+  "resistancesPct": {
+    "terre": 44,
+    "feu": 47,
+    "eau": 52,
+    "air": 42,
+    "neutre": 44
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 48,
+    "feu": 50,
+    "eau": 50,
+    "air": 46,
+    "neutre": 48
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 20,
+    "air": 0,
+    "neutre": 20
+  },
+  "tacle": 160,
+  "fuite": 25,
+  "frappe": {
+    "caracteristique": 710,
+    "puissance": 90,
+    "dommagesElement": 65,
+    "dommages": 8,
+    "critiquePct": 37,
+    "dommagesCritiques": -8,
+    "sortFictifMoyen": 299.8
+  },
+  "autres": {
+    "resCritiquesFixe": 27,
+    "resPousseeFixe": 0,
+    "esquivePA": 20,
+    "esquivePM": 0,
+    "sagesse": 305,
+    "initiative": 500,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 380,
+    "int": 220,
+    "cha": 80,
+    "agi": 710,
+    "vit": 3510,
+    "sag": 305,
+    "pa": 12,
+    "pm": 4
+  },
+  "score": 13.213,
+  "contraintesRespectees": true
+}

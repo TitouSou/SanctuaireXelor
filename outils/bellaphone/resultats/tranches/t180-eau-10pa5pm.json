@@ -1,0 +1,106 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 189,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 398,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Bague de Boréale (niv. 183)",
+    "ceinture": "Ceinture de Boréale (niv. 185)",
+    "bottes": "Bottes de Boréale (niv. 189)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Épée Loponèze (niv. 184)",
+    "bouclier": "Roncier (niv. 180)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur majeur (niv. 150)",
+    "dofus3": "Obstructeur majeur (niv. 150)",
+    "dofus4": "Miraculé majeur (niv. 150)",
+    "dofus5": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus6": "Dofus Ivoire (niv. 180)"
+  },
+  "panoplies": [
+    "Panoplie de Boréale (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 200,
+    "vit": 640,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 4635,
+  "pvEffectifs": 8600,
+  "resistancesPct": {
+    "terre": 37,
+    "feu": 47,
+    "eau": 37,
+    "air": 37,
+    "neutre": 32
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 41,
+    "feu": 50,
+    "eau": 41,
+    "air": 41,
+    "neutre": 36
+  },
+  "resistancesFixes": {
+    "terre": 15,
+    "feu": 40,
+    "eau": 40,
+    "air": 40,
+    "neutre": 15
+  },
+  "tacle": 132,
+  "fuite": -10,
+  "frappe": {
+    "caracteristique": 570,
+    "puissance": 170,
+    "dommagesElement": 35,
+    "dommages": 20,
+    "critiquePct": 23,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 264.9
+  },
+  "autres": {
+    "resCritiquesFixe": 10,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 7,
+    "sagesse": 260,
+    "initiative": 1300,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 230,
+    "int": 150,
+    "cha": 570,
+    "agi": 300,
+    "vit": 3640,
+    "sag": 260,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 13.0698,
+  "contraintesRespectees": true
+}

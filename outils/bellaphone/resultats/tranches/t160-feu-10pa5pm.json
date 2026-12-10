@@ -1,0 +1,106 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 168,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 356,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Anneau de Koumiho (niv. 164)",
+    "anneau2": "Alliance d'Hell Mina (niv. 146)",
+    "ceinture": "Ceinture d'Onigori (niv. 168)",
+    "bottes": "Geta des Tombeaux (niv. 166)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Sabre de Ben le Ripate (niv. 152)",
+    "bouclier": "Pupille de Madura (niv. 160)",
+    "familier": "Muldo Corail et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Obstructeur majeur (niv. 150)",
+    "dofus3": "Bloqueur majeur (niv. 150)",
+    "dofus4": "Miraculé majeur (niv. 150)",
+    "dofus5": "Érudit majeur (niv. 150)",
+    "dofus6": "Remueur (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie des Tombeaux (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 100,
+    "vit": 735,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 4005,
+  "pvEffectifs": 7640,
+  "resistancesPct": {
+    "terre": 30,
+    "feu": 33,
+    "eau": 41,
+    "air": 36,
+    "neutre": 30
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 34,
+    "feu": 37,
+    "eau": 45,
+    "air": 40,
+    "neutre": 34
+  },
+  "resistancesFixes": {
+    "terre": 55,
+    "feu": 55,
+    "eau": 55,
+    "air": 55,
+    "neutre": 55
+  },
+  "tacle": 144,
+  "fuite": -32,
+  "frappe": {
+    "caracteristique": 610,
+    "puissance": 95,
+    "dommagesElement": 80,
+    "dommages": 10,
+    "critiquePct": 12,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 287.1
+  },
+  "autres": {
+    "resCritiquesFixe": 10,
+    "resPousseeFixe": 85,
+    "esquivePA": 0,
+    "esquivePM": 12,
+    "sagesse": 235,
+    "initiative": 700,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 610,
+    "cha": 50,
+    "agi": 120,
+    "vit": 3115,
+    "sag": 235,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 13.0136,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,106 @@
+{
+  "tranche": 100,
+  "niveauObjetsMax": 109,
+  "niveauPerso": 109,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 238,
+  "objets": {
+    "coiffe": "Coiffe du Gaddie (niv. 106)",
+    "amulette": "Collier de Naganita (niv. 107)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Bracelet Tmotiv (niv. 104)",
+    "ceinture": "Ceinture Fourbissante (niv. 103)",
+    "bottes": "Bottes Horchons (niv. 102)",
+    "cape": "Cape de Naganita (niv. 105)",
+    "arme": "Naginata de Naganita (niv. 109)",
+    "bouclier": "Bouclier d'Asse (niv. 105)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé (niv. 100)",
+    "dofus3": "Bloqueur mineur (niv. 50)",
+    "dofus4": "Bloqueur (niv. 100)",
+    "dofus5": "Chanceux (niv. 100)",
+    "dofus6": "Obstructeur (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie de Naganita (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 100,
+    "vit": 440,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 2925,
+  "pvEffectifs": 3563,
+  "resistancesPct": {
+    "terre": 0,
+    "feu": 4,
+    "eau": 27,
+    "air": 22,
+    "neutre": 10
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 4,
+    "feu": 8,
+    "eau": 31,
+    "air": 26,
+    "neutre": 14
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 10,
+    "air": 0,
+    "neutre": 10
+  },
+  "tacle": 90,
+  "fuite": -20,
+  "frappe": {
+    "caracteristique": 595,
+    "puissance": 100,
+    "dommagesElement": 39,
+    "dommages": 0,
+    "critiquePct": 25,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 238.3
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 180,
+    "initiative": 0,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 115,
+    "int": 50,
+    "cha": 595,
+    "agi": 50,
+    "vit": 2330,
+    "sag": 180,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.0401,
+  "contraintesRespectees": true
+}

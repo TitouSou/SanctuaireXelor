@@ -1,0 +1,106 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 166,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 352,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Collier Yé (niv. 160)",
+    "anneau1": "Anneau Tabéné (niv. 166)",
+    "anneau2": "Sceau Souverain du Roissingue (niv. 158)",
+    "ceinture": "Slip Hie (niv. 152)",
+    "bottes": "Bottes de Grozilla (niv. 155)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Hache du Guerrier Zoth (niv. 139)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé majeur (niv. 150)",
+    "dofus3": "Obstructeur majeur (niv. 150)",
+    "dofus4": "Bloqueur majeur (niv. 150)",
+    "dofus5": "Dofus Ocre (niv. 160)",
+    "dofus6": "Chanceux majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie Yéyé (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 110,
+    "vit": 705,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 4295,
+  "pvEffectifs": 7731,
+  "resistancesPct": {
+    "terre": 33,
+    "feu": 33,
+    "eau": 46,
+    "air": 46,
+    "neutre": 23
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 37,
+    "feu": 37,
+    "eau": 50,
+    "air": 50,
+    "neutre": 27
+  },
+  "resistancesFixes": {
+    "terre": 25,
+    "feu": 25,
+    "eau": 35,
+    "air": 15,
+    "neutre": 25
+  },
+  "tacle": 120,
+  "fuite": 0,
+  "frappe": {
+    "caracteristique": 590,
+    "puissance": 135,
+    "dommagesElement": 51,
+    "dommages": 11,
+    "critiquePct": 18,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 266.3
+  },
+  "autres": {
+    "resCritiquesFixe": 20,
+    "resPousseeFixe": 30,
+    "esquivePA": 3,
+    "esquivePM": 0,
+    "sagesse": 220,
+    "initiative": 1400,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 90,
+    "int": 50,
+    "cha": 590,
+    "agi": 250,
+    "vit": 3415,
+    "sag": 220,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.9422,
+  "contraintesRespectees": true
+}

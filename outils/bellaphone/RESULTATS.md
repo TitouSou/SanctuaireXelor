@@ -1,5 +1,7 @@
 # Stuff tank Bellaphone, voie Ivoire, niveau 140 (02/12/2026)
 
+> **11/12/2026 :** les stuffs par tranche de niveau (50 à 200) sont dans [TRANCHES.md](TRANCHES.md). Ils suivent des règles plus récentes (aucune résistance négative, parchemins 50 partout, Platypus retiré, Broche Céleste forgemagée) ; le stuff 140 ci-dessous date d'avant.
+
 Outil : `outils/bellaphone/stuff_tank.mjs` (à part de l'optimiseur Xélor, qui n'est pas modifié). Données : DofusDB uniquement.
 Équipements de niveau 1 à 140 récupérés par `outils/bellaphone/recuperer.mjs` dans `outils/bellaphone/donnees/` ; familiers,
 montures, Dofus et trophées lus dans `data/current/`. **Aucune donnée de sort du Bellaphone n'est utilisée** (seule la Bellaura

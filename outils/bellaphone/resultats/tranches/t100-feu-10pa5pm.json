@@ -1,0 +1,106 @@
+{
+  "tranche": 100,
+  "niveauObjetsMax": 109,
+  "niveauPerso": 109,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 238,
+  "objets": {
+    "coiffe": "Casque du Berserkoffre (niv. 105)",
+    "amulette": "Insigne de Keukeuf (niv. 106)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau Riktus (niv. 88)",
+    "ceinture": "Ceinture du Berserkoffre (niv. 100)",
+    "bottes": "Bottes du Berserkoffre (niv. 102)",
+    "cape": "Cape de Flèche Mauve (niv. 109)",
+    "arme": "Hache du Yondanwa (niv. 98)",
+    "bouclier": "Le Karde Cœur (niv. 105)",
+    "familier": "Dragodinde Ivoire et Orchidée (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Obstructeur (niv. 100)",
+    "dofus4": "Érudit (niv. 100)",
+    "dofus5": "Dévastateur Feu (niv. 100)",
+    "dofus6": "Miraculé (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie du Berserkoffre (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 100,
+    "vit": 440,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3085,
+  "pvEffectifs": 3451,
+  "resistancesPct": {
+    "terre": 15,
+    "feu": 5,
+    "eau": 3,
+    "air": 10,
+    "neutre": 0
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 19,
+    "feu": 9,
+    "eau": 7,
+    "air": 14,
+    "neutre": 4
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 103,
+  "fuite": 11,
+  "frappe": {
+    "caracteristique": 600,
+    "puissance": 90,
+    "dommagesElement": 36,
+    "dommages": 7,
+    "critiquePct": 6,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 234.3
+  },
+  "autres": {
+    "resCritiquesFixe": 10,
+    "resPousseeFixe": 10,
+    "esquivePA": 0,
+    "esquivePM": 12,
+    "sagesse": 265,
+    "initiative": 0,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 90,
+    "int": 600,
+    "cha": 50,
+    "agi": 210,
+    "vit": 2490,
+    "sag": 265,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.0334,
+  "contraintesRespectees": true
+}

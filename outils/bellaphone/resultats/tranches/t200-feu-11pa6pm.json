@@ -1,0 +1,108 @@
+{
+  "tranche": 200,
+  "niveauObjetsMax": 200,
+  "niveauPerso": 200,
+  "paMin": 11,
+  "pmMin": 6,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 420,
+  "objets": {
+    "coiffe": "Heaume de Guerre (niv. 200)",
+    "amulette": "Collier Rophante (niv. 200)",
+    "anneau1": "Anneau Toriété (niv. 200)",
+    "anneau2": "Ceste de Guerre (niv. 200)",
+    "ceinture": "Ceinture des Chocomanciens (niv. 200)",
+    "bottes": "Solerets de Guerre (niv. 200)",
+    "cape": "Bravoure de Rykke Errel (niv. 200)",
+    "arme": "Hachebarde de Guerre (niv. 200)",
+    "bouclier": "Bouclier des Chocomanciens (niv. 200)",
+    "familier": "Volkorne Rubis et Doré (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur majeur (niv. 150)",
+    "dofus3": "Dofus Ivoire (niv. 180)",
+    "dofus4": "Dofus Ocre (niv. 160)",
+    "dofus5": "Carapace Eau majeure (niv. 150)",
+    "dofus6": "Dofus Argenté Scintillant (niv. 180)"
+  },
+  "panoplies": [
+    "Panoplie de Guerre (3)",
+    "Panoplie Noyée (2)",
+    "Panoplie des Chocomanciens (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 200,
+    "vit": 695,
+    "agi": 0
+  },
+  "pa": 11,
+  "pm": 6,
+  "pv": 6545,
+  "pvEffectifs": 11772,
+  "resistancesPct": {
+    "terre": 38,
+    "feu": 46,
+    "eau": 41,
+    "air": 42,
+    "neutre": 35
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 42,
+    "feu": 50,
+    "eau": 45,
+    "air": 46,
+    "neutre": 39
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 213,
+  "fuite": -47,
+  "frappe": {
+    "caracteristique": 760,
+    "puissance": 220,
+    "dommagesElement": 55,
+    "dommages": 35,
+    "critiquePct": 18,
+    "dommagesCritiques": 50,
+    "sortFictifMoyen": 382.6
+  },
+  "autres": {
+    "resCritiquesFixe": -30,
+    "resPousseeFixe": -20,
+    "esquivePA": 0,
+    "esquivePM": 20,
+    "sagesse": 400,
+    "initiative": 900,
+    "portee": -3
+  },
+  "totaux": {
+    "fo": 180,
+    "int": 760,
+    "cha": 130,
+    "agi": 130,
+    "vit": 5495,
+    "sag": 400,
+    "pa": 11,
+    "pm": 6
+  },
+  "score": 13.6872,
+  "contraintesRespectees": true
+}

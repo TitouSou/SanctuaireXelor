@@ -1,0 +1,105 @@
+{
+  "tranche": 40,
+  "niveauObjetsMax": 50,
+  "niveauPerso": 50,
+  "paMin": 8,
+  "pmMin": 3,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 120,
+  "objets": {
+    "coiffe": "Scaracoiffe Blanche (niv. 44)",
+    "amulette": "La Broche Céleste (forgemagée) (niv. 40)",
+    "anneau1": "Anneau de Gobeuf (niv. 44)",
+    "anneau2": "Scaranneau Blanc (niv. 43)",
+    "ceinture": "Scarature Blanche (niv. 46)",
+    "bottes": "Chispottes (niv. 42)",
+    "cape": "Scaracape Blanche (niv. 45)",
+    "arme": "Baguette Ni'Ninnin (niv. 50)",
+    "bouclier": "Bouclier du Chafer fantassin (niv. 35)",
+    "familier": "Titard (niv. 20)",
+    "dofus1": "Cascadeur mineur (niv. 50)",
+    "dofus2": "Dofus Cacao (niv. 50)",
+    "dofus3": "Survivant mineur (niv. 50)",
+    "dofus4": "Bloqueur mineur (niv. 50)",
+    "dofus5": "Miraculé mineur (niv. 50)",
+    "dofus6": "Obstructeur mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie du Scarafeuille Blanc (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 100,
+    "vit": 145
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 1535,
+  "pvEffectifs": 1874,
+  "resistancesPct": {
+    "terre": 10,
+    "feu": 0,
+    "eau": 0,
+    "air": 38,
+    "neutre": 0
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 14,
+    "feu": 4,
+    "eau": 4,
+    "air": 42,
+    "neutre": 4
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 5,
+    "eau": 5,
+    "air": 5,
+    "neutre": 15
+  },
+  "tacle": 67,
+  "fuite": 32,
+  "frappe": {
+    "caracteristique": 375,
+    "puissance": 35,
+    "dommagesElement": 0,
+    "dommages": 6,
+    "critiquePct": 2,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 128.6
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 110,
+    "initiative": -300,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 50,
+    "int": -40,
+    "cha": 50,
+    "agi": 375,
+    "vit": 1235,
+    "sag": 110,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 11.0172,
+  "contraintesRespectees": true
+}

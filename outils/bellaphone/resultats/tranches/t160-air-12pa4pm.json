@@ -1,0 +1,105 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 166,
+  "paMin": 12,
+  "pmMin": 4,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 352,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Crochet de Ben le Ripate (niv. 155)",
+    "anneau2": "Willkillsano (niv. 150)",
+    "ceinture": "Ceinture de Ben le Ripate (niv. 157)",
+    "bottes": "Sandales Binosse (niv. 166)",
+    "cape": "Caracape Minotoris (niv. 121)",
+    "arme": "Sabre de Ben le Ripate (niv. 152)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Volkorne Doré et Ébène (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé majeur (niv. 150)",
+    "dofus3": "Remueur (niv. 100)",
+    "dofus4": "Obstructeur majeur (niv. 150)",
+    "dofus5": "Cascadeur majeur (niv. 150)",
+    "dofus6": "Dofus Ocre (niv. 160)"
+  },
+  "panoplies": [
+    "Panoplie de Ben le Ripate (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 525
+  },
+  "pa": 12,
+  "pm": 4,
+  "pv": 3895,
+  "pvEffectifs": 6869,
+  "resistancesPct": {
+    "terre": 33,
+    "feu": 36,
+    "eau": 37,
+    "air": 33,
+    "neutre": 33
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 37,
+    "feu": 40,
+    "eau": 41,
+    "air": 37,
+    "neutre": 37
+  },
+  "resistancesFixes": {
+    "terre": 15,
+    "feu": 35,
+    "eau": 25,
+    "air": 40,
+    "neutre": 25
+  },
+  "tacle": 133,
+  "fuite": 72,
+  "frappe": {
+    "caracteristique": 740,
+    "puissance": 125,
+    "dommagesElement": 47,
+    "dommages": 10,
+    "critiquePct": 20,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 296.8
+  },
+  "autres": {
+    "resCritiquesFixe": 55,
+    "resPousseeFixe": 15,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 240,
+    "initiative": 1050,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 170,
+    "cha": 50,
+    "agi": 740,
+    "vit": 3015,
+    "sag": 240,
+    "pa": 12,
+    "pm": 4
+  },
+  "score": 12.9039,
+  "contraintesRespectees": true
+}

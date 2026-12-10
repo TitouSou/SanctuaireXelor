@@ -1,0 +1,107 @@
+{
+  "tranche": 80,
+  "niveauObjetsMax": 89,
+  "niveauPerso": 88,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 196,
+  "objets": {
+    "coiffe": "Octovius (niv. 77)",
+    "amulette": "Collier Rouge de Daïgoro (niv. 86)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Anneau K'Tuelle (niv. 88)",
+    "ceinture": "Pagne de Daïgoro (niv. 82)",
+    "bottes": "Sandales Adin (niv. 76)",
+    "cape": "Cape du Wa Wabbit (niv. 60)",
+    "arme": "Bâton du Wa Wabbit (niv. 60)",
+    "bouclier": "Bouclier du Chef Crocodaille (niv. 70)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Engourdisseur mineur (niv. 50)",
+    "dofus2": "Tacleur mineur (niv. 50)",
+    "dofus3": "Bloqueur mineur (niv. 50)",
+    "dofus4": "Adamantin mineur (niv. 50)",
+    "dofus5": "Fugitif mineur (niv. 50)",
+    "dofus6": "Dofus Cacao (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie de Daïgoro (2)",
+    "Panoplie du Wa (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 100,
+    "vit": 335,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 2275,
+  "pvEffectifs": 2955,
+  "resistancesPct": {
+    "terre": 20,
+    "feu": 22,
+    "eau": 24,
+    "air": 14,
+    "neutre": 15
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 24,
+    "feu": 26,
+    "eau": 28,
+    "air": 18,
+    "neutre": 19
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 68,
+  "fuite": 1,
+  "frappe": {
+    "caracteristique": 370,
+    "puissance": 160,
+    "dommagesElement": 10,
+    "dommages": 9,
+    "critiquePct": 9,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 172.4
+  },
+  "autres": {
+    "resCritiquesFixe": 22,
+    "resPousseeFixe": 27,
+    "esquivePA": 8,
+    "esquivePM": 8,
+    "sagesse": 140,
+    "initiative": 250,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 80,
+    "int": 50,
+    "cha": 370,
+    "agi": 50,
+    "vit": 1785,
+    "sag": 140,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 11.621,
+  "contraintesRespectees": true
+}

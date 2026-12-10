@@ -1,0 +1,106 @@
+{
+  "tranche": 40,
+  "niveauObjetsMax": 50,
+  "niveauPerso": 50,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 120,
+  "objets": {
+    "coiffe": "Kraignosse (niv. 48)",
+    "amulette": "La Broche Céleste (forgemagée) (niv. 40)",
+    "anneau1": "Anneau du Boostache (niv. 44)",
+    "anneau2": "Alliance Akwadala (niv. 37)",
+    "ceinture": "Ceinturonce (niv. 50)",
+    "bottes": "Sandales Thalassydres (niv. 36)",
+    "cape": "Cape Akwadala (niv. 41)",
+    "arme": "Bâton Akwadala (niv. 43)",
+    "bouclier": "Bouclier Akwadala (niv. 40)",
+    "familier": "Tofüm (niv. 20)",
+    "dofus1": "Dofus Cacao (niv. 50)",
+    "dofus2": "Miraculé mineur (niv. 50)",
+    "dofus3": "Obstructeur mineur (niv. 50)",
+    "dofus4": "Tacleur mineur (niv. 50)",
+    "dofus5": "Bloqueur mineur (niv. 50)",
+    "dofus6": "Chanceux mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie Akwadala (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 100,
+    "vit": 145,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 1505,
+  "pvEffectifs": 1598,
+  "resistancesPct": {
+    "terre": 0,
+    "feu": -3,
+    "eau": 12,
+    "air": 0,
+    "neutre": 0
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 4,
+    "feu": 1,
+    "eau": 16,
+    "air": 4,
+    "neutre": 4
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 49,
+  "fuite": -7,
+  "frappe": {
+    "caracteristique": 315,
+    "puissance": 20,
+    "dommagesElement": 10,
+    "dommages": 8,
+    "critiquePct": 11,
+    "dommagesCritiques": 40,
+    "sortFictifMoyen": 132.7
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 5,
+    "esquivePM": 0,
+    "sagesse": 67,
+    "initiative": -150,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 70,
+    "int": 50,
+    "cha": 315,
+    "agi": 50,
+    "vit": 1205,
+    "sag": 67,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 10.7934,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,106 @@
+{
+  "tranche": 40,
+  "niveauObjetsMax": 50,
+  "niveauPerso": 50,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 0.2,
+    "tacle": 0,
+    "frappe": 1
+  },
+  "bellaura": 0,
+  "coupReference": 120,
+  "objets": {
+    "coiffe": "Abracaska (niv. 45)",
+    "amulette": "Amublop Indigo (niv. 50)",
+    "anneau1": "Fulgu au poing (niv. 44)",
+    "anneau2": "Blopanneau Indigo (niv. 50)",
+    "ceinture": "Blopture Indigo (niv. 50)",
+    "bottes": "Bloptes Indigo (niv. 50)",
+    "cape": "Cape du Coq Hû (niv. 44)",
+    "arme": "Sargasse (niv. 27)",
+    "bouclier": "Bouclier Akwadala (niv. 40)",
+    "familier": null,
+    "dofus1": "Miraculé mineur (niv. 50)",
+    "dofus2": "Vigoureux mineur (niv. 50)",
+    "dofus3": "Chanceux mineur (niv. 50)",
+    "dofus4": "Saccageur Eau mineur (niv. 50)",
+    "dofus5": "Taquin mineur (niv. 50)",
+    "dofus6": "Dévastateur Eau mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie Blop Indigo (4)"
+  ],
+  "parchemins": {
+    "fo": 0,
+    "int": 0,
+    "cha": 0,
+    "agi": 0,
+    "vit": 0,
+    "sag": 0
+  },
+  "points": {
+    "cha": 170,
+    "vit": 5,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 690,
+  "pvEffectifs": 737,
+  "resistancesPct": {
+    "terre": 15,
+    "feu": -50,
+    "eau": 37,
+    "air": 15,
+    "neutre": 15
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 15,
+    "feu": -50,
+    "eau": 37,
+    "air": 15,
+    "neutre": 15
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 0,
+  "fuite": -32,
+  "frappe": {
+    "caracteristique": 490,
+    "puissance": 35,
+    "dommagesElement": 18,
+    "dommages": 3,
+    "critiquePct": 6,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 172.4
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 37,
+    "initiative": 150,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": -40,
+    "int": 0,
+    "cha": 490,
+    "agi": 0,
+    "vit": 390,
+    "sag": 37,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 6.4702,
+  "contraintesRespectees": true
+}

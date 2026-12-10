@@ -1,0 +1,106 @@
+{
+  "tranche": 140,
+  "niveauObjetsMax": 149,
+  "niveauPerso": 146,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 312,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "La Meulette (niv. 143)",
+    "anneau1": "Mitaine de Katigrou (niv. 142)",
+    "anneau2": "Anneau du Chêne Mou (niv. 139)",
+    "ceinture": "Ceinture Claire en Abrakleur (niv. 126)",
+    "bottes": "Pattes de Katigrou (niv. 146)",
+    "cape": "Cape de Katigrou (niv. 144)",
+    "arme": "Glaive Icération (niv. 130)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Muldo Ambre et Roux (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Miraculé (niv. 100)",
+    "dofus3": "Bloqueur (niv. 100)",
+    "dofus4": "Remueur (niv. 100)",
+    "dofus5": "Obstructeur (niv. 100)",
+    "dofus6": "Dofus Pourpre (niv. 110)"
+  },
+  "panoplies": [
+    "Panoplie de Katigrou (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "fo": 100,
+    "vit": 625,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3505,
+  "pvEffectifs": 5921,
+  "resistancesPct": {
+    "terre": 28,
+    "feu": 45,
+    "eau": 36,
+    "air": 29,
+    "neutre": 46
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 32,
+    "feu": 49,
+    "eau": 40,
+    "air": 33,
+    "neutre": 50
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 126,
+  "fuite": 26,
+  "frappe": {
+    "caracteristique": 545,
+    "puissance": 135,
+    "dommagesElement": 30,
+    "dommages": 10,
+    "critiquePct": 31,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 237.7
+  },
+  "autres": {
+    "resCritiquesFixe": 15,
+    "resPousseeFixe": 15,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 220,
+    "initiative": 1000,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 545,
+    "int": 300,
+    "cha": 270,
+    "agi": 365,
+    "vit": 2725,
+    "sag": 220,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.6317,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,108 @@
+{
+  "tranche": 60,
+  "niveauObjetsMax": 69,
+  "niveauPerso": 68,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 156,
+  "objets": {
+    "coiffe": "Coiffe du Kitsou (niv. 61)",
+    "amulette": "Craquamulette (niv. 58)",
+    "anneau1": "Anneau Bsène (niv. 68)",
+    "anneau2": "Anneau du Kitsou (niv. 55)",
+    "ceinture": "Ceinture du Craqueleur (niv. 60)",
+    "bottes": "Bottes du Craqueleur (niv. 59)",
+    "cape": "Cape du Wa Wabbit (niv. 60)",
+    "arme": "Bâton du Wa Wabbit (niv. 60)",
+    "bouclier": "Bouclier du Craqueleur (niv. 63)",
+    "familier": "Dragodinde Ivoire et Pourpre (niv. 60)",
+    "dofus1": "Tacleur mineur (niv. 50)",
+    "dofus2": "Engourdisseur mineur (niv. 50)",
+    "dofus3": "Dofus Cacao (niv. 50)",
+    "dofus4": "Bloqueur mineur (niv. 50)",
+    "dofus5": "Fugitif mineur (niv. 50)",
+    "dofus6": "Survivant mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie du Kitsou (2)",
+    "Panoplie du Craqueleur (4)",
+    "Panoplie du Wa (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "fo": 100,
+    "vit": 235,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 1870,
+  "pvEffectifs": 2593,
+  "resistancesPct": {
+    "terre": 20,
+    "feu": 12,
+    "eau": 16,
+    "air": 15,
+    "neutre": 14
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 24,
+    "feu": 16,
+    "eau": 20,
+    "air": 19,
+    "neutre": 18
+  },
+  "resistancesFixes": {
+    "terre": 14,
+    "feu": 14,
+    "eau": 20,
+    "air": 20,
+    "neutre": 14
+  },
+  "tacle": 61,
+  "fuite": -23,
+  "frappe": {
+    "caracteristique": 360,
+    "puissance": 145,
+    "dommagesElement": 2,
+    "dommages": 3,
+    "critiquePct": 0,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 149.9
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 20,
+    "esquivePA": 5,
+    "esquivePM": 5,
+    "sagesse": 85,
+    "initiative": 0,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 360,
+    "int": 20,
+    "cha": 170,
+    "agi": 20,
+    "vit": 1480,
+    "sag": 85,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 11.3931,
+  "contraintesRespectees": true
+}

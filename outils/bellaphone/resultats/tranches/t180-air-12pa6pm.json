@@ -1,0 +1,105 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 183,
+  "paMin": 12,
+  "pmMin": 6,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 386,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Anneau de XLII (niv. 171)",
+    "anneau2": "Gelano (exo PM) (niv. 60)",
+    "ceinture": "Ceinture de XLII (niv. 170)",
+    "bottes": "Bottes de XLII (niv. 176)",
+    "cape": "Cape Debruk'Sayl (niv. 183)",
+    "arme": "Karnak (niv. 158)",
+    "bouclier": "Roncier (niv. 180)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Cascadeur majeur (niv. 150)",
+    "dofus3": "Bloqueur majeur (niv. 150)",
+    "dofus4": "Remueur (niv. 100)",
+    "dofus5": "Miraculé majeur (niv. 150)",
+    "dofus6": "Dofus Ocre (niv. 160)"
+  },
+  "panoplies": [
+    "Panoplie de XLII (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 610
+  },
+  "pa": 12,
+  "pm": 6,
+  "pv": 4475,
+  "pvEffectifs": 7823,
+  "resistancesPct": {
+    "terre": 40,
+    "feu": 50,
+    "eau": 25,
+    "air": 37,
+    "neutre": 47
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 44,
+    "feu": 50,
+    "eau": 29,
+    "air": 41,
+    "neutre": 50
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 158,
+  "fuite": 28,
+  "frappe": {
+    "caracteristique": 730,
+    "puissance": 150,
+    "dommagesElement": 30,
+    "dommages": 18,
+    "critiquePct": 21,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 292
+  },
+  "autres": {
+    "resCritiquesFixe": 27,
+    "resPousseeFixe": 0,
+    "esquivePA": 4,
+    "esquivePM": 0,
+    "sagesse": 265,
+    "initiative": 500,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 210,
+    "int": 110,
+    "cha": 50,
+    "agi": 730,
+    "vit": 3510,
+    "sag": 265,
+    "pa": 12,
+    "pm": 6
+  },
+  "score": 13.0689,
+  "contraintesRespectees": true
+}

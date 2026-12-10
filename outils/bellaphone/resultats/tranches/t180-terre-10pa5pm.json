@@ -1,0 +1,107 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 187,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 394,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Collier Debruk'Sayl (niv. 185)",
+    "anneau1": "Anneau de XLII (niv. 171)",
+    "anneau2": "Anneau Debruk'Sayl (niv. 187)",
+    "ceinture": "Ceinture de XLII (niv. 170)",
+    "bottes": "Bottes de XLII (niv. 176)",
+    "cape": "Cape Debruk'Sayl (niv. 183)",
+    "arme": "L'Épée Nice (niv. 177)",
+    "bouclier": "Roncier (niv. 180)",
+    "familier": "Dragodinde Ivoire et Pourpre (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Cuirassé Neutre majeur (niv. 150)",
+    "dofus3": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus4": "Dofus Ivoire (niv. 180)",
+    "dofus5": "Bloqueur majeur (niv. 150)",
+    "dofus6": "Dofus Pourpre (niv. 110)"
+  },
+  "panoplies": [
+    "Panoplie du Shushu Debruk'Sayl (3)",
+    "Panoplie de XLII (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "fo": 125,
+    "vit": 780,
+    "agi": 0
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 4745,
+  "pvEffectifs": 9487,
+  "resistancesPct": {
+    "terre": 49,
+    "feu": 60,
+    "eau": 45,
+    "air": 45,
+    "neutre": 42
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 50,
+    "feu": 50,
+    "eau": 49,
+    "air": 49,
+    "neutre": 46
+  },
+  "resistancesFixes": {
+    "terre": 10,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 34
+  },
+  "tacle": 143,
+  "fuite": -18,
+  "frappe": {
+    "caracteristique": 645,
+    "puissance": 180,
+    "dommagesElement": 65,
+    "dommages": 0,
+    "critiquePct": 27,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 297.8
+  },
+  "autres": {
+    "resCritiquesFixe": 27,
+    "resPousseeFixe": 0,
+    "esquivePA": 20,
+    "esquivePM": 0,
+    "sagesse": 235,
+    "initiative": 700,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 645,
+    "int": 220,
+    "cha": 50,
+    "agi": 420,
+    "vit": 3760,
+    "sag": 235,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 13.2466,
+  "contraintesRespectees": true
+}

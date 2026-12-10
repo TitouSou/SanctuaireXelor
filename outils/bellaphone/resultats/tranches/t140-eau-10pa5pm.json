@@ -1,0 +1,106 @@
+{
+  "tranche": 140,
+  "niveauObjetsMax": 149,
+  "niveauPerso": 149,
+  "paMin": 10,
+  "pmMin": 5,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 318,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Amulette d'Ali Grothor (niv. 133)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Bracelet du Minotot (niv. 149)",
+    "ceinture": "Pagniglou (niv. 137)",
+    "bottes": "Sandales Titude (niv. 122)",
+    "cape": "Cape d'Ali Grothor (niv. 126)",
+    "arme": "Bâton Fracass (niv. 126)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur (niv. 100)",
+    "dofus3": "Dofus Pourpre (niv. 110)",
+    "dofus4": "Remueur (niv. 100)",
+    "dofus5": "Obstructeur (niv. 100)",
+    "dofus6": "Miraculé (niv. 100)"
+  },
+  "panoplies": [
+    "Panoplie d'Ali Grothor (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "cha": 170,
+    "vit": 445,
+    "agi": 55
+  },
+  "pa": 10,
+  "pm": 5,
+  "pv": 3695,
+  "pvEffectifs": 6319,
+  "resistancesPct": {
+    "terre": 35,
+    "feu": 35,
+    "eau": 34,
+    "air": 32,
+    "neutre": 45
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 39,
+    "feu": 39,
+    "eau": 38,
+    "air": 36,
+    "neutre": 49
+  },
+  "resistancesFixes": {
+    "terre": 7,
+    "feu": 7,
+    "eau": 10,
+    "air": 10,
+    "neutre": 0
+  },
+  "tacle": 92,
+  "fuite": 10,
+  "frappe": {
+    "caracteristique": 495,
+    "puissance": 205,
+    "dommagesElement": 22,
+    "dommages": 6,
+    "critiquePct": 9,
+    "dommagesCritiques": 10,
+    "sortFictifMoyen": 224.7
+  },
+  "autres": {
+    "resCritiquesFixe": 30,
+    "resPousseeFixe": 30,
+    "esquivePA": 3,
+    "esquivePM": 7,
+    "sagesse": 245,
+    "initiative": 1600,
+    "portee": 2
+  },
+  "totaux": {
+    "fo": 50,
+    "int": 50,
+    "cha": 495,
+    "agi": 155,
+    "vit": 2900,
+    "sag": 245,
+    "pa": 10,
+    "pm": 5
+  },
+  "score": 12.5907,
+  "contraintesRespectees": true
+}

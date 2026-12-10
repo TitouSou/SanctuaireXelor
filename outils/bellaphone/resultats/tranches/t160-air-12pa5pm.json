@@ -1,0 +1,105 @@
+{
+  "tranche": 160,
+  "niveauObjetsMax": 169,
+  "niveauPerso": 169,
+  "paMin": 12,
+  "pmMin": 5,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 358,
+  "objets": {
+    "coiffe": "Casque Dragoeuf (niv. 129)",
+    "amulette": "Zothulette (niv. 159)",
+    "anneau1": "Gelano (exo PM) (niv. 60)",
+    "anneau2": "Willkillsano (niv. 150)",
+    "ceinture": "Ceinture du Bretteur Céleste (niv. 162)",
+    "bottes": "Bottines Hertie (niv. 169)",
+    "cape": "Cape du Bretteur Céleste (niv. 162)",
+    "arme": "Épée du Bretteur Céleste (niv. 160)",
+    "bouclier": "Bouclier de Boufbowler Brâkmarien (niv. 135)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Dofus Ocre (niv. 160)",
+    "dofus3": "Remueur (niv. 100)",
+    "dofus4": "Miraculé majeur (niv. 150)",
+    "dofus5": "Cascadeur majeur (niv. 150)",
+    "dofus6": "Obstructeur majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie du Bretteur Céleste (3)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 540
+  },
+  "pa": 12,
+  "pm": 5,
+  "pv": 4195,
+  "pvEffectifs": 6520,
+  "resistancesPct": {
+    "terre": 9,
+    "feu": 26,
+    "eau": 13,
+    "air": 23,
+    "neutre": 33
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 13,
+    "feu": 30,
+    "eau": 17,
+    "air": 27,
+    "neutre": 37
+  },
+  "resistancesFixes": {
+    "terre": 45,
+    "feu": 55,
+    "eau": 45,
+    "air": 70,
+    "neutre": 45
+  },
+  "tacle": 129,
+  "fuite": 103,
+  "frappe": {
+    "caracteristique": 745,
+    "puissance": 180,
+    "dommagesElement": 46,
+    "dommages": 10,
+    "critiquePct": 20,
+    "dommagesCritiques": 25,
+    "sortFictifMoyen": 318.2
+  },
+  "autres": {
+    "resCritiquesFixe": 55,
+    "resPousseeFixe": 55,
+    "esquivePA": 0,
+    "esquivePM": 16,
+    "sagesse": 270,
+    "initiative": 1150,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 95,
+    "int": 230,
+    "cha": 50,
+    "agi": 745,
+    "vit": 3300,
+    "sag": 270,
+    "pa": 12,
+    "pm": 5
+  },
+  "score": 12.88,
+  "contraintesRespectees": true
+}

@@ -1,0 +1,108 @@
+{
+  "tranche": 200,
+  "niveauObjetsMax": 200,
+  "niveauPerso": 200,
+  "paMin": 12,
+  "pmMin": 4,
+  "element": "feu",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 420,
+  "objets": {
+    "coiffe": "Heaume de Guerre (niv. 200)",
+    "amulette": "Talisman Songe (niv. 200)",
+    "anneau1": "Triste Sceau (niv. 200)",
+    "anneau2": "Ceste de Guerre (niv. 200)",
+    "ceinture": "Sangle Ouare (niv. 200)",
+    "bottes": "Solerets de Guerre (niv. 200)",
+    "cape": "Cape Ovri (niv. 200)",
+    "arme": "Claymomore (niv. 200)",
+    "bouclier": "Forteresse de Guerre (niv. 200)",
+    "familier": "Dragodinde en armure (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Bloqueur majeur (niv. 150)",
+    "dofus3": "Dofus Ivoire (niv. 180)",
+    "dofus4": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus5": "Turbulent (niv. 100)",
+    "dofus6": "Dofus Ocre (niv. 160)"
+  },
+  "panoplies": [
+    "Panoplie de Guerre (4)",
+    "Panoplie du Bonimenteur (3)",
+    "Malédiction de Cire Momore (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "int": 100,
+    "vit": 895,
+    "agi": 0
+  },
+  "pa": 12,
+  "pm": 4,
+  "pv": 5745,
+  "pvEffectifs": 10864,
+  "resistancesPct": {
+    "terre": 43,
+    "feu": 41,
+    "eau": 43,
+    "air": 48,
+    "neutre": 38
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 47,
+    "feu": 45,
+    "eau": 47,
+    "air": 50,
+    "neutre": 42
+  },
+  "resistancesFixes": {
+    "terre": 0,
+    "feu": 35,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "tacle": 173,
+  "fuite": -65,
+  "frappe": {
+    "caracteristique": 710,
+    "puissance": 280,
+    "dommagesElement": 98,
+    "dommages": 0,
+    "critiquePct": 48,
+    "dommagesCritiques": 90,
+    "sortFictifMoyen": 434.8
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 40,
+    "esquivePA": 0,
+    "esquivePM": 19,
+    "sagesse": 370,
+    "initiative": 399,
+    "portee": -2
+  },
+  "totaux": {
+    "fo": 210,
+    "int": 710,
+    "cha": 210,
+    "agi": 50,
+    "vit": 4695,
+    "sag": 370,
+    "pa": 12,
+    "pm": 4
+  },
+  "score": 13.6189,
+  "contraintesRespectees": true
+}

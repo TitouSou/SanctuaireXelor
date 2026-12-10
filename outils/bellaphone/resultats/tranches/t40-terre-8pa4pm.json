@@ -1,0 +1,106 @@
+{
+  "tranche": 40,
+  "niveauObjetsMax": 50,
+  "niveauPerso": 50,
+  "paMin": 8,
+  "pmMin": 4,
+  "element": "terre",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 120,
+  "objets": {
+    "coiffe": "Abracaska (niv. 45)",
+    "amulette": "La Broche Céleste (forgemagée) (niv. 40)",
+    "anneau1": "Anobra (niv. 40)",
+    "anneau2": "Bague Rafe (niv. 43)",
+    "ceinture": "Ceinturonce (niv. 50)",
+    "bottes": "Abrabottes (niv. 45)",
+    "cape": "Abracapa (niv. 45)",
+    "arme": "Épée Tillante (niv. 49)",
+    "bouclier": "Bouclier Abraknyde (niv. 45)",
+    "familier": "Eliôme (niv. 20)",
+    "dofus1": "Dofus Cacao (niv. 50)",
+    "dofus2": "Enragé mineur (niv. 50)",
+    "dofus3": "Bloqueur mineur (niv. 50)",
+    "dofus4": "Miraculé mineur (niv. 50)",
+    "dofus5": "Obstructeur mineur (niv. 50)",
+    "dofus6": "Survivant mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie de l'Abraknyde (4)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "fo": 100,
+    "vit": 145,
+    "agi": 0
+  },
+  "pa": 8,
+  "pm": 4,
+  "pv": 1540,
+  "pvEffectifs": 1767,
+  "resistancesPct": {
+    "terre": 10,
+    "feu": 10,
+    "eau": 0,
+    "air": 0,
+    "neutre": 10
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 14,
+    "feu": 14,
+    "eau": 4,
+    "air": 4,
+    "neutre": 14
+  },
+  "resistancesFixes": {
+    "terre": 10,
+    "feu": 0,
+    "eau": 0,
+    "air": 0,
+    "neutre": 10
+  },
+  "tacle": 49,
+  "fuite": -22,
+  "frappe": {
+    "caracteristique": 380,
+    "puissance": 15,
+    "dommagesElement": 14,
+    "dommages": 6,
+    "critiquePct": 3,
+    "dommagesCritiques": 0,
+    "sortFictifMoyen": 139.2
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 0,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 50,
+    "initiative": -300,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 380,
+    "int": 50,
+    "cha": 70,
+    "agi": 50,
+    "vit": 1240,
+    "sag": 50,
+    "pa": 8,
+    "pm": 4
+  },
+  "score": 10.9183,
+  "contraintesRespectees": true
+}

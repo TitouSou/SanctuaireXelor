@@ -1,0 +1,108 @@
+{
+  "tranche": 180,
+  "niveauObjetsMax": 189,
+  "niveauPerso": 187,
+  "paMin": 9,
+  "pmMin": 6,
+  "element": "air",
+  "poids": {
+    "pvEffectifs": 1,
+    "tacle": 0.25,
+    "frappe": 0.5
+  },
+  "bellaura": 4,
+  "coupReference": 394,
+  "objets": {
+    "coiffe": "Casque du Bitouf Aérien (niv. 154)",
+    "amulette": "Collier Debruk'Sayl (niv. 185)",
+    "anneau1": "Anneau de XLII (niv. 171)",
+    "anneau2": "Anneau Debruk'Sayl (niv. 187)",
+    "ceinture": "Ceinture Bitoufale de Prosper Youpla (niv. 148)",
+    "bottes": "Bottes de XLII (niv. 176)",
+    "cape": "Cape Debruk'Sayl (niv. 183)",
+    "arme": "Dard du Supervizœuf (niv. 181)",
+    "bouclier": "Blindage du Supervizœuf (niv. 182)",
+    "familier": "Dragodinde Ébène et Ivoire (niv. 60)",
+    "dofus1": "Dofus Émeraude (niv. 100)",
+    "dofus2": "Cuirassé Air majeur (niv. 150)",
+    "dofus3": "Dofus Ivoire (niv. 180)",
+    "dofus4": "Cuirassé Terre majeur (niv. 150)",
+    "dofus5": "Dofus Argenté Scintillant (niv. 180)",
+    "dofus6": "Bloqueur majeur (niv. 150)"
+  },
+  "panoplies": [
+    "Panoplie Bitoufale (2)",
+    "Panoplie du Shushu Debruk'Sayl (3)",
+    "Panoplie de XLII (2)",
+    "Panoplie du Supervizœuf (2)"
+  ],
+  "parchemins": {
+    "fo": 50,
+    "int": 50,
+    "cha": 50,
+    "agi": 50,
+    "vit": 50,
+    "sag": 50
+  },
+  "points": {
+    "agi": 200,
+    "vit": 630
+  },
+  "pa": 9,
+  "pm": 6,
+  "pv": 4595,
+  "pvEffectifs": 9157,
+  "resistancesPct": {
+    "terre": 42,
+    "feu": 44,
+    "eau": 49,
+    "air": 40,
+    "neutre": 41
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 46,
+    "feu": 48,
+    "eau": 50,
+    "air": 44,
+    "neutre": 45
+  },
+  "resistancesFixes": {
+    "terre": 30,
+    "feu": 6,
+    "eau": 26,
+    "air": 30,
+    "neutre": 26
+  },
+  "tacle": 153,
+  "fuite": 25,
+  "frappe": {
+    "caracteristique": 710,
+    "puissance": 160,
+    "dommagesElement": 58,
+    "dommages": 35,
+    "critiquePct": 28,
+    "dommagesCritiques": -8,
+    "sortFictifMoyen": 334.5
+  },
+  "autres": {
+    "resCritiquesFixe": 27,
+    "resPousseeFixe": 0,
+    "esquivePA": 20,
+    "esquivePM": 0,
+    "sagesse": 355,
+    "initiative": 300,
+    "portee": 1
+  },
+  "totaux": {
+    "fo": 420,
+    "int": 220,
+    "cha": 80,
+    "agi": 710,
+    "vit": 3610,
+    "sag": 355,
+    "pa": 9,
+    "pm": 6
+  },
+  "score": 13.2862,
+  "contraintesRespectees": true
+}

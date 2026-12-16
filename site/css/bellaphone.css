@@ -1,0 +1,71 @@
+/* Page Bellaphone (16/12/2026) : on change de classe, on change de salon. Ivoire et ébène (touches d'un clavier), turquoise
+   et pourpre en accents, portées et ondes sonores faites maison à la place des rouages du Xélor. Les variables reprennent
+   celles de sanctuaire.css : le reste du site (cartes, bascules, infobulles) suit sans autre changement. */
+:root[data-classe="bellaphone"]{
+  --bg:#f6f1e6; --surface:#fffdf8; --surface-2:#eee6d6; --line:#dccfb7;
+  --ink:#1c1612; --muted:#6c6155;
+  --brass:#13857f; --brass-soft:#d9efeb; --brass-ink:#0c625d;
+  --violet:#8d2f6f; --violet-soft:#f4e0ec;
+  --display:"Cormorant SC","Marcellus SC",Georgia,serif;
+  --ivoire:#fffdf6; --ebene:#1c1612;
+}
+@media (prefers-color-scheme: dark){:root[data-classe="bellaphone"]:not([data-theme="light"]){
+  --bg:#14100d; --surface:#1e1915; --surface-2:#2a231d; --line:#3c3229;
+  --ink:#f3ebda; --muted:#b4a792;
+  --brass:#47c4b9; --brass-soft:#173733; --brass-ink:#82dad1;
+  --violet:#d47bb6; --violet-soft:#3b1f32;
+  --ivoire:#f3ebda; --ebene:#0d0a08}}
+:root[data-classe="bellaphone"][data-theme="dark"]{
+  --bg:#14100d; --surface:#1e1915; --surface-2:#2a231d; --line:#3c3229;
+  --ink:#f3ebda; --muted:#b4a792;
+  --brass:#47c4b9; --brass-soft:#173733; --brass-ink:#82dad1;
+  --violet:#d47bb6; --violet-soft:#3b1f32;
+  --ivoire:#f3ebda; --ebene:#0d0a08}
+
+/* Fond : une portée musicale très discrète en haut de page */
+:root[data-classe="bellaphone"] body{
+  background:
+    repeating-linear-gradient(to bottom,transparent 0 13px,color-mix(in srgb,var(--line) 70%,transparent) 13px 14px) top/100% 70px no-repeat,
+    var(--bg)}
+:root[data-classe="bellaphone"] .entete{border-bottom:0;box-shadow:0 1px 0 var(--line),0 4px 0 -2px color-mix(in srgb,var(--brass) 40%,transparent)}
+:root[data-classe="bellaphone"] .marque span{display:flex;flex-direction:column;line-height:1.05}
+:root[data-classe="bellaphone"] .marque small{font:600 10.5px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--brass-ink)}
+:root[data-classe="bellaphone"] h1{font-size:clamp(34px,5.4vw,54px);letter-spacing:.04em}
+:root[data-classe="bellaphone"] h2{letter-spacing:.03em}
+:root[data-classe="bellaphone"] .panneau,
+:root[data-classe="bellaphone"] .objet,
+:root[data-classe="bellaphone"] .cle{border-radius:6px 18px 6px 18px}
+:root[data-classe="bellaphone"] .objet-nom{font-size:19px}
+:root[data-classe="bellaphone"] .cle:first-child{border-color:var(--brass);background:var(--brass-soft)}
+
+/* Clavier : les bascules prennent l'allure de touches ivoire, la touche choisie passe en ébène */
+.clavier{display:flex;flex-wrap:wrap;gap:3px;padding:4px;background:var(--ebene);border-radius:10px;box-shadow:inset 0 -3px 0 rgb(0 0 0 / .35)}
+.clavier button{border:0;background:var(--ivoire);color:var(--ebene);font:600 13px var(--body);padding:10px 14px 14px;border-radius:2px 2px 7px 7px;cursor:pointer;
+  box-shadow:inset 0 -4px 0 rgb(0 0 0 / .12);transition:transform .12s,box-shadow .12s;min-width:52px}
+.clavier button:hover{transform:translateY(1px);box-shadow:inset 0 -3px 0 rgb(0 0 0 / .14)}
+.clavier button[aria-pressed="true"]{background:var(--brass);color:#fff;box-shadow:inset 0 -2px 0 rgb(0 0 0 / .25);transform:translateY(2px)}
+.clavier button .s{display:block;font:500 11px var(--mono);opacity:.75;margin-top:2px}
+.clavier.personnages button{padding:12px 18px 16px;text-align:left}
+.clavier.personnages button b{display:block;font:400 22px var(--display);letter-spacing:.03em}
+
+/* Héros : la cloche et ses ondes */
+.heros-bella{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;padding:12px 0 0}
+@media (max-width:760px){.heros-bella{grid-template-columns:minmax(0,1fr)}.heros-bella svg{max-width:200px;margin:0 auto}}
+.heros-bella svg{width:100%;height:auto;max-width:300px;justify-self:center}
+.onde{fill:none;stroke:var(--brass);stroke-linecap:round;animation:onde 2.8s ease-out infinite;transform-origin:120px 112px;opacity:0}
+.onde.b{animation-delay:.9s}.onde.c{animation-delay:1.8s}
+@keyframes onde{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.onde{animation:none;opacity:.5}.clavier button{transition:none}}
+
+/* Échelle PA / PM */
+.grille-papm{display:grid;grid-template-columns:auto repeat(4,minmax(64px,1fr));gap:4px;font-size:13px;max-width:520px}
+.grille-papm .tete{font:600 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;padding:4px}
+.grille-papm button{font:600 13px var(--mono);font-variant-numeric:tabular-nums;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:6px;padding:7px 4px;cursor:pointer}
+.grille-papm button:hover{border-color:var(--brass)}
+.grille-papm button.reco{border-color:var(--brass);background:var(--brass-soft)}
+.grille-papm button[aria-pressed="true"]{background:var(--brass);border-color:var(--brass);color:#fff}
+.grille-papm .vide{border:1px dashed var(--line);border-radius:6px}
+.res-ligne{display:flex;flex-wrap:wrap;gap:6px}
+.res-ligne span{display:inline-flex;align-items:center;gap:5px;font:600 13px var(--mono);font-variant-numeric:tabular-nums;background:var(--surface-2);border-radius:999px;padding:3px 10px 3px 4px}
+.res-ligne .malus{color:var(--m)}

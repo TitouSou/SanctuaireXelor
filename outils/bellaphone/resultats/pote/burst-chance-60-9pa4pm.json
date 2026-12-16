@@ -1,0 +1,106 @@
+{
+  "tranche": 60,
+  "niveauObjetsMax": 69,
+  "niveauPerso": 66,
+  "paMin": 9,
+  "pmMin": 4,
+  "element": "eau",
+  "poids": {
+    "pvEffectifs": 0.2,
+    "tacle": 0,
+    "frappe": 1
+  },
+  "bellaura": 0,
+  "coupReference": 152,
+  "objets": {
+    "coiffe": "Perruque de Iop (niv. 66)",
+    "amulette": "Craquamulette (niv. 58)",
+    "anneau1": "Gelano (forgemagé) (niv. 60)",
+    "anneau2": "Mitaine des Scalarcin (niv. 51)",
+    "ceinture": "Ceinture Amincissante (niv. 53)",
+    "bottes": "Bottes du Craqueleur (niv. 59)",
+    "cape": "Craquelocape (niv. 61)",
+    "arme": "Pelle Zébuth (niv. 55)",
+    "bouclier": "Bouclier du Craqueleur (niv. 63)",
+    "familier": "Dragodinde Indigo et Ivoire (niv. 60)",
+    "dofus1": "Taquin mineur (niv. 50)",
+    "dofus2": "Chanceux mineur (niv. 50)",
+    "dofus3": "Dévastateur Eau mineur (niv. 50)",
+    "dofus4": "Vigoureux mineur (niv. 50)",
+    "dofus5": "Saccageur Eau mineur (niv. 50)",
+    "dofus6": "Joueur mineur (niv. 50)"
+  },
+  "panoplies": [
+    "Panoplie du Craqueleur (4)"
+  ],
+  "parchemins": {
+    "fo": 0,
+    "int": 0,
+    "cha": 0,
+    "agi": 0,
+    "vit": 0,
+    "sag": 0
+  },
+  "points": {
+    "cha": 205,
+    "vit": 10,
+    "agi": 0
+  },
+  "pa": 9,
+  "pm": 4,
+  "pv": 1200,
+  "pvEffectifs": 1349,
+  "resistancesPct": {
+    "terre": 5,
+    "feu": 5,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "resistancesPctAvecBellaura": {
+    "terre": 5,
+    "feu": 5,
+    "eau": 0,
+    "air": 0,
+    "neutre": 0
+  },
+  "resistancesFixes": {
+    "terre": 14,
+    "feu": 14,
+    "eau": 14,
+    "air": 14,
+    "neutre": 14
+  },
+  "tacle": 1,
+  "fuite": -20,
+  "frappe": {
+    "caracteristique": 575,
+    "puissance": 160,
+    "dommagesElement": 21,
+    "dommages": 0,
+    "critiquePct": 15,
+    "dommagesCritiques": 17,
+    "sortFictifMoyen": 230.9
+  },
+  "autres": {
+    "resCritiquesFixe": 0,
+    "resPousseeFixe": 20,
+    "esquivePA": 0,
+    "esquivePM": 0,
+    "sagesse": 15,
+    "initiative": 230,
+    "portee": 0
+  },
+  "totaux": {
+    "fo": 95,
+    "int": 0,
+    "cha": 575,
+    "agi": -40,
+    "vit": 820,
+    "sag": 15,
+    "pa": 9,
+    "pm": 4
+  },
+  "score": 6.8832,
+  "contraintesRespectees": true
+}

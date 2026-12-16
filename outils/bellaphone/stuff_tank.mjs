@@ -144,12 +144,16 @@ for (const it of ITEMS) {
   if (x) { exclusions[x] = (exclusions[x] || 0) + 1; continue; }
   const cond = parseCond(it.criterions || '');
   CAND[f].push({ id: it.id, nom: nom(it), niveau: it.level, set: it.itemSetId > 0 ? it.itemSetId : null, s: stats(it.effects),
-    pk: /pk<\d/i.test(it.criterions || ''), cond: atomes(cond).some((a) => COND_STAT[a.cle]) ? cond : null });
+    type: it.typeId, pk: /pk<\d/i.test(it.criterions || ''), cond: atomes(cond).some((a) => COND_STAT[a.cle]) ? cond : null });
 }
 // Gelano exo PM (✅ objet du joueur, 02/12/2026) : DofusDB donne au Gelano (id 2469, niveau 60) +1 PA seulement ; le
 // joueur a un Gelano avec un exo PM jouable, soit +1 PA +1 PM. Il remplace le Gelano normal (même id : un seul porté).
 const GELANO = CAND.anneau.find((c) => c?.id === 2469);
 if (GELANO && !args['sans-gelano-exo']) { GELANO.nom = 'Gelano (exo PM)'; GELANO.s = { ...GELANO.s, pm: (GELANO.s.pm || 0) + 1 }; }
+// --gelano-vit N (12/12/2026, stuff de l'ami du joueur) : Gelano forgemagé avec N Vitalité (avec --sans-gelano-exo : sans PM).
+if (GELANO && args['gelano-vit'] !== undefined) {
+  GELANO.nom = args['sans-gelano-exo'] ? 'Gelano (forgemagé)' : GELANO.nom; GELANO.s = { ...GELANO.s, vit: +args['gelano-vit'] };
+}
 // Broche Céleste forgemagée du joueur (✅ 10/12/2026) : DofusDB (La Broche Céleste, id 159, niveau 40) donne +1 PA, −20
 // Vitalité, −300 Initiative ; celle du joueur a +1 PA, +130 Vitalité, −300 Initiative. Elle remplace la broche normale.
 const BROCHE = CAND.amulette.find((c) => c?.id === 159);
@@ -162,6 +166,8 @@ const IMPOSES = CFG.impose.map((n) => tous.find((c) => c.nom === n) || (console.
 const candidats = (i) => {
   if (SLOTS[i] === 'dofus1' && EMERAUDE_IMPOSE) return [EMERAUDE];
   if (args['sans-familier'] && famille(SLOTS[i]) === 'familier') return [null]; // --sans-familier : case vide (10/12/2026)
+  // --montures-seules (12/12/2026) : pas de familier, seulement une monture (montiliers et montures, types 121, 331 à 333).
+  if (args['montures-seules'] && famille(SLOTS[i]) === 'familier') return [null, ...CAND.familier.filter((c) => c && c.type !== 18)];
   const imp = IMPOSES.find((c) => SLOTS[i] === (famille(SLOTS[i]) === 'anneau' ? 'anneau1' : famille(SLOTS[i])) && CAND[famille(SLOTS[i])].includes(c));
   return imp ? [imp] : CAND[famille(SLOTS[i])];
 };
@@ -218,6 +224,7 @@ const scoreInd = (ind) => wE * Math.log(ind.ehp) + wT * Math.log(Math.max(1, ind
 // Répartition gloutonne par pas de 5 : à chaque pas, la cible qui rapporte le plus par point dépensé. Rapide : les PV
 // effectifs sont proportionnels aux PV, le tacle et la frappe du sort fictif sont affines en Vitalité, Agilité et
 // caractéristique (constantes calculées une fois par stuff).
+const PV_MIN = +(args['pv-min'] || 0);
 function repartir(t) {
   const i0 = indicateurs(t, {}), i1 = indicateurs(t, { [CAR]: 100 });
   const pente = (i1.frappe - i0.frappe) / 100, facteur = i0.pv / i0.ehp;
@@ -227,7 +234,10 @@ function repartir(t) {
     return wE * Math.log((pv0 + (r.vit || 0)) / facteur) + wT * Math.log(Math.max(1, tac)) + wF * Math.log(Math.max(1, fr));
   };
   const r = Object.fromEntries(CIBLES.map((c) => [c, 0]));
-  let budget = POINTS, cur = sc(r);
+  let budget = POINTS;
+  // --pv-min N (12/12/2026) : les points de Vitalité qui manquent pour atteindre N PV sont posés en premier.
+  if (PV_MIN > pv0) { r.vit = Math.min(budget, Math.ceil((PV_MIN - pv0) / 5) * 5); budget -= r.vit; }
+  let cur = sc(r);
   for (;;) {
     let best = null;
     for (const c of CIBLES) {
@@ -255,12 +265,15 @@ function evaluer(etat) {
   // --panos-max N (✅ joueur, 10/12/2026, tranche 40) : au plus N panoplies à bonus actif. Avec 1, le stuff de niveau 49 garde
   // la place des trophées à condition (pk<2 : une seule panoplie active) que le joueur ajoute au niveau 50.
   if (args['panos-max'] !== undefined && setsActifs > +args['panos-max']) pen += 1 + (setsActifs - +args['panos-max']);
+  // --panos-min N (12/12/2026) : au moins N panoplies à bonus actif (pour comparer avec le meilleur stuff à une seule).
+  if (args['panos-min'] !== undefined && setsActifs < +args['panos-min']) pen += 1 + (+args['panos-min'] - setsActifs);
   const pa = Math.min(PA_BASE + t.pa, t.capPA ?? Infinity), pm = Math.min(3 + t.pm, t.capPM ?? Infinity);
   pen += 3 * Math.max(0, CFG.paMin - pa) + 3 * Math.max(0, CFG.pmMin - pm); // en unités de score (ln) : 1 PA manquant ≈ ×20
   const r = repartir(t);
   const ind = indicateurs(t, r);
   // Aucune résistance % négative (✅ joueur, 10/12/2026), Bellaura comprise : chaque point manquant coûte 0,1 (en ln), plus
   // 0,5 dès qu'il en manque un (le recuit garde une pente, le résultat final doit être à 0). --res-negatives : sans contrainte.
+  if (ind.pv < PV_MIN) pen += 0.5 + (PV_MIN - ind.pv) / 1000;
   if (!args['res-negatives']) {
     const manque = ind.resEff.reduce((m, x) => m + Math.max(0, -x), 0);
     if (manque > 0) pen += 0.5 + 0.1 * manque;

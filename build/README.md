@@ -37,3 +37,14 @@ py -m http.server 8765 --directory site
 ```
 
 Puis ouvrir http://localhost:8765.
+
+## Page Bellaphone (16/12/2026)
+
+`construire_bellaphone.mjs` écrit `site/data/bellaphone.json` à partir des stuffs calculés par `outils/bellaphone/stuff_tank.mjs` (`outils/bellaphone/resultats/tranches/` et `resultats/pote/`) : pour chaque Bellaphone (Ivoire, le joueur ; Turquoise, un ami), chaque tranche de niveau, le stuff recommandé, les choix du joueur, l'échelle PA / PM, et les objets portés (effets au jet max, sprite DofusDB). Aucune donnée de sort du Bellaphone n'est lue. La page `site/bellaphone.html` a son propre thème (`site/css/bellaphone.css`, ivoire et ébène, fait maison) : on change de classe, on change de style.
+
+```
+node build/construire_bellaphone.mjs              # écrit le fichier
+node build/construire_bellaphone.mjs --verifier   # n'écrit rien : échoue s'il n'est pas à jour
+```
+
+À relancer après chaque nouveau calcul Bellaphone qu'on veut publier (les stuffs publiés sont choisis dans `TRANCHES` du script).

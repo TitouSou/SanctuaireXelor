@@ -18,6 +18,14 @@ const DRAGON_MAISON = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="2
 const LOGO_BELLA = `<img class="logo-classe" src="${SYMBOLE_BELLA}" alt="" width="38" height="38" decoding="async">`;
 entete('bellaphone.html', { logo: LOGO_BELLA, sous: 'côté Bellaphone' });
 document.querySelector('img.logo-classe')?.addEventListener('error', (e) => { e.target.outerHTML = DRAGON_MAISON; });
+// Le symbole du héros (même image), posé ici après l'écoute de l'erreur : remplacé par le dragon fait maison s'il ne se charge pas.
+const symboleHeros = document.getElementById('symboleHeros');
+if (symboleHeros) {
+  symboleHeros.addEventListener('error', () => {
+    symboleHeros.insertAdjacentHTML('afterend', DRAGON_MAISON.replace('<svg ', '<svg x="56" y="48" width="128" height="128" ')); symboleHeros.remove();
+  });
+  symboleHeros.setAttribute('href', SYMBOLE_BELLA);
+}
 
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
   arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier / monture', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',

@@ -1,5 +1,6 @@
 /* Page Bellaphone (16/12/2026) : on change de classe, on change de salon. Ivoire et ébène (touches d'un clavier), turquoise
-   et pourpre en accents, portées et ondes sonores faites maison à la place des rouages du Xélor. Les variables reprennent
+   et pourpre en accents, portées et ondes sonores faites maison à la place des rouages du Xélor ; le symbole de la classe
+   vient de DofusDB (exception du 16/12/2026, voir CLAUDE.md). Les variables reprennent
    celles de sanctuaire.css : le reste du site (cartes, bascules, infobulles) suit sans autre changement. */
 :root[data-classe="bellaphone"]{
   --bg:#f6f1e6; --surface:#fffdf8; --surface-2:#eee6d6; --line:#dccfb7;
@@ -49,7 +50,7 @@
 .clavier.personnages button{padding:12px 18px 16px;text-align:left}
 .clavier.personnages button b{display:block;font:400 22px var(--display);letter-spacing:.03em}
 
-/* Héros : la cloche et ses ondes */
+/* Héros : le symbole de la classe (DofusDB, 16/12/2026) et ses ondes */
 .heros-bella{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;padding:12px 0 0}
 @media (max-width:760px){.heros-bella{grid-template-columns:minmax(0,1fr)}.heros-bella svg{max-width:200px;margin:0 auto}}
 .heros-bella svg{width:100%;height:auto;max-width:300px;justify-self:center}

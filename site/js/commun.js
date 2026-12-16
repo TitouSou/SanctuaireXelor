@@ -17,7 +17,7 @@ export const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20"
 
 const PAGES = [['index.html', 'Accueil'], ['stuffs.html', 'Stuffs'], ['setup.html', 'Set-up'], ['sorts.html', 'Dégâts des sorts'], ['mecaniques.html', 'Mécaniques'], ['complexes.html', 'Mécaniques complexes'], ['bellaphone.html', 'Bellaphone']];
 // Mention de crédits (décidée le 20/11/2026 : site public avec crédits Ankama), en pied de toutes les pages.
-export const CREDITS = "Sanctuaire Xélor est un site de fan non officiel, sans lien avec Ankama Games. Dofus, ses noms et ses visuels, dont les images des objets, sont la propriété d'Ankama Games. Images et données des objets : DofusDB. Site sans but commercial (ni publicité ni dons) ; les visuels seront retirés si Ankama le demande.";
+export const CREDITS = "Sanctuaire Xélor est un site de fan non officiel, sans lien avec Ankama Games. Dofus, ses noms et ses visuels, dont les images des objets et le symbole du Bellaphone, sont la propriété d'Ankama Games. Images et données : DofusDB. Site sans but commercial (ni publicité ni dons) ; les visuels seront retirés si Ankama le demande.";
 // Une page d'une autre classe (16/12/2026, page Bellaphone) passe son logo et un sous-titre : la marque change avec la classe.
 export function entete(actif, { logo = LOGO, sous = '' } = {}) {
   const h = document.getElementById('entete');

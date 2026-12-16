@@ -2,11 +2,22 @@
 // build/construire_bellaphone.mjs). Aucune donnée de sort du Bellaphone : seulement l'équipement.
 import { $, nf, echap, entete, lire, garder, charger, spriteObjet, activerInfobulles } from './commun.js';
 
-// Logo fait maison : une cloche et ses ondes (la marque change avec la classe).
-const LOGO_BELLA = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="var(--brass)" stroke-width="2.4"/>
-<path d="M20 9c-5.5 0-7.4 4.8-7.7 9.9-.3 4.8-1.6 7-3.5 9h22.4c-1.9-2-3.2-4.2-3.5-9-.3-5.1-2.2-9.9-7.7-9.9z" fill="var(--ivoire)" stroke="var(--ink)" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M8.6 27.9h22.8" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="30.6" r="2.2" fill="var(--violet)"/></svg>`;
+// Logo (16/12/2026, choix du joueur) : le symbole officiel de la classe, chargé depuis DofusDB (champ img de /breeds/21) comme
+// les sprites des objets, jamais copié dans le dépôt. S'il ne se charge pas : une tête de dragon faite maison à la place.
+const SYMBOLE_BELLA = 'https://api.dofusdb.fr/img/breeds/symbol_21.png';
+const DRAGON_MAISON = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="var(--brass)" stroke-width="2.4"/>
+<g stroke="var(--ebene)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M17 14.6C14 11 11 9.4 6.8 9.8c3.2 1.4 5.6 3.6 7.2 6.8zM15.2 18.2c-3-1.4-5.6-1.6-8.6-.4 3 .4 5.2 1.6 7 3.4z" fill="var(--ivoire)" stroke-width="1.1"/>
+<path d="m12.6 23.4-3.6.9 3.4 1.6m-.2 1.4-3.3 1.3 3.3 1.2" fill="var(--violet)" stroke-width="1"/>
+<path d="M11 33c0-7 1-13 3-16 2-4.6 7-6.4 11-4.5l2 1.5c3 1 6 2.5 7.6 4.2.8.8.6 2.4-.6 2.8l-8.5 1.6 6.1 2c-1 2-3.2 3-5.6 3.2-3 .4-5.4.6-7 1.6-1.4 1-1.8 2.2-2 3.6z" fill="var(--brass)" stroke-width="1.5"/>
+<path d="m30.3 21.4.8 1.8.8-2.1z" fill="var(--ivoire)" stroke-width=".7"/>
+<path d="M21.8 15.3l5.8.4" fill="none" stroke-width="1.4"/>
+<path d="M22.6 16.5 27 16.9c-1 1.4-3 1.5-4.4-.4z" fill="var(--ivoire)" stroke-width=".8"/>
+<path d="M32.2 18.3c.5-.2.9 0 1.1.4M20.2 24.6c1.5-.3 2.8-.2 4 .4" fill="none" stroke-width="1"/></g>
+<ellipse cx="25" cy="17.1" rx=".45" ry=".95" fill="var(--ebene)"/></svg>`;
+const LOGO_BELLA = `<img class="logo-classe" src="${SYMBOLE_BELLA}" alt="" width="38" height="38" decoding="async">`;
 entete('bellaphone.html', { logo: LOGO_BELLA, sous: 'côté Bellaphone' });
+document.querySelector('img.logo-classe')?.addEventListener('error', (e) => { e.target.outerHTML = DRAGON_MAISON; });
 
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
   arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier / monture', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',

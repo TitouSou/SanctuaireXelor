@@ -1,63 +1,82 @@
-/* Page Bellaphone (16/12/2026) : on change de classe, on change de salon. Ivoire et ébène (touches d'un clavier), turquoise
-   et pourpre en accents, portées et ondes sonores faites maison à la place des rouages du Xélor ; le symbole de la classe
-   vient de DofusDB (exception du 16/12/2026, voir CLAUDE.md). Les variables reprennent
-   celles de sanctuaire.css : le reste du site (cartes, bascules, infobulles) suit sans autre changement. */
+/* Page Bellaphone (16/12/2026, revue le 17/12/2026) : on change de classe, on change de salon. Les Bellaphones sont les
+   envoyés des Dragons Primordiaux (description DofusDB) : fond clair, turquoise et pourpre en accents, œufs de dragon des six
+   lignées et écailles faits maison ; plus de rouages, ni d'ondes, ni de notes. Le symbole de la classe vient de DofusDB
+   (exception du 16/12/2026, voir CLAUDE.md). Les variables reprennent celles de sanctuaire.css : le reste du site
+   (cartes, bascules, infobulles) suit sans autre changement. */
 :root[data-classe="bellaphone"]{
-  --bg:#f6f1e6; --surface:#fffdf8; --surface-2:#eee6d6; --line:#dccfb7;
-  --ink:#1c1612; --muted:#6c6155;
-  --brass:#13857f; --brass-soft:#d9efeb; --brass-ink:#0c625d;
-  --violet:#8d2f6f; --violet-soft:#f4e0ec;
+  --bg:#fbf8f2; --surface:#ffffff; --surface-2:#f3eee4; --line:#e6dccb;
+  --ink:#231d18; --muted:#6f655a;
+  --brass:#13857f; --brass-soft:#e1f3f0; --brass-ink:#0c625d;
+  --violet:#8d2f6f; --violet-soft:#f6e6f0;
   --display:"Cormorant SC","Marcellus SC",Georgia,serif;
-  --ivoire:#fffdf6; --ebene:#1c1612;
-}
+  --ivoire:#fffdf6; --ebene:#231d18;
+  /* Les six lignées draconiques */
+  --l-ebene:#3a322c; --l-ivoire:#f1e7d0; --l-pourpre:#9b3a7c; --l-ocre:#d39a3a; --l-turquoise:#2fb3a6; --l-emeraude:#2f9a5a;
+  --lignee:#d9c491}
+:root[data-classe="bellaphone"][data-lignee="turquoise"]{--lignee:#4cc4b8}
 @media (prefers-color-scheme: dark){:root[data-classe="bellaphone"]:not([data-theme="light"]){
-  --bg:#14100d; --surface:#1e1915; --surface-2:#2a231d; --line:#3c3229;
-  --ink:#f3ebda; --muted:#b4a792;
-  --brass:#47c4b9; --brass-soft:#173733; --brass-ink:#82dad1;
-  --violet:#d47bb6; --violet-soft:#3b1f32;
-  --ivoire:#f3ebda; --ebene:#0d0a08}}
+  --bg:#211d1b; --surface:#2b2623; --surface-2:#35302b; --line:#4a423b;
+  --ink:#f5eee2; --muted:#c2b6a4;
+  --brass:#4fc7bc; --brass-soft:#1d3a37; --brass-ink:#8adcd3;
+  --violet:#d887bd; --violet-soft:#40263a;
+  --ivoire:#f5eee2; --ebene:#171311}}
 :root[data-classe="bellaphone"][data-theme="dark"]{
-  --bg:#14100d; --surface:#1e1915; --surface-2:#2a231d; --line:#3c3229;
-  --ink:#f3ebda; --muted:#b4a792;
-  --brass:#47c4b9; --brass-soft:#173733; --brass-ink:#82dad1;
-  --violet:#d47bb6; --violet-soft:#3b1f32;
-  --ivoire:#f3ebda; --ebene:#0d0a08}
+  --bg:#211d1b; --surface:#2b2623; --surface-2:#35302b; --line:#4a423b;
+  --ink:#f5eee2; --muted:#c2b6a4;
+  --brass:#4fc7bc; --brass-soft:#1d3a37; --brass-ink:#8adcd3;
+  --violet:#d887bd; --violet-soft:#40263a;
+  --ivoire:#f5eee2; --ebene:#171311}
 
-/* Fond : une portée musicale très discrète en haut de page */
+/* Fond : une rangée d'écailles très discrète en haut de page */
 :root[data-classe="bellaphone"] body{
   background:
-    repeating-linear-gradient(to bottom,transparent 0 13px,color-mix(in srgb,var(--line) 70%,transparent) 13px 14px) top/100% 70px no-repeat,
+    radial-gradient(circle at 50% 0,transparent 9px,color-mix(in srgb,var(--brass) 16%,transparent) 9.5px 10.5px,transparent 11px) 0 0/22px 12px repeat-x,
     var(--bg)}
-:root[data-classe="bellaphone"] .entete{border-bottom:0;box-shadow:0 1px 0 var(--line),0 4px 0 -2px color-mix(in srgb,var(--brass) 40%,transparent)}
+:root[data-classe="bellaphone"] .entete{border-bottom:0;box-shadow:0 1px 0 var(--line)}
 :root[data-classe="bellaphone"] .marque img.logo-classe{width:38px;height:38px;flex:none;object-fit:contain}
 :root[data-classe="bellaphone"] .marque span{display:flex;flex-direction:column;line-height:1.05}
 :root[data-classe="bellaphone"] .marque small{font:600 10.5px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--brass-ink)}
 :root[data-classe="bellaphone"] h1{font-size:clamp(34px,5.4vw,54px);letter-spacing:.04em}
-:root[data-classe="bellaphone"] h2{letter-spacing:.03em}
+:root[data-classe="bellaphone"] h2{letter-spacing:.03em;display:flex;align-items:center;gap:10px}
+/* Une écaille devant chaque titre de section */
+:root[data-classe="bellaphone"] h2::before{content:"";flex:none;width:10px;height:10px;background:var(--brass);border-radius:50% 50% 50% 0;transform:rotate(-45deg);opacity:.85}
 :root[data-classe="bellaphone"] .panneau,
 :root[data-classe="bellaphone"] .objet,
 :root[data-classe="bellaphone"] .cle{border-radius:6px 18px 6px 18px}
 :root[data-classe="bellaphone"] .objet-nom{font-size:19px}
 :root[data-classe="bellaphone"] .cle:first-child{border-color:var(--brass);background:var(--brass-soft)}
 
-/* Clavier : les bascules prennent l'allure de touches ivoire, la touche choisie passe en ébène */
-.clavier{display:flex;flex-wrap:wrap;gap:3px;padding:4px;background:var(--ebene);border-radius:10px;box-shadow:inset 0 -3px 0 rgb(0 0 0 / .35)}
-.clavier button{border:0;background:var(--ivoire);color:var(--ebene);font:600 13px var(--body);padding:10px 14px 14px;border-radius:2px 2px 7px 7px;cursor:pointer;
-  box-shadow:inset 0 -4px 0 rgb(0 0 0 / .12);transition:transform .12s,box-shadow .12s;min-width:52px}
-.clavier button:hover{transform:translateY(1px);box-shadow:inset 0 -3px 0 rgb(0 0 0 / .14)}
-.clavier button[aria-pressed="true"]{background:var(--brass);color:#fff;box-shadow:inset 0 -2px 0 rgb(0 0 0 / .25);transform:translateY(2px)}
-.clavier button .s{display:block;font:500 11px var(--mono);opacity:.75;margin-top:2px}
-.clavier.personnages button{padding:12px 18px 16px;text-align:left}
-.clavier.personnages button b{display:block;font:400 22px var(--display);letter-spacing:.03em}
+/* Héros : le symbole de la classe dans le halo de la Bellaura, et les six lignées */
+.heros-bella{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:center;padding:8px 0 0}
+@media (max-width:760px){.heros-bella{grid-template-columns:minmax(0,1fr)}}
+.embleme{display:flex;flex-direction:column;align-items:center;gap:10px}
+.halo{width:176px;height:176px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle,color-mix(in srgb,var(--lignee) 60%,transparent) 0 38%,color-mix(in srgb,var(--lignee) 22%,transparent) 58%,transparent 71%)}
+.halo img,.halo svg{width:124px;height:124px;object-fit:contain}
+@media (max-width:760px){.heros-bella{gap:6px}.embleme{flex-direction:row;justify-content:center;gap:14px}.halo{width:100px;height:100px}.halo img,.halo svg{width:70px;height:70px}.lignees-legende{display:none}}
+.lignees{display:flex;gap:9px;align-items:flex-end}
+.lignees .oeuf{display:block;width:15px;height:19px;opacity:.45}
+.lignees .actif .oeuf{width:22px;height:28px;opacity:1}
+.lignees-legende{font:600 11px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 
-/* Héros : le symbole de la classe (DofusDB, 16/12/2026) et ses ondes */
-.heros-bella{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;padding:12px 0 0}
-@media (max-width:760px){.heros-bella{grid-template-columns:minmax(0,1fr)}.heros-bella svg{max-width:200px;margin:0 auto}}
-.heros-bella svg{width:100%;height:auto;max-width:300px;justify-self:center}
-.onde{fill:none;stroke:var(--brass);stroke-linecap:round;animation:onde 2.8s ease-out infinite;transform-origin:120px 112px;opacity:0}
-.onde.b{animation-delay:.9s}.onde.c{animation-delay:1.8s}
-@keyframes onde{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(1.25)}}
-@media (prefers-reduced-motion:reduce){.onde{animation:none;opacity:.5}.clavier button{transition:none}}
+/* Choix du Bellaphone, de la tranche et du stuff */
+.choix-bloc{display:flex;flex-direction:column;gap:16px}
+.choix-ligne{display:flex;flex-direction:column;gap:8px}
+.choix-perso{display:flex;flex-wrap:wrap;gap:8px}
+.choix-perso button{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:6px 16px 6px 16px;padding:10px 16px 10px 12px;cursor:pointer;font:500 12.5px var(--body)}
+.choix-perso button .oeuf{width:24px;height:30px;flex:none}
+.choix-perso button b{display:block;font:500 22px/1.05 var(--display);letter-spacing:.03em}
+.choix-perso button .s{color:var(--muted)}
+.choix-perso button:hover{border-color:var(--brass)}
+.choix-perso button[aria-pressed="true"]{border-color:var(--brass);background:var(--brass-soft);box-shadow:inset 0 0 0 1px var(--brass)}
+.choix-tranche{display:flex;flex-wrap:wrap;gap:6px}
+.choix-tranche button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:7px 12px;min-width:56px;cursor:pointer;
+  font:600 15px var(--mono);font-variant-numeric:tabular-nums;text-align:center}
+.choix-tranche button .s{display:block;font:500 11px var(--body);color:var(--muted)}
+.choix-tranche button:hover{border-color:var(--brass)}
+.choix-tranche button[aria-pressed="true"]{background:var(--brass);border-color:var(--brass);color:#fff}
+.choix-tranche button[aria-pressed="true"] .s{color:#fff;opacity:.85}
 
 /* Échelle PA / PM */
 .grille-papm{display:grid;grid-template-columns:auto repeat(4,minmax(64px,1fr));gap:4px;font-size:13px;max-width:520px}

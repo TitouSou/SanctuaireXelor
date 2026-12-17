@@ -18,14 +18,16 @@ const DRAGON_MAISON = `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="2
 const LOGO_BELLA = `<img class="logo-classe" src="${SYMBOLE_BELLA}" alt="" width="38" height="38" decoding="async">`;
 entete('bellaphone.html', { logo: LOGO_BELLA, sous: 'côté Bellaphone' });
 document.querySelector('img.logo-classe')?.addEventListener('error', (e) => { e.target.outerHTML = DRAGON_MAISON; });
-// Le symbole du héros (même image), posé ici après l'écoute de l'erreur : remplacé par le dragon fait maison s'il ne se charge pas.
+// Le symbole du héros (même image), posé après l'écoute de l'erreur : remplacé par le dragon fait maison s'il ne se charge pas.
 const symboleHeros = document.getElementById('symboleHeros');
 if (symboleHeros) {
-  symboleHeros.addEventListener('error', () => {
-    symboleHeros.insertAdjacentHTML('afterend', DRAGON_MAISON.replace('<svg ', '<svg x="56" y="48" width="128" height="128" ')); symboleHeros.remove();
-  });
-  symboleHeros.setAttribute('href', SYMBOLE_BELLA);
+  symboleHeros.addEventListener('error', () => { symboleHeros.outerHTML = DRAGON_MAISON; });
+  symboleHeros.src = SYMBOLE_BELLA;
 }
+
+// Les six lignées draconiques (noms des Bellauras, DofusDB) : un œuf de dragon fait maison par lignée, celle du Bellaphone choisi en avant.
+const LIGNEES = [['ebene', 'Ébène'], ['ivoire', 'Ivoire'], ['pourpre', 'Pourpre'], ['ocre', 'Ocre'], ['turquoise', 'Turquoise'], ['emeraude', 'Émeraude']];
+const oeuf = (l) => `<svg viewBox="0 0 24 30" class="oeuf"><path d="M12 1.5C6.6 1.5 2.5 11 2.5 18a9.5 9.5 0 0 0 19 0C21.5 11 17.4 1.5 12 1.5z" fill="var(--l-${l})" stroke="var(--ink)" stroke-opacity=".35" stroke-width="1.2"/><path d="M8 9.5c.8-2 2-3.4 3.2-4" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round"/></svg>`;
 
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
   arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier / monture', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',
@@ -43,7 +45,7 @@ async function init() {
   D = await charger('data/bellaphone.json');
   activerInfobulles(D.objets);
   if (!D.personnages.some((p) => p.id === perso)) perso = 'ivoire';
-  $('personnages').innerHTML = D.personnages.map((p) => `<button data-perso="${p.id}"><b>${echap(p.nom)}</b><span class="s">${echap(p.role)}</span></button>`).join('');
+  $('personnages').innerHTML = D.personnages.map((p) => `<button data-perso="${p.id}">${oeuf(p.id)}<span><b>${echap(p.nom)}</b><span class="s">${echap(p.role)}</span></span></button>`).join('');
   $('personnages').querySelectorAll('[data-perso]').forEach((b) => b.addEventListener('click', () => { perso = b.dataset.perso; cle = null; maj(); }));
   maj();
 }
@@ -60,6 +62,9 @@ function maj() {
 
   $('personnages').querySelectorAll('[data-perso]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.perso === perso)));
   $('role').textContent = `${P.qui} · ${P.role}.`;
+  document.documentElement.dataset.lignee = P.id;
+  $('lignees').innerHTML = LIGNEES.map(([l, n]) => `<span class="${l === P.id ? 'actif' : ''}" title="${n}">${oeuf(l)}</span>`).join('');
+  $('ligneeLegende').textContent = `Lignée ${P.nom}`;
   $('tranches').innerHTML = P.tranches.map((t) => `<button data-tranche="${t.tranche}" aria-pressed="${t.tranche === tranche}">${t.tranche}<span class="s">${VOIE[t.voie]}</span></button>`).join('');
   $('tranches').querySelectorAll('[data-tranche]').forEach((b) => b.addEventListener('click', () => { tranche = +b.dataset.tranche; cle = null; maj(); }));
 

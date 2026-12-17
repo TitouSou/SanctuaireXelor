@@ -18,32 +18,28 @@
 
   <section class="heros-bella">
     <div>
-      <span class="eyebrow">Une autre classe · PvM · jets max</span>
+      <span class="eyebrow">Envoyés des Dragons Primordiaux · PvM · jets max</span>
       <h1 style="margin-top:6px">Bellaphone</h1>
-      <p class="sub">Les stuffs de deux Bellaphones, tranche de niveau par tranche de niveau, calculés avec le même soin que ceux du Xélor : données DofusDB, jets max, chaque objet vérifié. Rien sur les sorts de la classe : la page ne montre que l'équipement.</p>
+      <p class="sub">Chaque Bellaphone porte la Bellaura d'une lignée draconique. Voici les stuffs de deux d'entre eux, tranche de niveau par tranche de niveau : données DofusDB, jets max, chaque objet vérifié. Rien sur les sorts de la classe : la page ne montre que l'équipement.</p>
     </div>
-    <svg viewBox="0 0 240 240" aria-hidden="true">
-      <circle class="onde" cx="120" cy="112" r="82" stroke-width="2.5"/>
-      <circle class="onde b" cx="120" cy="112" r="82" stroke-width="2"/>
-      <circle class="onde c" cx="120" cy="112" r="82" stroke-width="1.5"/>
-      <g stroke="var(--line)" stroke-width="1.4"><path d="M10 190h220M10 200h220M10 210h220M10 220h220M10 230h220"/></g>
-      <image id="symboleHeros" x="56" y="48" width="128" height="128"/>
-      <g fill="var(--ink)"><ellipse cx="44" cy="208" rx="7" ry="5" transform="rotate(-20 44 208)"/><path d="M50 206v-28" stroke="var(--ink)" stroke-width="2.5"/>
-        <ellipse cx="196" cy="198" rx="7" ry="5" transform="rotate(-20 196 198)"/><path d="M202 196v-28l12 6" fill="none" stroke="var(--ink)" stroke-width="2.5"/></g>
-    </svg>
+    <div class="embleme">
+      <div class="halo"><img id="symboleHeros" alt="" width="128" height="128" decoding="async"></div>
+      <div class="lignees" id="lignees" aria-hidden="true"></div>
+      <span class="lignees-legende" id="ligneeLegende"></span>
+    </div>
   </section>
 
-  <div class="panneau" style="display:flex;flex-direction:column;gap:16px">
-    <div style="display:flex;flex-direction:column;gap:8px">
+  <div class="panneau choix-bloc">
+    <div class="choix-ligne">
       <span class="eyebrow">Bellaphone</span>
-      <div class="clavier personnages" id="personnages" role="group" aria-label="Bellaphone"></div>
+      <div class="choix-perso" id="personnages" role="group" aria-label="Bellaphone"></div>
       <p class="muted" id="role" style="margin:0;font-size:14px;max-width:70ch"></p>
     </div>
-    <div style="display:flex;flex-direction:column;gap:8px">
+    <div class="choix-ligne">
       <span class="eyebrow">Tranche de niveau</span>
-      <div class="clavier" id="tranches" role="group" aria-label="Tranche de niveau"></div>
+      <div class="choix-tranche" id="tranches" role="group" aria-label="Tranche de niveau"></div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:8px">
+    <div class="choix-ligne">
       <span class="eyebrow">Stuff</span>
       <div class="bascule" id="variantes" role="group" aria-label="Stuff"></div>
     </div>

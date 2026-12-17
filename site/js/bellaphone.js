@@ -69,7 +69,7 @@ function maj() {
   $('tranches').querySelectorAll('[data-tranche]').forEach((b) => b.addEventListener('click', () => { tranche = +b.dataset.tranche; cle = null; maj(); }));
 
   const reco = T.stuffs[T.recommande];
-  const variantes = [[T.recommande, `Recommandé · ${reco.pa} PA / ${reco.pm} PM`], ...T.joueur.map((v) => [v.cle, P.id === 'ivoire' ? `Choix du joueur · ${v.titre}` : v.titre])];
+  const variantes = [[T.recommande, `Recommandé · ${reco.pa} PA / ${reco.pm} PM`], ...T.joueur.map((v) => [v.cle, v.titreComplet || (P.id === 'ivoire' ? `Choix du joueur · ${v.titre}` : v.titre)])];
   if (!variantes.some(([k]) => k === cle)) variantes.push([cle, `Autre objectif · ${T.stuffs[cle].pa} PA / ${T.stuffs[cle].pm} PM`]);
   $('variantes').innerHTML = variantes.map(([k, t]) => `<button data-cle="${echap(k)}" aria-pressed="${k === cle}">${echap(t)}</button>`).join('');
   $('variantes').querySelectorAll('[data-cle]').forEach((b) => b.addEventListener('click', () => { cle = b.dataset.cle; maj(); }));

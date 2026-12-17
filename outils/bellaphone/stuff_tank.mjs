@@ -227,6 +227,7 @@ const scoreInd = (ind) => wE * Math.log(ind.ehp) + wT * Math.log(Math.max(1, ind
 const PV_MIN = +(args['pv-min'] || 0);
 function repartir(t) {
   const i0 = indicateurs(t, {}), i1 = indicateurs(t, { [CAR]: 100 });
+const POINTS_FIXES = new Map(String(args['points-fixes'] || '').split(',').filter(Boolean).map((x) => { const [c, v] = x.split(':'); return [c.trim(), +v]; }));
   const pente = (i1.frappe - i0.frappe) / 100, facteur = i0.pv / i0.ehp;
   const pv0 = i0.pv, tac0 = t.tacle + (t.agi + PARCH.agi) / 10, fr0 = i0.frappe;
   const sc = (r) => {
@@ -239,10 +240,13 @@ function repartir(t) {
   if (PV_MIN > pv0) { r.vit = Math.min(budget, Math.ceil((PV_MIN - pv0) / 5) * 5); budget -= r.vit; }
   let cur = sc(r);
   for (;;) {
+  // --points-fixes "agi:100" (17/12/2026) : ces caractéristiques reçoivent exactement ces points (choix du joueur) ; le reste est réparti.
+  for (const [c, v] of POINTS_FIXES) { for (let x = r[c]; x < v; x += 5) budget -= pas(c, x); r[c] = v; }
     let best = null;
     for (const c of CIBLES) {
       const dc = pas(c, r[c]);
       if (dc > budget) continue;
+      if (POINTS_FIXES.has(c)) continue;
       r[c] += 5; const v = sc(r); r[c] -= 5;
       const g = (v - cur) / dc;
       if (!best || g > best.g) best = { c, dc, v, g };

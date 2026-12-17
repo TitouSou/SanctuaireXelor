@@ -97,8 +97,8 @@ const TRANCHES = [
     note: 'Le joueur remplace le Dofus Cacao par le Dofus Argenté (il tacle déjà assez) et le Survivant mineur par le Dofus Cawotte (Sagesse : plus d’expérience).' }] },
   { t: 80, nom: 80, voie: 'air', reco: [9, 4], joueur: [{ f: 't80-air-9pa4pm-dokoko-cawotte.json', titre: 'Dokoko + Cawotte',
     note: 'Le joueur remplace le Dofus Cacao par le Dokoko (soin de 10 % des PV tous les 3 tours dès le tour 3) et le Survivant mineur par le Dofus Cawotte.' }] },
-  { t: 100, nom: 100, voie: 'air', reco: [10, 5], joueur: [{ f: 't100-air-10pa5pm-cawotte.json', titre: 'Cawotte',
-    note: 'Variante : le Dofus Cawotte à la place du Cascadeur, selon la situation.' }] },
+  { t: 100, nom: 100, voie: 'air', reco: [10, 5], seuls: true, joueur: [{ f: 't100-air-10pa5pm-rat-noir-complet-cawotte.json', titre: 'Rat Noir complet + Cawotte',
+    note: "Choix du joueur (17/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) pour une centaine de PV de moins ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse (+60) augmente l'expérience gagnée. Points : 100 en Agilité, le reste en Vitalité (440 au niveau 109)." }] },
   { t: 120, nom: 120, voie: 'air', reco: [10, 5], joueur: [{ f: 't120-air-10pa5pm-pourpre.json', titre: 'Dofus Pourpre',
     note: 'Le joueur met le Dofus Pourpre à la place du Cascadeur : son passif (+1 % de dégâts finaux par coup reçu, 10 % au plus) sert un tank. Le calcul ne compte que ses +80 Puissance.' }] },
   { t: 140, nom: 140, voie: 'air', reco: [10, 5], joueur: [{ f: join('..', 'tank-140-air-1_0.25_0.5-parchemins-50.json'), titre: 'Premier stuff 140',
@@ -117,17 +117,35 @@ for (const tr of TRANCHES) {
   if (!r) { ko(`Tranche ${tr.nom} : pas de stuff à ${tr.reco.join(' / ')}`); continue; }
   const stuffs = {};
   const ajouter = (x) => { if (!stuffs[x.f]) stuffs[x.f] = stuff(join(T, x.f)); return x.f; };
-  const recommande = ajouter(r);
+  // Règle du joueur (17/12/2026) : pour monter de niveau, le stuff recommandé porte toujours le Dofus Cawotte (+60 Sagesse,
+  // plus d'expérience), sauf s'il a déjà 250 Sagesse ou plus. La version avec Cawotte (fichier « …-cawotte.json », écrit par
+  // stuff_tank.mjs --evaluer --ajouter "Dofus Cawotte") remplace le stuff calculé, jusque dans la grille PA / PM.
+  const fCaw = r.f.replace(/\.json$/, '-cawotte.json');
+  const avecCaw = r.j.totaux.sag < 250 && !Object.values(r.j.objets).some((o) => /Cawotte/.test(o || '')) && existsSync(join(T, fCaw));
+  let recommande;
+  if (avecCaw) {
+    const a = r.j.objets, c = lireJ(join(T, fCaw)).objets, k = Object.keys(c).find((x) => c[x] !== a[x]);
+    stuffs[fCaw] = stuff(join(T, fCaw), { note: `Le Dofus Cawotte remplace le ${(a[k] || '').replace(/ \(niv\..*$/, '')} : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse.` });
+    recommande = fCaw;
+  } else recommande = ajouter(r);
   const grille = [];
   for (let pa = tr.t >= 100 ? 9 : 7; pa <= (tr.t >= 100 ? 12 : 10); pa++) for (let pm = 3; pm <= 6; pm++) {
     const b = meilleur(pa, pm);
-    if (b) grille.push({ pa, pm, stuff: ajouter(b), cout: Math.exp(b.j.score - r.j.score) - 1 });
+    if (b) grille.push({ pa, pm, stuff: avecCaw && b.f === r.f ? fCaw : ajouter(b), cout: Math.exp(b.j.score - r.j.score) - 1 });
   }
   const joueur = (tr.joueur || []).map((v) => {
     const cle = `joueur-${v.f}`;
     stuffs[cle] = stuff(join(T, v.f), { note: v.note });
     return { cle, titre: v.titre };
   });
+  // seuls (17/12/2026) : le joueur ne garde que ses stuffs pour cette tranche ; le premier devient le « Recommandé », les autres
+  // s'affichent sous leur titre seul (« Recommandé + Cawotte »).
+  if (tr.seuls) {
+    const [tete, ...reste] = joueur, garde = { [tete.cle]: stuffs[tete.cle], ...Object.fromEntries(reste.map((v) => [v.cle, stuffs[v.cle]])) };
+    ivoire.push({ tranche: tr.nom, objetsMax: tr.t === 200 ? 200 : tr.t === 40 ? 50 : tr.t + 9, voie: tr.voie, statut: tr.statut || 'simule',
+      note: tr.note || null, recommande: tete.cle, joueur: reste.map((v) => ({ ...v, titreComplet: v.titre })), grille: [], stuffs: garde });
+    continue;
+  }
   ivoire.push({ tranche: tr.nom, objetsMax: tr.t === 200 ? 200 : tr.t === 40 ? 50 : tr.t + 9, voie: tr.voie, statut: tr.statut || 'simule',
     note: tr.note || null, recommande, joueur, grille, stuffs });
 }

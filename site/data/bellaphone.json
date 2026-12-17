@@ -718,7 +718,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t60-air-9pa3pm.json",
+     "recommande": "t60-air-9pa3pm-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-t60-air-9pa4pm-argente-cawotte.json",
@@ -765,13 +765,13 @@
       {
        "pa": 9,
        "pm": 3,
-       "stuff": "t60-air-9pa3pm.json",
+       "stuff": "t60-air-9pa3pm-cawotte.json",
        "cout": 0
       },
       {
        "pa": 9,
        "pm": 4,
-       "stuff": "t60-air-9pa3pm.json",
+       "stuff": "t60-air-9pa3pm-cawotte.json",
        "cout": 0
       },
       {
@@ -800,12 +800,12 @@
       }
      ],
      "stuffs": {
-      "t60-air-9pa3pm.json": {
+      "t60-air-9pa3pm-cawotte.json": {
        "pa": 9,
        "pm": 4,
        "niveau": 65,
-       "pv": 1925,
-       "pvEffectifs": 2303,
+       "pv": 1885,
+       "pvEffectifs": 2255,
        "resPct": [
         10,
         10,
@@ -821,7 +821,7 @@
         0
        ],
        "tacle": 100,
-       "fuite": 42,
+       "fuite": 37,
        "frappe": {
         "caracteristique": 430,
         "puissance": 110,
@@ -835,7 +835,7 @@
         "agi": 100,
         "vit": 220
        },
-       "sagesse": 110,
+       "sagesse": 170,
        "panoplies": [
         {
          "nom": "Panoplie du Wa",
@@ -858,9 +858,10 @@
         "dofus3": "Dofus Cacao",
         "dofus4": "Bloqueur mineur",
         "dofus5": "Obstructeur mineur",
-        "dofus6": "Survivant mineur"
+        "dofus6": "Dofus Cawotte"
        },
-       "score": 11.4483
+       "score": 11.4273,
+       "note": "Le Dofus Cawotte remplace le Survivant mineur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t60-air-7pa3pm.json": {
        "pa": 7,
@@ -1491,7 +1492,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t80-air-9pa3pm.json",
+     "recommande": "t80-air-9pa3pm-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-t80-air-9pa4pm-dokoko-cawotte.json",
@@ -1538,13 +1539,13 @@
       {
        "pa": 9,
        "pm": 3,
-       "stuff": "t80-air-9pa3pm.json",
+       "stuff": "t80-air-9pa3pm-cawotte.json",
        "cout": 0
       },
       {
        "pa": 9,
        "pm": 4,
-       "stuff": "t80-air-9pa3pm.json",
+       "stuff": "t80-air-9pa3pm-cawotte.json",
        "cout": 0
       },
       {
@@ -1573,12 +1574,12 @@
       }
      ],
      "stuffs": {
-      "t80-air-9pa3pm.json": {
+      "t80-air-9pa3pm-cawotte.json": {
        "pa": 9,
        "pm": 4,
        "niveau": 88,
-       "pv": 2235,
-       "pvEffectifs": 2546,
+       "pv": 2215,
+       "pvEffectifs": 2523,
        "resPct": [
         6,
         8,
@@ -1593,22 +1594,22 @@
         0,
         0
        ],
-       "tacle": 94,
-       "fuite": 49,
+       "tacle": 93,
+       "fuite": 43,
        "frappe": {
-        "caracteristique": 420,
+        "caracteristique": 410,
         "puissance": 200,
         "dommagesElement": 10,
         "dommages": 9,
         "critiquePct": 27,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 200.2
+        "sortFictifMoyen": 197.7
        },
        "points": {
-        "agi": 110,
-        "vit": 315
+        "agi": 100,
+        "vit": 335
        },
-       "sagesse": 180,
+       "sagesse": 240,
        "panoplies": [
         {
          "nom": "Panoplie de Daïgoro",
@@ -1631,9 +1632,10 @@
         "dofus3": "Miraculé mineur",
         "dofus4": "Obstructeur mineur",
         "dofus5": "Cascadeur mineur",
-        "dofus6": "Survivant mineur"
+        "dofus6": "Dofus Cawotte"
        },
-       "score": 11.6276
+       "score": 11.6096,
+       "note": "Le Dofus Cawotte remplace le Survivant mineur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t80-air-7pa3pm.json": {
        "pa": 7,
@@ -2272,732 +2274,72 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t100-air-10pa5pm.json",
-     "joueur": [
-      {
-       "cle": "joueur-t100-air-10pa5pm-cawotte.json",
-       "titre": "Cawotte"
-      }
-     ],
-     "grille": [
-      {
-       "pa": 9,
-       "pm": 3,
-       "stuff": "t100-air-9pa4pm.json",
-       "cout": 0.025930494190382847
-      },
-      {
-       "pa": 9,
-       "pm": 4,
-       "stuff": "t100-air-9pa4pm.json",
-       "cout": 0.025930494190382847
-      },
-      {
-       "pa": 9,
-       "pm": 5,
-       "stuff": "t100-air-9pa4pm.json",
-       "cout": 0.025930494190382847
-      },
-      {
-       "pa": 9,
-       "pm": 6,
-       "stuff": "t100-air-9pa6pm.json",
-       "cout": 0
-      },
-      {
-       "pa": 10,
-       "pm": 3,
-       "stuff": "t100-air-10pa4pm.json",
-       "cout": 0
-      },
-      {
-       "pa": 10,
-       "pm": 4,
-       "stuff": "t100-air-10pa4pm.json",
-       "cout": 0
-      },
-      {
-       "pa": 10,
-       "pm": 5,
-       "stuff": "t100-air-10pa5pm.json",
-       "cout": 0
-      },
-      {
-       "pa": 10,
-       "pm": 6,
-       "stuff": "t100-air-10pa6pm.json",
-       "cout": -0.04342874756383197
-      },
-      {
-       "pa": 11,
-       "pm": 3,
-       "stuff": "t100-air-11pa4pm.json",
-       "cout": -0.04228017305403098
-      },
-      {
-       "pa": 11,
-       "pm": 4,
-       "stuff": "t100-air-11pa4pm.json",
-       "cout": -0.04228017305403098
-      },
-      {
-       "pa": 11,
-       "pm": 5,
-       "stuff": "t100-air-11pa5pm.json",
-       "cout": -0.06872438162283678
-      },
-      {
-       "pa": 11,
-       "pm": 6,
-       "stuff": "t100-air-11pa5pm.json",
-       "cout": -0.06872438162283678
-      },
-      {
-       "pa": 12,
-       "pm": 3,
-       "stuff": "t100-air-12pa5pm.json",
-       "cout": -0.10818806158187444
-      },
-      {
-       "pa": 12,
-       "pm": 4,
-       "stuff": "t100-air-12pa5pm.json",
-       "cout": -0.10818806158187444
-      },
-      {
-       "pa": 12,
-       "pm": 5,
-       "stuff": "t100-air-12pa5pm.json",
-       "cout": -0.10818806158187444
-      },
-      {
-       "pa": 12,
-       "pm": 6,
-       "stuff": "t100-air-12pa6pm.json",
-       "cout": -0.17469313150831622
-      }
-     ],
+     "recommande": "joueur-t100-air-10pa5pm-rat-noir-complet-cawotte.json",
+     "joueur": [],
+     "grille": [],
      "stuffs": {
-      "t100-air-10pa5pm.json": {
+      "joueur-t100-air-10pa5pm-rat-noir-complet-cawotte.json": {
        "pa": 10,
        "pm": 5,
-       "niveau": 109,
-       "pv": 3075,
-       "pvEffectifs": 3582,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 64,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 130,
-        "dommagesElement": 32,
-        "dommages": 0,
-        "critiquePct": 10,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 244.3
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Bracelet Tmotiv",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Miraculé",
-        "dofus3": "Cascadeur",
-        "dofus4": "Obstructeur",
-        "dofus5": "Remueur",
-        "dofus6": "Bloqueur"
-       },
-       "score": 12.136
-      },
-      "t100-air-9pa4pm.json": {
-       "pa": 9,
-       "pm": 5,
-       "niveau": 109,
-       "pv": 3155,
-       "pvEffectifs": 3676,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 74,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 130,
-        "dommagesElement": 32,
-        "dommages": 0,
-        "critiquePct": 10,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 244.3
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Bracelet Tmotiv",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Survivant",
-        "dofus3": "Miraculé",
-        "dofus4": "Obstructeur",
-        "dofus5": "Cascadeur",
-        "dofus6": "Bloqueur"
-       },
-       "score": 12.1616
-      },
-      "t100-air-9pa6pm.json": {
-       "pa": 9,
-       "pm": 6,
-       "niveau": 109,
-       "pv": 3075,
-       "pvEffectifs": 3582,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 64,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 130,
-        "dommagesElement": 32,
-        "dommages": 0,
-        "critiquePct": 10,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 244.3
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Bracelet Tmotiv",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Miraculé",
-        "dofus3": "Cascadeur",
-        "dofus4": "Obstructeur",
-        "dofus5": "Nomade",
-        "dofus6": "Bloqueur"
-       },
-       "score": 12.136
-      },
-      "t100-air-10pa4pm.json": {
-       "pa": 10,
-       "pm": 4,
-       "niveau": 109,
-       "pv": 3075,
-       "pvEffectifs": 3582,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 64,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 130,
-        "dommagesElement": 32,
-        "dommages": 0,
-        "critiquePct": 10,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 244.3
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Bracelet Tmotiv",
-        "anneau2": "Gant du Rat Noir",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Miraculé",
-        "dofus3": "Cascadeur",
-        "dofus4": "Obstructeur",
-        "dofus5": "Turbulent",
-        "dofus6": "Bloqueur"
-       },
-       "score": 12.136
-      },
-      "t100-air-10pa6pm.json": {
-       "pa": 10,
-       "pm": 6,
-       "niveau": 109,
-       "pv": 3035,
-       "pvEffectifs": 3536,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 64,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 100,
-        "dommagesElement": 26,
-        "dommages": 0,
-        "critiquePct": 6,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 229.4
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gelano (exo PM)",
-        "anneau2": "Gant du Rat Noir",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Cascadeur",
-        "dofus3": "Bloqueur",
-        "dofus4": "Obstructeur",
-        "dofus5": "Miraculé mineur",
-        "dofus6": "Miraculé"
-       },
-       "score": 12.0916
-      },
-      "t100-air-11pa4pm.json": {
-       "pa": 11,
-       "pm": 4,
-       "niveau": 109,
-       "pv": 3045,
-       "pvEffectifs": 3526,
-       "resPct": [
-        7,
-        7,
-        10,
-        7,
-        10
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 121,
-       "fuite": 52,
-       "frappe": {
-        "caracteristique": 620,
-        "puissance": 100,
-        "dommagesElement": 32,
-        "dommages": 0,
-        "critiquePct": 13,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 233.2
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 180,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Bracelet Tmotiv",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Bouclier Aerdala",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Miraculé",
-        "dofus3": "Remueur",
-        "dofus4": "Turbulent",
-        "dofus5": "Bloqueur",
-        "dofus6": "Obstructeur"
-       },
-       "score": 12.0928
-      },
-      "t100-air-11pa5pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 109,
-       "pv": 2955,
-       "pvEffectifs": 3443,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 123,
-       "fuite": 64,
-       "frappe": {
-        "caracteristique": 640,
-        "puissance": 100,
-        "dommagesElement": 26,
-        "dommages": 0,
-        "critiquePct": 6,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 229.4
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 190,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gelano (exo PM)",
-        "anneau2": "Gant du Rat Noir",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Remueur",
-        "dofus3": "Obstructeur",
-        "dofus4": "Bloqueur",
-        "dofus5": "Miraculé",
-        "dofus6": "Cascadeur"
-       },
-       "score": 12.0648
-      },
-      "t100-air-12pa5pm.json": {
-       "pa": 12,
-       "pm": 5,
-       "niveau": 109,
-       "pv": 2925,
-       "pvEffectifs": 3387,
-       "resPct": [
-        7,
-        7,
-        10,
-        7,
-        10
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 107,
-       "fuite": 58,
-       "frappe": {
-        "caracteristique": 680,
-        "puissance": 70,
-        "dommagesElement": 26,
-        "dommages": 0,
-        "critiquePct": 9,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 233
-       },
-       "points": {
-        "agi": 200,
-        "vit": 240
-       },
-       "sagesse": 180,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Gelano (exo PM)",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Bouclier Aerdala",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Remueur",
-        "dofus3": "Miraculé",
-        "dofus4": "Turbulent",
-        "dofus5": "Cascadeur",
-        "dofus6": "Bloqueur"
-       },
-       "score": 12.0215
-      },
-      "t100-air-12pa6pm.json": {
-       "pa": 12,
-       "pm": 6,
        "niveau": 108,
-       "pv": 2745,
-       "pvEffectifs": 3295,
+       "pv": 2965,
+       "pvEffectifs": 3309,
        "resPct": [
-        10,
-        7,
-        20,
         0,
-        20
+        11,
+        11,
+        0,
+        10
        ],
        "resFixes": [
         0,
         0,
-        10,
         0,
-        10
+        0,
+        0
        ],
-       "tacle": 113,
-       "fuite": 44,
+       "tacle": 122,
+       "fuite": 50,
        "frappe": {
-        "caracteristique": 540,
-        "puissance": 100,
-        "dommagesElement": 26,
-        "dommages": 0,
-        "critiquePct": 6,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 205.2
-       },
-       "points": {
-        "agi": 200,
-        "vit": 235
-       },
-       "sagesse": 200,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Rat Noir",
-         "n": 5
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Gaddie",
-        "amulette": "Collier du Rat Noir",
-        "anneau1": "Gant du Rat Noir",
-        "anneau2": "Gelano (exo PM)",
-        "ceinture": "Ceinture du Rat Noir",
-        "bottes": "Bottes du Rat Noir",
-        "cape": "Cape Hucine",
-        "arme": "Dagues du Rat Noir",
-        "bouclier": "Coupe de Dragokart",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Remueur",
-        "dofus3": "Miraculé",
-        "dofus4": "Obstructeur",
-        "dofus5": "Cascadeur",
-        "dofus6": "Bloqueur"
-       },
-       "score": 11.944
-      },
-      "joueur-t100-air-10pa5pm-cawotte.json": {
-       "pa": 10,
-       "pm": 5,
-       "niveau": 109,
-       "pv": 3075,
-       "pvEffectifs": 3582,
-       "resPct": [
-        7,
-        7,
-        10,
-        0,
-        20
-       ],
-       "resFixes": [
-        0,
-        0,
-        10,
-        0,
-        10
-       ],
-       "tacle": 117,
-       "fuite": 58,
-       "frappe": {
-        "caracteristique": 580,
+        "caracteristique": 600,
         "puissance": 130,
-        "dommagesElement": 32,
+        "dommagesElement": 45,
         "dommages": 0,
-        "critiquePct": 10,
+        "critiquePct": 29,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 229.6
+        "sortFictifMoyen": 254.6
        },
        "points": {
-        "agi": 200,
-        "vit": 240
+        "agi": 100,
+        "vit": 435
        },
        "sagesse": 250,
        "panoplies": [
         {
          "nom": "Panoplie du Rat Noir",
-         "n": 5
+         "n": 7
         }
        ],
        "objets": {
-        "coiffe": "Coiffe du Gaddie",
+        "coiffe": "Masque du Rat Noir",
         "amulette": "Collier du Rat Noir",
         "anneau1": "Gant du Rat Noir",
         "anneau2": "Bracelet Tmotiv",
         "ceinture": "Ceinture du Rat Noir",
         "bottes": "Bottes du Rat Noir",
-        "cape": "Cape de Flèche Mauve",
+        "cape": "Cape du Rat Noir",
         "arme": "Dagues du Rat Noir",
         "bouclier": "Coupe de Dragokart",
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
         "dofus2": "Miraculé",
         "dofus3": "Dofus Cawotte",
-        "dofus4": "Obstructeur",
+        "dofus4": "Bloqueur",
         "dofus5": "Remueur",
-        "dofus6": "Bloqueur"
+        "dofus6": "Obstructeur"
        },
-       "score": 12.0926,
-       "note": "Variante : le Dofus Cawotte à la place du Cascadeur, selon la situation."
+       "score": 12.0753,
+       "note": "Choix du joueur (17/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) pour une centaine de PV de moins ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse (+60) augmente l'expérience gagnée. Points : 100 en Agilité, le reste en Vitalité (440 au niveau 109)."
       }
      }
     },
@@ -3007,7 +2349,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t120-air-10pa5pm.json",
+     "recommande": "t120-air-10pa5pm-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-t120-air-10pa5pm-pourpre.json",
@@ -3054,7 +2396,7 @@
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t120-air-10pa5pm.json",
+       "stuff": "t120-air-10pa5pm-cawotte.json",
        "cout": 0
       },
       {
@@ -3113,7 +2455,7 @@
       }
      ],
      "stuffs": {
-      "t120-air-10pa5pm.json": {
+      "t120-air-10pa5pm-cawotte.json": {
        "pa": 10,
        "pm": 5,
        "niveau": 129,
@@ -3133,22 +2475,22 @@
         15,
         15
        ],
-       "tacle": 112,
-       "fuite": 48,
+       "tacle": 106,
+       "fuite": 42,
        "frappe": {
-        "caracteristique": 685,
+        "caracteristique": 625,
         "puissance": 145,
         "dommagesElement": 17,
         "dommages": 0,
         "critiquePct": 0,
         "dommagesCritiques": 9,
-        "sortFictifMoyen": 240.6
+        "sortFictifMoyen": 226.3
        },
        "points": {
         "agi": 200,
         "vit": 340
        },
-       "sagesse": 230,
+       "sagesse": 290,
        "panoplies": [
         {
          "nom": "Panoplie du Dragoeuf Cuirassé",
@@ -3169,11 +2511,12 @@
         "dofus1": "Dofus Émeraude",
         "dofus2": "Bloqueur",
         "dofus3": "Miraculé",
-        "dofus4": "Cascadeur",
+        "dofus4": "Dofus Cawotte",
         "dofus5": "Remueur",
         "dofus6": "Obstructeur"
        },
-       "score": 12.5081
+       "score": 12.4637,
+       "note": "Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t120-air-9pa4pm.json": {
        "pa": 9,
@@ -3866,7 +3209,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t140-air-10pa5pm.json",
+     "recommande": "t140-air-10pa5pm-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-..\\tank-140-air-1_0.25_0.5-parchemins-50.json",
@@ -3913,7 +3256,7 @@
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t140-air-10pa5pm.json",
+       "stuff": "t140-air-10pa5pm-cawotte.json",
        "cout": 0
       },
       {
@@ -3972,12 +3315,12 @@
       }
      ],
      "stuffs": {
-      "t140-air-10pa5pm.json": {
+      "t140-air-10pa5pm-cawotte.json": {
        "pa": 10,
        "pm": 5,
        "niveau": 149,
-       "pv": 3490,
-       "pvEffectifs": 6539,
+       "pv": 3330,
+       "pvEffectifs": 6240,
        "resPct": [
         46,
         36,
@@ -4007,7 +3350,7 @@
         "agi": 200,
         "vit": 440
        },
-       "sagesse": 155,
+       "sagesse": 215,
        "panoplies": [
         {
          "nom": "Panoplie de Frigostine",
@@ -4026,13 +3369,14 @@
         "bouclier": "Bouclier de Boufbowler Bontarien",
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
-        "dofus2": "Miraculé",
+        "dofus2": "Dofus Cawotte",
         "dofus3": "Bloqueur",
         "dofus4": "Nomade",
         "dofus5": "Remueur",
         "dofus6": "Obstructeur"
        },
-       "score": 12.7575
+       "score": 12.7106,
+       "note": "Le Dofus Cawotte remplace le Miraculé : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t140-air-9pa4pm.json": {
        "pa": 9,
@@ -4725,7 +4069,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t160-air-10pa5pm.json",
+     "recommande": "t160-air-10pa5pm-cawotte.json",
      "joueur": [],
      "grille": [
       {
@@ -4767,7 +4111,7 @@
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t160-air-10pa5pm.json",
+       "stuff": "t160-air-10pa5pm-cawotte.json",
        "cout": 0
       },
       {
@@ -4826,7 +4170,7 @@
       }
      ],
      "stuffs": {
-      "t160-air-10pa5pm.json": {
+      "t160-air-10pa5pm-cawotte.json": {
        "pa": 10,
        "pm": 5,
        "niveau": 166,
@@ -4846,22 +4190,22 @@
         40,
         15
        ],
-       "tacle": 152,
-       "fuite": 38,
+       "tacle": 140,
+       "fuite": 26,
        "frappe": {
-        "caracteristique": 680,
+        "caracteristique": 560,
         "puissance": 135,
         "dommagesElement": 52,
         "dommages": 10,
         "critiquePct": 24,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 291
+        "sortFictifMoyen": 261
        },
        "points": {
         "agi": 200,
         "vit": 525
        },
-       "sagesse": 230,
+       "sagesse": 290,
        "panoplies": [
         {
          "nom": "Panoplie Yéyé",
@@ -4881,12 +4225,13 @@
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
         "dofus2": "Bloqueur majeur",
-        "dofus3": "Cascadeur majeur",
+        "dofus3": "Dofus Cawotte",
         "dofus4": "Miraculé majeur",
         "dofus5": "Obstructeur majeur",
         "dofus6": "Remueur"
        },
-       "score": 13.0315
+       "score": 12.9565,
+       "note": "Le Dofus Cawotte remplace le Cascadeur majeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t160-air-9pa4pm.json": {
        "pa": 9,
@@ -7835,6 +7180,16 @@
     "Fertile"
    ]
   },
+  "Dofus Cawotte": {
+   "id": 972,
+   "niveau": 60,
+   "type": "Dofus",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/23006.png",
+   "effets": [
+    "+60 Sagesse"
+   ]
+  },
   "Anneau Ha": {
    "id": 7119,
    "niveau": 58,
@@ -7978,16 +7333,6 @@
    "panoplie": null,
    "img": "https://api.dofusdb.fr/img/items/23025.png",
    "effets": []
-  },
-  "Dofus Cawotte": {
-   "id": 972,
-   "niveau": 60,
-   "type": "Dofus",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/23006.png",
-   "effets": [
-    "+60 Sagesse"
-   ]
   },
   "Coiffe de Daïgoro": {
    "id": 12674,
@@ -8585,16 +7930,6 @@
     "+160 Vitalité"
    ]
   },
-  "Cascadeur": {
-   "id": 16244,
-   "niveau": 100,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151179.png",
-   "effets": [
-    "+60 Agilité"
-   ]
-  },
   "Obstructeur": {
    "id": 16183,
    "niveau": 100,
@@ -8637,6 +7972,16 @@
     "+10 Fuite"
    ]
   },
+  "Cascadeur": {
+   "id": 16244,
+   "niveau": 100,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151179.png",
+   "effets": [
+    "+60 Agilité"
+   ]
+  },
   "Nomade": {
    "id": 16335,
    "niveau": 100,
@@ -8675,6 +8020,44 @@
     "+2 Invocations",
     "+10% Résistance Terre",
     "+10% Résistance Eau"
+   ]
+  },
+  "Masque du Rat Noir": {
+   "id": 8442,
+   "niveau": 102,
+   "type": "Chapeau",
+   "panoplie": "Panoplie du Rat Noir",
+   "img": "https://api.dofusdb.fr/img/items/16158.png",
+   "effets": [
+    "+150 Vitalité",
+    "+50 Force",
+    "+50 Agilité",
+    "+15 Sagesse",
+    "+4% Critique",
+    "+7 Dommages Neutre",
+    "+7 Dommages Terre",
+    "+7 Dommages Air",
+    "+7% Résistance Eau"
+   ]
+  },
+  "Cape du Rat Noir": {
+   "id": 8443,
+   "niveau": 105,
+   "type": "Cape",
+   "panoplie": "Panoplie du Rat Noir",
+   "img": "https://api.dofusdb.fr/img/items/17123.png",
+   "effets": [
+    "+100 Vitalité",
+    "+50 Force",
+    "+50 Agilité",
+    "+15 Sagesse",
+    "+6 Dommages Neutre",
+    "+6 Dommages Terre",
+    "+6 Dommages Air",
+    "+10 Prospection",
+    "+4% Résistance Feu",
+    "+4% Résistance Eau",
+    "+5 Esquive PM"
    ]
   },
   "Casque Dragoeuf": {
@@ -9467,16 +8850,6 @@
     "-40 Fuite"
    ]
   },
-  "Cascadeur majeur": {
-   "id": 16245,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151180.png",
-   "effets": [
-    "+120 Agilité"
-   ]
-  },
   "Miraculé majeur": {
    "id": 16193,
    "niveau": 150,
@@ -9518,6 +8891,16 @@
     "+5 Tacle",
     "-4 Fuite",
     "+10 Résistances Critiques"
+   ]
+  },
+  "Cascadeur majeur": {
+   "id": 16245,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151180.png",
+   "effets": [
+    "+120 Agilité"
    ]
   },
   "Dofus Ocre": {
@@ -11254,6 +10637,15 @@
      "+5 Esquive PA",
      "+5 Tacle",
      "+1 PM",
+     "+1 PA"
+    ],
+    "7": [
+     "+50 Agilité",
+     "+50 Force",
+     "+8 Esquive PA",
+     "+8 Tacle",
+     "+1 PM",
+     "+15% Critique",
      "+1 PA"
     ]
    }

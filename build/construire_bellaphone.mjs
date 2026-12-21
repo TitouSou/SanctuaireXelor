@@ -90,66 +90,46 @@ function stuff(fichier, extra = {}) {
 
 // ---------- Bellaphone Ivoire (le joueur) ----------
 const T = join(RES, 'tranches');
+// 21/12/2026 (choix du joueur) : un seul stuff par tranche, toujours appelé « Recommandé · X PA / Y PM » (plus de « Choix du
+// joueur », plus de grille PA / PM). fichier : le stuff que le joueur a retenu pour la tranche (sinon le meilleur calculé à
+// l'objectif reco, avec la règle du Cawotte). Depuis le 19/12/2026, objectif 11 PA / 6 PM à partir de la tranche 100 (Gelano
+// exo PM quand les anneaux ne sont pas immanquables) ; les stuffs « …-affine.json » comptent parmi les calculés.
 const TRANCHES = [
-  { t: 40, nom: 50, voie: 'air', reco: [8, 4], statut: 'verifie',
-    note: 'Testé en jeu le 10/12/2026 (porté sans familier) : au corps à corps de trois monstres de son niveau en mode aventure, le joueur tient sans difficulté.' },
-  { t: 60, nom: 60, voie: 'air', reco: [9, 4], joueur: [{ f: 't60-air-9pa4pm-argente-cawotte.json', titre: 'Argenté + Cawotte',
-    note: 'Le joueur remplace le Dofus Cacao par le Dofus Argenté (il tacle déjà assez) et le Survivant mineur par le Dofus Cawotte (Sagesse : plus d’expérience).' }] },
-  { t: 80, nom: 80, voie: 'air', reco: [9, 4], joueur: [{ f: 't80-air-9pa4pm-dokoko-cawotte.json', titre: 'Dokoko + Cawotte',
-    note: 'Le joueur remplace le Dofus Cacao par le Dokoko (soin de 10 % des PV tous les 3 tours dès le tour 3) et le Survivant mineur par le Dofus Cawotte.' }] },
-  { t: 100, nom: 100, voie: 'air', reco: [10, 5], seuls: true, joueur: [{ f: 't100-air-11pa6pm-rat-noir-complet-cawotte-gelano.json', titre: 'Rat Noir complet + Cawotte + Gelano',
-    note: "Choix du joueur (17 et 19/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse augmente l'expérience gagnée. Le Gelano exo PM remplace le Bracelet Tmotiv : 11 PA / 6 PM au lieu de 10 / 5. Points : 100 en Agilité, le reste en Vitalité." }] },
-  { t: 120, nom: 120, voie: 'air', reco: [11, 6], joueur: [{ f: 't120-air-10pa5pm-pourpre.json', titre: 'Dofus Pourpre',
-    note: 'Le joueur met le Dofus Pourpre à la place du Cascadeur : son passif (+1 % de dégâts finaux par coup reçu, 10 % au plus) sert un tank. Le calcul ne compte que ses +80 Puissance.' }] },
-  { t: 140, nom: 140, voie: 'air', reco: [11, 6], joueur: [{ f: join('..', 'tank-140-air-1_0.25_0.5-parchemins-50.json'), titre: 'Premier stuff 140',
-    note: 'Le premier stuff calculé (02/12/2026), celui que le joueur garde pour cette tranche : parchemins 50 Vitalité et 50 Agilité, Bellaura comprise ; résistances négatives encore permises à l’époque.' }] },
+  { t: 40, nom: 50, voie: 'air', reco: [8, 4], statut: 'verifie', fichier: 't40-air-8pa4pm-argente-sans-familier.json',
+    note: 'Testé en jeu le 10/12/2026, sans familier : au corps à corps de trois monstres de son niveau en mode aventure, le joueur tient sans difficulté. Le Dofus Argenté remplace le Dofus Cacao (le stuff calculé, sans autre changement).' },
+  { t: 60, nom: 60, voie: 'air', reco: [9, 4], fichier: 't60-air-9pa4pm-argente-cawotte.json',
+    note: 'Le Dofus Argenté remplace le Dofus Cacao (le tacle suffit déjà) et le Dofus Cawotte le Survivant mineur (Sagesse : plus d’expérience).' },
+  { t: 80, nom: 80, voie: 'air', reco: [9, 4], fichier: 't80-air-9pa4pm-dokoko-cawotte.json',
+    note: 'Le Dokoko remplace le Dofus Cacao (soin de 10 % des PV tous les 3 tours dès le tour 3) et le Dofus Cawotte le Survivant mineur.' },
+  { t: 100, nom: 100, voie: 'air', reco: [11, 6], fichier: 't100-air-11pa6pm-rat-noir-complet-cawotte-gelano.json',
+    note: "Vérifié sur Dofusbook par le joueur (17 et 19/12/2026) : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur (Sagesse : plus d'expérience) et le Gelano exo PM le Bracelet Tmotiv (11 PA / 6 PM). Points : 100 en Agilité, le reste en Vitalité." },
+  { t: 120, nom: 120, voie: 'air', reco: [11, 6] },
+  { t: 140, nom: 140, voie: 'air', reco: [11, 6] },
   { t: 160, nom: 160, voie: 'air', reco: [11, 6] },
   { t: 180, nom: 180, voie: 'air', reco: [11, 6] },
   { t: 200, nom: 200, voie: 'feu', reco: [11, 6] },
 ];
-// 19/12/2026 (choix du joueur) : à partir de la tranche 100, objectif 11 PA / 6 PM (Gelano exo PM quand les anneaux ne sont pas
-// immanquables). Les stuffs « …-affine.json » (recherche repartie des meilleurs stuffs déjà trouvés) comptent dans l'échelle.
 const ivoire = [];
 for (const tr of TRANCHES) {
+  const base = { tranche: tr.nom, objetsMax: tr.t === 200 ? 200 : tr.t === 40 ? 50 : tr.t + 9, voie: tr.voie, statut: tr.statut || 'simule', note: null, joueur: [], grille: [] };
+  if (tr.fichier) {
+    ivoire.push({ ...base, recommande: tr.fichier, stuffs: { [tr.fichier]: stuff(join(T, tr.fichier), { note: tr.note }) } });
+    continue;
+  }
   const fichiers = readdirSync(T).filter((f) => new RegExp(`^t${tr.t}-${tr.voie}-\\d+pa\\dpm(-affine)?\\.json$`).test(f));
   const tous = fichiers.map((f) => ({ f, j: lireJ(join(T, f)) })).filter((x) => x.j.contraintesRespectees);
   // Meilleur stuff « au moins » pa / pm (même lecture que TRANCHES.md).
-  const meilleur = (pa, pm) => tous.filter((x) => x.j.pa >= pa && x.j.pm >= pm).sort((a, b) => b.j.score - a.j.score)[0];
-  const r = meilleur(...tr.reco);
+  const r = tous.filter((x) => x.j.pa >= tr.reco[0] && x.j.pm >= tr.reco[1]).sort((a, b) => b.j.score - a.j.score)[0];
   if (!r) { ko(`Tranche ${tr.nom} : pas de stuff à ${tr.reco.join(' / ')}`); continue; }
-  const stuffs = {};
-  const ajouter = (x) => { if (!stuffs[x.f]) stuffs[x.f] = stuff(join(T, x.f)); return x.f; };
-  // Règle du joueur (17/12/2026) : pour monter de niveau, le stuff recommandé porte toujours le Dofus Cawotte (+60 Sagesse,
-  // plus d'expérience), sauf s'il a déjà 250 Sagesse ou plus. La version avec Cawotte (fichier « …-cawotte.json », écrit par
-  // stuff_tank.mjs --evaluer --ajouter "Dofus Cawotte") remplace le stuff calculé, jusque dans la grille PA / PM.
+  // Règle du joueur (17/12/2026) : pour monter de niveau, le stuff porte le Dofus Cawotte (+60 Sagesse, plus d'expérience)
+  // s'il a moins de 250 Sagesse sans lui. Version « …-cawotte.json », écrite par stuff_tank.mjs --evaluer --ajouter "Dofus Cawotte".
   const fCaw = r.f.replace(/\.json$/, '-cawotte.json');
   const avecCaw = r.j.totaux.sag < 250 && !Object.values(r.j.objets).some((o) => /Cawotte/.test(o || '')) && existsSync(join(T, fCaw));
-  let recommande;
   if (avecCaw) {
     const a = r.j.objets, c = lireJ(join(T, fCaw)).objets, k = Object.keys(c).find((x) => c[x] !== a[x]);
-    stuffs[fCaw] = stuff(join(T, fCaw), { note: `Le Dofus Cawotte remplace le ${(a[k] || '').replace(/ \(niv\..*$/, '')} : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse.` });
-    recommande = fCaw;
-  } else recommande = ajouter(r);
-  const grille = [];
-  for (let pa = tr.t >= 100 ? 9 : 7; pa <= (tr.t >= 100 ? 12 : 10); pa++) for (let pm = 3; pm <= 6; pm++) {
-    const b = meilleur(pa, pm);
-    if (b) grille.push({ pa, pm, stuff: avecCaw && b.f === r.f ? fCaw : ajouter(b), cout: Math.exp(b.j.score - r.j.score) - 1 });
-  }
-  const joueur = (tr.joueur || []).map((v) => {
-    const cle = `joueur-${v.f}`;
-    stuffs[cle] = stuff(join(T, v.f), { note: v.note });
-    return { cle, titre: v.titre };
-  });
-  // seuls (17/12/2026) : le joueur ne garde que ses stuffs pour cette tranche ; le premier devient le « Recommandé », les autres
-  // s'affichent sous leur titre seul (« Recommandé + Cawotte »).
-  if (tr.seuls) {
-    const [tete, ...reste] = joueur, garde = { [tete.cle]: stuffs[tete.cle], ...Object.fromEntries(reste.map((v) => [v.cle, stuffs[v.cle]])) };
-    ivoire.push({ tranche: tr.nom, objetsMax: tr.t === 200 ? 200 : tr.t === 40 ? 50 : tr.t + 9, voie: tr.voie, statut: tr.statut || 'simule',
-      note: tr.note || null, recommande: tete.cle, joueur: reste.map((v) => ({ ...v, titreComplet: v.titre })), grille: [], stuffs: garde });
-    continue;
-  }
-  ivoire.push({ tranche: tr.nom, objetsMax: tr.t === 200 ? 200 : tr.t === 40 ? 50 : tr.t + 9, voie: tr.voie, statut: tr.statut || 'simule',
-    note: tr.note || null, recommande, joueur, grille, stuffs });
+    const note = `Le Dofus Cawotte remplace le ${(a[k] || '').replace(/ \(niv\..*$/, '')} : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse.`;
+    ivoire.push({ ...base, recommande: fCaw, stuffs: { [fCaw]: stuff(join(T, fCaw), { note }) } });
+  } else ivoire.push({ ...base, recommande: r.f, stuffs: { [r.f]: stuff(join(T, r.f)) } });
 }
 
 // ---------- Bellaphone Turquoise (un ami du joueur) ----------

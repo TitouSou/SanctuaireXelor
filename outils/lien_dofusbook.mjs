@@ -7,7 +7,10 @@
 //            coiffe, amulette, anneau 1, anneau 2, ceinture, cape, bottes, familier / monture, 6 Dofus / trophées ;
 //   bloc 3 : uint8 masque, puis les points de caractéristiques (10 bits chacun) ; bloc 4 : uint8 masque, puis un uint8 par
 //            parchemin ; ordre des deux : Vitalité, Force, Intelligence, Chance, Agilité, Sagesse ;
+//   bloc 5 (21/12/2026) : forgemagie par case : uint16 masque des cases, puis pour chaque case un uint8 nombre de lignes et,
+//            par ligne, uint8 caractéristique (VITALITE 0, … PA 8, PM 9 : numéros Dofusbook de RoxxSolver) + int16 valeur ajoutée ;
 //   bloc 7 : nom du stuff (uint8 longueur, UTF-8).
+// Classes (énumération de RoxxSolver, relevée le 21/12/2026) : Xélor 4, Bellaphone 19 (20 classes au total).
 // Pas de case pour la prysmaradite (niveau 200) : l'adresse ne la contient pas.
 // Usage :  node outils/lien_dofusbook.mjs <voie> <offensif|equilibre> [avec|sans|200] [nom]
 import { readFileSync } from 'node:fs';
@@ -15,14 +18,15 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const CASES = ['arme', 'bouclier', 'coiffe', 'amulette', 'anneau1', 'anneau2', 'ceinture', 'cape', 'bottes', 'familier',
+export const CASES = ['arme', 'bouclier', 'coiffe', 'amulette', 'anneau1', 'anneau2', 'ceinture', 'cape', 'bottes', 'familier',
   'dofus1', 'dofus2', 'dofus3', 'dofus4', 'dofus5', 'dofus6'];
-const XELOR = 4, FEMININ = 1;
+export const XELOR = 4, BELLAPHONE = 19, FEMININ = 1;
+export const FM = { VITALITE: 0, PA: 8, PM: 9 };
 
-export function codeDofusbook({ niveau, ids, points, parchemins, nom }) {
+export function codeDofusbook({ niveau, ids, points, parchemins, nom, classe = XELOR, sexe = FEMININ, forgemagie = [] }) {
   const octets = [1];
   const u8 = (v) => octets.push(v & 255), u16 = (v) => { u8(v >> 8); u8(v); };
-  u8(1); u16(((niveau - 1) * 20 + XELOR) * 2 + FEMININ);
+  u8(1); u16(((niveau - 1) * 20 + classe) * 2 + sexe);
   let masque = 0;
   ids.forEach((id, i) => { if (id > 0) masque |= 1 << i; });
   if (masque) { u8(2); u16(masque); ids.forEach((id) => { if (id > 0) u16(id); }); }
@@ -34,6 +38,13 @@ export function codeDofusbook({ niveau, ids, points, parchemins, nom }) {
   }
   const par = parchemins.map((v, i) => [v, i]).filter(([v]) => v > 0);
   if (par.length) { u8(4); u8(par.reduce((m, [, i]) => m | (1 << i), 0)); par.forEach(([v]) => u8(v)); }
+  // forgemagie : un tableau par case (même ordre que ids), chacun de { stat, valeur } (stat : FM.*).
+  let mfm = 0;
+  forgemagie.forEach((l, i) => { if (l && l.length) mfm |= 1 << i; });
+  if (mfm) {
+    u8(5); u16(mfm);
+    forgemagie.forEach((l) => { if (!l || !l.length) return; u8(l.length); for (const { stat, valeur } of l) { u8(stat); u16(valeur & 0xffff); } });
+  }
   if (nom) { const b = [...new TextEncoder().encode(nom)].slice(0, 255); u8(7); u8(b.length); b.forEach(u8); }
   return Buffer.from(octets).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }

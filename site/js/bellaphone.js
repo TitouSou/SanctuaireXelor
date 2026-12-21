@@ -88,6 +88,9 @@ function maj() {
     const e = Math.exp(st.score - reco.score) - 1;
     if (Number.isFinite(e) && P.id === 'ivoire' && !st.note?.includes('02/12')) notes.push(`<p class="muted" style="font-size:13.5px">Par rapport au stuff recommandé : ${pctSigne(e)} au score (en équivalent PV effectifs), ${st.pv - reco.pv >= 0 ? '+' : '−'}${nf(Math.abs(st.pv - reco.pv))} PV.</p>`);
   }
+  // Lien Dofusbook (21/12/2026) : le stuff s'ouvre en brouillon, Bellaphone au niveau du stuff, mêmes points et parchemins.
+  $('dofusbook').innerHTML = st.dofusbook ? `<a class="btn" href="${echap(st.dofusbook)}" target="_blank" rel="noopener" style="text-decoration:none">Ouvrir dans Dofusbook ↗</a>` : '';
+  if (st.dofusbook) notes.push(`<p class="muted" style="font-size:13.5px">Le bouton « Ouvrir dans Dofusbook » ouvre ce stuff en brouillon : Bellaphone niveau ${st.niveau}, jets max, mêmes points et parchemins${Object.values(st.objets).some((n) => /forgemag|exo/.test(n)) ? ', objets forgemagés compris' : ''}. Dofusbook ne compte pas la Bellaura.</p>`);
   $('note').innerHTML = notes.join(''); $('note').hidden = false;
 
   const moyRes = st.resPct.reduce((a, b) => a + b, 0) / 5;

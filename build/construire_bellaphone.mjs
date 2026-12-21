@@ -11,6 +11,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { codeDofusbook, CASES, BELLAPHONE, FM } from '../outils/lien_dofusbook.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RES = join(RACINE, 'outils', 'bellaphone', 'resultats');
@@ -144,6 +145,35 @@ const turquoise = [
   const joueur = tr.autres.map((a) => { stuffs[a.f] = stuff(join(P, a.f)); return { cle: a.f, titre: a.titre }; });
   return { tranche: tr.tranche, objetsMax: tr.objetsMax, voie: tr.voie, statut: tr.statut, note: tr.note, recommande: tr.recommande, joueur, grille: [], stuffs };
 });
+
+// ---------- Liens Dofusbook (21/12/2026, demande du joueur) ----------
+// Chaque stuff s'ouvre sur Dofusbook en brouillon (code RoxxSolver, outils/lien_dofusbook.mjs) : Bellaphone (classe 19), niveau
+// du stuff, jets max, mêmes points (dépensés) et parchemins. Les objets forgemagés du joueur et de son ami y sont avec leur
+// forgemagie (bloc 5 du code) : Gelano exo PM (+1 PM), Gelano forgemagé (+130 Vitalité), Broche Céleste (+150 Vitalité
+// sur le jet max de −20 : +130 au total).
+const FM_SPECIAUX = {
+  'Gelano (exo PM)': [{ stat: FM.PM, valeur: 1 }],
+  'Gelano (forgemagé)': [{ stat: FM.VITALITE, valeur: 130 }],
+  'La Broche Céleste (forgemagée)': [{ stat: FM.VITALITE, valeur: 150 }],
+};
+const coutPoints = (v) => { let c = 0; for (let i = 0; i < v; i++) c += i < 100 ? 1 : i < 200 ? 2 : i < 300 ? 3 : 4; return c; };
+function lienBella(st, { parchemins, nom }) {
+  const ids = CASES.map((c) => {
+    const n = st.objets[c];
+    if (!n) return 0;
+    if (!objets[n]?.id) { ko(`Lien Dofusbook : numéro inconnu pour ${n}`); return 0; }
+    return objets[n].id;
+  });
+  const p = st.points || {};
+  return `https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=${codeDofusbook({ niveau: st.niveau, ids, classe: BELLAPHONE,
+    points: [p.vit || 0, coutPoints(p.fo || 0), coutPoints(p.int || 0), coutPoints(p.cha || 0), coutPoints(p.agi || 0), 0],
+    parchemins, forgemagie: CASES.map((c) => FM_SPECIAUX[st.objets[c]] || []), nom })}`;
+}
+for (const t of ivoire) for (const st of Object.values(t.stuffs)) if (st) st.dofusbook = lienBella(st, { parchemins: [50, 50, 50, 50, 50, 50], nom: `Bellaphone Ivoire ${t.tranche}` });
+for (const t of turquoise) for (const [cle, st] of Object.entries(t.stuffs)) if (st) {
+  const titre = t.joueur.find((v) => v.cle === cle)?.titre;
+  st.dofusbook = lienBella(st, { parchemins: [0, 0, 0, 0, 0, 0], nom: `Bellaphone Turquoise ${t.tranche}${titre ? ` ${titre}` : ''}` });
+}
 
 const sortie = JSON.stringify({
   personnages: [

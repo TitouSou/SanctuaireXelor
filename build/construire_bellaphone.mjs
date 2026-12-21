@@ -97,19 +97,21 @@ const TRANCHES = [
     note: 'Le joueur remplace le Dofus Cacao par le Dofus Argenté (il tacle déjà assez) et le Survivant mineur par le Dofus Cawotte (Sagesse : plus d’expérience).' }] },
   { t: 80, nom: 80, voie: 'air', reco: [9, 4], joueur: [{ f: 't80-air-9pa4pm-dokoko-cawotte.json', titre: 'Dokoko + Cawotte',
     note: 'Le joueur remplace le Dofus Cacao par le Dokoko (soin de 10 % des PV tous les 3 tours dès le tour 3) et le Survivant mineur par le Dofus Cawotte.' }] },
-  { t: 100, nom: 100, voie: 'air', reco: [10, 5], seuls: true, joueur: [{ f: 't100-air-10pa5pm-rat-noir-complet-cawotte.json', titre: 'Rat Noir complet + Cawotte',
-    note: "Choix du joueur (17/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) pour une centaine de PV de moins ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse (+60) augmente l'expérience gagnée. Points : 100 en Agilité, le reste en Vitalité (440 au niveau 109)." }] },
-  { t: 120, nom: 120, voie: 'air', reco: [10, 5], joueur: [{ f: 't120-air-10pa5pm-pourpre.json', titre: 'Dofus Pourpre',
+  { t: 100, nom: 100, voie: 'air', reco: [10, 5], seuls: true, joueur: [{ f: 't100-air-11pa6pm-rat-noir-complet-cawotte-gelano.json', titre: 'Rat Noir complet + Cawotte + Gelano',
+    note: "Choix du joueur (17 et 19/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse augmente l'expérience gagnée. Le Gelano exo PM remplace le Bracelet Tmotiv : 11 PA / 6 PM au lieu de 10 / 5. Points : 100 en Agilité, le reste en Vitalité." }] },
+  { t: 120, nom: 120, voie: 'air', reco: [11, 6], joueur: [{ f: 't120-air-10pa5pm-pourpre.json', titre: 'Dofus Pourpre',
     note: 'Le joueur met le Dofus Pourpre à la place du Cascadeur : son passif (+1 % de dégâts finaux par coup reçu, 10 % au plus) sert un tank. Le calcul ne compte que ses +80 Puissance.' }] },
-  { t: 140, nom: 140, voie: 'air', reco: [10, 5], joueur: [{ f: join('..', 'tank-140-air-1_0.25_0.5-parchemins-50.json'), titre: 'Premier stuff 140',
+  { t: 140, nom: 140, voie: 'air', reco: [11, 6], joueur: [{ f: join('..', 'tank-140-air-1_0.25_0.5-parchemins-50.json'), titre: 'Premier stuff 140',
     note: 'Le premier stuff calculé (02/12/2026), celui que le joueur garde pour cette tranche : parchemins 50 Vitalité et 50 Agilité, Bellaura comprise ; résistances négatives encore permises à l’époque.' }] },
-  { t: 160, nom: 160, voie: 'air', reco: [10, 5] },
-  { t: 180, nom: 180, voie: 'air', reco: [10, 5] },
-  { t: 200, nom: 200, voie: 'feu', reco: [10, 6] },
+  { t: 160, nom: 160, voie: 'air', reco: [11, 6] },
+  { t: 180, nom: 180, voie: 'air', reco: [11, 6] },
+  { t: 200, nom: 200, voie: 'feu', reco: [11, 6] },
 ];
+// 19/12/2026 (choix du joueur) : à partir de la tranche 100, objectif 11 PA / 6 PM (Gelano exo PM quand les anneaux ne sont pas
+// immanquables). Les stuffs « …-affine.json » (recherche repartie des meilleurs stuffs déjà trouvés) comptent dans l'échelle.
 const ivoire = [];
 for (const tr of TRANCHES) {
-  const fichiers = readdirSync(T).filter((f) => new RegExp(`^t${tr.t}-${tr.voie}-\\d+pa\\dpm\\.json$`).test(f));
+  const fichiers = readdirSync(T).filter((f) => new RegExp(`^t${tr.t}-${tr.voie}-\\d+pa\\dpm(-affine)?\\.json$`).test(f));
   const tous = fichiers.map((f) => ({ f, j: lireJ(join(T, f)) })).filter((x) => x.j.contraintesRespectees);
   // Meilleur stuff « au moins » pa / pm (même lecture que TRANCHES.md).
   const meilleur = (pa, pm) => tous.filter((x) => x.j.pa >= pa && x.j.pm >= pm).sort((a, b) => b.j.score - a.j.score)[0];

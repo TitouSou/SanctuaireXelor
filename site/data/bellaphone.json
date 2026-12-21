@@ -2274,16 +2274,16 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "joueur-t100-air-10pa5pm-rat-noir-complet-cawotte.json",
+     "recommande": "joueur-t100-air-11pa6pm-rat-noir-complet-cawotte-gelano.json",
      "joueur": [],
      "grille": [],
      "stuffs": {
-      "joueur-t100-air-10pa5pm-rat-noir-complet-cawotte.json": {
-       "pa": 10,
-       "pm": 5,
+      "joueur-t100-air-11pa6pm-rat-noir-complet-cawotte-gelano.json": {
+       "pa": 11,
+       "pm": 6,
        "niveau": 108,
-       "pv": 2965,
-       "pvEffectifs": 3309,
+       "pv": 2845,
+       "pvEffectifs": 3175,
        "resPct": [
         0,
         11,
@@ -2302,12 +2302,12 @@
        "fuite": 50,
        "frappe": {
         "caracteristique": 600,
-        "puissance": 130,
-        "dommagesElement": 45,
+        "puissance": 100,
+        "dommagesElement": 39,
         "dommages": 0,
-        "critiquePct": 29,
+        "critiquePct": 25,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 254.6
+        "sortFictifMoyen": 239.6
        },
        "points": {
         "agi": 100,
@@ -2324,7 +2324,7 @@
         "coiffe": "Masque du Rat Noir",
         "amulette": "Collier du Rat Noir",
         "anneau1": "Gant du Rat Noir",
-        "anneau2": "Bracelet Tmotiv",
+        "anneau2": "Gelano (exo PM)",
         "ceinture": "Ceinture du Rat Noir",
         "bottes": "Bottes du Rat Noir",
         "cape": "Cape du Rat Noir",
@@ -2338,8 +2338,8 @@
         "dofus5": "Remueur",
         "dofus6": "Obstructeur"
        },
-       "score": 12.0753,
-       "note": "Choix du joueur (17/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) pour une centaine de PV de moins ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse (+60) augmente l'expérience gagnée. Points : 100 en Agilité, le reste en Vitalité (440 au niveau 109)."
+       "score": 12.0036,
+       "note": "Choix du joueur (17 et 19/12/2026), vérifié sur Dofusbook : les 7 objets du Rat Noir (Masque et Cape à la place de la Coiffe du Gaddie et de la Cape de Flèche Mauve), environ 10 % de frappe en plus (29 % de critique, 45 dommages Air) ; il perd surtout de la résistance Neutre, peu utile. Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, sa Sagesse augmente l'expérience gagnée. Le Gelano exo PM remplace le Bracelet Tmotiv : 11 PA / 6 PM au lieu de 10 / 5. Points : 100 en Agilité, le reste en Vitalité."
       }
      }
     },
@@ -2349,7 +2349,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t120-air-10pa5pm-cawotte.json",
+     "recommande": "t120-air-11pa6pm-affine-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-t120-air-10pa5pm-pourpre.json",
@@ -2361,106 +2361,106 @@
        "pa": 9,
        "pm": 3,
        "stuff": "t120-air-9pa4pm.json",
-       "cout": 0.09954889473870043
+       "cout": 0.21239773741939993
       },
       {
        "pa": 9,
        "pm": 4,
        "stuff": "t120-air-9pa4pm.json",
-       "cout": 0.09954889473870043
+       "cout": 0.21239773741939993
       },
       {
        "pa": 9,
        "pm": 5,
        "stuff": "t120-air-9pa5pm.json",
-       "cout": 0.058973454782894175
+       "cout": 0.16765796110512632
       },
       {
        "pa": 9,
        "pm": 6,
        "stuff": "t120-air-9pa6pm.json",
-       "cout": 0
+       "cout": 0.10263194590133917
       },
       {
        "pa": 10,
        "pm": 3,
        "stuff": "t120-air-10pa4pm.json",
-       "cout": 0.058973454782894175
+       "cout": 0.16765796110512632
       },
       {
        "pa": 10,
        "pm": 4,
        "stuff": "t120-air-10pa4pm.json",
-       "cout": 0.058973454782894175
+       "cout": 0.16765796110512632
       },
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t120-air-10pa5pm-cawotte.json",
-       "cout": 0
+       "stuff": "t120-air-10pa5pm.json",
+       "cout": 0.10263194590133917
       },
       {
        "pa": 10,
        "pm": 6,
        "stuff": "t120-air-10pa6pm.json",
-       "cout": -0.04342874756383375
+       "cout": 0.05474602146697127
       },
       {
        "pa": 11,
        "pm": 3,
        "stuff": "t120-air-11pa4pm.json",
-       "cout": -0.04342874756383375
+       "cout": 0.05474602146697127
       },
       {
        "pa": 11,
        "pm": 4,
        "stuff": "t120-air-11pa4pm.json",
-       "cout": -0.04342874756383375
+       "cout": 0.05474602146697127
       },
       {
        "pa": 11,
        "pm": 5,
        "stuff": "t120-air-11pa5pm.json",
-       "cout": -0.08652566609904755
+       "cout": 0.007225982320136826
       },
       {
        "pa": 11,
        "pm": 6,
-       "stuff": "t120-air-11pa6pm.json",
-       "cout": -0.09307906077167338
+       "stuff": "t120-air-11pa6pm-affine-cawotte.json",
+       "cout": 0
       },
       {
        "pa": 12,
        "pm": 3,
        "stuff": "t120-air-12pa5pm.json",
-       "cout": -0.12540993539666623
+       "cout": -0.03564905520044814
       },
       {
        "pa": 12,
        "pm": 4,
        "stuff": "t120-air-12pa5pm.json",
-       "cout": -0.12540993539666623
+       "cout": -0.03564905520044814
       },
       {
        "pa": 12,
        "pm": 5,
        "stuff": "t120-air-12pa5pm.json",
-       "cout": -0.12540993539666623
+       "cout": -0.03564905520044814
       },
       {
        "pa": 12,
        "pm": 6,
        "stuff": "t120-air-12pa6pm.json",
-       "cout": -0.1968389301246415
+       "cout": -0.11440894665113199
       }
      ],
      "stuffs": {
-      "t120-air-10pa5pm-cawotte.json": {
-       "pa": 10,
-       "pm": 5,
+      "t120-air-11pa6pm-affine-cawotte.json": {
+       "pa": 11,
+       "pm": 6,
        "niveau": 129,
-       "pv": 3090,
-       "pvEffectifs": 5355,
+       "pv": 2930,
+       "pvEffectifs": 5028,
        "resPct": [
         37,
         39,
@@ -2471,37 +2471,37 @@
        "resFixes": [
         15,
         15,
-        30,
+        15,
         15,
         15
        ],
-       "tacle": 106,
-       "fuite": 42,
+       "tacle": 102,
+       "fuite": 44,
        "frappe": {
-        "caracteristique": 625,
-        "puissance": 145,
-        "dommagesElement": 17,
+        "caracteristique": 585,
+        "puissance": 165,
+        "dommagesElement": 7,
         "dommages": 0,
         "critiquePct": 0,
         "dommagesCritiques": 9,
-        "sortFictifMoyen": 226.3
+        "sortFictifMoyen": 211.5
        },
        "points": {
         "agi": 200,
         "vit": 340
        },
-       "sagesse": 290,
+       "sagesse": 270,
        "panoplies": [
         {
          "nom": "Panoplie du Dragoeuf Cuirassé",
-         "n": 2
+         "n": 3
         }
        ],
        "objets": {
         "coiffe": "Casque Dragoeuf",
         "amulette": "Collier des Ecaflipuces",
-        "anneau1": "Gelano (exo PM)",
-        "anneau2": "Anneau Moutheur",
+        "anneau1": "Anneau du Dragoeuf",
+        "anneau2": "Gelano (exo PM)",
         "ceinture": "Ceinture Claire en Abrakleur",
         "bottes": "Sandales Titude",
         "cape": "Caracape Minotoris",
@@ -2510,13 +2510,13 @@
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
         "dofus2": "Bloqueur",
-        "dofus3": "Miraculé",
-        "dofus4": "Dofus Cawotte",
-        "dofus5": "Remueur",
+        "dofus3": "Nomade",
+        "dofus4": "Remueur",
+        "dofus5": "Dofus Cawotte",
         "dofus6": "Obstructeur"
        },
-       "score": 12.4637,
-       "note": "Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
+       "score": 12.3573,
+       "note": "Le Dofus Cawotte remplace le Miraculé : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t120-air-9pa4pm.json": {
        "pa": 9,
@@ -2766,6 +2766,68 @@
        },
        "score": 12.5654
       },
+      "t120-air-10pa5pm.json": {
+       "pa": 10,
+       "pm": 5,
+       "niveau": 129,
+       "pv": 3090,
+       "pvEffectifs": 5355,
+       "resPct": [
+        37,
+        39,
+        43,
+        23,
+        30
+       ],
+       "resFixes": [
+        15,
+        15,
+        30,
+        15,
+        15
+       ],
+       "tacle": 112,
+       "fuite": 48,
+       "frappe": {
+        "caracteristique": 685,
+        "puissance": 145,
+        "dommagesElement": 17,
+        "dommages": 0,
+        "critiquePct": 0,
+        "dommagesCritiques": 9,
+        "sortFictifMoyen": 240.6
+       },
+       "points": {
+        "agi": 200,
+        "vit": 340
+       },
+       "sagesse": 230,
+       "panoplies": [
+        {
+         "nom": "Panoplie du Dragoeuf Cuirassé",
+         "n": 2
+        }
+       ],
+       "objets": {
+        "coiffe": "Casque Dragoeuf",
+        "amulette": "Collier des Ecaflipuces",
+        "anneau1": "Gelano (exo PM)",
+        "anneau2": "Anneau Moutheur",
+        "ceinture": "Ceinture Claire en Abrakleur",
+        "bottes": "Sandales Titude",
+        "cape": "Caracape Minotoris",
+        "arme": "Épée du Dragoeuf",
+        "bouclier": "Lotus de Nenufor",
+        "familier": "Dragodinde Ébène et Ivoire",
+        "dofus1": "Dofus Émeraude",
+        "dofus2": "Bloqueur",
+        "dofus3": "Miraculé",
+        "dofus4": "Cascadeur",
+        "dofus5": "Remueur",
+        "dofus6": "Obstructeur"
+       },
+       "score": 12.5081
+      },
       "t120-air-10pa6pm.json": {
        "pa": 10,
        "pm": 6,
@@ -2951,68 +3013,6 @@
         "dofus6": "Remueur"
        },
        "score": 12.4176
-      },
-      "t120-air-11pa6pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 129,
-       "pv": 3090,
-       "pvEffectifs": 5302,
-       "resPct": [
-        37,
-        39,
-        43,
-        23,
-        30
-       ],
-       "resFixes": [
-        15,
-        15,
-        15,
-        15,
-        15
-       ],
-       "tacle": 102,
-       "fuite": 44,
-       "frappe": {
-        "caracteristique": 585,
-        "puissance": 165,
-        "dommagesElement": 7,
-        "dommages": 0,
-        "critiquePct": 0,
-        "dommagesCritiques": 9,
-        "sortFictifMoyen": 211.5
-       },
-       "points": {
-        "agi": 200,
-        "vit": 340
-       },
-       "sagesse": 210,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Dragoeuf Cuirassé",
-         "n": 3
-        }
-       ],
-       "objets": {
-        "coiffe": "Casque Dragoeuf",
-        "amulette": "Collier des Ecaflipuces",
-        "anneau1": "Anneau du Dragoeuf",
-        "anneau2": "Gelano (exo PM)",
-        "ceinture": "Ceinture Claire en Abrakleur",
-        "bottes": "Sandales Titude",
-        "cape": "Caracape Minotoris",
-        "arme": "Épée du Dragoeuf",
-        "bouclier": "Lotus de Nenufor",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Bloqueur",
-        "dofus3": "Nomade",
-        "dofus4": "Remueur",
-        "dofus5": "Miraculé",
-        "dofus6": "Obstructeur"
-       },
-       "score": 12.4104
       },
       "t120-air-12pa5pm.json": {
        "pa": 12,
@@ -3209,7 +3209,7 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t140-air-10pa5pm-cawotte.json",
+     "recommande": "t140-air-11pa6pm-affine-cawotte.json",
      "joueur": [
       {
        "cle": "joueur-..\\tank-140-air-1_0.25_0.5-parchemins-50.json",
@@ -3221,162 +3221,162 @@
        "pa": 9,
        "pm": 3,
        "stuff": "t140-air-9pa4pm.json",
-       "cout": 0.08545580982954792
+       "cout": 0.21409628295623184
       },
       {
        "pa": 9,
        "pm": 4,
        "stuff": "t140-air-9pa4pm.json",
-       "cout": 0.08545580982954792
+       "cout": 0.21409628295623184
       },
       {
        "pa": 9,
        "pm": 5,
        "stuff": "t140-air-9pa6pm.json",
-       "cout": 0.006219259782977549
+       "cout": 0.12546918269599816
       },
       {
        "pa": 9,
        "pm": 6,
        "stuff": "t140-air-9pa6pm.json",
-       "cout": 0.006219259782977549
+       "cout": 0.12546918269599816
       },
       {
        "pa": 10,
        "pm": 3,
        "stuff": "t140-air-10pa4pm.json",
-       "cout": 0.04623708640265001
+       "cout": 0.17022963642516564
       },
       {
        "pa": 10,
        "pm": 4,
        "stuff": "t140-air-10pa4pm.json",
-       "cout": 0.04623708640265001
+       "cout": 0.17022963642516564
       },
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t140-air-10pa5pm-cawotte.json",
-       "cout": 0
+       "stuff": "t140-air-10pa5pm.json",
+       "cout": 0.1185128606450454
       },
       {
        "pa": 10,
        "pm": 6,
        "stuff": "t140-air-10pa6pm.json",
-       "cout": -0.07475804250093587
+       "cout": 0.034895028671099615
       },
       {
        "pa": 11,
        "pm": 3,
        "stuff": "t140-air-11pa4pm.json",
-       "cout": -0.023030650999441238
+       "cout": 0.09275278131314257
       },
       {
        "pa": 11,
        "pm": 4,
        "stuff": "t140-air-11pa4pm.json",
-       "cout": -0.023030650999441238
+       "cout": 0.09275278131314257
       },
       {
        "pa": 11,
        "pm": 5,
        "stuff": "t140-air-11pa5pm.json",
-       "cout": -0.06825862738479294
+       "cout": 0.04216470806517636
       },
       {
        "pa": 11,
        "pm": 6,
-       "stuff": "t140-air-11pa6pm.json",
-       "cout": -0.1673151169147804
+       "stuff": "t140-air-11pa6pm-affine-cawotte.json",
+       "cout": 0
       },
       {
        "pa": 12,
        "pm": 3,
        "stuff": "t140-air-12pa4pm.json",
-       "cout": -0.10237240356956556
+       "cout": 0.004008010677341467
       },
       {
        "pa": 12,
        "pm": 4,
        "stuff": "t140-air-12pa4pm.json",
-       "cout": -0.10237240356956556
+       "cout": 0.004008010677341467
       },
       {
        "pa": 12,
        "pm": 5,
        "stuff": "t140-air-12pa5pm.json",
-       "cout": -0.1254973900303218
+       "cout": -0.02185758408125693
       },
       {
        "pa": 12,
        "pm": 6,
        "stuff": "t140-air-12pa6pm.json",
-       "cout": -0.19595496685711367
+       "cout": -0.10066528989190981
       }
      ],
      "stuffs": {
-      "t140-air-10pa5pm-cawotte.json": {
-       "pa": 10,
-       "pm": 5,
-       "niveau": 149,
-       "pv": 3330,
-       "pvEffectifs": 6240,
+      "t140-air-11pa6pm-affine-cawotte.json": {
+       "pa": 11,
+       "pm": 6,
+       "niveau": 146,
+       "pv": 3335,
+       "pvEffectifs": 5975,
        "resPct": [
-        46,
         36,
-        26,
-        40,
-        43
+        35,
+        34,
+        33,
+        40
        ],
        "resFixes": [
-        44,
+        32,
         22,
+        25,
         15,
-        30,
-        15
+        25
        ],
-       "tacle": 104,
-       "fuite": 67,
+       "tacle": 107,
+       "fuite": 56,
        "frappe": {
-        "caracteristique": 620,
-        "puissance": 185,
-        "dommagesElement": 37,
-        "dommages": 12,
-        "critiquePct": 26,
+        "caracteristique": 610,
+        "puissance": 140,
+        "dommagesElement": 7,
+        "dommages": 26,
+        "critiquePct": 7,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 276.3
+        "sortFictifMoyen": 239.3
        },
        "points": {
         "agi": 200,
-        "vit": 440
+        "vit": 425
        },
-       "sagesse": 215,
+       "sagesse": 160,
        "panoplies": [
         {
-         "nom": "Panoplie de Frigostine",
+         "nom": "Panoplie Cérémoniale",
          "n": 3
         }
        ],
        "objets": {
         "coiffe": "Casque Dragoeuf",
-        "amulette": "Amulette de Frigostine",
-        "anneau1": "Anneau Cérémonial du Seigneur des Rats",
-        "anneau2": "Anneau du Chêne Mou",
-        "ceinture": "Ceinture de Frigostine",
+        "amulette": "Collier Cérémonial du Seigneur des Rats",
+        "anneau1": "Gelano (exo PM)",
+        "anneau2": "Anneau Cérémonial du Seigneur des Rats",
+        "ceinture": "Ceinture Cérémoniale du Seigneur des Rats",
         "bottes": "Sandales Gorithme",
         "cape": "Caracape Minotoris",
-        "arme": "Baguette de Frigostine",
+        "arme": "Baguette Ourderie",
         "bouclier": "Bouclier de Boufbowler Bontarien",
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
-        "dofus2": "Dofus Cawotte",
-        "dofus3": "Bloqueur",
-        "dofus4": "Nomade",
-        "dofus5": "Remueur",
-        "dofus6": "Obstructeur"
+        "dofus2": "Miraculé",
+        "dofus3": "Dofus Cawotte",
+        "dofus4": "Remueur",
+        "dofus5": "Obstructeur",
+        "dofus6": "Bloqueur"
        },
-       "score": 12.7106,
-       "note": "Le Dofus Cawotte remplace le Miraculé : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
+       "score": 12.6024,
+       "note": "Le Dofus Cawotte remplace le Cascadeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t140-air-9pa4pm.json": {
        "pa": 9,
@@ -3564,6 +3564,68 @@
        },
        "score": 12.8027
       },
+      "t140-air-10pa5pm.json": {
+       "pa": 10,
+       "pm": 5,
+       "niveau": 149,
+       "pv": 3490,
+       "pvEffectifs": 6539,
+       "resPct": [
+        46,
+        36,
+        26,
+        40,
+        43
+       ],
+       "resFixes": [
+        44,
+        22,
+        15,
+        30,
+        15
+       ],
+       "tacle": 104,
+       "fuite": 67,
+       "frappe": {
+        "caracteristique": 620,
+        "puissance": 185,
+        "dommagesElement": 37,
+        "dommages": 12,
+        "critiquePct": 26,
+        "dommagesCritiques": 0,
+        "sortFictifMoyen": 276.3
+       },
+       "points": {
+        "agi": 200,
+        "vit": 440
+       },
+       "sagesse": 155,
+       "panoplies": [
+        {
+         "nom": "Panoplie de Frigostine",
+         "n": 3
+        }
+       ],
+       "objets": {
+        "coiffe": "Casque Dragoeuf",
+        "amulette": "Amulette de Frigostine",
+        "anneau1": "Anneau Cérémonial du Seigneur des Rats",
+        "anneau2": "Anneau du Chêne Mou",
+        "ceinture": "Ceinture de Frigostine",
+        "bottes": "Sandales Gorithme",
+        "cape": "Caracape Minotoris",
+        "arme": "Baguette de Frigostine",
+        "bouclier": "Bouclier de Boufbowler Bontarien",
+        "familier": "Dragodinde Ébène et Ivoire",
+        "dofus1": "Dofus Émeraude",
+        "dofus2": "Miraculé",
+        "dofus3": "Bloqueur",
+        "dofus4": "Nomade",
+        "dofus5": "Remueur",
+        "dofus6": "Obstructeur"
+       },
+       "score": 12.7575
+      },
       "t140-air-10pa6pm.json": {
        "pa": 10,
        "pm": 6,
@@ -3749,68 +3811,6 @@
         "dofus6": "Miraculé"
        },
        "score": 12.6868
-      },
-      "t140-air-11pa6pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 146,
-       "pv": 3135,
-       "pvEffectifs": 5617,
-       "resPct": [
-        36,
-        35,
-        34,
-        33,
-        40
-       ],
-       "resFixes": [
-        32,
-        22,
-        25,
-        15,
-        25
-       ],
-       "tacle": 111,
-       "fuite": 60,
-       "frappe": {
-        "caracteristique": 650,
-        "puissance": 150,
-        "dommagesElement": 7,
-        "dommages": 26,
-        "critiquePct": 7,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 251.4
-       },
-       "points": {
-        "agi": 200,
-        "vit": 425
-       },
-       "sagesse": 100,
-       "panoplies": [
-        {
-         "nom": "Panoplie Cérémoniale",
-         "n": 3
-        }
-       ],
-       "objets": {
-        "coiffe": "Casque Dragoeuf",
-        "amulette": "Collier Cérémonial du Seigneur des Rats",
-        "anneau1": "Gelano (exo PM)",
-        "anneau2": "Anneau Cérémonial du Seigneur des Rats",
-        "ceinture": "Ceinture Cérémoniale du Seigneur des Rats",
-        "bottes": "Sandales Gorithme",
-        "cape": "Caracape Minotoris",
-        "arme": "Baguette Ourderie",
-        "bouclier": "Bouclier de Boufbowler Bontarien",
-        "familier": "Volkorne Doré et Ébène",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Bloqueur",
-        "dofus3": "Miraculé",
-        "dofus4": "Obstructeur",
-        "dofus5": "Cascadeur",
-        "dofus6": "Dofus Pourpre"
-       },
-       "score": 12.5744
       },
       "t140-air-12pa4pm.json": {
        "pa": 12,
@@ -4069,143 +4069,143 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t160-air-10pa5pm-cawotte.json",
+     "recommande": "t160-air-11pa6pm-affine-cawotte.json",
      "joueur": [],
      "grille": [
       {
        "pa": 9,
        "pm": 3,
        "stuff": "t160-air-9pa4pm.json",
-       "cout": 0.09220654149382224
+       "cout": 0.19112709794672833
       },
       {
        "pa": 9,
        "pm": 4,
        "stuff": "t160-air-9pa4pm.json",
-       "cout": 0.09220654149382224
+       "cout": 0.19112709794672833
       },
       {
        "pa": 9,
        "pm": 5,
        "stuff": "t160-air-9pa4pm.json",
-       "cout": 0.09220654149382224
+       "cout": 0.19112709794672833
       },
       {
        "pa": 9,
        "pm": 6,
        "stuff": "t160-air-9pa6pm.json",
-       "cout": 0.019997320161417198
+       "cout": 0.11237792644568301
       },
       {
        "pa": 10,
        "pm": 3,
        "stuff": "t160-air-10pa4pm.json",
-       "cout": 0.01785757330963067
+       "cout": 0.1100443838774221
       },
       {
        "pa": 10,
        "pm": 4,
        "stuff": "t160-air-10pa4pm.json",
-       "cout": 0.01785757330963067
+       "cout": 0.1100443838774221
       },
       {
        "pa": 10,
        "pm": 5,
-       "stuff": "t160-air-10pa5pm-cawotte.json",
-       "cout": 0
+       "stuff": "t160-air-10pa5pm.json",
+       "cout": 0.0905694597998028
       },
       {
        "pa": 10,
        "pm": 6,
        "stuff": "t160-air-10pa6pm.json",
-       "cout": -0.022639785091870257
+       "cout": 0.0658792016021783
       },
       {
        "pa": 11,
        "pm": 3,
        "stuff": "t160-air-11pa4pm.json",
-       "cout": -0.02303065099943946
+       "cout": 0.06545293518050621
       },
       {
        "pa": 11,
        "pm": 4,
        "stuff": "t160-air-11pa4pm.json",
-       "cout": -0.02303065099943946
+       "cout": 0.06545293518050621
       },
       {
        "pa": 11,
        "pm": 5,
-       "stuff": "t160-air-11pa6pm.json",
-       "cout": -0.0830478599835619
+       "stuff": "t160-air-11pa6pm-affine-cawotte.json",
+       "cout": 0
       },
       {
        "pa": 11,
        "pm": 6,
-       "stuff": "t160-air-11pa6pm.json",
-       "cout": -0.0830478599835619
+       "stuff": "t160-air-11pa6pm-affine-cawotte.json",
+       "cout": 0
       },
       {
        "pa": 12,
        "pm": 3,
        "stuff": "t160-air-12pa4pm.json",
-       "cout": -0.11979460910604134
+       "cout": -0.04007488233990131
       },
       {
        "pa": 12,
        "pm": 4,
        "stuff": "t160-air-12pa4pm.json",
-       "cout": -0.11979460910604134
+       "cout": -0.04007488233990131
       },
       {
        "pa": 12,
        "pm": 5,
        "stuff": "t160-air-12pa5pm.json",
-       "cout": -0.14058211772707185
+       "cout": -0.06274510438732228
       },
       {
        "pa": 12,
        "pm": 6,
        "stuff": "t160-air-12pa6pm.json",
-       "cout": -0.1638104858323548
+       "cout": -0.08807725324393179
       }
      ],
      "stuffs": {
-      "t160-air-10pa5pm-cawotte.json": {
-       "pa": 10,
-       "pm": 5,
-       "niveau": 166,
-       "pv": 4165,
-       "pvEffectifs": 7622,
+      "t160-air-11pa6pm-affine-cawotte.json": {
+       "pa": 11,
+       "pm": 6,
+       "niveau": 169,
+       "pv": 3995,
+       "pvEffectifs": 6916,
        "resPct": [
-        32,
-        39,
+        26,
+        33,
         47,
         43,
-        29
+        23
        ],
        "resFixes": [
         15,
-        25,
+        35,
         15,
         40,
         15
        ],
-       "tacle": 140,
-       "fuite": 26,
+       "tacle": 125,
+       "fuite": 62,
        "frappe": {
-        "caracteristique": 560,
-        "puissance": 135,
-        "dommagesElement": 52,
-        "dommages": 10,
-        "critiquePct": 24,
+        "caracteristique": 605,
+        "puissance": 175,
+        "dommagesElement": 64,
+        "dommages": 0,
+        "critiquePct": 20,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 261
+        "sortFictifMoyen": 282.7
        },
        "points": {
         "agi": 200,
-        "vit": 525
+        "vit": 540
        },
-       "sagesse": 290,
+       "sagesse": 225,
        "panoplies": [
         {
          "nom": "Panoplie Yéyé",
@@ -4215,22 +4215,22 @@
        "objets": {
         "coiffe": "Casque Dragoeuf",
         "amulette": "Collier Yé",
-        "anneau1": "Anneau du Chêne Mou",
+        "anneau1": "Gelano (exo PM)",
         "anneau2": "Willkillsano",
         "ceinture": "Slip Hie",
-        "bottes": "Sandales Binosse",
+        "bottes": "Bottines Hertie",
         "cape": "Caracape Minotoris",
-        "arme": "Hache du Guerrier Zoth",
+        "arme": "Sabre de Ben le Ripate",
         "bouclier": "Bouclier de Boufbowler Brâkmarien",
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
-        "dofus2": "Bloqueur majeur",
-        "dofus3": "Dofus Cawotte",
-        "dofus4": "Miraculé majeur",
+        "dofus2": "Dofus Ocre",
+        "dofus3": "Miraculé majeur",
+        "dofus4": "Dofus Cawotte",
         "dofus5": "Obstructeur majeur",
         "dofus6": "Remueur"
        },
-       "score": 12.9565,
+       "score": 12.8718,
        "note": "Le Dofus Cawotte remplace le Cascadeur majeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t160-air-9pa4pm.json": {
@@ -4419,6 +4419,68 @@
        },
        "score": 13.0492
       },
+      "t160-air-10pa5pm.json": {
+       "pa": 10,
+       "pm": 5,
+       "niveau": 166,
+       "pv": 4165,
+       "pvEffectifs": 7622,
+       "resPct": [
+        32,
+        39,
+        47,
+        43,
+        29
+       ],
+       "resFixes": [
+        15,
+        25,
+        15,
+        40,
+        15
+       ],
+       "tacle": 152,
+       "fuite": 38,
+       "frappe": {
+        "caracteristique": 680,
+        "puissance": 135,
+        "dommagesElement": 52,
+        "dommages": 10,
+        "critiquePct": 24,
+        "dommagesCritiques": 0,
+        "sortFictifMoyen": 291
+       },
+       "points": {
+        "agi": 200,
+        "vit": 525
+       },
+       "sagesse": 230,
+       "panoplies": [
+        {
+         "nom": "Panoplie Yéyé",
+         "n": 2
+        }
+       ],
+       "objets": {
+        "coiffe": "Casque Dragoeuf",
+        "amulette": "Collier Yé",
+        "anneau1": "Anneau du Chêne Mou",
+        "anneau2": "Willkillsano",
+        "ceinture": "Slip Hie",
+        "bottes": "Sandales Binosse",
+        "cape": "Caracape Minotoris",
+        "arme": "Hache du Guerrier Zoth",
+        "bouclier": "Bouclier de Boufbowler Brâkmarien",
+        "familier": "Dragodinde Ébène et Ivoire",
+        "dofus1": "Dofus Émeraude",
+        "dofus2": "Bloqueur majeur",
+        "dofus3": "Cascadeur majeur",
+        "dofus4": "Miraculé majeur",
+        "dofus5": "Obstructeur majeur",
+        "dofus6": "Remueur"
+       },
+       "score": 13.0315
+      },
       "t160-air-10pa6pm.json": {
        "pa": 10,
        "pm": 6,
@@ -4542,68 +4604,6 @@
         "dofus6": "Cascadeur majeur"
        },
        "score": 13.0082
-      },
-      "t160-air-11pa6pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 169,
-       "pv": 3995,
-       "pvEffectifs": 6916,
-       "resPct": [
-        26,
-        33,
-        47,
-        43,
-        23
-       ],
-       "resFixes": [
-        15,
-        35,
-        15,
-        40,
-        15
-       ],
-       "tacle": 137,
-       "fuite": 74,
-       "frappe": {
-        "caracteristique": 725,
-        "puissance": 175,
-        "dommagesElement": 64,
-        "dommages": 0,
-        "critiquePct": 20,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 312.5
-       },
-       "points": {
-        "agi": 200,
-        "vit": 540
-       },
-       "sagesse": 165,
-       "panoplies": [
-        {
-         "nom": "Panoplie Yéyé",
-         "n": 2
-        }
-       ],
-       "objets": {
-        "coiffe": "Casque Dragoeuf",
-        "amulette": "Collier Yé",
-        "anneau1": "Willkillsano",
-        "anneau2": "Gelano (exo PM)",
-        "ceinture": "Slip Hie",
-        "bottes": "Bottines Hertie",
-        "cape": "Caracape Minotoris",
-        "arme": "Sabre de Ben le Ripate",
-        "bouclier": "Bouclier de Boufbowler Brâkmarien",
-        "familier": "Dragodinde Ébène et Ivoire",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Remueur",
-        "dofus3": "Cascadeur majeur",
-        "dofus4": "Obstructeur majeur",
-        "dofus5": "Dofus Ocre",
-        "dofus6": "Miraculé majeur"
-       },
-       "score": 12.9448
       },
       "t160-air-12pa4pm.json": {
        "pa": 12,
@@ -4799,143 +4799,143 @@
      "voie": "air",
      "statut": "simule",
      "note": null,
-     "recommande": "t180-air-10pa5pm.json",
+     "recommande": "t180-air-11pa6pm-affine-cawotte.json",
      "joueur": [],
      "grille": [
       {
        "pa": 9,
        "pm": 3,
        "stuff": "t180-air-9pa4pm.json",
-       "cout": 0.0483316544453094
+       "cout": 0.22091429475609958
       },
       {
        "pa": 9,
        "pm": 4,
        "stuff": "t180-air-9pa4pm.json",
-       "cout": 0.0483316544453094
+       "cout": 0.22091429475609958
       },
       {
        "pa": 9,
        "pm": 5,
        "stuff": "t180-air-9pa5pm.json",
-       "cout": 0.022039356157055767
+       "cout": 0.1902936007362237
       },
       {
        "pa": 9,
        "pm": 6,
        "stuff": "t180-air-9pa6pm.json",
-       "cout": -0.02195539343230124
+       "cout": 0.13905617177937124
       },
       {
        "pa": 10,
        "pm": 3,
        "stuff": "t180-air-10pa4pm.json",
-       "cout": 0.02193715733146684
+       "cout": 0.19017457732741994
       },
       {
        "pa": 10,
        "pm": 4,
        "stuff": "t180-air-10pa4pm.json",
-       "cout": 0.02193715733146684
+       "cout": 0.19017457732741994
       },
       {
        "pa": 10,
        "pm": 5,
        "stuff": "t180-air-10pa5pm.json",
-       "cout": 0
+       "cout": 0.1646259936719232
       },
       {
        "pa": 10,
        "pm": 6,
        "stuff": "t180-air-10pa6pm.json",
-       "cout": -0.0625576346618526
+       "cout": 0.09176974624209788
       },
       {
        "pa": 11,
        "pm": 3,
        "stuff": "t180-air-11pa4pm.json",
-       "cout": -0.01173065303274623
+       "cout": 0.1509641702272404
       },
       {
        "pa": 11,
        "pm": 4,
        "stuff": "t180-air-11pa4pm.json",
-       "cout": -0.01173065303274623
+       "cout": 0.1509641702272404
       },
       {
        "pa": 11,
        "pm": 5,
        "stuff": "t180-air-11pa5pm.json",
-       "cout": -0.036131110149070333
+       "cout": 0.12254676361209249
       },
       {
        "pa": 11,
        "pm": 6,
-       "stuff": "t180-air-11pa6pm.json",
-       "cout": -0.15911468859242328
+       "stuff": "t180-air-11pa6pm-affine-cawotte.json",
+       "cout": 0
       },
       {
        "pa": 12,
        "pm": 3,
        "stuff": "t180-air-12pa4pm.json",
-       "cout": -0.09099074196542145
+       "cout": 0.05865581039549861
       },
       {
        "pa": 12,
        "pm": 4,
        "stuff": "t180-air-12pa4pm.json",
-       "cout": -0.09099074196542145
+       "cout": 0.05865581039549861
       },
       {
        "pa": 12,
        "pm": 5,
        "stuff": "t180-air-12pa5pm.json",
-       "cout": -0.13868931706877818
+       "cout": 0.003104809969016964
       },
       {
        "pa": 12,
        "pm": 6,
        "stuff": "t180-air-12pa6pm.json",
-       "cout": -0.21297872665804163
+       "cout": -0.08341456749317944
       }
      ],
      "stuffs": {
-      "t180-air-10pa5pm.json": {
-       "pa": 10,
-       "pm": 5,
+      "t180-air-11pa6pm-affine-cawotte.json": {
+       "pa": 11,
+       "pm": 6,
        "niveau": 187,
-       "pv": 4695,
-       "pvEffectifs": 9210,
+       "pv": 4495,
+       "pvEffectifs": 8233,
        "resPct": [
         49,
         52,
-        45,
+        37,
         44,
-        41
+        34
        ],
        "resFixes": [
         0,
         0,
-        24,
+        0,
         0,
         0
        ],
-       "tacle": 179,
-       "fuite": 18,
+       "tacle": 162,
+       "fuite": 8,
        "frappe": {
-        "caracteristique": 780,
+        "caracteristique": 680,
         "puissance": 100,
-        "dommagesElement": 65,
+        "dommagesElement": 59,
         "dommages": 8,
-        "critiquePct": 27,
+        "critiquePct": 18,
         "dommagesCritiques": 0,
-        "sortFictifMoyen": 319.6
+        "sortFictifMoyen": 284.9
        },
        "points": {
         "agi": 200,
         "vit": 630
        },
-       "sagesse": 270,
+       "sagesse": 305,
        "panoplies": [
         {
          "nom": "Panoplie du Shushu Debruk'Sayl",
@@ -4943,13 +4943,13 @@
         },
         {
          "nom": "Panoplie de XLII",
-         "n": 3
+         "n": 2
         }
        ],
        "objets": {
         "coiffe": "Casque Dragoeuf",
         "amulette": "Collier Debruk'Sayl",
-        "anneau1": "Anneau de XLII",
+        "anneau1": "Gelano (exo PM)",
         "anneau2": "Anneau Debruk'Sayl",
         "ceinture": "Ceinture de XLII",
         "bottes": "Bottes de XLII",
@@ -4958,13 +4958,14 @@
         "bouclier": "Roncier",
         "familier": "Dragodinde Ébène et Ivoire",
         "dofus1": "Dofus Émeraude",
-        "dofus2": "Dofus Argenté Scintillant",
-        "dofus3": "Acrobate majeur",
-        "dofus4": "Cuirassé Eau majeur",
+        "dofus2": "Dofus Ocre",
+        "dofus3": "Dofus Argenté Scintillant",
+        "dofus4": "Dofus Cawotte",
         "dofus5": "Dofus Ivoire",
         "dofus6": "Bloqueur majeur"
        },
-       "score": 13.3084
+       "score": 13.1138,
+       "note": "Le Dofus Cawotte remplace le Cuirassé Neutre majeur : pour monter de niveau, le joueur recommande toujours le Cawotte (+60 Sagesse, plus d'expérience) quand le stuff a moins de 250 Sagesse."
       },
       "t180-air-9pa4pm.json": {
        "pa": 9,
@@ -5246,6 +5247,72 @@
        },
        "score": 13.3301
       },
+      "t180-air-10pa5pm.json": {
+       "pa": 10,
+       "pm": 5,
+       "niveau": 187,
+       "pv": 4695,
+       "pvEffectifs": 9210,
+       "resPct": [
+        49,
+        52,
+        45,
+        44,
+        41
+       ],
+       "resFixes": [
+        0,
+        0,
+        24,
+        0,
+        0
+       ],
+       "tacle": 179,
+       "fuite": 18,
+       "frappe": {
+        "caracteristique": 780,
+        "puissance": 100,
+        "dommagesElement": 65,
+        "dommages": 8,
+        "critiquePct": 27,
+        "dommagesCritiques": 0,
+        "sortFictifMoyen": 319.6
+       },
+       "points": {
+        "agi": 200,
+        "vit": 630
+       },
+       "sagesse": 270,
+       "panoplies": [
+        {
+         "nom": "Panoplie du Shushu Debruk'Sayl",
+         "n": 3
+        },
+        {
+         "nom": "Panoplie de XLII",
+         "n": 3
+        }
+       ],
+       "objets": {
+        "coiffe": "Casque Dragoeuf",
+        "amulette": "Collier Debruk'Sayl",
+        "anneau1": "Anneau de XLII",
+        "anneau2": "Anneau Debruk'Sayl",
+        "ceinture": "Ceinture de XLII",
+        "bottes": "Bottes de XLII",
+        "cape": "Cape Debruk'Sayl",
+        "arme": "Karnak",
+        "bouclier": "Roncier",
+        "familier": "Dragodinde Ébène et Ivoire",
+        "dofus1": "Dofus Émeraude",
+        "dofus2": "Dofus Argenté Scintillant",
+        "dofus3": "Acrobate majeur",
+        "dofus4": "Cuirassé Eau majeur",
+        "dofus5": "Dofus Ivoire",
+        "dofus6": "Bloqueur majeur"
+       },
+       "score": 13.3084
+      },
       "t180-air-10pa6pm.json": {
        "pa": 10,
        "pm": 6,
@@ -5447,76 +5514,6 @@
         "dofus6": "Dofus Ivoire"
        },
        "score": 13.2716
-      },
-      "t180-air-11pa6pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 187,
-       "pv": 4345,
-       "pvEffectifs": 7585,
-       "resPct": [
-        40,
-        43,
-        28,
-        36,
-        33
-       ],
-       "resFixes": [
-        8,
-        8,
-        8,
-        32,
-        32
-       ],
-       "tacle": 206,
-       "fuite": 5,
-       "frappe": {
-        "caracteristique": 650,
-        "puissance": 30,
-        "dommagesElement": 115,
-        "dommages": 0,
-        "critiquePct": 25,
-        "dommagesCritiques": 0,
-        "sortFictifMoyen": 310.6
-       },
-       "points": {
-        "agi": 200,
-        "vit": 630
-       },
-       "sagesse": 315,
-       "panoplies": [
-        {
-         "nom": "Panoplie du Tynril",
-         "n": 2
-        },
-        {
-         "nom": "Panoplie du Shushu Debruk'Sayl",
-         "n": 3
-        },
-        {
-         "nom": "Panoplie de XLII",
-         "n": 3
-        }
-       ],
-       "objets": {
-        "coiffe": "Coiffe du Tynril",
-        "amulette": "Collier Debruk'Sayl",
-        "anneau1": "Anneau de XLII",
-        "anneau2": "Anneau Debruk'Sayl",
-        "ceinture": "Ceinture de XLII",
-        "bottes": "Bottes de XLII",
-        "cape": "Cape Debruk'Sayl",
-        "arme": "Rhizome du Tynril",
-        "bouclier": "Roncier",
-        "familier": "Muldo Aigue-marine et Roux",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Cuirassé Air majeur",
-        "dofus3": "Cuirassé Neutre majeur",
-        "dofus4": "Dofus Ivoire",
-        "dofus5": "Dofus Argenté Scintillant",
-        "dofus6": "Bloqueur majeur"
-       },
-       "score": 13.1351
       },
       "t180-air-12pa4pm.json": {
        "pa": 12,
@@ -5728,141 +5725,141 @@
      "voie": "feu",
      "statut": "simule",
      "note": null,
-     "recommande": "t200-feu-10pa5pm.json",
+     "recommande": "t200-feu-11pa5pm.json",
      "joueur": [],
      "grille": [
       {
        "pa": 9,
        "pm": 3,
        "stuff": "t200-feu-9pa4pm.json",
-       "cout": 0.027265071119880302
+       "cout": 0.10826973296254061
       },
       {
        "pa": 9,
        "pm": 4,
        "stuff": "t200-feu-9pa4pm.json",
-       "cout": 0.027265071119880302
+       "cout": 0.10826973296254061
       },
       {
        "pa": 9,
        "pm": 5,
        "stuff": "t200-feu-9pa4pm.json",
-       "cout": 0.027265071119880302
+       "cout": 0.10826973296254061
       },
       {
        "pa": 9,
        "pm": 6,
        "stuff": "t200-feu-9pa4pm.json",
-       "cout": 0.027265071119880302
+       "cout": 0.10826973296254061
       },
       {
        "pa": 10,
        "pm": 3,
        "stuff": "t200-feu-10pa4pm.json",
-       "cout": 0
+       "cout": 0.07885468329450007
       },
       {
        "pa": 10,
        "pm": 4,
        "stuff": "t200-feu-10pa4pm.json",
-       "cout": 0
+       "cout": 0.07885468329450007
       },
       {
        "pa": 10,
        "pm": 5,
        "stuff": "t200-feu-10pa4pm.json",
-       "cout": 0
+       "cout": 0.07885468329450007
       },
       {
        "pa": 10,
        "pm": 6,
        "stuff": "t200-feu-10pa5pm.json",
+       "cout": 0.07885468329450007
+      },
+      {
+       "pa": 11,
+       "pm": 3,
+       "stuff": "t200-feu-11pa4pm.json",
+       "cout": 0.028807124977818566
+      },
+      {
+       "pa": 11,
+       "pm": 4,
+       "stuff": "t200-feu-11pa4pm.json",
+       "cout": 0.028807124977818566
+      },
+      {
+       "pa": 11,
+       "pm": 5,
+       "stuff": "t200-feu-11pa5pm.json",
        "cout": 0
       },
       {
        "pa": 11,
-       "pm": 3,
-       "stuff": "t200-feu-11pa4pm.json",
-       "cout": -0.04638952686737319
-      },
-      {
-       "pa": 11,
-       "pm": 4,
-       "stuff": "t200-feu-11pa4pm.json",
-       "cout": -0.04638952686737319
-      },
-      {
-       "pa": 11,
-       "pm": 5,
-       "stuff": "t200-feu-11pa5pm.json",
-       "cout": -0.07309110718572542
-      },
-      {
-       "pa": 11,
        "pm": 6,
        "stuff": "t200-feu-11pa5pm.json",
-       "cout": -0.07309110718572542
+       "cout": 0
       },
       {
        "pa": 12,
        "pm": 3,
        "stuff": "t200-feu-12pa4pm.json",
-       "cout": -0.13428541217380596
+       "cout": -0.06601976252734287
       },
       {
        "pa": 12,
        "pm": 4,
        "stuff": "t200-feu-12pa4pm.json",
-       "cout": -0.13428541217380596
+       "cout": -0.06601976252734287
       },
       {
        "pa": 12,
        "pm": 5,
        "stuff": "t200-feu-12pa6pm.json",
-       "cout": -0.15650389949476362
+       "cout": -0.08999028162927736
       },
       {
        "pa": 12,
        "pm": 6,
        "stuff": "t200-feu-12pa6pm.json",
-       "cout": -0.15650389949476362
+       "cout": -0.08999028162927736
       }
      ],
      "stuffs": {
-      "t200-feu-10pa5pm.json": {
-       "pa": 10,
+      "t200-feu-11pa5pm.json": {
+       "pa": 11,
        "pm": 6,
        "niveau": 200,
-       "pv": 6375,
-       "pvEffectifs": 12316,
+       "pv": 6545,
+       "pvEffectifs": 11772,
        "resPct": [
-        45,
-        45,
-        40,
-        49,
-        42
+        46,
+        38,
+        41,
+        42,
+        35
        ],
        "resFixes": [
         0,
         0,
-        24,
+        0,
         0,
         0
        ],
        "tacle": 213,
        "fuite": -47,
        "frappe": {
-        "caracteristique": 745,
-        "puissance": 330,
+        "caracteristique": 760,
+        "puissance": 220,
         "dommagesElement": 55,
         "dommages": 35,
         "critiquePct": 18,
         "dommagesCritiques": 50,
-        "sortFictifMoyen": 406.8
+        "sortFictifMoyen": 382.6
        },
        "points": {
-        "int": 185,
-        "vit": 725,
+        "int": 200,
+        "vit": 695,
         "agi": 0
        },
        "sagesse": 400,
@@ -5883,22 +5880,22 @@
        "objets": {
         "coiffe": "Heaume de Guerre",
         "amulette": "Collier Rophante",
-        "anneau1": "Ceste de Guerre",
-        "anneau2": "Anneau Toriété",
+        "anneau1": "Anneau Toriété",
+        "anneau2": "Ceste de Guerre",
         "ceinture": "Ceinture des Chocomanciens",
         "bottes": "Solerets de Guerre",
         "cape": "Bravoure de Rykke Errel",
         "arme": "Hachebarde de Guerre",
         "bouclier": "Bouclier des Chocomanciens",
-        "familier": "Dragodinde en armure",
+        "familier": "Volkorne Jade et Doré",
         "dofus1": "Dofus Émeraude",
-        "dofus2": "Dofus Ocre",
-        "dofus3": "Cuirassé Eau majeur",
-        "dofus4": "Dofus Argenté Scintillant",
+        "dofus2": "Bloqueur majeur",
+        "dofus3": "Dofus Argenté Scintillant",
+        "dofus4": "Dofus Ocre",
         "dofus5": "Dofus Ivoire",
-        "dofus6": "Bloqueur majeur"
+        "dofus6": "Carapace Eau majeure"
        },
-       "score": 13.7631
+       "score": 13.6872
       },
       "t200-feu-9pa4pm.json": {
        "pa": 9,
@@ -6042,6 +6039,77 @@
        },
        "score": 13.7631
       },
+      "t200-feu-10pa5pm.json": {
+       "pa": 10,
+       "pm": 6,
+       "niveau": 200,
+       "pv": 6375,
+       "pvEffectifs": 12316,
+       "resPct": [
+        45,
+        45,
+        40,
+        49,
+        42
+       ],
+       "resFixes": [
+        0,
+        0,
+        24,
+        0,
+        0
+       ],
+       "tacle": 213,
+       "fuite": -47,
+       "frappe": {
+        "caracteristique": 745,
+        "puissance": 330,
+        "dommagesElement": 55,
+        "dommages": 35,
+        "critiquePct": 18,
+        "dommagesCritiques": 50,
+        "sortFictifMoyen": 406.8
+       },
+       "points": {
+        "int": 185,
+        "vit": 725,
+        "agi": 0
+       },
+       "sagesse": 400,
+       "panoplies": [
+        {
+         "nom": "Panoplie de Guerre",
+         "n": 3
+        },
+        {
+         "nom": "Panoplie Noyée",
+         "n": 2
+        },
+        {
+         "nom": "Panoplie des Chocomanciens",
+         "n": 2
+        }
+       ],
+       "objets": {
+        "coiffe": "Heaume de Guerre",
+        "amulette": "Collier Rophante",
+        "anneau1": "Ceste de Guerre",
+        "anneau2": "Anneau Toriété",
+        "ceinture": "Ceinture des Chocomanciens",
+        "bottes": "Solerets de Guerre",
+        "cape": "Bravoure de Rykke Errel",
+        "arme": "Hachebarde de Guerre",
+        "bouclier": "Bouclier des Chocomanciens",
+        "familier": "Dragodinde en armure",
+        "dofus1": "Dofus Émeraude",
+        "dofus2": "Dofus Ocre",
+        "dofus3": "Cuirassé Eau majeur",
+        "dofus4": "Dofus Argenté Scintillant",
+        "dofus5": "Dofus Ivoire",
+        "dofus6": "Bloqueur majeur"
+       },
+       "score": 13.7631
+      },
       "t200-feu-11pa4pm.json": {
        "pa": 11,
        "pm": 4,
@@ -6112,77 +6180,6 @@
         "dofus6": "Bloqueur majeur"
        },
        "score": 13.7156
-      },
-      "t200-feu-11pa5pm.json": {
-       "pa": 11,
-       "pm": 6,
-       "niveau": 200,
-       "pv": 6545,
-       "pvEffectifs": 11772,
-       "resPct": [
-        46,
-        38,
-        41,
-        42,
-        35
-       ],
-       "resFixes": [
-        0,
-        0,
-        0,
-        0,
-        0
-       ],
-       "tacle": 213,
-       "fuite": -47,
-       "frappe": {
-        "caracteristique": 760,
-        "puissance": 220,
-        "dommagesElement": 55,
-        "dommages": 35,
-        "critiquePct": 18,
-        "dommagesCritiques": 50,
-        "sortFictifMoyen": 382.6
-       },
-       "points": {
-        "int": 200,
-        "vit": 695,
-        "agi": 0
-       },
-       "sagesse": 400,
-       "panoplies": [
-        {
-         "nom": "Panoplie de Guerre",
-         "n": 3
-        },
-        {
-         "nom": "Panoplie Noyée",
-         "n": 2
-        },
-        {
-         "nom": "Panoplie des Chocomanciens",
-         "n": 2
-        }
-       ],
-       "objets": {
-        "coiffe": "Heaume de Guerre",
-        "amulette": "Collier Rophante",
-        "anneau1": "Anneau Toriété",
-        "anneau2": "Ceste de Guerre",
-        "ceinture": "Ceinture des Chocomanciens",
-        "bottes": "Solerets de Guerre",
-        "cape": "Bravoure de Rykke Errel",
-        "arme": "Hachebarde de Guerre",
-        "bouclier": "Bouclier des Chocomanciens",
-        "familier": "Volkorne Jade et Doré",
-        "dofus1": "Dofus Émeraude",
-        "dofus2": "Bloqueur majeur",
-        "dofus3": "Dofus Argenté Scintillant",
-        "dofus4": "Dofus Ocre",
-        "dofus5": "Dofus Ivoire",
-        "dofus6": "Carapace Eau majeure"
-       },
-       "score": 13.6872
       },
       "t200-feu-12pa4pm.json": {
        "pa": 12,
@@ -8093,21 +8090,20 @@
     "+4 Tacle"
    ]
   },
-  "Anneau Moutheur": {
-   "id": 12085,
+  "Anneau du Dragoeuf": {
+   "id": 8289,
    "niveau": 127,
    "type": "Anneau",
-   "panoplie": "Panoplie Moutheuze",
-   "img": "https://api.dofusdb.fr/img/items/9219.png",
+   "panoplie": "Panoplie du Dragoeuf Cuirassé",
+   "img": "https://api.dofusdb.fr/img/items/9114.png",
    "effets": [
     "+150 Vitalité",
-    "+40 Agilité",
-    "+20 Sagesse",
-    "+10 Dommages Air",
-    "+20 Prospection",
-    "+15 Résistances Eau",
-    "+5 Retrait PA",
-    "+10 Résistances Critiques"
+    "+20 Puissance",
+    "+1 Portée",
+    "+10 Soins",
+    "+250 Initiative",
+    "+6 Fuite",
+    "+7 Esquive PA"
    ]
   },
   "Ceinture Claire en Abrakleur": {
@@ -8205,20 +8201,21 @@
     "+7% Résistance Eau"
    ]
   },
-  "Anneau du Dragoeuf": {
-   "id": 8289,
+  "Anneau Moutheur": {
+   "id": 12085,
    "niveau": 127,
    "type": "Anneau",
-   "panoplie": "Panoplie du Dragoeuf Cuirassé",
-   "img": "https://api.dofusdb.fr/img/items/9114.png",
+   "panoplie": "Panoplie Moutheuze",
+   "img": "https://api.dofusdb.fr/img/items/9219.png",
    "effets": [
     "+150 Vitalité",
-    "+20 Puissance",
-    "+1 Portée",
-    "+10 Soins",
-    "+250 Initiative",
-    "+6 Fuite",
-    "+7 Esquive PA"
+    "+40 Agilité",
+    "+20 Sagesse",
+    "+10 Dommages Air",
+    "+20 Prospection",
+    "+15 Résistances Eau",
+    "+5 Retrait PA",
+    "+10 Résistances Critiques"
    ]
   },
   "Dofus Pourpre": {
@@ -8437,26 +8434,22 @@
     "Fertile"
    ]
   },
-  "Amulette de Frigostine": {
-   "id": 12089,
-   "niveau": 147,
+  "Collier Cérémonial du Seigneur des Rats": {
+   "id": 8459,
+   "niveau": 134,
    "type": "Amulette",
-   "panoplie": "Panoplie de Frigostine",
-   "img": "https://api.dofusdb.fr/img/items/1192.png",
+   "panoplie": "Panoplie Cérémoniale",
+   "img": "https://api.dofusdb.fr/img/items/1117.png",
    "effets": [
-    "+200 Vitalité",
+    "+150 Vitalité",
+    "+30 Intelligence",
     "+40 Agilité",
-    "+30 Sagesse",
-    "+25 Puissance",
-    "+3% Critique",
+    "+25 Sagesse",
     "+1 PA",
-    "+15 Dommages Feu",
-    "+15 Dommages Eau",
-    "+10 Dommages Air",
-    "+20 Prospection",
-    "+7% Résistance Neutre",
-    "+12 Résistances Terre",
-    "+5 Fuite"
+    "+10 Dommages",
+    "+15 Prospection",
+    "+400 Initiative",
+    "+10% Résistance Neutre"
    ]
   },
   "Anneau Cérémonial du Seigneur des Rats": {
@@ -8477,43 +8470,25 @@
     "+7 Résistances Feu"
    ]
   },
-  "Anneau du Chêne Mou": {
-   "id": 8470,
-   "niveau": 139,
-   "type": "Anneau",
-   "panoplie": "Panoplie du Chêne Mou",
-   "img": "https://api.dofusdb.fr/img/items/9124.png",
-   "effets": [
-    "+150 Vitalité",
-    "+30 Force",
-    "+30 Intelligence",
-    "+25 Sagesse",
-    "+2% Critique",
-    "+6 Dommages",
-    "+10 Prospection",
-    "+6% Résistance Neutre",
-    "+6% Résistance Terre",
-    "+6% Résistance Feu"
-   ]
-  },
-  "Ceinture de Frigostine": {
-   "id": 12091,
-   "niveau": 140,
+  "Ceinture Cérémoniale du Seigneur des Rats": {
+   "id": 8461,
+   "niveau": 133,
    "type": "Ceinture",
-   "panoplie": "Panoplie de Frigostine",
-   "img": "https://api.dofusdb.fr/img/items/10202.png",
+   "panoplie": "Panoplie Cérémoniale",
+   "img": "https://api.dofusdb.fr/img/items/10111.png",
    "effets": [
-    "+225 Vitalité",
-    "+60 Agilité",
+    "+200 Vitalité",
+    "+30 Intelligence",
+    "+50 Agilité",
     "+25 Sagesse",
-    "+4% Critique",
-    "+12 Dommages Air",
+    "+10 Puissance",
+    "+1 Invocation",
+    "+10 Dommages",
     "+15 Prospection",
-    "+10% Résistance Terre",
-    "+15 Résistances Air",
-    "-4 Tacle",
-    "+15 Dommages Poussée",
-    "+10 Résistances Critiques"
+    "+500 Pods",
+    "+8% Résistance Eau",
+    "+10 Résistances Neutre",
+    "+10 Résistances Eau"
    ]
   },
   "Sandales Gorithme": {
@@ -8540,6 +8515,122 @@
     "-4 Tacle"
    ]
   },
+  "Bouclier de Boufbowler Bontarien": {
+   "id": 30685,
+   "niveau": 135,
+   "type": "Bouclier",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/82336.png",
+   "effets": [
+    "+140 Vitalité",
+    "+30 Puissance",
+    "+400 Initiative",
+    "+10% Résistance Neutre",
+    "+3% Résistance Eau",
+    "+3% Résistance Air",
+    "+10 Tacle",
+    "+10 Fuite",
+    "+7 Esquive PA",
+    "+7 Esquive PM"
+   ]
+  },
+  "Alliance d'Elya Wood": {
+   "id": 6998,
+   "niveau": 119,
+   "type": "Anneau",
+   "panoplie": "Panoplie d'Elya Wood",
+   "img": "https://api.dofusdb.fr/img/items/9084.png",
+   "effets": [
+    "+100 Vitalité",
+    "+35 Intelligence",
+    "+6 Soins",
+    "+15 Prospection",
+    "+10% Résistance Terre",
+    "+10% Résistance Feu",
+    "+12 Résistances Terre",
+    "+12 Résistances Feu"
+   ]
+  },
+  "Glaive Icération": {
+   "id": 7199,
+   "niveau": 130,
+   "type": "Épée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/6063.png",
+   "effets": [
+    "11 à 20 dommages Neutre",
+    "11 à 20 dommages Air",
+    "--1 à -0 PA",
+    "+200 Vitalité",
+    "+50 Force",
+    "+50 Agilité",
+    "+300 Initiative",
+    "+7% Résistance Neutre",
+    "+7% Résistance Feu",
+    "+7% Résistance Eau"
+   ]
+  },
+  "Anneau du Chêne Mou": {
+   "id": 8470,
+   "niveau": 139,
+   "type": "Anneau",
+   "panoplie": "Panoplie du Chêne Mou",
+   "img": "https://api.dofusdb.fr/img/items/9124.png",
+   "effets": [
+    "+150 Vitalité",
+    "+30 Force",
+    "+30 Intelligence",
+    "+25 Sagesse",
+    "+2% Critique",
+    "+6 Dommages",
+    "+10 Prospection",
+    "+6% Résistance Neutre",
+    "+6% Résistance Terre",
+    "+6% Résistance Feu"
+   ]
+  },
+  "Amulette de Frigostine": {
+   "id": 12089,
+   "niveau": 147,
+   "type": "Amulette",
+   "panoplie": "Panoplie de Frigostine",
+   "img": "https://api.dofusdb.fr/img/items/1192.png",
+   "effets": [
+    "+200 Vitalité",
+    "+40 Agilité",
+    "+30 Sagesse",
+    "+25 Puissance",
+    "+3% Critique",
+    "+1 PA",
+    "+15 Dommages Feu",
+    "+15 Dommages Eau",
+    "+10 Dommages Air",
+    "+20 Prospection",
+    "+7% Résistance Neutre",
+    "+12 Résistances Terre",
+    "+5 Fuite"
+   ]
+  },
+  "Ceinture de Frigostine": {
+   "id": 12091,
+   "niveau": 140,
+   "type": "Ceinture",
+   "panoplie": "Panoplie de Frigostine",
+   "img": "https://api.dofusdb.fr/img/items/10202.png",
+   "effets": [
+    "+225 Vitalité",
+    "+60 Agilité",
+    "+25 Sagesse",
+    "+4% Critique",
+    "+12 Dommages Air",
+    "+15 Prospection",
+    "+10% Résistance Terre",
+    "+15 Résistances Air",
+    "-4 Tacle",
+    "+15 Dommages Poussée",
+    "+10 Résistances Critiques"
+   ]
+  },
   "Baguette de Frigostine": {
    "id": 12088,
    "niveau": 149,
@@ -8564,100 +8655,6 @@
     "+5 Esquive PA",
     "-4 Esquive PM",
     "+10 Résistances Critiques"
-   ]
-  },
-  "Bouclier de Boufbowler Bontarien": {
-   "id": 30685,
-   "niveau": 135,
-   "type": "Bouclier",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/82336.png",
-   "effets": [
-    "+140 Vitalité",
-    "+30 Puissance",
-    "+400 Initiative",
-    "+10% Résistance Neutre",
-    "+3% Résistance Eau",
-    "+3% Résistance Air",
-    "+10 Tacle",
-    "+10 Fuite",
-    "+7 Esquive PA",
-    "+7 Esquive PM"
-   ]
-  },
-  "Collier Cérémonial du Seigneur des Rats": {
-   "id": 8459,
-   "niveau": 134,
-   "type": "Amulette",
-   "panoplie": "Panoplie Cérémoniale",
-   "img": "https://api.dofusdb.fr/img/items/1117.png",
-   "effets": [
-    "+150 Vitalité",
-    "+30 Intelligence",
-    "+40 Agilité",
-    "+25 Sagesse",
-    "+1 PA",
-    "+10 Dommages",
-    "+15 Prospection",
-    "+400 Initiative",
-    "+10% Résistance Neutre"
-   ]
-  },
-  "Alliance d'Elya Wood": {
-   "id": 6998,
-   "niveau": 119,
-   "type": "Anneau",
-   "panoplie": "Panoplie d'Elya Wood",
-   "img": "https://api.dofusdb.fr/img/items/9084.png",
-   "effets": [
-    "+100 Vitalité",
-    "+35 Intelligence",
-    "+6 Soins",
-    "+15 Prospection",
-    "+10% Résistance Terre",
-    "+10% Résistance Feu",
-    "+12 Résistances Terre",
-    "+12 Résistances Feu"
-   ]
-  },
-  "Ceinture Cérémoniale du Seigneur des Rats": {
-   "id": 8461,
-   "niveau": 133,
-   "type": "Ceinture",
-   "panoplie": "Panoplie Cérémoniale",
-   "img": "https://api.dofusdb.fr/img/items/10111.png",
-   "effets": [
-    "+200 Vitalité",
-    "+30 Intelligence",
-    "+50 Agilité",
-    "+25 Sagesse",
-    "+10 Puissance",
-    "+1 Invocation",
-    "+10 Dommages",
-    "+15 Prospection",
-    "+500 Pods",
-    "+8% Résistance Eau",
-    "+10 Résistances Neutre",
-    "+10 Résistances Eau"
-   ]
-  },
-  "Glaive Icération": {
-   "id": 7199,
-   "niveau": 130,
-   "type": "Épée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/6063.png",
-   "effets": [
-    "11 à 20 dommages Neutre",
-    "11 à 20 dommages Air",
-    "--1 à -0 PA",
-    "+200 Vitalité",
-    "+50 Force",
-    "+50 Agilité",
-    "+300 Initiative",
-    "+7% Résistance Neutre",
-    "+7% Résistance Feu",
-    "+7% Résistance Eau"
    ]
   },
   "Bâton de Hanshi": {
@@ -8798,76 +8795,30 @@
     "+5 Tacle"
    ]
   },
-  "Sandales Binosse": {
-   "id": 11619,
-   "niveau": 166,
+  "Bottines Hertie": {
+   "id": 11739,
+   "niveau": 169,
    "type": "Bottes",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/11171.png",
+   "img": "https://api.dofusdb.fr/img/items/11182.png",
    "effets": [
     "+250 Vitalité",
-    "+50 Agilité",
-    "+40 Sagesse",
-    "+4% Critique",
+    "+45 Force",
+    "+45 Agilité",
+    "+35 Sagesse",
+    "+15 Puissance",
+    "+2% Critique",
     "+1 PM",
-    "+1 Portée",
-    "+10 Dommages Air",
+    "+1 Invocation",
+    "+6 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+12 Dommages Air",
     "+20 Prospection",
-    "+300 Initiative",
-    "+7% Résistance Terre",
-    "+7% Résistance Eau",
+    "+10 Résistances Feu",
     "+10 Résistances Air",
-    "-11 Tacle"
-   ]
-  },
-  "Bouclier de Boufbowler Brâkmarien": {
-   "id": 30686,
-   "niveau": 135,
-   "type": "Bouclier",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/82337.png",
-   "effets": [
-    "+140 Vitalité",
-    "+30 Puissance",
-    "+400 Initiative",
-    "+10% Résistance Neutre",
-    "+3% Résistance Terre",
-    "+3% Résistance Feu",
-    "+10 Tacle",
-    "+10 Fuite",
-    "+15 Résistances Critiques",
-    "+15 Résistances Poussée"
-   ]
-  },
-  "Bloqueur majeur": {
-   "id": 13750,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151084.png",
-   "effets": [
-    "+40 Tacle",
-    "-40 Fuite"
-   ]
-  },
-  "Miraculé majeur": {
-   "id": 16193,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151183.png",
-   "effets": [
-    "+320 Vitalité"
-   ]
-  },
-  "Obstructeur majeur": {
-   "id": 16184,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151192.png",
-   "effets": [
-    "+40 Tacle"
+    "+5 Tacle",
+    "-4 Fuite",
+    "+5 Esquive PM"
    ]
   },
   "Sabre de Ben le Ripate": {
@@ -8893,14 +8844,23 @@
     "+10 Résistances Critiques"
    ]
   },
-  "Cascadeur majeur": {
-   "id": 16245,
-   "niveau": 150,
-   "type": "Trophée",
+  "Bouclier de Boufbowler Brâkmarien": {
+   "id": 30686,
+   "niveau": 135,
+   "type": "Bouclier",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151180.png",
+   "img": "https://api.dofusdb.fr/img/items/82337.png",
    "effets": [
-    "+120 Agilité"
+    "+140 Vitalité",
+    "+30 Puissance",
+    "+400 Initiative",
+    "+10% Résistance Neutre",
+    "+3% Résistance Terre",
+    "+3% Résistance Feu",
+    "+10 Tacle",
+    "+10 Fuite",
+    "+15 Résistances Critiques",
+    "+15 Résistances Poussée"
    ]
   },
   "Dofus Ocre": {
@@ -8911,6 +8871,47 @@
    "img": "https://api.dofusdb.fr/img/items/23012.png",
    "effets": [
     "+1 PA"
+   ]
+  },
+  "Miraculé majeur": {
+   "id": 16193,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151183.png",
+   "effets": [
+    "+320 Vitalité"
+   ]
+  },
+  "Obstructeur majeur": {
+   "id": 16184,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151192.png",
+   "effets": [
+    "+40 Tacle"
+   ]
+  },
+  "Cascadeur majeur": {
+   "id": 16245,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151180.png",
+   "effets": [
+    "+120 Agilité"
+   ]
+  },
+  "Bloqueur majeur": {
+   "id": 13750,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151084.png",
+   "effets": [
+    "+40 Tacle",
+    "-40 Fuite"
    ]
   },
   "Cuirassé Neutre majeur": {
@@ -9029,30 +9030,26 @@
     "+15 Résistances Critiques"
    ]
   },
-  "Bottines Hertie": {
-   "id": 11739,
-   "niveau": 169,
+  "Sandales Binosse": {
+   "id": 11619,
+   "niveau": 166,
    "type": "Bottes",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/11182.png",
+   "img": "https://api.dofusdb.fr/img/items/11171.png",
    "effets": [
     "+250 Vitalité",
-    "+45 Force",
-    "+45 Agilité",
-    "+35 Sagesse",
-    "+15 Puissance",
-    "+2% Critique",
+    "+50 Agilité",
+    "+40 Sagesse",
+    "+4% Critique",
     "+1 PM",
-    "+1 Invocation",
-    "+6 Dommages Neutre",
-    "+12 Dommages Terre",
-    "+12 Dommages Air",
+    "+1 Portée",
+    "+10 Dommages Air",
     "+20 Prospection",
-    "+10 Résistances Feu",
+    "+300 Initiative",
+    "+7% Résistance Terre",
+    "+7% Résistance Eau",
     "+10 Résistances Air",
-    "+5 Tacle",
-    "-4 Fuite",
-    "+5 Esquive PM"
+    "-11 Tacle"
    ]
   },
   "Crochet de Ben le Ripate": {
@@ -9123,25 +9120,6 @@
     "+4 Tacle",
     "-5 Fuite",
     "+4 Retrait PA"
-   ]
-  },
-  "Anneau de XLII": {
-   "id": 15768,
-   "niveau": 171,
-   "type": "Anneau",
-   "panoplie": "Panoplie de XLII",
-   "img": "https://api.dofusdb.fr/img/items/9300.png",
-   "effets": [
-    "+200 Vitalité",
-    "+40 Force",
-    "+40 Agilité",
-    "+25 Sagesse",
-    "+3% Critique",
-    "+6 Dommages Terre",
-    "+6 Dommages Air",
-    "+7% Résistance Neutre",
-    "+7 Tacle",
-    "+12 Résistances Critiques"
    ]
   },
   "Anneau Debruk'Sayl": {
@@ -9280,28 +9258,6 @@
     "+300 Vitalité"
    ]
   },
-  "Acrobate majeur": {
-   "id": 12714,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151003.png",
-   "effets": [
-    "+60 Agilité",
-    "+6% Critique"
-   ]
-  },
-  "Cuirassé Eau majeur": {
-   "id": 12654,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151012.png",
-   "effets": [
-    "+8% Résistance Eau",
-    "+24 Résistances Eau"
-   ]
-  },
   "Dofus Ivoire": {
    "id": 7115,
    "niveau": 180,
@@ -9316,6 +9272,25 @@
     "+4% Résistance Air"
    ]
   },
+  "Anneau de XLII": {
+   "id": 15768,
+   "niveau": 171,
+   "type": "Anneau",
+   "panoplie": "Panoplie de XLII",
+   "img": "https://api.dofusdb.fr/img/items/9300.png",
+   "effets": [
+    "+200 Vitalité",
+    "+40 Force",
+    "+40 Agilité",
+    "+25 Sagesse",
+    "+3% Critique",
+    "+6 Dommages Terre",
+    "+6 Dommages Air",
+    "+7% Résistance Neutre",
+    "+7 Tacle",
+    "+12 Résistances Critiques"
+   ]
+  },
   "Cuirassé Air majeur": {
    "id": 12651,
    "niveau": 150,
@@ -9325,6 +9300,17 @@
    "effets": [
     "+8% Résistance Air",
     "+24 Résistances Air"
+   ]
+  },
+  "Cuirassé Eau majeur": {
+   "id": 12654,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151012.png",
+   "effets": [
+    "+8% Résistance Eau",
+    "+24 Résistances Eau"
    ]
   },
   "Ceinture Rasboulaire du Rasboul": {
@@ -9344,6 +9330,17 @@
     "+15 Prospection",
     "+10% Résistance Terre",
     "+10% Résistance Eau"
+   ]
+  },
+  "Acrobate majeur": {
+   "id": 12714,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151003.png",
+   "effets": [
+    "+60 Agilité",
+    "+6% Critique"
    ]
   },
   "Casque du Bitouf Aérien": {
@@ -9546,6 +9543,21 @@
     "+15 Tacle"
    ]
   },
+  "Anneau Toriété": {
+   "id": 19608,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie Noyée",
+   "img": "https://api.dofusdb.fr/img/items/9331.png",
+   "effets": [
+    "+250 Vitalité",
+    "+40 Sagesse",
+    "+40 Puissance",
+    "+1 PM",
+    "+7% Résistance Feu",
+    "+7% Résistance Eau"
+   ]
+  },
   "Ceste de Guerre": {
    "id": 22192,
    "niveau": 200,
@@ -9562,21 +9574,6 @@
     "+7% Résistance Terre",
     "+7% Résistance Air",
     "+15 Dommages Critiques"
-   ]
-  },
-  "Anneau Toriété": {
-   "id": 19608,
-   "niveau": 200,
-   "type": "Anneau",
-   "panoplie": "Panoplie Noyée",
-   "img": "https://api.dofusdb.fr/img/items/9331.png",
-   "effets": [
-    "+250 Vitalité",
-    "+40 Sagesse",
-    "+40 Puissance",
-    "+1 PM",
-    "+7% Résistance Feu",
-    "+7% Résistance Eau"
    ]
   },
   "Ceinture des Chocomanciens": {
@@ -9686,6 +9683,30 @@
     "+10% Résistance Terre",
     "+15 Tacle",
     "+15 Retrait PM"
+   ]
+  },
+  "Volkorne Jade et Doré": {
+   "id": 33187,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97249.png",
+   "effets": [
+    "+200 Vitalité",
+    "+1 PA",
+    "+8% Résistance Terre",
+    "Fertile"
+   ]
+  },
+  "Carapace Eau majeure": {
+   "id": 16326,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151234.png",
+   "effets": [
+    "-40 Puissance",
+    "+16% Résistance Eau"
    ]
   },
   "Dragodinde en armure": {
@@ -9863,30 +9884,6 @@
    "effets": [
     "-40 Puissance",
     "+16% Résistance Neutre"
-   ]
-  },
-  "Volkorne Jade et Doré": {
-   "id": 33187,
-   "niveau": 60,
-   "type": "Volkorne",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97249.png",
-   "effets": [
-    "+200 Vitalité",
-    "+1 PA",
-    "+8% Résistance Terre",
-    "Fertile"
-   ]
-  },
-  "Carapace Eau majeure": {
-   "id": 16326,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151234.png",
-   "effets": [
-    "-40 Puissance",
-    "+16% Résistance Eau"
    ]
   },
   "Talisman Songe": {
@@ -10700,16 +10697,6 @@
     ]
    }
   },
-  "Panoplie de Frigostine": {
-   "bonus": {
-    "3": [
-     "+1 PA",
-     "+1 Invocation",
-     "+10% Critique",
-     "+40 Agilité"
-    ]
-   }
-  },
   "Panoplie Cérémoniale": {
    "bonus": {
     "2": [
@@ -10724,6 +10711,16 @@
      "+6% Résistance Feu",
      "+20 Agilité",
      "+20 Intelligence"
+    ]
+   }
+  },
+  "Panoplie de Frigostine": {
+   "bonus": {
+    "3": [
+     "+1 PA",
+     "+1 Invocation",
+     "+10% Critique",
+     "+40 Agilité"
     ]
    }
   },

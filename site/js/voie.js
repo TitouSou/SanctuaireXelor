@@ -2,7 +2,7 @@
 // Les étapes viennent de site/data/pas/<voie>.json (rejouées par le moteur au build) ; seuls les dégâts sont
 // recalculés ici, avec la formule du moteur (js/formule.mjs).
 import { $, nf, echap, entete, lire, garder, charger, statutHTML, ligne, panneauResist, pastillesElements, COULEUR_EL, NOM_EL, spriteObjet, activerInfobulles,
-  versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau,
+  versionSako, dossierVoies, dossierPas, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau, basculeExo, exoChoisi, EXOS, gainExo, reglerAdresse,
   CAS_NEBULEUX, casNebuleux, boutonDofusbook, noteDofusbook } from './commun.js';
 import { creerPlateau } from './plateau.js';
 import { hauteurFixe, clavierLecteur } from './lecteur.js';
@@ -28,7 +28,7 @@ const params = new URLSearchParams(location.search);
 const idVoie = params.get('v') || 'terre-feu';
 let etat = { situation: params.get('s') || 'T1_13', version: params.get('c') || 'principal', stuff: lire('stuff', 'offensif'), i: 0 };
 let V, PAS, SORTS, AUTRES = {}, OBJETS = {}, DB = {}, resist, plateau, combo, INFO, sako = versionSako(idVoie), niveau = niveauChoisi(), nebuleux = casNebuleux();
-// Données affichées : niveau 200 (01/12/2026), sinon stuffs avec ou sans Sakochère.
+// Données affichées : niveau 200 selon les exos (28/12/2026), sinon stuffs avec ou sans Sakochère.
 const version = () => versionDonnees(idVoie, niveau, sako);
 const chargerVoie = () => Promise.all([charger(`${dossierVoies(version())}/${idVoie}.json`), charger(`${dossierPas(version())}/${idVoie}.json`)]);
 
@@ -80,14 +80,17 @@ async function recharger() {
   etat.i = 0; majEntete(); majReglages(); changerCombo(); majStuff();
 }
 function majEntete() {
+  const nu = INFO.niveau200?.aucun?.moyenne, x = exoChoisi();
+  const gainTxt = niveau === 200 && x !== 'aucun' && nu ? ` Gain par rapport à sans exo : ${gainExo(V.moyenne.offensif, nu.offensif)} en Offensif, ${gainExo(V.moyenne.equilibre, nu.equilibre)} en Équilibré.` : '';
   $('statutVoie').innerHTML = statutHTML(V.statut);
-  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. ${niveau === 200 ? 'Niveau 200 : Glas et effets des Dofus comptés. ' : ''}Chaque stuff a ses propres combos.${niveau === 199 && aSansSako(idVoie) ? ` Stuffs ${texteSako(sako)}.` : ''} Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance${niveau === 200 ? ', Dofus Nébuleux compté en moyenne (+5 %) dans les stuffs qui le portent' : ''}.`;
+  $('sousTitre').textContent = `Calculé le ${V.date.split('-').reverse().join('/')}. ${niveau === 200 ? `Niveau 200, ${EXOS[exoChoisi()]} : anciens combos sans coup d'arme, les mêmes pour les deux stuffs.` : 'Chaque stuff a ses propres combos.'}${niveau === 199 && aSansSako(idVoie) ? ` Stuffs ${texteSako(sako)}.` : ''} Moyenne des 4 combos (12, 13, 22 et 23 PA) : ${nf(V.moyenne.offensif)} avec le stuff Offensif, ${nf(V.moyenne.equilibre)} avec l'Équilibré, sur un monstre sans résistance.${gainTxt}`;
   $('hypNiveau').textContent = niveau === 200
-    ? 'Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 200 : Glas, objets légendaires interdits. Effets des Dofus Turquoise et Nébuleux comptés en dommages finaux (additionnés, avant les résistances) ; chaque coup reçoit son % de dommages mêlée ou distance. Pas encore de coup d\'arme au niveau 200.'
+    ? 'Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 200 : ni objets légendaires ni prysmaradites, pas de Glas ni de coup d\'arme. Effet du Dofus Turquoise compté en dommages finaux (avant les résistances) ; chaque coup reçoit son % de dommages mêlée ou distance. Exos : +1 PA ou +1 PM sur le total.'
     : 'Jets max sur tous les objets, parchemins 100 dans les 6 caractéristiques, niveau 199 (pas de Glas).';
 }
 // Bascule Sakochère (niveau 199, Terre-Feu seulement) et choix du cas du Dofus Nébuleux (niveau 200).
 function majReglages() {
+  basculeExo($('exo'), niveau === 200, () => recharger());
   if (niveau === 200) { $('sako').hidden = true; $('sako').innerHTML = ''; }
   else basculeSako($('sako'), sako, (v) => { sako = v; recharger(); }, idVoie);
   majNebuleux();
@@ -151,7 +154,7 @@ function changerCombo() {
   const url = new URL(location.href);
   url.searchParams.set('v', idVoie); url.searchParams.set('s', etat.situation);
   if (niveau === 199 && aSansSako(idVoie)) url.searchParams.set('k', sako); else url.searchParams.delete('k');
-  if (niveau === 200) url.searchParams.set('n', '200'); else url.searchParams.delete('n');
+  reglerAdresse(url, niveau);
   if (etat.version === 'verifie') url.searchParams.set('c', 'verifie'); else url.searchParams.delete('c');
   history.replaceState(null, '', url);
   $('situations').querySelectorAll('[data-s]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === etat.situation)));
@@ -173,7 +176,7 @@ function majStuff() {
   // Lien d'import Dofusbook (01/12/2026).
   const lienDB = DB[version()]?.[idVoie]?.[etat.stuff];
   $('dofusbook').innerHTML = lienDB ? `<div>${boutonDofusbook(lienDB)}</div><span class="muted" style="font-size:13px">${noteDofusbook(lienDB)}</span>` : '';
-  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${niveau === 200 ? ' · niveau 200' : aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
+  $('titreStuff').textContent = `Stuff ${etat.stuff === 'offensif' ? 'Offensif' : 'Équilibré'}${niveau === 200 ? ` · niveau 200, ${EXOS[exoChoisi()]}` : aSansSako(idVoie) ? ` · ${texteSako(sako)}` : ''}`;
   $('objets').innerHTML = Object.entries(st.objets).filter(([, v]) => v).map(([k, v]) => `<li style="display:contents"><span class="slot">${SLOT[k] || k}</span><span class="obj"${OBJETS[v] ? ` data-objet="${echap(v)}" tabindex="0"` : ""}>${spriteObjet(OBJETS[v]?.img, 28)}<span>${echap(v)}</span></span></li>`).join('');
   $('variantes').innerHTML = Object.entries(V.variantes[etat.stuff]).sort((a, b) => +a[0].slice(1) - +b[0].slice(1))
     .map(([p, s]) => `<li><b>${echap(SORTS[s]?.nom || nomAutre(s))}</b> <span class="muted">(paire ${p.slice(1)})</span></li>`).join('');
@@ -187,11 +190,11 @@ function majStuff() {
     `<li><b>Panoplies :</b> ${echap(st.panoplies.join(', ') || 'aucune')}</li>`,
     `<li><b>Caractéristiques :</b> Force ${nf(s.fo)}, Intelligence ${nf(s.int)}, Chance ${nf(s.cha)}, Agilité ${nf(s.agi)}, Puissance ${s.pui}</li>`,
     `<li><b>Dommages :</b> Terre ${s.doT}, Feu ${s.doF}, Eau ${s.doE}, Air ${s.doA}, Neutre ${s.doN} ; ${s.crit} % de crit, ${s.doCrit} Do crit, +${s.sorts} % aux sorts${s.armes ? `, +${s.armes} % aux armes` : ''}</li>`,
-    `<li><b>Coup d'arme :</b> ${niveau === 200 ? "pas encore modélisé au niveau 200" : texteArme}</li>`,
+    `<li><b>Coup d'arme :</b> ${niveau === 200 ? "non utilisé dans les combos du niveau 200 : seules les caractéristiques de l'arme comptent" : texteArme}</li>`,
     niveau === 200 ? `<li><b>Effets des Dofus comptés :</b> ${[s.turquoise ? 'Turquoise (+1 % de dommages finaux par critique des coups précédents du combo, 10 au plus)' : '', s.nebuleux ? `Nébuleux (${CAS_NEBULEUX[nebuleux].toLowerCase()})` : ''].filter(Boolean).join(' ; ') || 'aucun'} ; % de dommages distance ${s.dist || 0}, mêlée ${s.melee || 0}, appliqués coup par coup</li>` : '',
     st.resistancesPct ? `<li><b>Résistances % :</b> Terre ${st.resistancesPct.terre}, Feu ${st.resistancesPct.feu}, Eau ${st.resistancesPct.eau}, Air ${st.resistancesPct.air}, Neutre ${st.resistancesPct.neutre} (moyenne ${String(st.resistancesPct.moyenne).replace('.', ',')} %)</li>` : '',
     st.ecartElements && st.ecartElements.includes('/') ? `<li><b>Équilibre :</b> ${echap(st.ecartElements)}</li>` : '',
-    `<li><b>Contrainte :</b> ${etat.stuff === 'equilibre' ? 'au moins 3 500 PV, aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible' : 'le plus de dégâts possible'}</li>`,
+    `<li><b>Contrainte :</b> ${etat.stuff === 'equilibre' ? `au moins ${niveau === 200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${niveau === 200 ? 25 : 20} % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible` : 'le plus de dégâts possible'}</li>`,
   ].join('');
   majNebuleux();
   majDegats();

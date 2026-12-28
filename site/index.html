@@ -17,7 +17,7 @@
 
   <section class="heros">
     <div>
-      <span class="eyebrow">Dofus 3 · Xélor niveau 199 · PvM</span>
+      <span class="eyebrow">Dofus 3 · Xélor niveau 200 · PvM</span>
       <h1 style="margin-top:6px">Sanctuaire Xélor</h1>
       <p class="sub">Les combos les plus forts pour chaque voie élémentaire, pas à pas sur le plateau, avec leurs stuffs. Choisis ton stuff et les résistances du monstre : les dégâts se recalculent.</p>
       <p style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0"><a class="btn primaire" href="stuffs.html" style="text-decoration:none">Voir les stuffs</a><a class="btn" href="#voies" style="text-decoration:none">Voir les combos par voie</a></p>
@@ -41,7 +41,7 @@
   </section>
 
   <section id="voies">
-    <div id="choixNiveau" hidden style="align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px"><span class="eyebrow">Stuffs et combos du</span><div id="niveau"></div></div>
+    <div id="choixNiveau" hidden style="align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px"><span class="eyebrow">Stuffs et combos du</span><div id="niveau"></div><div id="exo" hidden></div></div>
     <h2>Voies bi-éléments</h2>
     <div class="grille-cartes" id="bi"><p class="muted">Chargement…</p></div>
   </section>
@@ -64,31 +64,32 @@
       <a class="carte" href="complexes.html"><div class="titre"><b>Mécaniques complexes</b></div><span class="muted">Des sorts à part, pas à pas : Paradoxe pour envoyer un monstre à l'autre bout de la carte.</span></a>
     </div>
   </section>
-  <p class="muted" style="font-size:13px;margin:0">Données des objets et des sorts : DofusDB. Jets max, parchemins 100, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin). Site fait par un joueur. Seules les images des objets viennent d'Ankama (via DofusDB) ; le plateau, les sorts et les autres visuels sont faits maison.</p>
+  <p class="muted" style="font-size:13px;margin:0">Données des objets et des sorts : DofusDB. Jets max, parchemins 100. Au niveau 200 : ni objets légendaires, ni prysmaradites, ni Dolmanax, ni Vulbis (règles complètes sur la page Stuffs). Au niveau 199, mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni ; depuis le 28/11/2026 : ni Pugiliste, Impétueux, Barbare ni Ciseaux du Destin). Site fait par un joueur. Seules les images des objets viennent d'Ankama (via DofusDB) ; le plateau, les sorts et les autres visuels sont faits maison.</p>
 </div>
 <script type="module">
-import { $, nf, entete, charger, statutHTML, pastillesElements, echap, aSansSako, niveauChoisi, basculeNiveau } from './js/commun.js';
+import { $, nf, entete, charger, statutHTML, pastillesElements, echap, aSansSako, niveauChoisi, basculeNiveau, basculeExo, exoChoisi, EXOS, gainExo } from './js/commun.js';
 entete('index.html');
 try {
   const idx = await charger('data/index.json');
   let niveau = (idx.voiesNiveau200 || []).length ? niveauChoisi() : 199;
   // Niveau 199 : moyennes des stuffs avec Sakochère ; Terre-Feu (seule voie qui a la version sans Sakochère, 29/11/2026)
-  // affiche aussi celles des stuffs sans Sakochère. Niveau 200 (01/12/2026) : moyennes des stuffs du niveau 200.
+  // affiche aussi celles des stuffs sans Sakochère. Niveau 200 (28/12/2026) : moyennes selon les exos choisis.
   const cartes = () => {
+    const x = exoChoisi();
+    basculeExo($('exo'), niveau === 200, cartes);
     for (const f of ['bi', 'mono', 'multi']) {
       $(f).innerHTML = idx.voies.filter((x) => x.famille === f).map((v) => {
-        const r = niveau === 200 && v.niveau200 ? v.niveau200 : v;
-        return `<a class="carte" href="voie.html?v=${v.id}${r === v ? '' : '&n=200'}">
+        const r = niveau === 200 && v.niveau200 ? v.niveau200[x] : v, nu = v.niveau200?.aucun;
+        return `<a class="carte" href="voie.html?v=${v.id}${r === v ? '&n=199' : `&n=200&x=${x}`}">
       <div class="titre"><b>${echap(v.nom)}</b>${pastillesElements(v.elements)}</div>
-      <div>${statutHTML(r.statut)}${r === v ? '' : ' <span class="muted" style="font-size:12.5px">niveau 200</span>'}</div>
+      <div>${statutHTML(r.statut)}${r === v ? '' : ` <span class="muted" style="font-size:12.5px">niveau 200 · ${EXOS[x]}</span>`}</div>
       <div class="chiffres"><div><div class="k">Offensif</div><div class="v">${nf(r.moyenne.offensif)}</div></div><div><div class="k">Équilibré</div><div class="v">${nf(r.moyenne.equilibre)}</div></div></div>
+      ${r !== v && x !== 'aucun' ? `<span class="muted num" style="font-size:12.5px">Gain : Offensif ${gainExo(r.moyenne.offensif, nu.moyenne.offensif)} · Équilibré ${gainExo(r.moyenne.equilibre, nu.moyenne.equilibre)}</span>` : ''}
       ${r === v && aSansSako(v.id) && v.sansSako ? `<span class="muted num" style="font-size:12.5px">Sans Sakochère : Offensif ${nf(v.sansSako.moyenne.offensif)} · Équilibré ${nf(v.sansSako.moyenne.equilibre)}</span>` : ''}
       <span class="muted num" style="font-size:12.5px">Offensif : 13 PA ${nf(r.combos.offensif.T1_13.degats)} · 23 PA ${nf(r.combos.offensif.T2_23.degats)}${Object.values(r.combos.offensif).some((c) => c.arme) ? ' · avec coup d\'arme' : ''}</span></a>`;
       }).join('');
     }
   };
-  // Niveau 200 retiré du site le 01/12/2026 (prysmaradite mal placée, stuffs à recalculer) : la bascule ne s'affiche que
-  // si des voies du niveau 200 sont publiées.
   if ((idx.voiesNiveau200 || []).length) { $('choixNiveau').hidden = false; $('choixNiveau').style.display = 'flex'; basculeNiveau($('niveau'), niveau, (n) => { niveau = n; cartes(); }); }
   cartes();
 } catch (e) { $('bi').innerHTML = `<p class="muted">${echap(e.message)}</p>`; }

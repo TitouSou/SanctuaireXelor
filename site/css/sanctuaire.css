@@ -83,6 +83,8 @@ code{font:500 .9em var(--mono);background:var(--surface-2);padding:1px 5px;borde
 .bascule button:hover{color:var(--ink)}
 .bascule button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .bascule.petite button{font-size:12px;padding:5px 11px}
+.bascule.exos,#niveau .bascule{width:max-content;max-width:100%}
+.bascule.exos .coche{display:inline-block;width:1.1em;color:var(--brass);font-weight:700}
 .champ{display:flex;align-items:center;gap:8px;font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 select,input[type="number"]{font:500 14px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 10px;max-width:100%}
 input[type="number"]{width:72px;font-family:var(--mono);font-variant-numeric:tabular-nums;padding:6px 8px}

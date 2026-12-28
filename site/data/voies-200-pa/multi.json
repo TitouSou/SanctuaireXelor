@@ -1,0 +1,982 @@
+{
+ "voie": "multi",
+ "elements": [
+  "T",
+  "F",
+  "E",
+  "A"
+ ],
+ "niveau": 200,
+ "exo": "pa",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "multi",
+   "objets": {
+    "coiffe": "Maskrobe",
+    "amulette": "Amulette Volkorne",
+    "anneau1": "Anneau Volkorne",
+    "anneau2": "Anneau du Cycloïde",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Cape Ovri",
+    "arme": "Arc Volkorne",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Pourpre",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Impétueux",
+    "dofus6": "Puissant majeur"
+   },
+   "ids": {
+    "coiffe": 15695,
+    "amulette": 19984,
+    "anneau1": 19985,
+    "anneau2": 14092,
+    "ceinture": 14162,
+    "bottes": 14093,
+    "cape": 14161,
+    "arme": 19986,
+    "bouclier": 18718,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 694,
+    "dofus3": 739,
+    "dofus4": 7043,
+    "dofus5": 30453,
+    "dofus6": 13825
+   },
+   "panoplies": [
+    "Panoplie du Cycloïde 3",
+    "Panoplie Volkorne 3",
+    "Panoplie du Bonimenteur 2"
+   ],
+   "points": {
+    "fo": 265,
+    "int": 155,
+    "cha": 145,
+    "agi": 100
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4100,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 8,
+    "feu": 26,
+    "eau": 38,
+    "air": 24,
+    "neutre": 15,
+    "min": 8,
+    "moyenne": 22.2
+   },
+   "ecartElements": "T/F/E/A : 19,9 % d'écart (maximum 20 %)",
+   "stats": {
+    "fo": 795,
+    "int": 725,
+    "cha": 595,
+    "agi": 530,
+    "pui": 340,
+    "doT": 113,
+    "doF": 133,
+    "doE": 103,
+    "doA": 97,
+    "doN": 113,
+    "crit": 87,
+    "doCrit": 90,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5371,
+    "T1_12": 4927,
+    "T2_22": 7514,
+    "T2_23": 7802
+   },
+   "score": 6404
+  },
+  "equilibre": {
+   "voie": "multi",
+   "objets": {
+    "coiffe": "Masque Trithon",
+    "amulette": "Talisman Songe",
+    "anneau1": "Bague Trithon",
+    "anneau2": "Anneau du Cycloïde",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Cape Ovri",
+    "arme": "Épée de la Reine des Voleurs",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Dofus Pourpre",
+    "dofus5": "Joueur majeur",
+    "dofus6": "Puissant majeur"
+   },
+   "ids": {
+    "coiffe": 18031,
+    "amulette": 14169,
+    "anneau1": 18029,
+    "anneau2": 14092,
+    "ceinture": 14162,
+    "bottes": 14093,
+    "cape": 14161,
+    "arme": 15496,
+    "bouclier": 18718,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 739,
+    "dofus3": 7043,
+    "dofus4": 694,
+    "dofus5": 12716,
+    "dofus6": 13825
+   },
+   "panoplies": [
+    "Panoplie du Cycloïde 3",
+    "Panoplie Trithon 2",
+    "Panoplie du Bonimenteur 3"
+   ],
+   "points": {
+    "fo": 145,
+    "int": 260,
+    "cha": 160,
+    "agi": 100
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4200,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 15,
+    "feu": 36,
+    "eau": 35,
+    "air": 32,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 25.6
+   },
+   "ecartElements": "T/F/E/A : 19,5 % d'écart (maximum 20 %)",
+   "stats": {
+    "fo": 645,
+    "int": 700,
+    "cha": 480,
+    "agi": 440,
+    "pui": 310,
+    "doT": 101,
+    "doF": 86,
+    "doE": 56,
+    "doA": 70,
+    "doN": 101,
+    "crit": 89,
+    "doCrit": 165,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5215,
+    "T1_12": 4845,
+    "T2_22": 7238,
+    "T2_23": 7495
+   },
+   "score": 6198
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P10": "Engrenage",
+   "P9": "Sablier",
+   "P4": "Aiguille",
+   "P18": "Horloge",
+   "P3": "Souvenir",
+   "P12": "Sables",
+   "P8": "Gelure",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P14": "Rayon"
+  },
+  "equilibre": {
+   "P10": "Engrenage",
+   "P9": "Sablier",
+   "P4": "Aiguille",
+   "P18": "Horloge",
+   "P3": "Souvenir",
+   "P12": "Sables",
+   "P8": "Gelure",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P14": "Rayon"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 1,
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5371
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Aiguille|0": 2,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 4927
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Aiguille|0": 2,
+     "Sables|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Horloge|24",
+     "Souvenir|0",
+     "Horloge|24",
+     "SablierBoom|0",
+     "Aiguille|0",
+     "Sables|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Refraction|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7514
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Aiguille|0": 2,
+     "Sables|0": 1,
+     "Rayon|12": 1,
+     "Gelure|0": 1,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Horloge|24",
+     "Souvenir|0",
+     "Horloge|24",
+     "SablierBoom|0",
+     "Aiguille|0",
+     "Sables|0",
+     "Rayon|12",
+     "Aiguille|0",
+     "Gelure|0",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7802
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 1,
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5215
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Aiguille|0": 2,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4845
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Aiguille|0": 2,
+     "Sables|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Horloge|24",
+     "Souvenir|0",
+     "Horloge|24",
+     "SablierBoom|0",
+     "Aiguille|0",
+     "Sables|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Refraction|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7238
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Sablier|0": 1,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Aiguille|0": 2,
+     "Sables|0": 1,
+     "Rayon|12": 1,
+     "Gelure|0": 1,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Sablier|0",
+     "Horloge|24",
+     "Souvenir|0",
+     "Horloge|24",
+     "SablierBoom|0",
+     "Aiguille|0",
+     "Sables|0",
+     "Rayon|12",
+     "Aiguille|0",
+     "Gelure|0",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7495
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 6404,
+  "equilibre": 6198
+ }
+}

@@ -91,7 +91,18 @@ Calcul : `node outils/pilote_voies.mjs --combos-seulement --beam-final 12000` (2
 
 Le même jour, après relecture d'un combo par le joueur, deux règles de plus et une nouvelle recherche des combos : **variantes de l'élément de la voie** (Terre-Feu : Poussière, pas Gelure) et **tacle selon la fuite** (80 ou moins : pas de marche depuis une case collée au monstre ; seuls les stuffs Air dépassent 80). Les combos publiés qui ne respectent pas ces règles sont écartés.
 
-## En attente (01/12/2026) : stuffs du niveau 200, à recalculer
+## En cours (28/12/2026) : stuffs du niveau 200, 88 stuffs avec les versions d'exo
+
+Demande du joueur, maintenant niveau 200 : 11 voies × Offensif / Équilibré × 4 versions d'exo. Règles : `docs/MECANIQUES.md`, « Niveau 200 : règles des stuffs ». Elles remplacent celles de novembre ; les résultats et le cache de `outils/resultats/voies-200/` sont faux et ne servent plus.
+
+- ✅ Données DofusDB 3.8.4.9 appliquées (accord du joueur). Sorts des combos inchangés. Objets sous le niveau 160 dans `items-bas-niveau.json` et `item-sets-bas-niveau.json`, que le niveau 199 ne lit pas.
+- ✅ Anciens combos sans coup d'arme copiés dans `outils/combos-sans-arme/` et rejoués. Seules Feu (−1,7 %), Feu-Air (−1,3 %) et Terre-Feu (−1,2 %) changent (dégressivité de Poussière).
+- ✅ Optimiseur dédié `outils/optimiseur_200.mjs` et pilote `outils/pilote_200.mjs` ; l'ancien optimiseur (`--mode n200`) sert de contrôle indépendant.
+- ✅ Terre-Feu validée par le joueur, puis les 11 voies calculées (75 min). Passe de renfort (`pilote_200.mjs --renforcer`) : nouveaux tirages plus longs et départs venant des autres voies, car un stuff « stable » de la voie Terre avait été battu depuis un autre.
+- ✅ Site (choix du joueur) : niveau **200 par défaut**, bascule 199 / 200 gardée ; **deux interrupteurs « Exo PA » et « Exo PM »** (accueil, Stuffs, voies, dégâts des sorts), avec le gain par rapport à sans exo ; combos montrés au 200 : les **4 anciens combos sans coup d'arme**, « simulés ». Publication : `outils/publier_200.mjs`, puis `build/construire_site.mjs`.
+- Plus tard : nouvelle recherche de combos au niveau 200 (Glas, coup d'arme).
+
+## Historique (01/12/2026) : premier calcul du niveau 200, faux et abandonné
 
 ❌ **Retiré du site le 01/12/2026.** Correction du joueur : une prysmaradite prend une des 6 cases Dofus / trophées, une au plus par stuff (voir `docs/MECANIQUES.md`). Le calcul lui avait donné une case à part : les 22 stuffs portaient 6 Dofus / trophées plus une prysmaradite, ils sont tous faux. Décision du joueur : niveau 200 retiré du site et des liens Dofusbook (`site/data/voies-200/` et `pas-200/` supprimés ; la bascule et le choix du Nébuleux restent dans le code et réapparaissent quand le niveau 200 est republié) ; **pas de recalcul pour l'instant**, le joueur le relancera plus tard (il est à 58 % du niveau 199). Les résultats faux restent dans `outils/resultats/voies-200/` (hors du dépôt).
 

@@ -1,0 +1,839 @@
+{
+ "voie": "eau",
+ "elements": [
+  "E"
+ ],
+ "niveau": 200,
+ "exo": "papm",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "eau",
+   "objets": {
+    "coiffe": "Visage de Mureine",
+    "amulette": "Talisman Songe",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau Volkorne",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Solerets de Misère",
+    "cape": "Dorsale de Willorque",
+    "arme": "Lancepince d'Exécrabe",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Volkorne Émeraude et Indigo",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Impétueux",
+    "dofus4": "Joueur majeur",
+    "dofus5": "Ravageur Eau majeur",
+    "dofus6": "Taquin majeur"
+   },
+   "ids": {
+    "coiffe": 34330,
+    "amulette": 14169,
+    "anneau1": 22186,
+    "anneau2": 19985,
+    "ceinture": 14162,
+    "bottes": 22187,
+    "cape": 34332,
+    "arme": 34331,
+    "bouclier": 18700,
+    "familier": 33170,
+    "dofus1": 7754,
+    "dofus2": 739,
+    "dofus3": 30453,
+    "dofus4": 12716,
+    "dofus5": 12690,
+    "dofus6": 13768
+   },
+   "panoplies": [
+    "Panoplie de Misère 2",
+    "Panoplie du Bonimenteur 2",
+    "Panoplie du Gouffre 3"
+   ],
+   "points": {
+    "cha": 398
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4150,
+   "po": 1,
+   "resistancesPct": {
+    "terre": 7,
+    "feu": 17,
+    "eau": 70,
+    "air": 35,
+    "neutre": 0,
+    "min": 0,
+    "moyenne": 25.8
+   },
+   "ecartElements": "E : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 200,
+    "int": 200,
+    "cha": 1428,
+    "agi": 170,
+    "pui": 190,
+    "doT": 25,
+    "doF": 41,
+    "doE": 111,
+    "doA": 22,
+    "doN": 15,
+    "crit": 86,
+    "doCrit": 147,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5401,
+    "T1_12": 5098,
+    "T2_22": 7918,
+    "T2_23": 8077
+   },
+   "score": 6624
+  },
+  "equilibre": {
+   "voie": "eau",
+   "objets": {
+    "coiffe": "Visage de Mureine",
+    "amulette": "Talisman Songe",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau Volkorne",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Solerets de Misère",
+    "cape": "Dorsale de Willorque",
+    "arme": "Lancepince d'Exécrabe",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Volkorne Émeraude et Indigo",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Joueur majeur",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Ravageur Eau majeur",
+    "dofus6": "Taquin majeur"
+   },
+   "ids": {
+    "coiffe": 34330,
+    "amulette": 14169,
+    "anneau1": 22186,
+    "anneau2": 19985,
+    "ceinture": 14162,
+    "bottes": 22187,
+    "cape": 34332,
+    "arme": 34331,
+    "bouclier": 18700,
+    "familier": 33170,
+    "dofus1": 7754,
+    "dofus2": 739,
+    "dofus3": 12716,
+    "dofus4": 7043,
+    "dofus5": 12690,
+    "dofus6": 13768
+   },
+   "panoplies": [
+    "Panoplie de Misère 2",
+    "Panoplie du Bonimenteur 2",
+    "Panoplie du Gouffre 3"
+   ],
+   "points": {
+    "cha": 398
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4150,
+   "po": 1,
+   "resistancesPct": {
+    "terre": 7,
+    "feu": 17,
+    "eau": 70,
+    "air": 35,
+    "neutre": 0,
+    "min": 0,
+    "moyenne": 25.8
+   },
+   "ecartElements": "E : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 200,
+    "int": 200,
+    "cha": 1428,
+    "agi": 170,
+    "pui": 190,
+    "doT": 50,
+    "doF": 66,
+    "doE": 136,
+    "doA": 47,
+    "doN": 40,
+    "crit": 86,
+    "doCrit": 147,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5275,
+    "T1_12": 4990,
+    "T2_22": 7758,
+    "T2_23": 7880
+   },
+   "score": 6476
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P3": "Permutation",
+   "P8": "Gelure",
+   "P18": "Clepsydre",
+   "P10": "CompteGoutte",
+   "P9": "Ralentissement",
+   "P17": "Petrification",
+   "P4": "Aiguille"
+  },
+  "equilibre": {
+   "P3": "Permutation",
+   "P8": "Gelure",
+   "P18": "Clepsydre",
+   "P10": "CompteGoutte",
+   "P9": "Ralentissement",
+   "P17": "Petrification",
+   "P4": "Aiguille"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Clepsydre|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Clepsydre|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5401
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Petrification|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5098
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Aiguille|0": 2,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2,
+     "Clepsydre|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Aiguille|0",
+     "Petrification|0",
+     "Aiguille|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0",
+     "Clepsydre|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7918
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 2,
+     "Ralentissement|0": 2,
+     "Clepsydre|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Petrification|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0",
+     "Clepsydre|0",
+     "Clepsydre|0",
+     "CompteGoutte|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 8077
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Clepsydre|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Clepsydre|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5275
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Petrification|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4990
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Aiguille|0": 2,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 1,
+     "Ralentissement|0": 2,
+     "Clepsydre|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Aiguille|0",
+     "Petrification|0",
+     "Aiguille|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0",
+     "Clepsydre|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7758
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Permutation",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Petrification",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Permutation|0": 1,
+     "Gelure|0": 1,
+     "Petrification|0": 2,
+     "CompteGoutte|0": 2,
+     "Ralentissement|0": 2,
+     "Clepsydre|0": 2
+    },
+    "sequence": [
+     "Permutation|0",
+     "Gelure|0",
+     "Petrification|0",
+     "CompteGoutte|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Petrification|0",
+     "Clepsydre|0",
+     "Clepsydre|0",
+     "CompteGoutte|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7880
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 6624,
+  "equilibre": 6476
+ }
+}

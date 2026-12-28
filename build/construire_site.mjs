@@ -12,8 +12,8 @@
 //   site/data/dofusbook.json   (01/12/2026) l'adresse d'import Dofusbook de chaque stuff (outils/lien_dofusbook.mjs) ;
 //   site/data/pas-sans-sako/<voie>.json  (28/11/2026) les étapes des combos des stuffs sans Sakochère
 //                              (site/data/voies-sans-sako/, publiés par outils/publier_voies.mjs --sans-sako), s'ils existent ;
-//   site/data/pas-200/<voie>.json  (01/12/2026) les étapes des combos du niveau 200 (site/data/voies-200/, publiés par
-//                              outils/publier_voies.mjs --niveau 200), s'ils existent ;
+//   site/data/pas-200[-pa|-pm|-papm]/<voie>.json  (28/12/2026) les étapes des combos du niveau 200, une version par exo
+//                              (site/data/voies-200…/, publiés par outils/publier_200.mjs), si elles existent ;
 //   site/js/formule.mjs        la formule des dégâts, copiée telle quelle ;
 //   site/js/armes.mjs          le coup d'arme (moteur/armes.mjs), copié tel quel ;
 //   site/mecaniques.html       docs/MECANIQUES.md mis en page.
@@ -180,12 +180,14 @@ function totalSite(liste, ordre, stats, arme) {
 // sans Sakochère (site/data/voies-sans-sako/, Terre-Feu seulement depuis le 29/11/2026), avec leurs combos. Chacune a ses
 // étapes (pas/ et pas-sans-sako/) ; index.json donne la liste des voies qui ont la version sans Sakochère (voiesSansSako).
 const DOSSIER = join(SITE, 'data', 'voies'), DOSSIER_SANS = join(SITE, 'data', 'voies-sans-sako'), DOSSIER_200 = join(SITE, 'data', 'voies-200');
+// Versions d'exo du niveau 200 (28/12/2026) : sans exo, exo PA, exo PM, exo PA + PM.
+const EXOS_200 = { aucun: ['', ''], pa: ['-pa', ' exo PA'], pm: ['-pm', ' exo PM'], papm: ['-papm', ' exos PA et PM'] };
 const listeVoies = (d) => readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, ''))
   .sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
 const voies = listeVoies(DOSSIER);
-// Niveau 200 (01/12/2026) : site/data/voies-200/ et pas-200/ ; index.json donne son résumé dans niveau200.
+// Niveau 200 : index.json donne le résumé de chaque version d'exo dans niveau200.<exo>.
 const VERSIONS = [{ nom: '', dossier: DOSSIER, pas: 'pas' }, ...(existsSync(DOSSIER_SANS) ? [{ nom: 'sans Sakochère', dossier: DOSSIER_SANS, pas: 'pas-sans-sako', cle: 'sansSako' }] : []),
-  ...(existsSync(DOSSIER_200) ? [{ nom: 'niveau 200', dossier: DOSSIER_200, pas: 'pas-200', cle: 'niveau200', niveau: 200 }] : [])];
+  ...(existsSync(DOSSIER_200) ? Object.entries(EXOS_200).map(([exo, [suffixe, texte]]) => ({ nom: `niveau 200${texte}`, dossier: DOSSIER_200 + suffixe, pas: `pas-200${suffixe}`, cle: 'niveau200', niveau: 200, exo, texte })) : [])];
 if (existsSync(DOSSIER_SANS)) {
   const sans = listeVoies(DOSSIER_SANS);
   // Terre-Feu seulement depuis le 29/11/2026 (choix du joueur) : chaque voie sans Sakochère doit aussi être publiée avec.
@@ -226,7 +228,7 @@ for (const version of VERSIONS) for (const voie of voies) {
     combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })
       .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) };
   if (!version.nom) index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, ...resume });
-  else { const v = index.find((x) => x.id === voie); if (v) v[version.cle] = resume; }
+  else { const v = index.find((x) => x.id === voie); if (v && version.exo) (v.niveau200 ||= {})[version.exo] = resume; else if (v) v[version.cle] = resume; }
 }
 ecrire(join(SITE, 'data', 'index.json'), JSON.stringify({
   situations: SITUATIONS, score: SITUATIONS_SCORE, voies: index, voiesSansSako: index.filter((v) => v.sansSako).map((v) => v.id),
@@ -238,8 +240,10 @@ ecrire(join(SITE, 'data', 'index.json'), JSON.stringify({
 // outils/optimiseur_stuff.mjs : meilleur jet, c'est-à-dire le plus petit malus, ✅ validé le 17/11/2026). Bonus des panoplies actives.
 const charger = (f) => JSON.parse(readFileSync(join(RACINE, 'data', 'current', f), 'utf8')).data;
 const ITEMS = new Map(charger('items.json').map((o) => [o.name.fr, o]));
+// Objets sous le niveau 160 sans PA ni PM (niveau 200 seulement) : ajoutés sans remplacer un objet du même nom.
+for (const o of charger('items-bas-niveau.json')) if (!ITEMS.has(o.name.fr)) ITEMS.set(o.name.fr, o);
 const EFFETS = new Map(charger('effects.json').map((e) => [e.id, e]));
-const SETS = new Map(charger('item-sets.json').map((s) => [s.id, s]));
+const SETS = new Map([...charger('item-sets-bas-niveau.json'), ...charger('item-sets.json')].map((s) => [s.id, s]));
 const TYPES = new Map(charger('item-types.json').map((t) => [t.id, t.name.fr]));
 function texteEffet(e) {
   const d = EFFETS.get(e.effectId)?.description?.fr;
@@ -257,6 +261,7 @@ for (const version of VERSIONS) for (const voie of voies) {
   if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
   const r = JSON.parse(readFileSync(join(version.dossier, `${voie}.json`), 'utf8'));
   for (const st of Object.values(r.stuffs)) {
+    for (const [slot, id] of Object.entries(st.ids || {})) if (id && ITEMS.get(st.objets[slot])?.id !== id) ko(`${voie} : deux objets différents s'appellent « ${st.objets[slot]} »`);
     for (const n of Object.values(st.objets)) {
       if (!n || objets[n]) continue;
       const o = ITEMS.get(n);
@@ -281,19 +286,20 @@ ecrire(join(SITE, 'data', 'objets.json'), JSON.stringify({ objets, panoplies }, 
 // ---------- Liens Dofusbook (01/12/2026, choix du joueur : liens d'import directs) ----------
 // Pour chaque stuff publié : l'adresse qui l'ouvre sur Dofusbook en brouillon (Xélor féminin, jets max, parchemins 100,
 // mêmes points), fabriquée par outils/lien_dofusbook.mjs. Toujours à jour : refaite à chaque build. Clés : « avec », « sans »
-// (sans Sakochère) et « 200 » (niveau 200 ; l'adresse n'a pas de case pour la prysmaradite : sansPrysmaradite).
+// (sans Sakochère), « 200 », « 200-pa », « 200-pm » et « 200-papm » (niveau 200 ; l'exo n'est pas dans le lien : le joueur
+// choisit lui-même l'objet).
 const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
 const liensDofusbook = {};
 for (const version of VERSIONS) for (const voie of voies) {
   if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
   const r = JSON.parse(readFileSync(join(version.dossier, `${voie}.json`), 'utf8'));
-  const cle = version.niveau === 200 ? '200' : version.cle === 'sansSako' ? 'sans' : 'avec';
+  const cle = version.niveau === 200 ? version.pas.slice(4) : version.cle === 'sansSako' ? 'sans' : 'avec';
   const aSans = existsSync(join(DOSSIER_SANS, `${voie}.json`));
   ((liensDofusbook[cle] ||= {})[voie] = {});
   for (const p of ['offensif', 'equilibre']) {
-    const nom = `${NOM_VOIE[voie]} ${NOM_PROFIL[p]}${cle === '200' ? ' niveau 200' : cle === 'avec' && aSans ? ' avec Sakochère' : ''}`;
+    const nom = `${NOM_VOIE[voie]} ${NOM_PROFIL[p]}${version.niveau === 200 ? ` ${version.nom}` : cle === 'avec' && aSans ? ' avec Sakochère' : ''}`;
     liensDofusbook[cle][voie][p] = { url: lienDofusbook(r.stuffs[p], objets, { niveau: version.niveau || 199, nom }),
-      ...(r.stuffs[p].objets.prysmaradite ? { sansPrysmaradite: r.stuffs[p].objets.prysmaradite } : {}) };
+      ...(r.stuffs[p].objets.prysmaradite ? { sansPrysmaradite: r.stuffs[p].objets.prysmaradite } : {}), ...(version.exo && version.exo !== 'aucun' ? { exo: version.exo } : {}) };
   }
 }
 ecrire(join(SITE, 'data', 'dofusbook.json'), JSON.stringify(liensDofusbook, null, 1) + '\n');

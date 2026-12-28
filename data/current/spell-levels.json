@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-29T03:05:19.747Z",
+ "fetchedAt": "2026-12-28T04:20:56.188Z",
  "source": "https://api.dofusdb.fr",
  "count": 91,
  "data": [
@@ -23145,7 +23145,7 @@
       "includeCarried": true,
       "onlyAffectIfInSightLine": false
      },
-     "value": 6231403,
+     "value": 768,
      "diceNum": 13314,
      "diceSide": 1,
      "displayZero": false,
@@ -23223,7 +23223,7 @@
    "m_id": 41640,
    "summonCost": 0,
    "createdAt": "2026-03-03T17:13:41.893Z",
-   "updatedAt": "2026-10-08T12:25:16.719Z"
+   "updatedAt": "2026-12-08T17:59:53.612Z"
   },
   {
    "_id": "69a716c696df4304dfdfff83",
@@ -32528,7 +32528,7 @@
       "includeCarried": true,
       "onlyAffectIfInSightLine": false
      },
-     "value": 6231403,
+     "value": 786,
      "diceNum": 13309,
      "diceSide": 1,
      "displayZero": false,
@@ -32562,7 +32562,7 @@
    "m_id": 41643,
    "summonCost": 0,
    "createdAt": "2026-03-03T17:13:41.893Z",
-   "updatedAt": "2026-10-08T12:25:16.720Z"
+   "updatedAt": "2026-12-08T17:59:53.612Z"
   },
   {
    "_id": "69a716c696df4304dfdfff86",
@@ -33544,7 +33544,7 @@
       "includeCarried": false,
       "onlyAffectIfInSightLine": false
      },
-     "value": 6231403,
+     "value": 341,
      "diceNum": 13312,
      "diceSide": 1,
      "displayZero": false,
@@ -33588,7 +33588,7 @@
       "includeCarried": false,
       "onlyAffectIfInSightLine": false
      },
-     "value": 6231403,
+     "value": 341,
      "diceNum": 13327,
      "diceSide": 1,
      "displayZero": false,
@@ -33622,7 +33622,7 @@
    "m_id": 41648,
    "summonCost": 0,
    "createdAt": "2026-03-03T17:13:41.893Z",
-   "updatedAt": "2026-10-08T12:25:16.721Z"
+   "updatedAt": "2026-12-08T17:59:53.612Z"
   },
   {
    "_id": "69a716c696df4304dfe004d4",
@@ -34736,7 +34736,7 @@
       "includeCarried": true,
       "onlyAffectIfInSightLine": false
      },
-     "value": 6231403,
+     "value": 786,
      "diceNum": 13309,
      "diceSide": 1,
      "displayZero": false,
@@ -34770,7 +34770,7 @@
    "m_id": 44506,
    "summonCost": 0,
    "createdAt": "2026-03-03T17:13:41.893Z",
-   "updatedAt": "2026-10-08T12:25:17.099Z"
+   "updatedAt": "2026-12-08T17:59:53.869Z"
   },
   {
    "_id": "69a716c696df4304dfe03839",

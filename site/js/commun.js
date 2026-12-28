@@ -107,20 +107,53 @@ export function versionSako(voie = null) {
   const v = VERSIONS_SAKO[k] ? k : lire('sako', 'sans');
   return VERSIONS_SAKO[v] ? v : 'sans';
 }
-// Dossiers des données : « avec » / « sans » (Sakochère, niveau 199) ou « 200 » (stuffs du niveau 200, 01/12/2026).
-export const dossierVoies = (v) => (v === '200' ? 'data/voies-200' : v === 'avec' ? 'data/voies' : 'data/voies-sans-sako');
-export const dossierPas = (v) => (v === '200' ? 'data/pas-200' : v === 'avec' ? 'data/pas' : 'data/pas-sans-sako');
+// Dossiers des données : « avec » / « sans » (Sakochère, niveau 199) ou « 200 », « 200-pa », « 200-pm », « 200-papm »
+// (niveau 200, une version par exo, 28/12/2026).
+export const dossierVoies = (v) => (v.startsWith('200') ? `data/voies-${v}` : v === 'avec' ? 'data/voies' : 'data/voies-sans-sako');
+export const dossierPas = (v) => (v.startsWith('200') ? `data/pas-${v}` : v === 'avec' ? 'data/pas' : 'data/pas-sans-sako');
 
-// Niveau des stuffs et des combos (01/12/2026, choix du joueur) : 199 par défaut, 200 pour l'arrivée au niveau 200 (Glas,
-// effets des Dofus). Le paramètre d'adresse « n » l'emporte sur la préférence gardée. Au niveau 200, une seule version
-// des stuffs (pas de version sans Sakochère).
+// Niveau des stuffs et des combos : 200 par défaut depuis le 28/12/2026 (le joueur est niveau 200). Le paramètre d'adresse
+// « n » l'emporte sur la préférence gardée. Au niveau 200, une version des stuffs par exo (paramètre « x »).
 export const NIVEAUX = { 199: 'Niveau 199', 200: 'Niveau 200' };
 export function niveauChoisi() {
-  const n = +new URLSearchParams(location.search).get('n') || lire('niveau', 199);
-  return NIVEAUX[n] ? n : 199;
+  const n = +new URLSearchParams(location.search).get('n') || lire('niveauStuffs', 200);
+  return NIVEAUX[n] ? n : 200;
 }
 // Données à charger pour une voie : niveau 200, sinon la version avec / sans Sakochère.
-export const versionDonnees = (voie, niveau, sako) => (niveau === 200 ? '200' : aSansSako(voie) ? sako : 'avec');
+export const versionDonnees = (voie, niveau, sako) => (niveau === 200 ? versionExo(exoChoisi()) : aSansSako(voie) ? sako : 'avec');
+// Exos du niveau 200 (28/12/2026) : deux interrupteurs, PA et PM (✅ choix du joueur). +1 PA / +1 PM sur le total, sans objet
+// désigné : le joueur choisit lui-même où forgemager.
+export const EXOS = { aucun: 'sans exo', pa: 'exo PA', pm: 'exo PM', papm: 'exos PA et PM' };
+export const versionExo = (x) => (x === 'aucun' ? '200' : `200-${x}`);
+export function exoChoisi() {
+  const p = new URLSearchParams(location.search).get('x');
+  const x = EXOS[p] ? p : lire('exo', 'aucun');
+  return EXOS[x] ? x : 'aucun';
+}
+// Adresse d'une page selon le niveau et l'exo, toujours écrits : un lien partagé montre la même chose à tout le monde.
+export function reglerAdresse(url, niveau, exo = exoChoisi()) {
+  url.searchParams.set('n', String(niveau));
+  if (niveau === 200) url.searchParams.set('x', exo); else url.searchParams.delete('x');
+  return url;
+}
+export function basculeExo(conteneur, visible, surChangement) {
+  conteneur.hidden = !visible;
+  if (!visible) { conteneur.innerHTML = ''; return; }
+  const x = exoChoisi(), etat = { pa: x === 'pa' || x === 'papm', pm: x === 'pm' || x === 'papm' };
+  conteneur.innerHTML = `<div class="bascule petite exos" role="group" aria-label="Exos">${[['pa', 'Exo PA'], ['pm', 'Exo PM']]
+    .map(([k, t]) => `<button data-exo="${k}" aria-pressed="${etat[k]}"><span class="coche" aria-hidden="true">${etat[k] ? '✓' : ''}</span>${t}</button>`).join('')}</div>`;
+  conteneur.querySelectorAll('[data-exo]').forEach((b) => b.addEventListener('click', () => {
+    etat[b.dataset.exo] = !etat[b.dataset.exo];
+    const n = etat.pa && etat.pm ? 'papm' : etat.pa ? 'pa' : etat.pm ? 'pm' : 'aucun';
+    garder('exo', n);
+    history.replaceState(null, '', reglerAdresse(new URL(location.href), 200, n));
+    basculeExo(conteneur, true, surChangement);
+    surChangement(n);
+    conteneur.querySelector(`[data-exo="${b.dataset.exo}"]`)?.focus();
+  }));
+}
+// Gain d'une version par rapport à « sans exo » : « +465 (+7,4 %) ».
+export const gainExo = (v, sans) => `${v >= sans ? '+' : '−'}${nf(Math.abs(v - sans))} (${v >= sans ? '+' : '−'}${Math.abs((v / sans - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)`;
 // Boutons « Niveau 199 / Niveau 200 » dans `conteneur` ; `surChangement(n)` est appelé au clic.
 export function basculeNiveau(conteneur, n, surChangement) {
   conteneur.innerHTML = `<div class="bascule petite" role="group" aria-label="Niveau">${Object.entries(NIVEAUX)
@@ -128,8 +161,8 @@ export function basculeNiveau(conteneur, n, surChangement) {
   conteneur.querySelectorAll('[data-niveau]').forEach((b) => b.addEventListener('click', () => {
     conteneur.querySelectorAll('[data-niveau]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     const v = +b.dataset.niveau;
-    garder('niveau', v);
-    const url = new URL(location.href); if (v === 200) url.searchParams.set('n', '200'); else url.searchParams.delete('n'); history.replaceState(null, '', url);
+    garder('niveauStuffs', v);
+    history.replaceState(null, '', reglerAdresse(new URL(location.href), v));
     surChangement(v);
   }));
 }
@@ -159,7 +192,7 @@ export function boutonDofusbook(lien) {
 }
 export function noteDofusbook(lien) {
   if (!lien) return '';
-  return `Le stuff s'ouvre sur Dofusbook en brouillon (Xélor, jets max, parchemins 100, mêmes points)${lien.sansPrysmaradite ? `, sans la prysmaradite (${echap(lien.sansPrysmaradite)}) : Dofusbook ne la prend pas à l'import, ajoute-la à la main` : ''}. Dofusbook calcule ses propres dégâts, sans nos combos.`;
+  return `Le stuff s'ouvre sur Dofusbook en brouillon (Xélor, jets max, parchemins 100, mêmes points)${lien.sansPrysmaradite ? `, sans la prysmaradite (${echap(lien.sansPrysmaradite)}) : Dofusbook ne la prend pas à l'import, ajoute-la à la main` : ''}${lien.exo ? `, sans ${lien.exo === 'papm' ? 'les exos' : 'l\'exo'} : ajoute-${lien.exo === 'papm' ? 'les' : 'le'} sur l'objet de ton choix` : ''}. Dofusbook calcule ses propres dégâts, sans nos combos.`;
 }
 
 export async function charger(url) {

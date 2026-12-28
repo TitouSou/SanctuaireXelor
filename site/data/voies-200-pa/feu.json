@@ -1,0 +1,929 @@
+{
+ "voie": "feu",
+ "elements": [
+  "F"
+ ],
+ "niveau": 200,
+ "exo": "pa",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "feu",
+   "objets": {
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Talisman Songe",
+    "anneau1": "Ceste de Guerre",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Solerets de Guerre",
+    "cape": "Cape Ovri",
+    "arme": "Épée Diablotine",
+    "bouclier": "Forteresse de Guerre",
+    "familier": "Muldo Corail et Émeraude",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Savant majeur",
+    "dofus3": "Impétueux",
+    "dofus4": "Astucieux majeur",
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Puissant majeur"
+   },
+   "ids": {
+    "coiffe": 13641,
+    "amulette": 14169,
+    "anneau1": 22192,
+    "anneau2": 13642,
+    "ceinture": 14162,
+    "bottes": 22189,
+    "cape": 14161,
+    "arme": 26010,
+    "bouclier": 22191,
+    "familier": 33282,
+    "dofus1": 7754,
+    "dofus2": 12719,
+    "dofus3": 30453,
+    "dofus4": 13762,
+    "dofus5": 739,
+    "dofus6": 13825
+   },
+   "panoplies": [
+    "Panoplie de Padgref 2",
+    "Panoplie de Guerre 3",
+    "Panoplie du Bonimenteur 3"
+   ],
+   "points": {
+    "int": 398
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3550,
+   "po": 1,
+   "resistancesPct": {
+    "terre": 15,
+    "feu": 32,
+    "eau": 35,
+    "air": 33,
+    "neutre": 29,
+    "min": 15,
+    "moyenne": 28.8
+   },
+   "ecartElements": "F : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 260,
+    "int": 1348,
+    "cha": 260,
+    "agi": 250,
+    "pui": 160,
+    "doT": 31,
+    "doF": 123,
+    "doE": 31,
+    "doA": 17,
+    "doN": 31,
+    "crit": 81,
+    "doCrit": 159,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5566,
+    "T1_12": 5215,
+    "T2_22": 7930,
+    "T2_23": 8468
+   },
+   "score": 6795
+  },
+  "equilibre": {
+   "voie": "feu",
+   "objets": {
+    "coiffe": "Heaume de Guerre",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Sceau de Guira",
+    "anneau2": "Anneau de Pol Ouatnos",
+    "ceinture": "Sari de Guira",
+    "bottes": "Solerets de Guerre",
+    "cape": "Cape de la Dame du Hasard",
+    "arme": "Marteau de Guira",
+    "bouclier": "Forteresse de Guerre",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Savant majeur",
+    "dofus3": "Astucieux majeur",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Puissant majeur"
+   },
+   "ids": {
+    "coiffe": 22190,
+    "amulette": 15701,
+    "anneau1": 34738,
+    "anneau2": 15698,
+    "ceinture": 34737,
+    "bottes": 22189,
+    "cape": 17577,
+    "arme": 34739,
+    "bouclier": 22191,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 12719,
+    "dofus3": 13762,
+    "dofus4": 7043,
+    "dofus5": 739,
+    "dofus6": 13825
+   },
+   "panoplies": [
+    "Panoplie de Guerre 3",
+    "Panoplie de Pol Ouatnos 2",
+    "Cendres de Guira 3"
+   ],
+   "points": {
+    "int": 398
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4100,
+   "po": 0,
+   "resistancesPct": {
+    "terre": 41,
+    "feu": 39,
+    "eau": 22,
+    "air": 24,
+    "neutre": 12,
+    "min": 12,
+    "moyenne": 27.6
+   },
+   "ecartElements": "F : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 100,
+    "int": 1218,
+    "cha": 170,
+    "agi": 100,
+    "pui": 400,
+    "doT": 25,
+    "doF": 98,
+    "doE": 35,
+    "doA": 25,
+    "doN": 25,
+    "crit": 85,
+    "doCrit": 160,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5461,
+    "T1_12": 5079,
+    "T2_22": 7751,
+    "T2_23": 8283
+   },
+   "score": 6643
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P1": "Astrolabe",
+   "P12": "Sables",
+   "P8": "Poussiere",
+   "P3": "Souvenir",
+   "P9": "Sablier",
+   "P14": "Rayon",
+   "P10": "CompteGoutte",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P4": "Aiguille"
+  },
+  "equilibre": {
+   "P1": "Astrolabe",
+   "P12": "Sables",
+   "P8": "Poussiere",
+   "P3": "Souvenir",
+   "P9": "Sablier",
+   "P14": "Rayon",
+   "P10": "CompteGoutte",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P4": "Aiguille"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Poussiere|0|1": 1,
+     "Souvenir|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "CompteGoutte|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Poussiere|0|1",
+     "Souvenir|0",
+     "Sablier|0",
+     "Rayon|12",
+     "CompteGoutte|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5566
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Poussiere|0|1": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5215
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Poussiere|0|1": 2,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Perturbation|0": 1,
+     "CompteGoutte|0": 1
+    },
+    "sequence": [
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "Poussiere|0|1",
+     "CompteGoutte|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7930
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Poussiere|0|1": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Aiguille|0": 2,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 1
+    },
+    "sequence": [
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 8468
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Poussiere|0|1": 1,
+     "Souvenir|0": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "CompteGoutte|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Poussiere|0|1",
+     "Souvenir|0",
+     "Sablier|0",
+     "Rayon|12",
+     "CompteGoutte|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5461
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Poussiere|0|1": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Souvenir|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Souvenir|0",
+     "SablierBoom|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5079
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Poussiere",
+      "cible": [
+       1,
+       0
+      ]
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Poussiere|0|1": 2,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Perturbation|0": 1,
+     "CompteGoutte|0": 1
+    },
+    "sequence": [
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "Poussiere|0|1",
+     "CompteGoutte|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7751
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Poussiere",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Poussiere|0|1": 1,
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Souvenir|0": 1,
+     "Aiguille|0": 2,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 1
+    },
+    "sequence": [
+     "Poussiere|0|1",
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Aiguille|0",
+     "Aiguille|0",
+     "Refraction|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 8283
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 6795,
+  "equilibre": 6643
+ }
+}

@@ -134,7 +134,26 @@ Données : champs DofusDB de l'arme (`apCost`, `minRange`, `range`, `criticalHit
 - ✅ **Stuffs sans Sakochère** (choix du joueur, 28/11/2026) : une deuxième version de chaque stuff, sans la Sakochère (14 millions de kamas) ni les montiliers à PA Kwaltess, Kougnard et Monture du Vénérable (hors de portée du joueur) ; montures autorisées. Même règle des 5 PM (par rapport au meilleur 6 PM sans Sakochère), mêmes combos (non recherchés à nouveau). Les stuffs avec Sakochère restent publiés tels quels, calculés sans les montures. Dofus Argenté Scintillant et Ivoire autorisés (le joueur ne les a pas, mais ils sont abordables).
 - **Autres Dofus** : au niveau 199, seules leurs caractéristiques sont comptées ; leur effet spécial n'est pas modélisé (seuls ceux de l'Ocre et du Turquoise le sont).
 
-## Niveau 200 : objets et effets des Dofus ✅ règles du joueur (29/11/2026)
+## Niveau 200 : règles des stuffs ✅ joueur (28/12/2026)
+
+Le joueur est niveau 200. Ces règles **remplacent** celles du 29/11/2026 (section suivante), sauf la lecture des dégâts qui reste valable. Code : `outils/regles_200.mjs`. Le niveau 199 ne change pas.
+
+- **Personnage** : 1 050 PV de base + 100 de parchemin, 995 points de caractéristiques, jets max, parchemins 100. **Tous les niveaux d'objets** comptent.
+- **PA / PM** : toujours **12 PA et 6 PM**. Pas de stuff à 5 PM au niveau 200, même plus fort (✅ joueur, 28/12/2026 ; la règle des +5 % reste celle du niveau 199).
+- **Offensif** : aucun minimum de PV ni de résistance. **Équilibré** : au moins **4 000 PV**, **25 %** de résistance moyenne sur les cinq éléments, aucune résistance % négative.
+- **Dofus Ocre** toujours porté. **Portée** jamais négative (comme au niveau 199) : les combos sont calculés avec la portée de base des sorts.
+- **Exos** : 4 versions de chaque stuff (sans exo, exo PA, exo PM, exo PA + PM). Forgemagie **globale** : +1 PA et / ou +1 PM sur le total du personnage, sans désigner d'objet ; le joueur choisit lui-même où la mettre (✅ 28/12/2026). Les autres lignes restent au jet max ; l'exo compte dans le maximum de 12 PA / 6 PM.
+- **Interdits partout** : légendaires (`isLegendary`), prysmaradites (le joueur en ajoutera une selon la situation), Dolmanax, les deux Vulbis, Argenté Scintillant, Sylvestre, Tacheté, Nébuleux, Ivoire, Ébène, Domakuro, Abyssal, Sakochère, Kwaltess, Kougnard, Monture du Vénérable.
+- **Arcaniste, Pugiliste, Impétueux, Barbare** : interdits en Équilibré, un seul au plus en Offensif.
+- **Autorisés** : Ocre, Turquoise, Pourpre, Dofus des Glaces, Émeraude, et les montures dans la case du familier.
+- **Effet 2897 « #2 #1 max. »** (« 7 PA max. » ou « 4 PM max. ») : Parure de Mandragon, Parure d'Ombrâme, Ailes de Zéphyvernes et Sandales Thalassydres sont exclus.
+- **Dracorunes** (3.8) : ignorées dans le calcul des stuffs.
+- **Conditions** : seules les conditions de caractéristiques, de PA / PM et de panoplie (`pk`) sont acceptées ; toute autre condition exclut l'objet.
+- **Note d'un stuff** : moyenne des 4 anciens combos **sans coup d'arme** (T1 à 13 et 12 PA, T2 à 22 et 23 PA), sans Glas et sans nouvelle recherche, rejoués avec le moteur actuel (`outils/combos-sans-arme/`, `outils/rejouer_sans_arme.mjs`). L'arme ne compte que par ses caractéristiques. Les enchaînements sont gardés même quand ils utilisent un sort hors de l'élément de la voie (Eau-Air, Feu-Air, Feu-Eau, Terre-Eau).
+
+## Niveau 200 : anciennes règles d'objets et effets des Dofus (29/11/2026)
+
+⚠️ Règles d'objets **remplacées le 28/12/2026** (section précédente). Gardé pour la règle 8 au niveau 200 et pour les effets des Dofus.
 
 Stuffs de l'**arrivée au niveau 200**, pour les 11 voies, mêmes repères qu'au 199. Ces règles ne valent **qu'au niveau 200** : le 199 ne change pas.
 

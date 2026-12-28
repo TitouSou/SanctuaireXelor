@@ -1,0 +1,1010 @@
+{
+ "voie": "eau-air",
+ "elements": [
+  "E",
+  "A"
+ ],
+ "niveau": 200,
+ "exo": "pa",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "eau-air",
+   "objets": {
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Amulette Volkorne",
+    "anneau1": "Anneau de Padgref",
+    "anneau2": "Anneau Volkorne",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Geta de Padgref",
+    "cape": "Cape Ovri",
+    "arme": "Arc Volkorne",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Pourpre",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Voyageur",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Impétueux"
+   },
+   "ids": {
+    "coiffe": 13641,
+    "amulette": 19984,
+    "anneau1": 13642,
+    "anneau2": 19985,
+    "ceinture": 14162,
+    "bottes": 13643,
+    "cape": 14161,
+    "arme": 19986,
+    "bouclier": 18700,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 694,
+    "dofus3": 739,
+    "dofus4": 13830,
+    "dofus5": 7043,
+    "dofus6": 30453
+   },
+   "panoplies": [
+    "Panoplie de Padgref 3",
+    "Panoplie Volkorne 3",
+    "Panoplie du Bonimenteur 2"
+   ],
+   "points": {
+    "cha": 230,
+    "agi": 301
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3450,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 8,
+    "feu": 27,
+    "eau": 38,
+    "air": 18,
+    "neutre": 22,
+    "min": 8,
+    "moyenne": 22.6
+   },
+   "ecartElements": "E/A : 2 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 350,
+    "int": 600,
+    "cha": 760,
+    "agi": 761,
+    "pui": 240,
+    "doT": 71,
+    "doF": 116,
+    "doE": 91,
+    "doA": 80,
+    "doN": 71,
+    "crit": 90,
+    "doCrit": 149,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 4922,
+    "T1_12": 4697,
+    "T2_22": 6937,
+    "T2_23": 7206
+   },
+   "score": 5940
+  },
+  "equilibre": {
+   "voie": "eau-air",
+   "objets": {
+    "coiffe": "Némès de Tal Kasha",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Anneau de Pol Ouatnos",
+    "anneau2": "Sceau de Guira",
+    "ceinture": "Sari de Guira",
+    "bottes": "Sandales de Tal Kasha",
+    "cape": "Chevelure de Tal Kasha",
+    "arme": "Marteau de Guira",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Dofus Pourpre",
+    "dofus3": "Savant majeur",
+    "dofus4": "Dofus Turquoise",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Puissant majeur"
+   },
+   "ids": {
+    "coiffe": 18590,
+    "amulette": 15701,
+    "anneau1": 15698,
+    "anneau2": 34738,
+    "ceinture": 34737,
+    "bottes": 18592,
+    "cape": 18591,
+    "arme": 34739,
+    "bouclier": 18700,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 694,
+    "dofus3": 12719,
+    "dofus4": 739,
+    "dofus5": 7043,
+    "dofus6": 13825
+   },
+   "panoplies": [
+    "Panoplie de Tal Kasha 3",
+    "Panoplie de Pol Ouatnos 2",
+    "Cendres de Guira 3"
+   ],
+   "points": {
+    "cha": 230,
+    "agi": 301
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4150,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 41,
+    "feu": 38,
+    "eau": 15,
+    "air": 24,
+    "neutre": 7,
+    "min": 7,
+    "moyenne": 25
+   },
+   "ecartElements": "E/A : 0,4 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 100,
+    "int": 290,
+    "cha": 530,
+    "agi": 521,
+    "pui": 480,
+    "doT": 25,
+    "doF": 53,
+    "doE": 77,
+    "doA": 77,
+    "doN": 25,
+    "crit": 89,
+    "doCrit": 192,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 4778,
+    "T1_12": 4485,
+    "T2_22": 6527,
+    "T2_23": 6905
+   },
+   "score": 5674
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P1": "Astrolabe",
+   "P12": "Sables",
+   "P3": "Souvenir",
+   "P10": "CompteGoutte",
+   "P8": "Gelure",
+   "P4": "Fletrissement",
+   "P9": "Ralentissement",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P14": "Rayon",
+   "P17": "Gousset"
+  },
+  "equilibre": {
+   "P1": "Astrolabe",
+   "P12": "Sables",
+   "P3": "Souvenir",
+   "P10": "CompteGoutte",
+   "P8": "Gelure",
+   "P4": "Fletrissement",
+   "P9": "Ralentissement",
+   "P6": "Refraction",
+   "P2": "Perturbation",
+   "P14": "Rayon",
+   "P17": "Gousset"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Souvenir|0": 1,
+     "CompteGoutte|0": 1,
+     "Gelure|0": 1,
+     "Fletrissement|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|6": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Souvenir|0",
+     "CompteGoutte|0",
+     "Gelure|0",
+     "Fletrissement|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|6",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 4922
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Souvenir|0": 1,
+     "CompteGoutte|0": 1,
+     "Gelure|0": 1,
+     "Fletrissement|0": 1,
+     "Ralentissement|0": 2,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Sables|0",
+     "Souvenir|0",
+     "CompteGoutte|0",
+     "Gelure|0",
+     "Fletrissement|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 4697
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "CompteGoutte|0": 1,
+     "Perturbation|0": 1,
+     "Rayon|12": 1,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|0",
+     "Fletrissement|6",
+     "CompteGoutte|0",
+     "Perturbation|0",
+     "Rayon|12",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 6937
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Souvenir|0": 2,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "CompteGoutte|0": 1,
+     "Rayon|12": 1,
+     "Refraction|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|0",
+     "Fletrissement|6",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Rayon|12",
+     "Refraction|0",
+     "Refraction|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7206
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Souvenir|0": 1,
+     "CompteGoutte|0": 1,
+     "Gelure|0": 1,
+     "Fletrissement|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|6": 1,
+     "Refraction|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Souvenir|0",
+     "CompteGoutte|0",
+     "Gelure|0",
+     "Fletrissement|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|6",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4778
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Souvenir|0": 1,
+     "CompteGoutte|0": 1,
+     "Gelure|0": 1,
+     "Fletrissement|0": 1,
+     "Ralentissement|0": 2,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Sables|0",
+     "Souvenir|0",
+     "CompteGoutte|0",
+     "Gelure|0",
+     "Fletrissement|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4485
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Souvenir|0": 1,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "CompteGoutte|0": 1,
+     "Perturbation|0": 1,
+     "Rayon|12": 1,
+     "Refraction|0": 2
+    },
+    "sequence": [
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|0",
+     "Fletrissement|6",
+     "CompteGoutte|0",
+     "Perturbation|0",
+     "Rayon|12",
+     "Refraction|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 6527
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Fletrissement",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Souvenir|0": 2,
+     "Sables|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Fletrissement|0": 1,
+     "Fletrissement|6": 1,
+     "CompteGoutte|0": 1,
+     "Rayon|12": 1,
+     "Refraction|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Souvenir|0",
+     "Sables|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Fletrissement|0",
+     "Fletrissement|6",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Rayon|12",
+     "Refraction|0",
+     "Refraction|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 6905
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 5940,
+  "equilibre": 5674
+ }
+}

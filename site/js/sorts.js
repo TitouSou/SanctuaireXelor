@@ -1,5 +1,5 @@
 // Page « Dégâts des sorts » : chaque sort avec le stuff et les résistances choisis, et la Synchro par niveau.
-import { $, nf, echap, entete, lire, garder, charger, ligne, panneauResist, NOM_EL, COULEUR_EL, versionSako, dossierVoies, basculeSako, aSansSako } from './commun.js';
+import { $, nf, echap, entete, lire, garder, charger, ligne, panneauResist, NOM_EL, COULEUR_EL, versionSako, dossierVoies, basculeSako, aSansSako, niveauChoisi, basculeNiveau, basculeExo, versionDonnees, reglerAdresse } from './commun.js';
 import { degatsSynchro } from './formule.mjs';
 
 entete('sorts.html');
@@ -16,7 +16,7 @@ const LIGNES = [
 ];
 const ORDRE_EL = { T: 0, F: 1, E: 2, A: 3 };
 
-let SORTS, SYN, idx, V, resist, stuff = lire('stuff', 'offensif'), sako = versionSako();
+let SORTS, SYN, idx, V, resist, stuff = lire('stuff', 'offensif'), sako = versionSako(), niveau = niveauChoisi();
 const voieChoisie = () => $('voie').value;
 
 async function init() {
@@ -28,20 +28,25 @@ async function init() {
   $('voie').addEventListener('change', async () => { garder('voieSorts', voieChoisie()); await chargerVoie(); });
   document.querySelectorAll('[data-stuff]').forEach((b) => b.addEventListener('click', () => { stuff = b.dataset.stuff; garder('stuff', stuff); maj(); }));
   resist = panneauResist($('resist'), (r) => { resist = r; maj(); }, { ouvert: false })();
+  if ((idx.voiesNiveau200 || []).length) basculeNiveau($('niveau'), niveau, async (n) => { niveau = n; await chargerVoie(); }); else niveau = 199;
   await chargerVoie();
 }
+// Niveau 200 (28/12/2026) : les stuffs du niveau 200 selon les exos choisis.
 // Version sans Sakochère : Terre-Feu seulement (29/11/2026) ; les autres voies n'ont que la version avec Sakochère.
 async function chargerVoie() {
-  basculeSako($('sako'), sako, async (v) => { sako = v; await chargerVoie(); }, voieChoisie());
-  V = await charger(`${dossierVoies(aSansSako(voieChoisie()) ? sako : 'avec')}/${voieChoisie()}.json`); maj();
+  if (niveau === 200) { $('sako').hidden = true; $('sako').innerHTML = ''; }
+  else basculeSako($('sako'), sako, async (v) => { sako = v; await chargerVoie(); }, voieChoisie());
+  basculeExo($('exo'), niveau === 200, () => chargerVoie());
+  history.replaceState(null, '', reglerAdresse(new URL(location.href), niveau));
+  V = await charger(`${dossierVoies(versionDonnees(voieChoisie(), niveau, sako))}/${voieChoisie()}.json`); maj();
 }
 
 function maj() {
   if (!['offensif', 'equilibre'].includes(stuff)) stuff = 'offensif';
   document.querySelectorAll('[data-stuff]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stuff === stuff)));
   const st = V.stuffs[stuff], s = st.stats;
-  $('resumeStuff').textContent = `${nf(st.pv)} PV · ${s.crit} % crit · ${s.doCrit} Do crit · +${s.sorts} % aux sorts`;
-  const lignes = LIGNES.map(([k, extra, nom]) => ({ k, extra, nomAff: nom, ...ligne(SORTS, `${k}|${extra}`, s, resist), d: SORTS[k] }))
+  $('resumeStuff').textContent = `${nf(st.pv)} PV · ${s.crit} % crit · ${s.doCrit} Do crit · +${s.sorts} % aux sorts${niveau === 200 && s.dist ? ` · ${s.dist > 0 ? '+' : ''}${s.dist} % à distance (compté)` : ''}`;
+  const lignes = LIGNES.map(([k, extra, nom]) => ({ k, extra, nomAff: nom, ...ligne(SORTS, `${k}|${extra}`, s, resist, null, niveau === 200 ? { dm: s.dist || 0, finaux: 1 } : null), d: SORTS[k] }))
     .sort((a, b) => (ORDRE_EL[a.el] - ORDRE_EL[b.el]) || (a.extra ? 1 : 0) - (b.extra ? 1 : 0) || a.nom.localeCompare(b.nom, 'fr'));
   $('lignes').innerHTML = lignes.map((l) => `<tr><td><b>${echap(l.nomAff || l.nom)}</b></td>
     <td><span style="display:inline-flex;align-items:center;gap:6px"><span class="el el-${l.el}">${NOM_EL[l.el][0]}</span>${NOM_EL[l.el]}</span></td>

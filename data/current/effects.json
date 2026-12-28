@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-29T03:05:06.927Z",
+ "fetchedAt": "2026-12-28T04:20:44.197Z",
  "source": "https://api.dofusdb.fr",
- "count": 884,
+ "count": 899,
  "data": [
   {
    "_id": "69a716ba96df4304dfdd7ade",
@@ -3223,11 +3223,11 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1102124",
+    "id": "1228295",
     "de": "#1{{~1~2 bis }}#2 Heilung (Festwert)",
-    "en": "#1{{~1~2 to }}#2 Healing (fixed)",
+    "en": "#1{{~1~2 to }}#2 healing (fixed)",
     "es": "#1{{~1~2 a }}#2 de curas (fijas)",
-    "fr": "#1{{~1~2 à }}#2 Soins (fixes)",
+    "fr": "#1{{~1~2 à }}#2 soins (fixes)",
     "pt": "#1{{~1~2 a }}#2 de cura (fixa)"
    }
   },
@@ -5051,7 +5051,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "0"
+    "id": "1227511",
+    "de": "[!] #1 Puissance résiduelle de forgemagie",
+    "en": "[!] #1 Puissance résiduelle de forgemagie",
+    "es": "[!] #1 Puissance résiduelle de forgemagie",
+    "fr": "#1 Puissance résiduelle de forgemagie",
+    "pt": "[!] #1 Puissance résiduelle de forgemagie"
    }
   },
   {
@@ -5419,7 +5424,7 @@
    "characteristic": 71,
    "bonusType": 0,
    "description": {
-    "id": "1200532",
+    "id": "1195874",
     "de": "Zustand #3",
     "en": "#3 state",
     "es": "Estado #3",
@@ -5433,7 +5438,7 @@
    "characteristic": 71,
    "bonusType": 0,
    "description": {
-    "id": "1200533",
+    "id": "1195875",
     "de": "Hebt den Zustand #3 auf",
     "en": "Removes the #3 state",
     "es": "Retira el estado #3",
@@ -5447,7 +5452,7 @@
    "characteristic": 71,
    "bonusType": 0,
    "description": {
-    "id": "1200534",
+    "id": "1195876",
     "de": "Hebt den Zustand #3 auf",
     "en": "Deactivates the #3 state",
     "es": "Desactiva el estado #3",
@@ -8764,12 +8769,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1098709",
-    "de": "Verhindert zukünftige Schmiedmagie",
-    "en": "No future smithmagic",
-    "es": "Ninguna forjamagia futura",
-    "fr": "Empêche les futures forgemagies",
-    "pt": "Impede as futuras forjamagias"
+    "id": "1228764",
+    "de": "Transzendiert: Verhindert die Verwendung von Runen der Schmiedmagie und der Transzendenz",
+    "en": "Transcended: prevents the use of smithmagic runes and transcendence runes",
+    "es": "Trascendido: impide el uso de las runas de forjamagia y de trascendencia",
+    "fr": "Transcendé : empêche l'utilisation des runes de forgemagie et de transcendance",
+    "pt": "Transcendido: impede o uso de runas de forjamagia e de transcendência"
    }
   },
   {
@@ -9313,7 +9318,7 @@
     "id": "1193469",
     "de": "Erfahrung x#3 % (außer Arena) (#1 Minute{{~pn}})",
     "en": "Experience x#3% (excluding arenas) (#1 minute{{~ps}})",
-    "es": "Experiencia x#3% (excepto en arena) (#1 minuto{{~ps}})",
+    "es": "Experiencia x#3% (excepto en arenas) (#1 minuto{{~ps}})",
     "fr": "Expérience x#3% (hors arènes) (#1 minute{{~ps}})",
     "pt": "Experiência x#3% (exceto nas arenas) (#1 minuto{{~ps}})"
    }
@@ -9702,12 +9707,12 @@
    "characteristic": 0,
    "bonusType": -1,
    "description": {
-    "id": "1098726",
-    "de": "#1 max. #2",
-    "en": "Max. #1 #2",
-    "es": "#1 máx. #2",
-    "fr": "#1 max. #2",
-    "pt": "#1 máx. #2"
+    "id": "1229333",
+    "de": "#2#1 max.",
+    "en": "Max. #2 #1",
+    "es": "#2 #1 máx.",
+    "fr": "#2 #1 max.",
+    "pt": "#2 #1 máx."
    }
   },
   {
@@ -10794,12 +10799,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129626",
-    "de": "Backpfeifenputzer-Anzeige +#3 (max. #2)",
-    "en": "Slapper Gauge +#3 (max #2)",
-    "es": "Indicador de aporreadora +#3 (máx. #2)",
-    "fr": "Jauge de Baffeur +#3 (Max #2)",
-    "pt": "Medidor de Esbofeteador +#3 (Máx. #2)"
+    "id": "1233052",
+    "de": "Anzeige des Ausgeglichenheitsverlusts +#3 (max. #2)",
+    "en": "Serenity Loss Gauge +#3 (Max #2)",
+    "es": "Indicador de pérdida de serenidad +#3 (máx. #2)",
+    "fr": "Jauge de perte de Sérénité +#3 (Max #2)",
+    "pt": "Medidor de Perda de Serenidade +#3 (máx. #2)"
    }
   },
   {
@@ -10808,12 +10813,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129628",
-    "de": "Backpfeifenputzer-Anzeige -#3",
-    "en": "Slapper Gauge -#3",
-    "es": "Indicador de aporreadora -#3",
-    "fr": "Jauge de Baffeur -#3",
-    "pt": "Medidor de Esbofeteador -#3"
+    "id": "1233054",
+    "de": "Anzeige des Ausgeglichenheitsverlusts -#3",
+    "en": "Serenity Loss Gauge -#3",
+    "es": "Indicador de pérdida de serenidad -#3",
+    "fr": "Jauge de perte de Sérénité -#3",
+    "pt": "Medidor de Perda de Serenidade -#3"
    }
   },
   {
@@ -10822,12 +10827,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129670",
-    "de": "Streichler-Anzeige +#3 (max. #2)",
-    "en": "Patter Gauge +#3 (max #2)",
-    "es": "Indicador de acariciador +#3 (máx. #2)",
-    "fr": "Jauge de Caresseur +#3 (Max #2)",
-    "pt": "Medidor de Acariciador +#3 (Máx. #2)"
+    "id": "1233051",
+    "de": "Anzeige des Ausgeglichenheitsgewinns +#3 (max. #2)",
+    "en": "Serenity Gain Gauge +#3 (Max #2)",
+    "es": "Indicador de aumento de serenidad +#3 (máx. #2)",
+    "fr": "Jauge de gain de Sérénité +#3 (Max #2)",
+    "pt": "Medidor de Ganho de Serenidade +#3 (máx. #2)"
    }
   },
   {
@@ -10836,12 +10841,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129672",
-    "de": "Streichler-Anzeige -#3",
-    "en": "Patter Gauge -#3",
-    "es": "Indicador de acariciador -#3",
-    "fr": "Jauge de Caresseur -#3",
-    "pt": "Medidor de Acariciador -#3"
+    "id": "1233055",
+    "de": "Anzeige des Ausgeglichenheitsgewinns -#3",
+    "en": "Serenity Gain Gauge -#3",
+    "es": "Indicador de aumento de serenidad -#3",
+    "fr": "Jauge de gain de Sérénité -#3",
+    "pt": "Medidor de Ganho de Serenidade -#3"
    }
   },
   {
@@ -10850,12 +10855,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129674",
-    "de": "Blitzwerfer-Anzeige +#3 (max. #2)",
-    "en": "Lightning Thrower Gauge +#3 (max #2)",
-    "es": "Indicador de fulminadora +#3 (máx. #2)",
-    "fr": "Jauge de Foudroyeur +#3 (Max #2)",
-    "pt": "Medidor de Fulminador +#3 (Máx. #2)"
+    "id": "1233048",
+    "de": "Ausdaueranzeige +#3 (max. #2)",
+    "en": "Endurance Gauge +#3 (Max #2)",
+    "es": "Indicador de aguante +#3 (máx. #2)",
+    "fr": "Jauge d'Endurance +#3 (Max #2)",
+    "pt": "Medidor de Resistência +#3 (máx. #2)"
    }
   },
   {
@@ -10864,12 +10869,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129687",
-    "de": "Blitzwerfer-Anzeige -#3",
-    "en": "Lightning Thrower Gauge -#3",
-    "es": "Indicador de fulminadora -#3",
-    "fr": "Jauge de Foudroyeur -#3",
-    "pt": "Medidor de Fulminador -#3"
+    "id": "1233056",
+    "de": "Ausdaueranzeige -#3",
+    "en": "Endurance Gauge -#3",
+    "es": "Indicador de aguante -#3",
+    "fr": "Jauge d'Endurance -#3",
+    "pt": "Medidor de Resistência -#3"
    }
   },
   {
@@ -10878,12 +10883,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129678",
-    "de": "Tränke-Anzeige +#3 (max. #2)",
-    "en": "Drinking Trough Gauge +#3 (max #2)",
-    "es": "Indicador de abrevadero +#3 (máx. #2)",
-    "fr": "Jauge d'Abreuvoir +#3 (Max #2)",
-    "pt": "Medidor de Bebedouro +#3 (Máx. #2)"
+    "id": "1233045",
+    "de": "Reifeanzeige +#3 (max. #2)",
+    "en": "Maturity Gauge +#3 (Max #2)",
+    "es": "Indicador de madurez +#3 (máx. #2)",
+    "fr": "Jauge de Maturité +#3 (Max #2)",
+    "pt": "Medidor de Maturidade +#3 (máx. #2)"
    }
   },
   {
@@ -10892,12 +10897,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129686",
-    "de": "Tränke-Anzeige -#3",
-    "en": "Drinking Trough Gauge -#3",
-    "es": "Indicador de abrevadero -#3",
-    "fr": "Jauge d'Abreuvoir -#3",
-    "pt": "Medidor de Bebedouro -#3"
+    "id": "1233050",
+    "de": "Reifeanzeige -#3",
+    "en": "Maturity Gauge -#3",
+    "es": "Indicador de madurez -#3",
+    "fr": "Jauge de Maturité -#3",
+    "pt": "Medidor de Maturidade -#3"
    }
   },
   {
@@ -10906,12 +10911,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129682",
-    "de": "Dracopo-Anzeige +#3 (max. #2)",
-    "en": "Dragobutt Gauge +#3 (max #2)",
-    "es": "Indicador de dragonalgas +#3 (máx. #2)",
-    "fr": "Jauge de Dragofesse +#3 (Max #2)",
-    "pt": "Medidor de Dragobunda +#3 (Máx. #2)"
+    "id": "1233053",
+    "de": "Liebesanzeige +#3 (max. #2)",
+    "en": "Love Gauge +#3 (Max #2)",
+    "es": "Indicador de amor +#3 (máx. #2)",
+    "fr": "Jauge d'Amour +#3 (Max #2)",
+    "pt": "Medidor de Amor +#3 (máx. #2)"
    }
   },
   {
@@ -10920,12 +10925,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129685",
-    "de": "Dracopo-Anzeige -#3",
-    "en": "Dragobutt Gauge -#3",
-    "es": "Indicador de dragonalgas -#3",
-    "fr": "Jauge de Dragofesse -#3",
-    "pt": "Medidor de Dragobunda -#3"
+    "id": "1233046",
+    "de": "Liebesanzeige -#3",
+    "en": "Love Gauge -#3",
+    "es": "Indicador de amor -#3",
+    "fr": "Jauge d'Amour -#3",
+    "pt": "Medidor de Amor -#3"
    }
   },
   {
@@ -10934,12 +10939,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129689",
-    "de": "Futterstelle-Anzeige +#3 (max. #2)",
-    "en": "Manger Gauge +#3 (max #2)",
-    "es": "Indicador de pesebre +#3 (máx. #2)",
-    "fr": "Jauge de Mangeoire +#3 (Max #2)",
-    "pt": "Medidor de Manjedoura +#3 (Máx. #2)"
+    "id": "1233049",
+    "de": "Erfahrungsanzeige des Reittiers +#3 (max. #2)",
+    "en": "Mount Experience Gauge +#3 (Max #2)",
+    "es": "Indicador de experiencia de montura +#3 (máx. #2)",
+    "fr": "Jauge d'Expérience de monture +#3 (Max #2)",
+    "pt": "Medidor de Experiência de Montaria +#3 (máx. #2)"
    }
   },
   {
@@ -10948,12 +10953,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1129691",
-    "de": "Futterstelle-Anzeige -#3",
-    "en": "Manger Gauge -#3",
-    "es": "Indicador de pesebre -#3",
-    "fr": "Jauge de Mangeoire -#3",
-    "pt": "Medidor de Manjedoura -#3"
+    "id": "1233047",
+    "de": "Erfahrungsanzeige des Reittiers -#3",
+    "en": "Mount Experience Gauge -#3",
+    "es": "Indicador de experiencia de montura -#3",
+    "fr": "Jauge d'Expérience de monture -#3",
+    "pt": "Medidor de Experiência de Montaria -#3"
    }
   },
   {
@@ -11956,12 +11961,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182791",
-    "de": "Wendet eine Aura auf das Ziel an",
-    "en": "Applies an aura on the target",
-    "es": "Aplica un aura al objetivo",
-    "fr": "Applique une aura sur la cible",
-    "pt": "Aplica uma aura no alvo"
+    "id": "1200552",
+    "de": "Wendet eine Aura an",
+    "en": "Applies an aura",
+    "es": "Aplica un aura",
+    "fr": "Applique une aura",
+    "pt": "Aplica uma aura"
    }
   },
   {
@@ -11970,12 +11975,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182801",
-    "de": "Deaktiviert eine Aura des Ziels",
-    "en": "Disables the target's aura",
-    "es": "Desactiva un aura del objetivo",
-    "fr": "Désactive une aura de la cible",
-    "pt": "Desativa uma aura do alvo"
+    "id": "1200551",
+    "de": "Deaktiviert eine Aura",
+    "en": "Disables an aura",
+    "es": "Desactiva un aura",
+    "fr": "Désactive une aura",
+    "pt": "Desativa uma aura"
    }
   },
   {
@@ -11984,12 +11989,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182815",
-    "de": "Aktiviert eine Aura des Ziels",
-    "en": "Enables the target's aura",
-    "es": "Activa un aura del objetivo",
-    "fr": "Active une aura de la cible",
-    "pt": "Ativa uma aura do alvo"
+    "id": "1200556",
+    "de": "Aktiviert eine Aura",
+    "en": "Enables an aura",
+    "es": "Activa un aura",
+    "fr": "Active une aura",
+    "pt": "Ativa uma aura"
    }
   },
   {
@@ -11998,12 +12003,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182825",
-    "de": "Entzieht dem Ziel eine Aura",
-    "en": "Removes the target's aura",
-    "es": "Quita un aura del objetivo",
-    "fr": "Retire une aura de la cible",
-    "pt": "Remove uma aura do alvo"
+    "id": "1200553",
+    "de": "Entzieht eine Aura",
+    "en": "Removes an aura",
+    "es": "Retira un aura",
+    "fr": "Retire une aura",
+    "pt": "Remove uma aura"
    }
   },
   {
@@ -12012,12 +12017,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182835",
-    "de": "Erhöht die Größe einer Aura des Ziels",
-    "en": "Increases the size of the target's aura",
-    "es": "Aumenta el tamaño de un aura del objetivo",
-    "fr": "Augmente la taille d'une aura de la cible",
-    "pt": "Aumenta o tamanho de uma aura do alvo"
+    "id": "1200702",
+    "de": "Größe der Aura +#2",
+    "en": "+#2 aura size",
+    "es": "+#2 Tamaño del aura",
+    "fr": "+#2 Taille d'aura",
+    "pt": "+#2 de tamanho da aura"
    }
   },
   {
@@ -12026,12 +12031,12 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1182845",
-    "de": "Verringert die Größe einer Aura des Ziels",
-    "en": "Decreases the size of the target's aura",
-    "es": "Reduce el tamaño de un aura del objetivo",
-    "fr": "Réduit la taille d'une aura de la cible",
-    "pt": "Reduz o tamanho de uma aura do alvo"
+    "id": "1200703",
+    "de": "Größe der Aura –#2",
+    "en": "-#2 aura size",
+    "es": "-#2 Tamaño del aura",
+    "fr": "-#2 Taille d'aura",
+    "pt": "-#2 de tamanho da aura"
    }
   },
   {
@@ -12082,11 +12087,11 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1192913",
+    "id": "1200555",
     "de": "Ändert den Bereich einer Aura",
     "en": "Changes an aura's area of effect",
     "es": "Cambia la zona de un aura",
-    "fr": "Modifie la zone de l'aura de la cible",
+    "fr": "Change la zone d'une aura",
     "pt": "Muda a zona de uma aura"
    }
   },
@@ -12236,7 +12241,217 @@
    "characteristic": 0,
    "bonusType": 0,
    "description": {
-    "id": "1195004",
+    "id": "1229847",
+    "de": "Anvisiertes Feld deaktivieren",
+    "en": "Deactivates the targeted cell",
+    "es": "Desactiva la casilla objetivo",
+    "fr": "Désactive la cellule ciblée",
+    "pt": "Desativa a célula visada"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c0",
+   "id": 64,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1228314",
+    "de": "",
+    "en": "",
+    "es": "",
+    "fr": "",
+    "pt": ""
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c1",
+   "id": 2118,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1199272",
+    "de": "Hebt die Glyphen auf dem anvisierten Feld auf",
+    "en": "Dissipates glyphs on the targeted cell",
+    "es": "Disipa los glifos en la casilla objetivo",
+    "fr": "Dissipe les glyphes sur la case ciblée",
+    "pt": "Dissipa os glifos na célula visada"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c2",
+   "id": 2967,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1234249",
+    "de": "Erfahrung x#3 % (außer Arena)",
+    "en": "Experience x#3% (excluding arenas)",
+    "es": "Experiencia x#3% (excepto en arenas)",
+    "fr": "Expérience x#3% (hors arènes)",
+    "pt": "Experiência x#3% (exceto nas arenas)"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c3",
+   "id": 4077,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1200732",
+    "de": "Legt den Zähler von #1 auf #3 fest",
+    "en": "Sets the #1 counter to #3",
+    "es": "Fija el contador de #1 en #3",
+    "fr": "Fixe le compteur #1 à #3",
+    "pt": "Fixa o contador #1 em #3"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c4",
+   "id": 4080,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1228443",
+    "de": "Teleport auf das anvisierte Feld",
+    "en": "Teleports to the targeted cell",
+    "es": "Teletransporta a la casilla objetivo",
+    "fr": "Téléporte sur la case ciblée",
+    "pt": "Teletransporta para a célula visada"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c5",
+   "id": 4081,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1234826",
+    "de": "Wandelt die offensiven Attribute eines Elements in Attribute des Elements #2 um",
+    "en": "Converts offensive characteristics from one element to the #2 element",
+    "es": "Pasa características ofensivas de un elemento al elemento #2",
+    "fr": "Transforme des caractéristiques offensives d'un élément vers l'élément #2",
+    "pt": "Transforma características ofensivas de um elemento no elemento #2"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c6",
+   "id": 4082,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1234827",
+    "de": "Wandelt die defensiven Attribute eines Elements in Attribute eines anderen beliebigen Elements um",
+    "en": "Converts defensive characteristics from one element to another element of your choice",
+    "es": "Pasa características defensivas de un elemento a otro elemento que se elija",
+    "fr": "Transforme des caractéristiques défensives d'un élément vers un autre élément au choix",
+    "pt": "Transforma características defensivas de um elemento em outro elemento à escolha"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c7",
+   "id": 4083,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1234828",
+    "de": "Wandelt die offensiven Elementarattribute in Schlagkraft um",
+    "en": "Converts the offensive elemental characteristics to Power",
+    "es": "Pasa las características elementales ofensivas a la potencia",
+    "fr": "Transforme les caractéristiques élémentaires offensives vers la Puissance",
+    "pt": "Transforma as características elementares ofensivas em potência"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c8",
+   "id": 4180,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1228765",
+    "de": "Drache: Verhindert die Verwendung von Runen der Schmiedmagie, der Transzendenz und von Drachenrunen.",
+    "en": "Draconic: prevents the use of smithmagic runes, transcendence runes and draconic runes",
+    "es": "Dracónico: impide el uso de las runas de forjamagia, de trascendencia y dracónicas",
+    "fr": "Draconique : empêche l'utilisation des runes de forgemagie, de transcendance et draconiques",
+    "pt": "Dragontino: impede o uso de runas de forjamagia, de transcendência e dragontinas"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4c9",
+   "id": 4181,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1206306",
+    "de": "",
+    "en": "",
+    "es": "",
+    "fr": "",
+    "pt": ""
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4ca",
+   "id": 4182,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1220401",
+    "de": "",
+    "en": "",
+    "es": "",
+    "fr": "",
+    "pt": ""
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4cb",
+   "id": 4183,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1232964",
+    "de": "Lässt eure aktuelle Familie um eine Stufe aufsteigen",
+    "en": "Adds a level in the current lineage",
+    "es": "Añade un nivel en el linaje actual",
+    "fr": "Ajoute un niveau dans la lignée courante",
+    "pt": "Acrescenta um nível à linhagem atual"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4cc",
+   "id": 4184,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1233161",
+    "de": "#1",
+    "en": "#1",
+    "es": "#1",
+    "fr": "#1",
+    "pt": "#1"
+   }
+  },
+  {
+   "_id": "6b184564c1b5183cc17ae4cd",
+   "id": 4280,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1234607",
+    "de": "Unmögliche Drachenrune",
+    "en": "Dracorune not possible",
+    "es": "Dracorruna imposible",
+    "fr": "Dracorune impossible",
+    "pt": "Dracorruna impossível"
+   }
+  },
+  {
+   "_id": "6b212388616f56de18e778b7",
+   "id": 4078,
+   "characteristic": 0,
+   "bonusType": 0,
+   "description": {
+    "id": "1235262",
     "de": "",
     "en": "",
     "es": "",

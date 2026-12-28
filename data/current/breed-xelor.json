@@ -1,11 +1,12 @@
 {
- "fetchedAt": "2026-11-29T03:05:19.410Z",
+ "fetchedAt": "2026-12-28T04:20:55.947Z",
  "source": "https://api.dofusdb.fr",
  "count": 1,
  "data": [
   {
    "_id": "69a716b996df4304dfdd72ad",
    "id": 5,
+   "shortDescriptionId": 598627,
    "maleLook": "{1|50||43}",
    "femaleLook": "{1|51||43}",
    "creatureBonesId": 22,
@@ -119,29 +120,16 @@
    ],
    "breedRoles": [
     {
-     "roleId": 8,
-     "value": 4,
-     "order": -1,
-     "description": {
-      "id": "506436",
-      "de": "Rolle",
-      "en": "Role",
-      "es": "Rol",
-      "fr": "Rôle",
-      "pt": "Função"
-     }
-    },
-    {
-     "roleId": 1,
+     "roleId": 5,
      "value": 7,
-     "order": 2,
+     "order": 3,
      "description": {
-      "id": "598630",
-      "de": "Kann Aktionspunkte entziehen.",
-      "en": "Removes Action Points.",
-      "es": "Restan puntos de acción.",
-      "fr": "Retire des points d'action.",
-      "pt": "Retira pontos de ação."
+      "id": "1228434",
+      "de": "Erzeugt Telefrags, um Gegner mehrfach anzugreifen.",
+      "en": "Generates Telefrags to increase attacks on opponents.",
+      "es": "Genera telefrags para multiplicar los ataques a sus adversarios.",
+      "fr": "Génère des Téléfrags pour multiplier les attaques sur ses adversaires.",
+      "pt": "Gera Telefrags para multiplicar os ataques aos adversários."
      }
     },
     {
@@ -149,20 +137,33 @@
      "value": 9,
      "order": 1,
      "description": {
-      "id": "1004957",
-      "de": "Manipuliert die Zeit, um Verbündete und Gegner zu bewegen.",
-      "en": "Moves allies and enemies by manipulating time.",
-      "es": "Teletransporta a los aliados y los enemigos manipulando el tiempo.",
-      "fr": "Déplace les alliés et ennemis en manipulant le temps.",
-      "pt": "Desloca os aliados e inimigos manipulando o tempo."
+      "id": "1228435",
+      "de": "Teleportiert Ziele nach Belieben, um Telefrags zu erzeugen.",
+      "en": "Teleports targets at will to generate Telefrags.",
+      "es": "Teletransporta a sus objetivos a su antojo para generar telefrags.",
+      "fr": "Téléporte ses cibles à sa guise pour générer des Téléfrags.",
+      "pt": "Teletransporta os alvos como quiser para gerar Telefrags."
      }
     },
     {
-     "roleId": 7,
-     "value": 2,
+     "roleId": 1,
+     "value": 7,
+     "order": 2,
+     "description": {
+      "id": "1228436",
+      "de": "Schränkt Aktionen von Gegnern mithilfe von Telefrags ein.",
+      "en": "Uses Telefrags to restrict opponents' actions.",
+      "es": "Restringe las acciones enemigas con sus telefrags.",
+      "fr": "Restreint les actions adverses avec ses Téléfrags.",
+      "pt": "Limita as ações adversárias com Telefrags."
+     }
+    },
+    {
+     "roleId": 8,
+     "value": 4,
      "order": -1,
      "description": {
-      "id": "506462",
+      "id": "506436",
       "de": "Rolle",
       "en": "Role",
       "es": "Rol",
@@ -184,16 +185,16 @@
      }
     },
     {
-     "roleId": 5,
-     "value": 7,
-     "order": 3,
+     "roleId": 3,
+     "value": 0,
+     "order": -1,
      "description": {
-      "id": "598629",
-      "de": "Kann verursachten Schaden erhöhen, indem er die Zeit manipuliert.",
-      "en": "Improves the damage they deal by manipulating time.",
-      "es": "Mejoran el daño que infligen manipulando el tiempo.",
-      "fr": "Optimise ses dégâts en manipulant le temps.",
-      "pt": "Manipula o tempo para otimizar os danos causados."
+      "id": "506437",
+      "de": "Rolle",
+      "en": "Role",
+      "es": "Rol",
+      "fr": "Rôle",
+      "pt": "Função"
      }
     },
     {
@@ -210,11 +211,11 @@
      }
     },
     {
-     "roleId": 3,
-     "value": 0,
+     "roleId": 7,
+     "value": 2,
      "order": -1,
      "description": {
-      "id": "506437",
+      "id": "506462",
       "de": "Rolle",
       "en": "Role",
       "es": "Rol",
@@ -258,17 +259,17 @@
     "pt": "Os Xelores são magos que dominam o tempo e todos os mecanismos relacionados a ele: são obedecidos por carrilhões, relógios e pêndulos com perfeição. Os Xelores brincam com o tempo para desacelerar um inimigo ou se teletransportar para onde bem entenderem."
    },
    "gameplayDescription": {
-    "id": "598627",
-    "de": "Meister der Zeit",
-    "en": "Master of Time",
-    "es": "Maestro del tiempo",
-    "fr": "Maître du temps",
-    "pt": "Mestre do tempo"
+    "id": "1228627",
+    "de": "Xélors teleportieren sich selbst oder ihre Ziele mithilfe von <b>Telefrags</b> an andere Orte, wo sie während ihres Zuges <b>mehr Aktionen ausführen</b> können.",
+    "en": "Xelors teleport their targets or teleport themselves to <b>perform more actions</b> during their turn using <b>Telefrags.</b>",
+    "es": "Los xelors teletransportan a sus objetivos o se teletransportan para <b>realizar más acciones</b> durante su turno mediante los <b>telefrags</b>.",
+    "fr": "Les Xélors téléportent leurs cibles ou se téléportent pour <b>effectuer davantage d'actions</b> pendant leur tour grâce aux <b>Téléfrags</b>.",
+    "pt": "Os Xelores teletransportam os alvos ou se teletransportam para <b>realizar mais ações</b> em seu turno com os <b>Telefrags</b>."
    },
    "className": "BreedData",
    "m_id": 5,
    "createdAt": "2026-03-03T17:13:29.490Z",
-   "updatedAt": "2026-03-03T17:13:29.490Z",
+   "updatedAt": "2026-12-08T17:59:00.511Z",
    "img": "https://api.dofusdb.fr/img/breeds/symbol_5.png",
    "imgTransparent": "https://api.dofusdb.fr/img/breeds/logo_transparent_5.png",
    "heads": {

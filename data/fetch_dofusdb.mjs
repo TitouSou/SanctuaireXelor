@@ -109,6 +109,16 @@ await save('dofus-effets', sortsDofus.map(({ dofus, sort }) => ({ dofus, nomDofu
 const setIds = [...new Set(items.map((i) => i.itemSetId).filter((x) => x > 0))];
 await save('item-sets', (await byIds('/item-sets', setIds)).map(allegerPanoplie));
 
+// Équipements sous le niveau 160 sans PA ni PM (28/12/2026) : utiles au niveau 200, où tous les niveaux d'objets comptent.
+// Dans des fichiers à part (avec leurs panoplies), pour que le niveau 199, qui lit items.json, ne change pas.
+let bas = [];
+for (const t of GEAR_TYPES) bas = bas.concat(await getAll(`/items?typeId=${t}&level[$lt]=160&${ITEM_FIELDS}`));
+bas = bas.filter((i) => !seen.has(i.id) && seen.add(i.id)).map(allegerObjet);
+await save('items-bas-niveau', bas);
+const setsBas = [...new Set(bas.map((i) => i.itemSetId).filter((x) => x > 0 && !setIds.includes(x)))];
+await save('item-sets-bas-niveau', (await byIds('/item-sets', setsBas)).map(allegerPanoplie));
+await save('version', [{ id: 1, version: await get(`${API}/version`) }]);
+
 // Sorts du Xélor : variantes, sorts, tous les grades.
 const breed = (await get(`${API}/breeds?id=${XELOR}`)).data[0];
 await save('breed-xelor', [breed]);

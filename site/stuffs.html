@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stuffs · Sanctuaire Xélor</title>
-<meta name="description" content="Les stuffs Xélor PvM niveau 199 par voie élémentaire : Offensif ou Équilibré.">
+<meta name="description" content="Les stuffs Xélor PvM niveaux 200 et 199 par voie élémentaire : Offensif ou Équilibré.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
@@ -15,9 +15,9 @@
 <div class="wrap">
   <header id="entete"></header>
   <section>
-    <span class="eyebrow" id="surTitre">Niveau 199 · jets max · parchemins 100</span>
+    <span class="eyebrow" id="surTitre">Niveau 200 · jets max · parchemins 100</span>
     <h1 style="margin-top:4px">Stuffs</h1>
-    <p class="sub">Pour chaque voie, deux stuffs : l'<b>Offensif</b> fait le plus de dégâts sur les combos de la voie ; l'<b>Équilibré</b> garde au moins 3 500 PV, aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments (Terre, Feu, Eau, Air, Neutre), en perdant le moins de dégâts possible.</p>
+    <p class="sub">Pour chaque voie, deux stuffs : l'<b>Offensif</b> fait le plus de dégâts sur les combos de la voie ; l'<b>Équilibré</b> garde assez de vie et de résistances (Terre, Feu, Eau, Air, Neutre) pour encaisser, en perdant le moins de dégâts possible.</p>
   </section>
 
   <div class="panneau" style="display:flex;flex-direction:column;gap:14px">
@@ -38,7 +38,8 @@
     <div id="blocNiveau" style="display:none;flex-direction:column;gap:8px">
       <span class="eyebrow">Niveau</span>
       <div id="niveau"></div>
-      <p class="muted" style="margin:0;max-width:70ch;font-size:13.5px">Niveau 200 (01/12/2026) : stuffs de l'arrivée au niveau 200, avec le Glas et les effets des Dofus. Combos simulés, pas encore testés en jeu ; pas encore de coup d'arme.</p>
+      <div id="exo" hidden></div>
+      <p class="muted" id="texteExo" hidden style="margin:0;max-width:70ch;font-size:13.5px">Allume les exos que tu as : +1 PA ou +1 PM sur le total, à mettre sur l'équipement de ton choix. Le stuff change avec eux. Toujours 12 PA et 6 PM.</p>
     </div>
     <div id="texteSako" style="display:flex;flex-direction:column;gap:8px">
       <span class="eyebrow">Version</span>
@@ -79,14 +80,19 @@
       <h2>Règles du calcul</h2>
       <ul>
         <li>Données des objets : DofusDB. Jets max sur tous les objets : pour un malus, le meilleur jet est le plus petit malus (par exemple −11 pour « −11 à −15 »).</li>
-        <li>Parchemins 100 dans les 6 caractéristiques ; 990 points répartis en Force et Intelligence (ou selon la voie) pour maximiser les combos.</li>
-        <li>PV = 1 045 (niveau 199) + 100 (parchemin) + Vitalité du stuff.</li>
-        <li>12 PA et 6 PM avec l'équipement, ou 5 PM depuis le 24/11/2026 si le stuff fait au moins 5 % de dégâts en plus que le meilleur stuff à 6 PM du même profil (sinon on garde le 6 PM). Les combos n'utilisent que 3 PM. Le Dofus Ocre est imposé.</li>
-        <li>Mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni). Depuis le 28/11/2026, aucun malus de résistance distance ou mêlée : Pugiliste, Impétueux, Barbare et Ciseaux du Destin sont bannis aussi.</li>
-        <li>Version « sans Sakochère » (28/11/2026, Terre-Feu seulement) : en plus, ni Sakochère, ni Kwaltess, Kougnard, Monture du Vénérable ; montures autorisées dans la case du familier. Même règle des 5 PM, par rapport au meilleur stuff à 6 PM sans Sakochère.</li>
+        <li>Parchemins 100 dans les 6 caractéristiques ; points répartis dans les caractéristiques de la voie (990 au niveau 199, 995 au niveau 200) pour maximiser les combos.</li>
+        <li data-regle="199">PV = 1 045 (niveau 199) + 100 (parchemin) + Vitalité du stuff.</li>
+        <li data-regle="199">12 PA et 6 PM avec l'équipement, ou 5 PM depuis le 24/11/2026 si le stuff fait au moins 5 % de dégâts en plus que le meilleur stuff à 6 PM du même profil (sinon on garde le 6 PM). Les combos n'utilisent que 3 PM. Le Dofus Ocre est imposé.</li>
+        <li data-regle="199">Mode « sans Dolmanax, Vulbis, Dofus des Glaces, Arcaniste » (depuis le 24/11/2026 : Dofus Turquoise autorisé, trophée Arcaniste banni). Depuis le 28/11/2026, aucun malus de résistance distance ou mêlée : Pugiliste, Impétueux, Barbare et Ciseaux du Destin sont bannis aussi.</li>
+        <li data-regle="199">Version « sans Sakochère » (28/11/2026, Terre-Feu seulement) : en plus, ni Sakochère, ni Kwaltess, Kougnard, Monture du Vénérable ; montures autorisées dans la case du familier. Même règle des 5 PM, par rapport au meilleur stuff à 6 PM sans Sakochère.</li>
         <li>Trophées à condition autorisés si une seule panoplie a un bonus actif.</li>
-        <li id="regles200" hidden>Niveau 200 (01/12/2026) : PV = 1 050 + 100 + Vitalité du stuff, 995 points de caractéristiques. Objets légendaires interdits, ainsi que Dolmanax, Vulbis, Argenté Scintillant, Sylvestre et Tacheté ; Dofus des Glaces, montures, montiliers, Sakochère et prysmaradites autorisés (une prysmaradite au plus, dans une case Dofus / trophées ; caractéristiques permanentes seulement) ; un seul trophée à malus de résistance % (Arcaniste, Pugiliste, Impétueux, Barbare) par stuff. Effets des Dofus comptés : Turquoise, et Nébuleux à +5 % (moyenne d'un tour impair à +20 % et d'un tour pair à −10 %). Chaque coup reçoit son % de dommages mêlée ou distance. Mêmes repères pour l'Équilibré qu'au niveau 199.</li>
-        <li>Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 PV est un repère, pas une limite), aucune résistance % négative, au moins 20 % de résistance moyenne sur les cinq éléments (viser 20 à 30 %).</li>
+        <li data-regle="200" hidden>PV = 1 050 (niveau 200) + 100 (parchemin) + Vitalité du stuff.</li>
+        <li data-regle="200" hidden>Toujours 12 PA et 6 PM, exos compris. Un exo PA et un exo PM au plus. Le Dofus Ocre est imposé.</li>
+        <li data-regle="200" hidden>Interdits : objets légendaires, prysmaradites, Dolmanax, Vulbis, Argenté Scintillant, Sylvestre, Tacheté, Nébuleux, Ivoire, Ébène, Domakuro, Abyssal, Sakochère, Kwaltess, Kougnard et Monture du Vénérable.</li>
+        <li data-regle="200" hidden>Arcaniste, Pugiliste, Impétueux et Barbare (malus de résistance distance ou mêlée) : interdits en Équilibré, un seul au plus en Offensif.</li>
+        <li data-regle="200" hidden>Équilibré : au moins 4 000 PV, aucune résistance % négative, au moins 25 % de résistance moyenne sur les cinq éléments.</li>
+        <li data-regle="200" hidden>Combos sans Glas ni coup d'arme : seules les caractéristiques de l'arme comptent.</li>
+        <li data-regle="199">Équilibré (repères PvM du 16/11/2026) : 12 PA / 6 PM (ou 5 PM, même règle), au moins 3 500 PV (4 500 PV est un repère, pas une limite), aucune résistance % négative, au moins 20 % de résistance moyenne sur les cinq éléments (viser 20 à 30 %).</li>
         <li>Dégâts : moyenne des 4 combos de la voie (12, 13, 22 et 23 PA), crits compris, sur un monstre sans résistance. Effet du Dofus Turquoise estimé : +1 % de dommages finaux par coup critique déjà porté dans le combo (10 au plus), en partant de 0 à chaque combo.</li>
       </ul>
     </section>

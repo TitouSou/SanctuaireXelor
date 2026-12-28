@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-29T03:05:15.965Z",
+ "fetchedAt": "2026-12-28T04:20:48.668Z",
  "source": "https://api.dofusdb.fr",
- "count": 24,
+ "count": 25,
  "data": [
   {
    "dofus": 694,
@@ -15,7 +15,7 @@
    "nomDofus": "Dofus Émeraude",
    "sort": 8393,
    "nom": "Vert Émeraude",
-   "description": "{{spell,8393,1::Vert Émeraude}} :\n• Lorsque le porteur termine son tour, il gagne 100% de son niveau en bouclier pendant 1 tour pour chaque ennemi à son contact. Les effets sont réduits de moitié si l'ennemi est une invocation."
+   "description": "{{spell,8393,1::Vert Émeraude}} :\n• Lorsque le porteur termine son tour, il gagne 100% de son niveau en bouclier pendant 1 tour pour chaque ennemi à son contact (cumulable 4 fois). Les effets sont réduits de moitié si l'ennemi est une invocation."
   },
   {
    "dofus": 739,
@@ -170,6 +170,13 @@
    "sort": 31607,
    "nom": "Éclosion Explosive",
    "description": "{{spell,31607,1::Éclosion Explosive}} :\n• Lorsqu'une invocation du porteur est attaquée, le porteur gagne 1% de dommages finaux pendant 2 tours (cumulable 10 fois).\n• Si elle est achevée par un ennemi, le porteur occasionne 10 dommages dans son meilleur élément aux ennemis dans un cercle de taille 2 autour d'elle."
+  },
+  {
+   "dofus": 34577,
+   "nomDofus": "Dofus de la Source",
+   "sort": 31720,
+   "nom": "Dofus de la Source",
+   "description": "{{spell,31720,1::Éveil de la Source}} :\n• Lorsque le porteur descend sous les 50% de sa vie, il gagne 30% de résistances (2 tours, 1 fois par combat)."
   }
  ]
 }

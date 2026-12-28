@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-29T03:05:07.200Z",
+ "fetchedAt": "2026-12-28T04:20:44.389Z",
  "source": "https://api.dofusdb.fr",
- "count": 236,
+ "count": 238,
  "data": [
   {
    "_id": "69a716bb96df4304dfdda3ae",
@@ -9178,7 +9178,7 @@
    "craftXpRatio": -1,
    "evolutiveTypeId": 0,
    "name": {
-    "id": "1200259",
+    "id": "1201292",
     "de": "Event-Nahrung",
     "en": "Event Food",
     "es": "Comida de evento",
@@ -9188,7 +9188,7 @@
    "className": "ItemTypeData",
    "m_id": 339,
    "createdAt": "2026-10-07T22:24:23.575Z",
-   "updatedAt": "2026-10-07T22:24:23.575Z",
+   "updatedAt": "2026-12-08T17:59:01.533Z",
    "superType": {
     "_id": "69a716bb96df4304dfdda395",
     "id": 6,
@@ -9201,6 +9201,82 @@
      "de": "Verbrauchsmaterial",
      "es": "Consumibles",
      "pt": "Consumíveis"
+    },
+    "createdAt": "2026-03-03T17:13:31.499Z",
+    "updatedAt": "2026-03-03T17:13:31.499Z"
+   }
+  },
+  {
+   "_id": "6b184565c1b5183cc17ae652",
+   "id": 340,
+   "superTypeId": 9,
+   "categoryId": 2,
+   "isInEncyclopedia": true,
+   "rawZone": "",
+   "craftXpRatio": -1,
+   "evolutiveTypeId": 0,
+   "name": {
+    "id": "1229271",
+    "de": "Fragment einer Drachenrune",
+    "en": "Dracorune Fragment",
+    "es": "Fragmento de dracorruna",
+    "fr": "Fragment de Dracorune",
+    "pt": "Fragmento de Dracorruna"
+   },
+   "className": "ItemTypeData",
+   "m_id": 340,
+   "createdAt": "2026-12-08T17:59:01.529Z",
+   "updatedAt": "2026-12-08T17:59:01.529Z",
+   "superType": {
+    "_id": "69a716bb96df4304dfdda397",
+    "id": 9,
+    "className": "ItemSuperTypeData",
+    "m_id": 9,
+    "positions": [],
+    "name": {
+     "fr": "Ressource",
+     "en": "Resource",
+     "de": "Ressource",
+     "es": "Recurso",
+     "pt": "Recurso"
+    },
+    "createdAt": "2026-03-03T17:13:31.499Z",
+    "updatedAt": "2026-03-03T17:13:31.499Z"
+   }
+  },
+  {
+   "_id": "6b184565c1b5183cc17ae653",
+   "id": 341,
+   "superTypeId": 9,
+   "categoryId": 2,
+   "isInEncyclopedia": true,
+   "rawZone": "",
+   "craftXpRatio": -1,
+   "evolutiveTypeId": 0,
+   "name": {
+    "id": "1229292",
+    "de": "Drachenrune",
+    "en": "Dracorune",
+    "es": "Dracorruna",
+    "fr": "Dracorune",
+    "pt": "Dracorruna"
+   },
+   "className": "ItemTypeData",
+   "m_id": 341,
+   "createdAt": "2026-12-08T17:59:01.529Z",
+   "updatedAt": "2026-12-08T17:59:01.529Z",
+   "superType": {
+    "_id": "69a716bb96df4304dfdda397",
+    "id": 9,
+    "className": "ItemSuperTypeData",
+    "m_id": 9,
+    "positions": [],
+    "name": {
+     "fr": "Ressource",
+     "en": "Resource",
+     "de": "Ressource",
+     "es": "Recurso",
+     "pt": "Recurso"
     },
     "createdAt": "2026-03-03T17:13:31.499Z",
     "updatedAt": "2026-03-03T17:13:31.499Z"

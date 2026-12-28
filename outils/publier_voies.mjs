@@ -28,6 +28,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const iC = process.argv.indexOf('--cible'); // --cible <dossier> : publier ailleurs (essais)
 const SANS_SAKO = process.argv.includes('--sans-sako'), iN = process.argv.indexOf('--niveau'), NIVEAU = iN > 0 ? +process.argv[iN + 1] : 199;
 if (![199, 200].includes(NIVEAU) || (SANS_SAKO && NIVEAU === 200)) { console.error('--niveau 199 ou 200 (sans --sans-sako au niveau 200)'); process.exit(1); }
+if (NIVEAU === 200) { console.error('Remplacé le 28/12/2026 : node outils/publier_200.mjs (stuffs du niveau 200, 4 versions d\'exo).'); process.exit(1); }
 const NOM_DOSSIER = SANS_SAKO ? 'voies-sans-sako' : NIVEAU === 200 ? 'voies-200' : 'voies';
 const iS = process.argv.indexOf('--source');
 const SOURCE = iS > 0 ? join(process.argv[iS + 1], SANS_SAKO ? 'sans-sako' : '') : join(HERE, 'resultats', NOM_DOSSIER), CIBLE = iC > 0 ? process.argv[iC + 1] : join(HERE, '..', 'site', 'data', NOM_DOSSIER);

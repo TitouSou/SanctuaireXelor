@@ -39,6 +39,9 @@ import { scoreVoie, VOIES, CARAC, combo, meilleurJeu } from './degats.mjs';
 import { lireArme } from '../moteur/armes.mjs';
 import { degatsLigne, lireResistances, texteResistances } from '../moteur/formule.mjs';
 import { parseCond, atomes, evalCond, comparer, empecheLesPAPM } from './conditions.mjs';
+// Niveau 200 (--mode n200) : règles du 28/12/2026. La recherche se fait avec outils/optimiseur_200.mjs ; ce mode sert de
+// contrôle indépendant (--objets, --exo aucun|pa|pm|papm).
+import { exclu200, MALUS_UN, PROFILS_200, EXOS } from './regles_200.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, t) => (x.startsWith('--') ? [...a, [x.slice(2), t[i + 1]?.startsWith('--') || t[i + 1] === undefined ? true : t[i + 1]]] : a), []));
@@ -51,7 +54,8 @@ const PROFILS = {
   'ancien-equilibre': { pv: 3000, po: 1 },
 };
 const num = (x, d) => (x === undefined || x === true || x === 'aucun' ? d : +x);
-const prof = PROFILS[args.profil || 'offensif'] || PROFILS.offensif;
+const P200 = args.mode === 'n200' ? PROFILS_200[args.profil || 'offensif'] : null, [EXO_PA, EXO_PM] = EXOS[P200 && args.exo || 'aucun'];
+const prof = P200 ? { pv: P200.pv, po: 0, resMin: P200.resMin, resMoy: P200.resMoy } : PROFILS[args.profil || 'offensif'] || PROFILS.offensif;
 const CFG = {
   voie: args.voie || 'terre-feu',
   mode: args.mode || 'sans',
@@ -95,8 +99,8 @@ if (!COMBOS) { console.error(`Pas de combos pour la voie ${CFG.voie} : passer --
 
 // ---------- Données ----------
 const load = (f) => JSON.parse(readFileSync(join(CFG.data, f), 'utf8')).data;
-const ITEMS = load('items.json');
-const SETS = new Map(load('item-sets.json').map((s) => [s.id, s]));
+const ITEMS = [...load('items.json'), ...(P200 ? load('items-bas-niveau.json') : [])];
+const SETS = new Map([...load('item-sets.json'), ...(P200 ? load('item-sets-bas-niveau.json') : [])].map((s) => [s.id, s]));
 const EFFECTS = new Map(load('effects.json').map((e) => [e.id, e]));
 const nom = (o) => (o?.name?.fr ?? o?.name ?? `#${o?.id}`);
 
@@ -140,12 +144,9 @@ const ARMES = [2, 3, 4, 5, 6, 7, 8, 19, 21, 22, 114, 271];
 const TYPES_MONTURES = [331, 332, 333];
 const SLOT_DE_TYPE = { 16: 'coiffe', 1: 'amulette', 9: 'anneau', 10: 'ceinture', 11: 'bottes', 17: 'cape', 81: 'cape', 82: 'bouclier',
   18: 'familier', 121: 'familier', 23: 'dofus', 151: 'dofus', ...Object.fromEntries(ARMES.map((t) => [t, 'arme'])),
-  ...(['sans-sako', 'n200'].includes(CFG.mode) ? Object.fromEntries(TYPES_MONTURES.map((t) => [t, 'familier'])) : {}),
-  // Prysmaradites (type 217, niveau 200, 29/11/2026) : une case à part ; seules leurs caractéristiques permanentes comptent
-  // (leurs effets déclenchés, sorts des tours 1 à 3, ne sont pas dans « effects »). Leur PA compte dans les 12 PA.
-  ...(CFG.mode === 'n200' ? { 217: 'prysmaradite' } : {}) };
+  ...(['sans-sako', 'n200'].includes(CFG.mode) ? Object.fromEntries(TYPES_MONTURES.map((t) => [t, 'familier'])) : {}), };
 const SLOTS = ['coiffe', 'amulette', 'anneau1', 'anneau2', 'ceinture', 'bottes', 'cape', 'arme', 'bouclier', 'familier',
-  'dofus1', 'dofus2', 'dofus3', 'dofus4', 'dofus5', 'dofus6', ...(CFG.mode === 'n200' ? ['prysmaradite'] : [])];
+  'dofus1', 'dofus2', 'dofus3', 'dofus4', 'dofus5', 'dofus6'];
 const familleSlot = (s) => s.replace(/\d$/, '');
 
 // ---------- Conditions d'objet (criterions DofusDB) ----------
@@ -161,14 +162,9 @@ const EXCLUS_SANS = /Dolmanax|Vulbis|Dofus des Glaces|Arcaniste|Pugiliste|Impét
 // qu'il ne peut pas avoir. Montures « Sauvage » écartées (aucune n'existe parmi les objets DofusDB, par prudence).
 const EXCLUS_SAKO = /^(Sakochère|Kwaltess|Kougnard|Monture du Vénérable)$/;
 const MONTURE_SAUVAGE = (it) => TYPES_MONTURES.includes(it.typeId) && /Sauvage/i.test(nom(it));
-// Mode « n200 » (✅ joueur, 29/11/2026) : stuffs de l'arrivée au niveau 200. Interdits : les objets légendaires (isLegendary,
-// 26 objets de niveau 200, Ciseaux du Destin compris), le Dolmanax, les deux Vulbis et l'Argenté Scintillant. Autorisés :
-// tous les familiers et montiliers (Sakochère comprise), les montures, les prysmaradites, le Dofus des Glaces, et les
-// trophées à malus de résistance % (EXCLUS_SANS ne s'applique pas), mais un seul de ceux-ci par stuff (MALUS_UN).
-const EXCLUS_200 = /^(Dolmanax|Dofus Vulbis|Dofus Argenté Scintillant|Dofus Sylvestre|Dofus Tacheté)$/;
-const MALUS_UN = /^(Arcaniste|Pugiliste|Impétueux|Barbare)$/;
 if (!['sans', 'tous', 'sans-sako', 'n200'].includes(CFG.mode)) { console.error(`Mode inconnu : ${CFG.mode} (sans, tous, sans-sako ou n200)`); process.exit(1); }
 function exclu(it) {
+  if (P200) return exclu200(it) || (MALUS_UN.test(nom(it)) && !P200.malusMax ? 'malus de résistance' : null);
   const c = it.criterions || '';
   if (it.level > CFG.niveau) return 'niveau';
   if (/\bMJ\b/.test(nom(it))) return 'MJ';
@@ -176,8 +172,7 @@ function exclu(it) {
   const bloquant = at.find((a) => COND_EXCLUES.test(a.cle));
   if (bloquant) return `condition ${bloquant.cle}`;
   if (empecheLesPAPM(c, CFG.pmMin, CFG.pmMax)) return `empêche 12 PA / ${CFG.pmMin} PM`;
-  if (CFG.mode === 'n200') { if (it.isLegendary) return 'légendaire'; if (EXCLUS_200.test(nom(it))) return 'mode n200'; }
-  else if (CFG.mode !== 'tous' && EXCLUS_SANS.test(nom(it))) return 'mode sans';
+  if (CFG.mode !== 'tous' && EXCLUS_SANS.test(nom(it))) return 'mode sans';
   if (CFG.mode === 'sans-sako' && (EXCLUS_SAKO.test(nom(it)) || MONTURE_SAUVAGE(it))) return 'mode sans-sako';
   return null;
 }
@@ -293,7 +288,8 @@ function evaluer(etat) {
   if (etat.some((x) => x?.pk) && setsActifs > 1) penalite += 1e6;
   if (etat.filter((x) => x?.malusUn).length > 1) penalite += 1e6; // niveau 200 : un seul trophée à malus de résistance %
 
-  const pa = 7 + t.pa, pm = 3 + t.pm, pv = (CFG.niveau === 200 ? 1050 : 1045) + 100 + t.vit, po = t.po;
+  // Exos (niveau 200) : +1 PA / +1 PM sur le total, sans objet désigné.
+  const pa = 7 + t.pa + EXO_PA, pm = 3 + t.pm + EXO_PM, pv = (CFG.niveau === 200 ? 1050 : 1045) + 100 + t.vit, po = t.po;
   penalite += 3000 * Math.max(0, 12 - pa) + 3000 * Math.max(0, CFG.pmMin - pm) + 3000 * Math.max(0, pm - CFG.pmMax);
   penalite += 2 * Math.max(0, CFG.pvMin - pv) + 400 * Math.max(0, CFG.poMin - po) + 2 * Math.max(0, pv - CFG.pvMax);
   // Résistances % (profil Équilibré) : chaque point manquant coûte 300 (élément sous le minimum) ou 300 par point

@@ -1,0 +1,964 @@
+{
+ "voie": "feu-eau",
+ "elements": [
+  "F",
+  "E"
+ ],
+ "niveau": 200,
+ "exo": "aucun",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "feu-eau",
+   "objets": {
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Amulette Volkorne",
+    "anneau1": "Anneau Volkorne",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Geta de Padgref",
+    "cape": "Cape Ovri",
+    "arme": "Arc Volkorne",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Microsmoglob",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Arcaniste",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Voyageur",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Dofus Pourpre"
+   },
+   "ids": {
+    "coiffe": 13641,
+    "amulette": 19984,
+    "anneau1": 19985,
+    "anneau2": 13642,
+    "ceinture": 14162,
+    "bottes": 13643,
+    "cape": 14161,
+    "arme": 19986,
+    "bouclier": 18700,
+    "familier": 31885,
+    "dofus1": 7754,
+    "dofus2": 30455,
+    "dofus3": 739,
+    "dofus4": 13830,
+    "dofus5": 7043,
+    "dofus6": 694
+   },
+   "panoplies": [
+    "Panoplie de Padgref 3",
+    "Panoplie Volkorne 3",
+    "Panoplie du Bonimenteur 2"
+   ],
+   "points": {
+    "int": 275,
+    "cha": 256
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3450,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 8,
+    "feu": 27,
+    "eau": 38,
+    "air": 18,
+    "neutre": 22,
+    "min": 8,
+    "moyenne": 22.6
+   },
+   "ecartElements": "F/E : 9,7 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 350,
+    "int": 875,
+    "cha": 786,
+    "agi": 460,
+    "pui": 240,
+    "doT": 71,
+    "doF": 116,
+    "doE": 91,
+    "doA": 80,
+    "doN": 71,
+    "crit": 90,
+    "doCrit": 109,
+    "sorts": 6,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5014,
+    "T1_12": 4739,
+    "T2_22": 6900,
+    "T2_23": 7143
+   },
+   "score": 5949
+  },
+  "equilibre": {
+   "voie": "feu-eau",
+   "objets": {
+    "coiffe": "Crinière de la Déchireuse",
+    "amulette": "Talisman Songe",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Sceau de Guira",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Solerets de Misère",
+    "cape": "Cape Ovri",
+    "arme": "Griffes de la Déchireuse",
+    "bouclier": "Trophée de la Déchireuse",
+    "familier": "Microsmoglob",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Voyageur",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Dofus Pourpre",
+    "dofus5": "Puissant majeur",
+    "dofus6": "Dofus Turquoise"
+   },
+   "ids": {
+    "coiffe": 31756,
+    "amulette": 14169,
+    "anneau1": 22186,
+    "anneau2": 34738,
+    "ceinture": 14162,
+    "bottes": 22187,
+    "cape": 14161,
+    "arme": 31759,
+    "bouclier": 31757,
+    "familier": 31885,
+    "dofus1": 7754,
+    "dofus2": 13830,
+    "dofus3": 7043,
+    "dofus4": 694,
+    "dofus5": 13825,
+    "dofus6": 739
+   },
+   "panoplies": [
+    "Panoplie de Misère 2",
+    "Panoplie du Bonimenteur 3",
+    "Panoplie de la Déchireuse 3"
+   ],
+   "points": {
+    "int": 370,
+    "cha": 107
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4100,
+   "po": 0,
+   "resistancesPct": {
+    "terre": 20,
+    "feu": 17,
+    "eau": 37,
+    "air": 48,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 26.4
+   },
+   "ecartElements": "F/E : 9,9 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 260,
+    "int": 910,
+    "cha": 677,
+    "agi": 170,
+    "pui": 350,
+    "doT": 66,
+    "doF": 90,
+    "doE": 102,
+    "doA": 47,
+    "doN": 56,
+    "crit": 83,
+    "doCrit": 123,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 4817,
+    "T1_12": 4516,
+    "T2_22": 6640,
+    "T2_23": 6877
+   },
+   "score": 5712
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P9": "Sablier",
+   "P1": "Astrolabe",
+   "P14": "Rayon",
+   "P12": "Sables",
+   "P6": "Refraction",
+   "P8": "Gelure",
+   "P10": "CompteGoutte",
+   "P3": "Souvenir",
+   "P2": "Perturbation",
+   "P18": "Clepsydre"
+  },
+  "equilibre": {
+   "P9": "Sablier",
+   "P1": "Astrolabe",
+   "P14": "Rayon",
+   "P12": "Sables",
+   "P6": "Refraction",
+   "P8": "Gelure",
+   "P10": "CompteGoutte",
+   "P3": "Souvenir",
+   "P2": "Perturbation",
+   "P18": "Clepsydre"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5014
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Perturbation|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 4739
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 2,
+     "Souvenir|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "CompteGoutte|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 6900
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Clepsydre|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7143
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Refraction|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4817
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sables|0": 1,
+     "Sablier|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "SablierBoom|0": 1,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Perturbation|0": 1
+    },
+    "sequence": [
+     "Sables|0",
+     "Sablier|0",
+     "Refraction|0",
+     "Gelure|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "CompteGoutte|0",
+     "Souvenir|0",
+     "Perturbation|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4516
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 2,
+     "Souvenir|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "CompteGoutte|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 6640
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Sablier",
+      "cible": "M"
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "M"
+     },
+     {
+      "sort": "Rayon",
+      "cible": "M"
+     },
+     {
+      "sort": "Sables",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "CompteGoutte",
+      "cible": "M"
+     },
+     {
+      "sort": "Refraction",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Perturbation",
+      "cible": "M"
+     },
+     {
+      "sort": "Clepsydre",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Sablier|0": 1,
+     "Rayon|12": 1,
+     "Sables|0": 1,
+     "SablierBoom|0": 1,
+     "Refraction|0": 2,
+     "Gelure|0": 1,
+     "Perturbation|0": 2,
+     "CompteGoutte|0": 1,
+     "Souvenir|0": 1,
+     "Clepsydre|0": 1
+    },
+    "sequence": [
+     "Sablier|0",
+     "Rayon|12",
+     "Sables|0",
+     "SablierBoom|0",
+     "Refraction|0",
+     "Gelure|0",
+     "Perturbation|0",
+     "CompteGoutte|0",
+     "Refraction|0",
+     "Souvenir|0",
+     "Perturbation|0",
+     "Clepsydre|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 6877
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 5949,
+  "equilibre": 5712
+ }
+}

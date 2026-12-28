@@ -4,3 +4,4 @@
 - 28/11/2026 02:16:18 : données DofusDB appliquées (11 fichiers)
 - 29/11/2026 02:56:57 : données DofusDB appliquées (11 fichiers)
 - 29/11/2026 04:14:05 : données DofusDB appliquées (12 fichiers)
+- 28/12/2026 05:23:48 : données DofusDB appliquées (15 fichiers)

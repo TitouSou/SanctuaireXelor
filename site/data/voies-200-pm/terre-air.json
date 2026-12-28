@@ -1,0 +1,1104 @@
+{
+ "voie": "terre-air",
+ "elements": [
+  "T",
+  "A"
+ ],
+ "niveau": 200,
+ "exo": "pm",
+ "date": "2026-12-28",
+ "statut": "simulé",
+ "format": 2,
+ "stuffs": {
+  "offensif": {
+   "voie": "terre-air",
+   "objets": {
+    "coiffe": "Corne de Torkélonia",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau de Pol Ouatnos",
+    "ceinture": "Corset de Misère",
+    "bottes": "Solerets de Misère",
+    "cape": "Carapace de Torkélonia",
+    "arme": "Baguette de Torkélonia",
+    "bouclier": "Quatre-feuilles",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Impétueux",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Puissant majeur",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Turbulent"
+   },
+   "ids": {
+    "coiffe": 21235,
+    "amulette": 15701,
+    "anneau1": 22186,
+    "anneau2": 15698,
+    "ceinture": 22188,
+    "bottes": 22187,
+    "cape": 21230,
+    "arme": 21229,
+    "bouclier": 18700,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 30453,
+    "dofus3": 739,
+    "dofus4": 13825,
+    "dofus5": 7043,
+    "dofus6": 13829
+   },
+   "panoplies": [
+    "Panoplie de Torkélonia 3",
+    "Panoplie de Misère 3",
+    "Panoplie de Pol Ouatnos 2"
+   ],
+   "points": {
+    "fo": 345,
+    "agi": 157
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4100,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 31,
+    "feu": 17,
+    "eau": 24,
+    "air": 27,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 21.8
+   },
+   "ecartElements": "T/A : 9,6 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 735,
+    "int": 170,
+    "cha": 250,
+    "agi": 547,
+    "pui": 300,
+    "doT": 97,
+    "doF": 50,
+    "doE": 50,
+    "doA": 97,
+    "doN": 25,
+    "crit": 91,
+    "doCrit": 186,
+    "sorts": 0,
+    "dist": 6,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5327,
+    "T1_12": 5070,
+    "T2_22": 7748,
+    "T2_23": 7952
+   },
+   "score": 6524
+  },
+  "equilibre": {
+   "voie": "terre-air",
+   "objets": {
+    "coiffe": "Corne de Torkélonia",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau de Pol Ouatnos",
+    "ceinture": "Corset de Misère",
+    "bottes": "Solerets de Misère",
+    "cape": "Carapace de Torkélonia",
+    "arme": "Baguette de Torkélonia",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Kokulte",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Puissant majeur",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Dofus Pourpre",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Turbulent"
+   },
+   "ids": {
+    "coiffe": 21235,
+    "amulette": 15701,
+    "anneau1": 22186,
+    "anneau2": 15698,
+    "ceinture": 22188,
+    "bottes": 22187,
+    "cape": 21230,
+    "arme": 21229,
+    "bouclier": 18718,
+    "familier": 13673,
+    "dofus1": 7754,
+    "dofus2": 13825,
+    "dofus3": 739,
+    "dofus4": 694,
+    "dofus5": 7043,
+    "dofus6": 13829
+   },
+   "panoplies": [
+    "Panoplie de Torkélonia 3",
+    "Panoplie de Misère 3",
+    "Panoplie de Pol Ouatnos 2"
+   ],
+   "points": {
+    "fo": 350,
+    "agi": 147
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 4150,
+   "po": 2,
+   "resistancesPct": {
+    "terre": 39,
+    "feu": 23,
+    "eau": 24,
+    "air": 31,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 25.4
+   },
+   "ecartElements": "T/A : 10 % d'écart (maximum 10 %)",
+   "stats": {
+    "fo": 800,
+    "int": 230,
+    "cha": 170,
+    "agi": 597,
+    "pui": 380,
+    "doT": 97,
+    "doF": 50,
+    "doE": 50,
+    "doA": 97,
+    "doN": 25,
+    "crit": 89,
+    "doCrit": 174,
+    "sorts": 0,
+    "dist": 0,
+    "melee": 0,
+    "turquoise": 1,
+    "niveau": 200
+   },
+   "combos": {
+    "T1_13": 5120,
+    "T1_12": 4844,
+    "T2_22": 7533,
+    "T2_23": 7748
+   },
+   "score": 6311
+  }
+ },
+ "armes": {
+  "offensif": null,
+  "equilibre": null
+ },
+ "variantes": {
+  "offensif": {
+   "P22": "EspaceTemps",
+   "P10": "Engrenage",
+   "P18": "Horloge",
+   "P12": "Distorsion",
+   "P3": "Souvenir",
+   "P8": "Gelure",
+   "P9": "Ralentissement",
+   "P4": "Aiguille",
+   "P17": "Gousset",
+   "P6": "Regulateur",
+   "P2": "Rouage",
+   "P1": "Astrolabe",
+   "P19": "Frappe"
+  },
+  "equilibre": {
+   "P22": "EspaceTemps",
+   "P10": "Engrenage",
+   "P18": "Horloge",
+   "P12": "Distorsion",
+   "P3": "Souvenir",
+   "P8": "Gelure",
+   "P9": "Ralentissement",
+   "P4": "Aiguille",
+   "P17": "Gousset",
+   "P6": "Regulateur",
+   "P2": "Rouage",
+   "P1": "Astrolabe",
+   "P19": "Frappe"
+  }
+ },
+ "combos": {
+  "offensif": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Horloge|24": 1,
+     "Distorsion|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Aiguille|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Aiguille|0",
+     "Gousset|0",
+     "Aiguille|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5327
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Aiguille|0": 2,
+     "Regulateur|0": 1,
+     "Distorsion|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Aiguille|0",
+     "Regulateur|0",
+     "Aiguille|0",
+     "Distorsion|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 5070
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -4,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Rouage",
+      "cible": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -3,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -3,
+       -1
+      ]
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Rouage|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "Engrenage|0": 1,
+     "Distorsion|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Regulateur|0": 1,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Rouage|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Regulateur|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7748
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -4,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Rouage",
+      "cible": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -3,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -3,
+       -1
+      ]
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Frappe",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Rouage|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "Engrenage|0": 1,
+     "Distorsion|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Frappe|0": 1,
+     "Regulateur|0": 1
+    },
+    "sequence": [
+     "Rouage|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Frappe|0",
+     "Regulateur|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "offensif": 7952
+    },
+    "statut": "simulé"
+   }
+  },
+  "equilibre": {
+   "T1_13": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Horloge|24": 1,
+     "Distorsion|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Aiguille|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Aiguille|0",
+     "Gousset|0",
+     "Aiguille|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 5120
+    },
+    "statut": "simulé"
+   },
+   "T1_12": {
+    "caseMonstre": [
+     -2,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "EspaceTemps",
+      "cible": "M"
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -1,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -1,
+       -1
+      ]
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Engrenage|0": 1,
+     "Aiguille|0": 2,
+     "Regulateur|0": 1,
+     "Distorsion|0": 1,
+     "Souvenir|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Engrenage|0",
+     "Aiguille|0",
+     "Regulateur|0",
+     "Aiguille|0",
+     "Distorsion|0",
+     "Souvenir|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 4844
+    },
+    "statut": "simulé"
+   },
+   "T2_22": {
+    "caseMonstre": [
+     -4,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Rouage",
+      "cible": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -3,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -3,
+       -1
+      ]
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     },
+     {
+      "sort": "Gousset",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Rouage|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "Engrenage|0": 1,
+     "Distorsion|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Regulateur|0": 1,
+     "Gousset|0": 1
+    },
+    "sequence": [
+     "Rouage|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Regulateur|0",
+     "Gousset|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7533
+    },
+    "statut": "simulé"
+   },
+   "T2_23": {
+    "caseMonstre": [
+     -4,
+     0
+    ],
+    "actions": [
+     {
+      "sort": "Rouage",
+      "cible": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Aiguille",
+      "cible": "M"
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Souvenir",
+      "cible": "M"
+     },
+     {
+      "marche": [
+       -2,
+       0
+      ]
+     },
+     {
+      "sort": "Engrenage",
+      "cible": [
+       -3,
+       0
+      ]
+     },
+     {
+      "sort": "Horloge",
+      "cible": "M"
+     },
+     {
+      "sort": "Distorsion",
+      "cible": [
+       -3,
+       -1
+      ]
+     },
+     {
+      "sort": "Astrolabe",
+      "cible": "X"
+     },
+     {
+      "sort": "Gelure",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Ralentissement",
+      "cible": "M"
+     },
+     {
+      "sort": "Frappe",
+      "cible": "M"
+     },
+     {
+      "sort": "Regulateur",
+      "cible": "M"
+     }
+    ],
+    "lignes": {
+     "Rouage|0": 1,
+     "Aiguille|0": 2,
+     "Horloge|24": 2,
+     "Souvenir|0": 1,
+     "Engrenage|0": 1,
+     "Distorsion|0": 1,
+     "Gelure|0": 1,
+     "Ralentissement|0": 2,
+     "Frappe|0": 1,
+     "Regulateur|0": 1
+    },
+    "sequence": [
+     "Rouage|0",
+     "Aiguille|0",
+     "Horloge|24",
+     "Aiguille|0",
+     "Souvenir|0",
+     "Engrenage|0",
+     "Horloge|24",
+     "Distorsion|0",
+     "Gelure|0",
+     "Ralentissement|0",
+     "Ralentissement|0",
+     "Frappe|0",
+     "Regulateur|0"
+    ],
+    "melee": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "arme": null,
+    "coups": [],
+    "degats": {
+     "equilibre": 7748
+    },
+    "statut": "simulé"
+   }
+  }
+ },
+ "moyenne": {
+  "offensif": 6524,
+  "equilibre": 6311
+ }
+}

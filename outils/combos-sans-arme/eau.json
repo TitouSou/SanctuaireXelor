@@ -1,0 +1,535 @@
+{
+ "source": "outils/resultats/voies/eau.json (champ avantArme)",
+ "copieLe": "2026-12-28",
+ "stuffs": {
+  "offensif": {
+   "voie": "eau",
+   "mode": "sans",
+   "contraintes": {
+    "pvMin": 0,
+    "poMin": 0
+   },
+   "resistances": null,
+   "objets": {
+    "coiffe": "Le Kim",
+    "amulette": "Collier Gris",
+    "anneau1": "Anneau Glacial",
+    "anneau2": "Anneau de Guten Tak",
+    "ceinture": "Ceinture Glaciale",
+    "bottes": "Sandales Circulaires du Kimbo",
+    "cape": "Cape Glaciale",
+    "arme": "Marteau Aigri",
+    "bouclier": "Bouclier Gris",
+    "familier": "Sakochère",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Voyageur",
+    "dofus3": "Dofus Pourpre",
+    "dofus4": "Arcaniste",
+    "dofus5": "Taquin majeur",
+    "dofus6": "Joueur majeur"
+   },
+   "panoplies": [
+    "Panoplie du Kimbo 2",
+    "Panoplie des Marteaux-Aigris 3",
+    "Panoplie Glaciale 3"
+   ],
+   "points": {
+    "cha": 397
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3345,
+   "po": 1,
+   "ecartElements": "E : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 450,
+    "int": 100,
+    "cha": 1337,
+    "agi": 100,
+    "pui": 150,
+    "doT": 77,
+    "doF": 30,
+    "doE": 128,
+    "doA": 30,
+    "doN": 45,
+    "crit": 47,
+    "doCrit": 50,
+    "sorts": 6,
+    "dist": 0,
+    "melee": 0
+   },
+   "combos": {
+    "T1_13": 4079,
+    "T1_12": 3829,
+    "T2_22": 5894,
+    "T2_23": 6022
+   },
+   "score": 4956,
+   "contraintesRespectees": true,
+   "resistancesPct": {
+    "terre": 32,
+    "feu": 20,
+    "eau": 24,
+    "air": 19,
+    "neutre": 27,
+    "min": 19,
+    "moyenne": 24.4
+   }
+  },
+  "equilibre": {
+   "voie": "eau",
+   "mode": "sans",
+   "contraintes": {
+    "pvMin": 3500,
+    "poMin": 0,
+    "resMin": 0,
+    "resMoy": 20
+   },
+   "resistances": null,
+   "objets": {
+    "coiffe": "Le Kim",
+    "amulette": "Collier Gris",
+    "anneau1": "Anneau Glacial",
+    "anneau2": "Bague de Boréale",
+    "ceinture": "Ceinture Glaciale",
+    "bottes": "Sandales Circulaires du Kimbo",
+    "cape": "Cape Glaciale",
+    "arme": "Marteau Aigri",
+    "bouclier": "Bouclier Gris",
+    "familier": "Sakochère",
+    "dofus1": "Dofus Ocre",
+    "dofus2": "Voyageur",
+    "dofus3": "Dofus Pourpre",
+    "dofus4": "Arcaniste",
+    "dofus5": "Taquin majeur",
+    "dofus6": "Joueur majeur"
+   },
+   "panoplies": [
+    "Panoplie du Kimbo 2",
+    "Panoplie des Marteaux-Aigris 3",
+    "Panoplie Glaciale 3"
+   ],
+   "points": {
+    "cha": 397
+   },
+   "pa": 12,
+   "pm": 6,
+   "pv": 3595,
+   "po": 1,
+   "resistancesPct": {
+    "terre": 32,
+    "feu": 20,
+    "eau": 24,
+    "air": 19,
+    "neutre": 27,
+    "min": 19,
+    "moyenne": 24.4
+   },
+   "ecartElements": "E : 0 % d'écart (maximum 0 %)",
+   "stats": {
+    "fo": 390,
+    "int": 100,
+    "cha": 1337,
+    "agi": 100,
+    "pui": 150,
+    "doT": 62,
+    "doF": 30,
+    "doE": 133,
+    "doA": 30,
+    "doN": 30,
+    "crit": 42,
+    "doCrit": 50,
+    "sorts": 6,
+    "dist": 0,
+    "melee": 0
+   },
+   "combos": {
+    "T1_13": 4071,
+    "T1_12": 3823,
+    "T2_22": 5827,
+    "T2_23": 6009
+   },
+   "score": 4932,
+   "contraintesRespectees": true
+  }
+ },
+ "combos": {
+  "T1_13": {
+   "caseMonstre": [
+    -2,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Permutation|0": 1,
+    "Gelure|0": 1,
+    "Clepsydre|0": 2,
+    "CompteGoutte|0": 1,
+    "Ralentissement|0": 2
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(-2, 0)  PA 13\nPermutation -> M  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +553\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 11 TF[M, X] +369\nClepsydre -> M  [X(0, 0) M(-2, 0) KNone] PA 7 TF[X] +743\n  -> Clepsydre : PA en plus au tour suivant (cumulable 3 fois)\nCompteGoutte -> M  [X(-2, 0) M(0, 0) KNone] PA 6 TF[M, X] +498\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +433\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +433\nClepsydre -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[X] +743\n  -> Clepsydre : PA en plus au tour suivant (cumulable 3 fois)",
+   "degats": {
+    "offensif": 4079,
+    "equilibre": 4071
+   },
+   "trouveAvec": "offensif",
+   "statut": "simulé"
+  },
+  "T1_12": {
+   "caseMonstre": [
+    -2,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Permutation|0": 1,
+    "Gelure|0": 1,
+    "Petrification|0": 2,
+    "CompteGoutte|0": 1,
+    "Ralentissement|0": 2
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(-2, 0)  PA 12\nPermutation -> M  [X(-2, 0) M(0, 0) KNone] PA 10 TF[M, X] +553\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 10 TF[M, X] +369\nPetrification -> M  [X(0, 0) M(-2, 0) KNone] PA 6 TF[X] +642\nCompteGoutte -> M  [X(-2, 0) M(0, 0) KNone] PA 5 TF[M, X] +498\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[M, X] +433\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[M, X] +433\nPetrification -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[X] +642",
+   "degats": {
+    "offensif": 3829,
+    "equilibre": 3823
+   },
+   "trouveAvec": "offensif",
+   "statut": "simulé"
+  },
+  "T2_22": {
+   "caseMonstre": [
+    -2,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Aiguille",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Permutation|0": 1,
+    "Gelure|0": 1,
+    "Aiguille|0": 2,
+    "Petrification|0": 2,
+    "CompteGoutte|0": 1,
+    "Ralentissement|0": 2,
+    "Clepsydre|0": 2
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(-2, 0)  PA 22\nPermutation -> M  [X(-2, 0) M(0, 0) KNone] PA 20 TF[M, X] +594\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 20 TF[M, X] +375\nAiguille -> M  [X(0, 0) M(-2, 0) KNone] PA 18 TF[M, X] +203\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\nPetrification -> M  [X(0, 0) M(-2, 0) KNone] PA 14 TF[X] +908\n  -> Aiguille\nCompteGoutte -> M  [X(-2, 0) M(0, 0) KNone] PA 13 TF[M, X] +532\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 12 TF[M, X] +459\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 11 TF[M, X] +459\nPetrification -> M  [X(-2, 0) M(0, 0) KNone] PA 8 TF[X] +705\nClepsydre -> M  [X(-2, 0) M(0, 0) KNone] PA 4 TF[X] +830\nClepsydre -> M  [X(-2, 0) M(0, 0) KNone] PA 0 TF[X] +830",
+   "degats": {
+    "offensif": 5894,
+    "equilibre": 5827
+   },
+   "trouveAvec": "equilibre",
+   "statut": "simulé"
+  },
+  "T2_23": {
+   "caseMonstre": [
+    -2,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Permutation|0": 1,
+    "Gelure|0": 1,
+    "Petrification|0": 2,
+    "CompteGoutte|0": 2,
+    "Ralentissement|0": 2,
+    "Clepsydre|0": 2
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(-2, 0)  PA 23\nPermutation -> M  [X(-2, 0) M(0, 0) KNone] PA 21 TF[M, X] +553\nGelure -> M  [X(0, 0) M(-2, 0) KNone] PA 21 TF[M, X] +369\nPetrification -> M  [X(0, 0) M(-2, 0) KNone] PA 17 TF[X] +642\nCompteGoutte -> M  [X(-2, 0) M(0, 0) KNone] PA 16 TF[M, X] +498\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 15 TF[M, X] +433\nRalentissement -> M  [X(-2, 0) M(0, 0) KNone] PA 14 TF[M, X] +433\nPetrification -> M  [X(-2, 0) M(0, 0) KNone] PA 11 TF[X] +642\nClepsydre -> M  [X(-2, 0) M(0, 0) KNone] PA 7 TF[X] +743\nClepsydre -> M  [X(-2, 0) M(0, 0) KNone] PA 3 TF[X] +743\nCompteGoutte -> M  [X(0, 0) M(-2, 0) KNone] PA 0 TF[M, X] +498",
+   "degats": {
+    "offensif": 6022,
+    "equilibre": 6009
+   },
+   "trouveAvec": "offensif",
+   "statut": "simulé"
+  }
+ },
+ "corpsACorps": {
+  "CAC_T1": {
+   "caseMonstre": [
+    1,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "Astrolabe",
+     "cible": "M"
+    },
+    {
+     "sort": "EspaceTemps",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Ralentissement|0": 2,
+    "Gelure|0": 1,
+    "Permutation|0": 1,
+    "Petrification|0": 2,
+    "CompteGoutte|0": 1
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(1, 0)  PA 12\nAstrolabe -> M  [X(1, 0) M(0, 0) KNone] PA 12 TF[M, X] +0\nEspaceTemps -> M  [X(1, 0) M(0, 0) KNone] PA 10 TF[M, X] +0\nRalentissement -> M  [X(1, 0) M(0, 0) KNone] PA 11 TF[M, X] +459\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 0,0)\nGelure -> M  [X(1, 0) M(2, 0) KNone] PA 11 TF[M, X] +375\n  -> Espace-temps : retour aux positions précédentes (X 1,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 10 TF[M, X] +459\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 8 TF[M, X] +594\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nPetrification -> M  [X(2, 0) M(0, 0) KNone] PA 4 TF[M, X] +705\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nCompteGoutte -> M  [X(0, 0) M(2, 0) KNone] PA 3 TF[M, X] +532\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nPetrification -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +705\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)",
+   "degats": {
+    "offensif": 3829,
+    "equilibre": 3823
+   },
+   "trouveAvec": "offensif",
+   "statut": "simulé"
+  },
+  "CAC_T2": {
+   "caseMonstre": [
+    1,
+    0
+   ],
+   "actions": [
+    {
+     "sort": "EspaceTemps",
+     "cible": "M"
+    },
+    {
+     "sort": "Aiguille",
+     "cible": "M"
+    },
+    {
+     "sort": "Permutation",
+     "cible": "M"
+    },
+    {
+     "sort": "Gelure",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "CompteGoutte",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Ralentissement",
+     "cible": "M"
+    },
+    {
+     "sort": "Petrification",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    },
+    {
+     "sort": "Clepsydre",
+     "cible": "M"
+    }
+   ],
+   "lignes": {
+    "Aiguille|0": 2,
+    "Permutation|0": 1,
+    "Gelure|0": 1,
+    "Petrification|0": 2,
+    "CompteGoutte|0": 1,
+    "Ralentissement|0": 2,
+    "Clepsydre|0": 2
+   },
+   "paRestants": 0,
+   "journal": "Départ : X(0, 0) M(1, 0)  PA 22\nEspaceTemps -> M  [X(0, 0) M(1, 0) KNone] PA 20 TF[X] +0\nAiguille -> M  [X(0, 0) M(2, 0) KNone] PA 18 TF[X] +203\n  -> Aiguille : poison au début du tour du monstre (compté dans le burst)\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nPermutation -> M  [X(2, 0) M(0, 0) KNone] PA 18 TF[M, X] +594\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nGelure -> M  [X(2, 0) M(0, 0) KNone] PA 18 TF[M, X] +375\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nPetrification -> M  [X(2, 0) M(0, 0) KNone] PA 14 TF[M, X] +908\n  -> Aiguille\n  -> Espace-temps : retour aux positions précédentes (X 2,0, M 0,0)\nCompteGoutte -> M  [X(0, 0) M(2, 0) KNone] PA 13 TF[M, X] +532\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 12 TF[M, X] +459\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nRalentissement -> M  [X(0, 0) M(2, 0) KNone] PA 11 TF[M, X] +459\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nPetrification -> M  [X(0, 0) M(2, 0) KNone] PA 8 TF[X] +705\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nClepsydre -> M  [X(0, 0) M(2, 0) KNone] PA 4 TF[X] +830\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)\nClepsydre -> M  [X(0, 0) M(2, 0) KNone] PA 0 TF[X] +830\n  -> Espace-temps : retour aux positions précédentes (X 0,0, M 2,0)",
+   "degats": {
+    "offensif": 5894,
+    "equilibre": 5827
+   },
+   "trouveAvec": "offensif",
+   "statut": "simulé"
+  }
+ },
+ "variantes": {
+  "P10": "CompteGoutte",
+  "P17": "Petrification",
+  "P18": "Clepsydre",
+  "P3": "Permutation",
+  "P4": "Aiguille",
+  "P8": "Gelure",
+  "P9": "Ralentissement",
+  "P1": "Astrolabe",
+  "P22": "EspaceTemps"
+ },
+ "moyenne": {
+  "offensif": 4956,
+  "equilibre": 4932
+ },
+ "date": "2026-11-14"
+}

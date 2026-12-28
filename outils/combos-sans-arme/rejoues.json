@@ -1,0 +1,4032 @@
+{
+ "air": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 1,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 1,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 1,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Pendule",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Dessechement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 2,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "Pendule|0": 1,
+       "Gelure|0": 1,
+       "Dessechement|0": 1,
+       "Ralentissement|0": 1,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "Pendule|0",
+       "Gelure|0",
+       "Dessechement|0",
+       "Ralentissement|0",
+       "Gousset|0",
+       "Souvenir|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Pendule",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Dessechement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 2,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "Pendule|0": 1,
+       "Gelure|0": 1,
+       "Dessechement|0": 1,
+       "Ralentissement|0": 2,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "Pendule|0",
+       "Gelure|0",
+       "Dessechement|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Gousset|0",
+       "Souvenir|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "eau-air": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Souvenir|0": 1,
+       "CompteGoutte|0": 1,
+       "Gelure|0": 1,
+       "Fletrissement|0": 1,
+       "Ralentissement|0": 2,
+       "Fletrissement|6": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Souvenir|0",
+       "CompteGoutte|0",
+       "Gelure|0",
+       "Fletrissement|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Fletrissement|6",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Souvenir|0": 1,
+       "CompteGoutte|0": 1,
+       "Gelure|0": 1,
+       "Fletrissement|0": 1,
+       "Ralentissement|0": 2,
+       "Refraction|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Souvenir|0",
+       "CompteGoutte|0",
+       "Gelure|0",
+       "Fletrissement|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Refraction|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Souvenir|0": 1,
+       "Sables|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "CompteGoutte|0": 1,
+       "Perturbation|0": 1,
+       "Rayon|12": 1,
+       "Refraction|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Souvenir|0",
+       "Sables|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "CompteGoutte|0",
+       "Perturbation|0",
+       "Rayon|12",
+       "Refraction|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Fletrissement",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Souvenir|0": 2,
+       "Sables|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Fletrissement|0": 1,
+       "Fletrissement|6": 1,
+       "CompteGoutte|0": 1,
+       "Rayon|12": 1,
+       "Refraction|0": 2,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Souvenir|0",
+       "Sables|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Fletrissement|0",
+       "Fletrissement|6",
+       "CompteGoutte|0",
+       "Souvenir|0",
+       "Rayon|12",
+       "Refraction|0",
+       "Refraction|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "eau": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Permutation",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Permutation|0": 1,
+       "Gelure|0": 1,
+       "Clepsydre|0": 2,
+       "CompteGoutte|0": 1,
+       "Ralentissement|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Permutation|0",
+       "Gelure|0",
+       "Clepsydre|0",
+       "CompteGoutte|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Clepsydre|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Permutation",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Permutation|0": 1,
+       "Gelure|0": 1,
+       "Petrification|0": 2,
+       "CompteGoutte|0": 1,
+       "Ralentissement|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Permutation|0",
+       "Gelure|0",
+       "Petrification|0",
+       "CompteGoutte|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Petrification|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Permutation",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Permutation|0": 1,
+       "Gelure|0": 1,
+       "Aiguille|0": 2,
+       "Petrification|0": 2,
+       "CompteGoutte|0": 1,
+       "Ralentissement|0": 2,
+       "Clepsydre|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Permutation|0",
+       "Gelure|0",
+       "Aiguille|0",
+       "Petrification|0",
+       "Aiguille|0",
+       "CompteGoutte|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Petrification|0",
+       "Clepsydre|0",
+       "Clepsydre|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Permutation",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Petrification",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Permutation|0": 1,
+       "Gelure|0": 1,
+       "Petrification|0": 2,
+       "CompteGoutte|0": 2,
+       "Ralentissement|0": 2,
+       "Clepsydre|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Permutation|0",
+       "Gelure|0",
+       "Petrification|0",
+       "CompteGoutte|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Petrification|0",
+       "Clepsydre|0",
+       "Clepsydre|0",
+       "CompteGoutte|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "feu-air": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Souvenir|0": 1,
+       "CompteGoutte|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Souvenir|0",
+       "CompteGoutte|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Souvenir|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Aiguille|0": 2,
+       "Perturbation|0": 1,
+       "CompteGoutte|0": 1,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Aiguille|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Perturbation|0",
+       "CompteGoutte|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Aiguille|0": 2,
+       "Perturbation|0": 2,
+       "CompteGoutte|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Aiguille|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Perturbation|0",
+       "CompteGoutte|0",
+       "Perturbation|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "feu-eau": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Gelure|0": 1,
+       "CompteGoutte|0": 1,
+       "Souvenir|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Gelure|0",
+       "CompteGoutte|0",
+       "Souvenir|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Sablier|0": 1,
+       "Refraction|0": 2,
+       "Gelure|0": 1,
+       "SablierBoom|0": 1,
+       "CompteGoutte|0": 1,
+       "Souvenir|0": 1,
+       "Perturbation|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Sablier|0",
+       "Refraction|0",
+       "Gelure|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "CompteGoutte|0",
+       "Souvenir|0",
+       "Perturbation|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Gelure|0": 1,
+       "Perturbation|0": 2,
+       "CompteGoutte|0": 2,
+       "Souvenir|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Gelure|0",
+       "Perturbation|0",
+       "CompteGoutte|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Perturbation|0",
+       "CompteGoutte|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "Clepsydre",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Gelure|0": 1,
+       "Perturbation|0": 2,
+       "CompteGoutte|0": 1,
+       "Souvenir|0": 1,
+       "Clepsydre|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Gelure|0",
+       "Perturbation|0",
+       "CompteGoutte|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Perturbation|0",
+       "Clepsydre|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "feu": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Poussiere|0|1": 1,
+       "Souvenir|0": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "CompteGoutte|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Poussiere|0|1",
+       "Souvenir|0",
+       "Sablier|0",
+       "Rayon|12",
+       "CompteGoutte|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Astrolabe",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Sables|0": 1,
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Sables|0",
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Souvenir|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         1,
+         0
+        ]
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|1": 2,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Perturbation|0": 1,
+       "CompteGoutte|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Perturbation|0",
+       "Poussiere|0|1",
+       "CompteGoutte|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       },
+       {
+        "sort": "CompteGoutte",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Aiguille|0": 2,
+       "Perturbation|0": 2,
+       "CompteGoutte|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Aiguille|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Perturbation|0",
+       "CompteGoutte|0",
+       "Perturbation|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "multi": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Sablier|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 1,
+       "Souvenir|0": 1,
+       "Sables|0": 1,
+       "Gelure|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Sablier|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Souvenir|0",
+       "Sables|0",
+       "Gelure|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Sablier|0": 1,
+       "Aiguille|0": 2,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Sables|0": 1,
+       "Gelure|0": 1,
+       "SablierBoom|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Sablier|0",
+       "Aiguille|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Sables|0",
+       "Gelure|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Perturbation",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Sablier|0": 1,
+       "Horloge|24": 2,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1,
+       "Aiguille|0": 2,
+       "Sables|0": 1,
+       "Refraction|0": 2,
+       "Gelure|0": 1,
+       "Perturbation|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Sablier|0",
+       "Horloge|24",
+       "Souvenir|0",
+       "Horloge|24",
+       "SablierBoom|0",
+       "Aiguille|0",
+       "Sables|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Gelure|0",
+       "Refraction|0",
+       "Perturbation|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Sablier|0": 1,
+       "Horloge|24": 2,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1,
+       "Aiguille|0": 2,
+       "Sables|0": 1,
+       "Rayon|12": 1,
+       "Gelure|0": 1,
+       "Refraction|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Sablier|0",
+       "Horloge|24",
+       "Souvenir|0",
+       "Horloge|24",
+       "SablierBoom|0",
+       "Aiguille|0",
+       "Sables|0",
+       "Rayon|12",
+       "Aiguille|0",
+       "Gelure|0",
+       "Refraction|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "terre-air": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Horloge|24": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Aiguille|0": 2,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Horloge|24",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Aiguille|0",
+       "Gousset|0",
+       "Aiguille|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "EspaceTemps",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -1,
+         -1
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Aiguille|0": 2,
+       "Regulateur|0": 1,
+       "Distorsion|0": 1,
+       "Souvenir|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Aiguille|0",
+       "Regulateur|0",
+       "Aiguille|0",
+       "Distorsion|0",
+       "Souvenir|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -3,
+         -1
+        ]
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "X"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Gousset",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Souvenir|0": 1,
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Regulateur|0": 1,
+       "Gousset|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Souvenir|0",
+       "Engrenage|0",
+       "Horloge|24",
+       "Distorsion|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Regulateur|0",
+       "Gousset|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Distorsion",
+        "cible": [
+         -3,
+         -1
+        ]
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "X"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Souvenir|0": 1,
+       "Engrenage|0": 1,
+       "Distorsion|0": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Frappe|0": 1,
+       "Regulateur|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Souvenir|0",
+       "Engrenage|0",
+       "Horloge|24",
+       "Distorsion|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Frappe|0",
+       "Regulateur|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "terre-eau": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "X"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Souvenir|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Souvenir|0",
+       "Horloge|24"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Astrolabe",
+        "cible": "X"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 1,
+       "Gelure|0": 1,
+       "Ralentissement|0": 2,
+       "Souvenir|0": 1,
+       "Regulateur|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Gelure|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Souvenir|0",
+       "Regulateur|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Gelure|0": 2,
+       "Engrenage|0": 1,
+       "Ralentissement|0": 2,
+       "Regulateur|0": 1,
+       "Souvenir|0": 1,
+       "Sables|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Gelure|0",
+       "Engrenage|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Horloge|24",
+       "Regulateur|0",
+       "Souvenir|0",
+       "Sables|0",
+       "Gelure|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Gelure|0": 2,
+       "Engrenage|0": 1,
+       "Ralentissement|0": 2,
+       "Regulateur|0": 1,
+       "Souvenir|0": 1,
+       "Frappe|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Gelure|0",
+       "Engrenage|0",
+       "Ralentissement|0",
+       "Ralentissement|0",
+       "Horloge|24",
+       "Regulateur|0",
+       "Souvenir|0",
+       "Frappe|0",
+       "Gelure|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "terre-feu": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Aiguille|0": 2,
+       "Sablier|0": 1,
+       "Refraction|0": 2,
+       "Sables|0": 1,
+       "Poussiere|0|1": 1,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Aiguille|0",
+       "Sablier|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Sables|0",
+       "Poussiere|0|1",
+       "Souvenir|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Engrenage|0": 1,
+       "Aiguille|0": 2,
+       "Sablier|0": 1,
+       "Refraction|0": 2,
+       "Sables|0": 1,
+       "Souvenir|0": 1,
+       "SablierBoom|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Engrenage|0",
+       "Aiguille|0",
+       "Sablier|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Sables|0",
+       "Souvenir|0",
+       "SablierBoom|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -2,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -1,
+         0
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         0,
+         1
+        ]
+       },
+       {
+        "sort": "Rouage",
+        "cible": [
+         -1,
+         1
+        ]
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|1": 1,
+       "Sablier|0": 1,
+       "Aiguille|0": 2,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "SablierBoom|0": 1,
+       "Refraction|0": 2,
+       "Engrenage|0": 2,
+       "Souvenir|0": 1,
+       "Rouage|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|1",
+       "Sablier|0",
+       "Aiguille|0",
+       "Rayon|12",
+       "Aiguille|0",
+       "Sables|0",
+       "SablierBoom|0",
+       "Refraction|0",
+       "Engrenage|0",
+       "Souvenir|0",
+       "Engrenage|0",
+       "Rouage|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Poussiere",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Sablier",
+        "cible": "M"
+       },
+       {
+        "sort": "Rayon",
+        "cible": "M"
+       },
+       {
+        "sort": "Sables",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Refraction",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Poussiere|0|2": 1,
+       "Sablier|0": 1,
+       "Rayon|12": 1,
+       "Sables|0": 1,
+       "Horloge|24": 1,
+       "SablierBoom|0": 1,
+       "Rouage|0": 1,
+       "Aiguille|0": 2,
+       "Refraction|0": 2,
+       "Souvenir|0": 1,
+       "Engrenage|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Poussiere|0|2",
+       "Sablier|0",
+       "Rayon|12",
+       "Sables|0",
+       "Horloge|24",
+       "SablierBoom|0",
+       "Rouage|0",
+       "Aiguille|0",
+       "Aiguille|0",
+       "Refraction|0",
+       "Souvenir|0",
+       "Engrenage|0",
+       "Refraction|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "terre": {
+  "jeux": [
+   {
+    "nom": "sans-arme",
+    "arme": null,
+    "combos": {
+     "T1_13": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Gelure|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 2,
+       "Engrenage|0": 1,
+       "Souvenir|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Gelure|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Engrenage|0",
+       "Souvenir|0",
+       "Horloge|24"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T1_12": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Gelure|0": 1,
+       "Aiguille|0": 2,
+       "Horloge|24": 1,
+       "Engrenage|0": 1,
+       "Souvenir|0": 1,
+       "Regulateur|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Gelure|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Engrenage|0",
+       "Souvenir|0",
+       "Regulateur|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_22": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Horloge|24": 2,
+       "Aiguille|0": 2,
+       "Souvenir|0": 1,
+       "Engrenage|0": 1,
+       "Gelure|0": 1,
+       "Regulateur|0": 1,
+       "Frappe|0": 2
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Souvenir|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Engrenage|0",
+       "Gelure|0",
+       "Regulateur|0",
+       "Frappe|0",
+       "Frappe|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "T2_23": {
+      "caseMonstre": [
+       -4,
+       0
+      ],
+      "actions": [
+       {
+        "sort": "Rouage",
+        "cible": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "sort": "Gelure",
+        "cible": "M"
+       },
+       {
+        "sort": "Aiguille",
+        "cible": "M"
+       },
+       {
+        "sort": "Horloge",
+        "cible": "M"
+       },
+       {
+        "marche": [
+         -2,
+         0
+        ]
+       },
+       {
+        "sort": "Engrenage",
+        "cible": [
+         -3,
+         0
+        ]
+       },
+       {
+        "sort": "Regulateur",
+        "cible": "M"
+       },
+       {
+        "sort": "Souvenir",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       },
+       {
+        "sort": "Ralentissement",
+        "cible": "M"
+       },
+       {
+        "sort": "Frappe",
+        "cible": "M"
+       }
+      ],
+      "lignes": {
+       "Rouage|0": 1,
+       "Horloge|24": 2,
+       "Gelure|0": 1,
+       "Aiguille|0": 2,
+       "Engrenage|0": 1,
+       "Regulateur|0": 1,
+       "Souvenir|0": 1,
+       "Frappe|0": 2,
+       "Ralentissement|0": 1
+      },
+      "coups": [],
+      "sequence": [
+       "Rouage|0",
+       "Horloge|24",
+       "Gelure|0",
+       "Aiguille|0",
+       "Horloge|24",
+       "Aiguille|0",
+       "Engrenage|0",
+       "Regulateur|0",
+       "Souvenir|0",
+       "Frappe|0",
+       "Ralentissement|0",
+       "Frappe|0"
+      ],
+      "melee": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

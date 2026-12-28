@@ -71,6 +71,7 @@ if (EQ_SEUL && OFF_SEUL) { console.error('--equilibres-seulement et --offensifs-
 const NIVEAU = +opt('niveau', 199);
 if (![199, 200].includes(NIVEAU)) { console.error(`Niveau inconnu : ${NIVEAU} (199 ou 200)`); process.exit(1); }
 const N200 = NIVEAU === 200;
+if (N200) { console.error('Niveau 200 : utiliser outils/pilote_200.mjs (règles du 28/12/2026). Les résultats et le cache de voies-200/ sont faux.'); process.exit(1); }
 const CFG = {
   voies: (opt('voies') || Object.keys(VOIES).filter((v) => PROFIL_SEUL || AVEC_ARME || COMBOS_SEULS || v !== 'terre-feu').join(',')).split(','),
   armes: +opt('armes', 4), // --avec-arme : nombre d'armes essayées au départ (les meilleures en dégâts par PA)

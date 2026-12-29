@@ -144,6 +144,7 @@ Le joueur est niveau 200. Ces règles **remplacent** celles du 29/11/2026 (secti
 - **Dofus Ocre** toujours porté. **Portée** jamais négative (comme au niveau 199) : les combos sont calculés avec la portée de base des sorts.
 - **Exos** : 4 versions de chaque stuff (sans exo, exo PA, exo PM, exo PA + PM). Forgemagie **globale** : +1 PA et / ou +1 PM sur le total du personnage, sans désigner d'objet ; le joueur choisit lui-même où la mettre (✅ 28/12/2026). Les autres lignes restent au jet max ; l'exo compte dans le maximum de 12 PA / 6 PM.
 - **Interdits partout** : légendaires (`isLegendary`), prysmaradites (le joueur en ajoutera une selon la situation), Dolmanax, les deux Vulbis, Argenté Scintillant, Sylvestre, Tacheté, Nébuleux, Ivoire, Ébène, Domakuro, Abyssal, Sakochère, Kwaltess, Kougnard, Monture du Vénérable.
+- **Objets de Zuhul interdits** (✅ joueur, 29/12/2026) : trop chers, premiers prix à 30 millions de kamas. 18 objets sortis en décembre 2026 (numéros DofusDB 34737 à 34754) : Cendres de Guira, Reliques d'Elil, Souvenirs de Ninma, Trésors d'Utu, Stigmates d'Eresh et Vestiges de Tiama. À rouvrir quand les prix auront baissé (`TROP_CHERS` de `outils/regles_200.mjs`).
 - **Arcaniste, Pugiliste, Impétueux, Barbare** : interdits en Équilibré, un seul au plus en Offensif.
 - **Autorisés** : Ocre, Turquoise, Pourpre, Dofus des Glaces, Émeraude, et les montures dans la case du familier.
 - **Effet 2897 « #2 #1 max. »** (« 7 PA max. » ou « 4 PM max. ») : Parure de Mandragon, Parure d'Ombrâme, Ailes de Zéphyvernes et Sandales Thalassydres sont exclus.

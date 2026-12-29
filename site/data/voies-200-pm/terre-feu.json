@@ -6,7 +6,7 @@
  ],
  "niveau": 200,
  "exo": "pm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -101,77 +101,77 @@
   "equilibre": {
    "voie": "terre-feu",
    "objets": {
-    "coiffe": "Chapeau de Gein",
-    "amulette": "Amulette de Gein",
-    "anneau1": "Anneau du Cycloïde",
-    "anneau2": "Sceau de Guira",
-    "ceinture": "Ceinture de Gein",
+    "coiffe": "Heaume de Guerre",
+    "amulette": "Talisman Songe",
+    "anneau1": "Ceste de Guerre",
+    "anneau2": "Anneau du Cycloïde",
+    "ceinture": "Sangle Ouare",
     "bottes": "Bottes du Cycloïde",
-    "cape": "Cape au Logis",
-    "arme": "Marteau de Guira",
+    "cape": "Cape Ovri",
+    "arme": "Baguette de Torkélonia",
     "bouclier": "Bouclier du Cycloïde",
-    "familier": "Microsmoglob",
+    "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Puissant majeur",
-    "dofus3": "Savant majeur",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Dofus Pourpre",
-    "dofus6": "Dofus Turquoise"
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Voyageur",
+    "dofus5": "Turbulent",
+    "dofus6": "Puissant majeur"
    },
    "ids": {
-    "coiffe": 15431,
-    "amulette": 15433,
-    "anneau1": 14092,
-    "anneau2": 34738,
-    "ceinture": 15432,
+    "coiffe": 22190,
+    "amulette": 14169,
+    "anneau1": 22192,
+    "anneau2": 14092,
+    "ceinture": 14162,
     "bottes": 14093,
-    "cape": 14168,
-    "arme": 34739,
+    "cape": 14161,
+    "arme": 21229,
     "bouclier": 18718,
-    "familier": 31885,
+    "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 13825,
-    "dofus3": 12719,
-    "dofus4": 7043,
-    "dofus5": 694,
-    "dofus6": 739
+    "dofus2": 739,
+    "dofus3": 7043,
+    "dofus4": 13830,
+    "dofus5": 13829,
+    "dofus6": 13825
    },
    "panoplies": [
     "Panoplie du Cycloïde 3",
-    "Panoplie de Gein 3",
-    "Cendres de Guira 2"
+    "Panoplie de Guerre 2",
+    "Panoplie du Bonimenteur 3"
    ],
    "points": {
-    "fo": 195,
-    "int": 326
+    "fo": 260,
+    "int": 271
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4100,
-   "po": 4,
+   "pv": 4200,
+   "po": 1,
    "resistancesPct": {
-    "terre": 24,
-    "feu": 43,
-    "eau": 26,
-    "air": 25,
-    "neutre": 7,
-    "min": 7,
+    "terre": 25,
+    "feu": 16,
+    "eau": 28,
+    "air": 46,
+    "neutre": 10,
+    "min": 10,
     "moyenne": 25
    },
-   "ecartElements": "T/F : 9,3 % d'écart (maximum 10 %)",
+   "ecartElements": "T/F : 9,9 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 815,
-    "int": 996,
-    "cha": 100,
-    "agi": 280,
-    "pui": 290,
-    "doT": 108,
-    "doF": 108,
-    "doE": 25,
-    "doA": 55,
-    "doN": 108,
-    "crit": 86,
-    "doCrit": 105,
+    "fo": 760,
+    "int": 931,
+    "cha": 260,
+    "agi": 340,
+    "pui": 160,
+    "doT": 106,
+    "doF": 111,
+    "doE": 56,
+    "doA": 75,
+    "doN": 86,
+    "crit": 89,
+    "doCrit": 145,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5137,
-    "T1_12": 4440,
-    "T2_22": 7261,
-    "T2_23": 7495
+    "T1_13": 5170,
+    "T1_12": 4499,
+    "T2_22": 7221,
+    "T2_23": 7405
    },
-   "score": 6083
+   "score": 6074
   }
  },
  "armes": {
@@ -693,7 +693,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5137
+     "equilibre": 5170
     },
     "statut": "simulé"
    },
@@ -769,7 +769,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4440
+     "equilibre": 4499
     },
     "statut": "simulé"
    },
@@ -881,7 +881,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7261
+     "equilibre": 7221
     },
     "statut": "simulé"
    },
@@ -997,7 +997,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7495
+     "equilibre": 7405
     },
     "statut": "simulé"
    }
@@ -1005,6 +1005,6 @@
  },
  "moyenne": {
   "offensif": 6481,
-  "equilibre": 6083
+  "equilibre": 6074
  }
 }

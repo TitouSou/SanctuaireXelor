@@ -6,7 +6,7 @@
  ],
  "niveau": 200,
  "exo": "pm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -14,76 +14,77 @@
    "voie": "feu-air",
    "objets": {
     "coiffe": "Coiffe de Padgref",
-    "amulette": "Harpendentif",
-    "anneau1": "Anneau de Padgref",
-    "anneau2": "Sceau de Guira",
-    "ceinture": "Sari de Guira",
-    "bottes": "Geta de Padgref",
-    "cape": "Capille",
-    "arme": "Marteau de Guira",
-    "bouclier": "Bouclier du Captain Amakna",
-    "familier": "Kokulte",
+    "amulette": "Amulette du Strigide",
+    "anneau1": "Anneau du Cycloïde",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Ceinture du Strigide",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Fût d'Aspiratueur",
+    "arme": "Katana de Spiritueur",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Volkorne Émeraude et Orchidée",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus des Glaces",
+    "dofus2": "Turbulent",
     "dofus3": "Dofus Pourpre",
-    "dofus4": "Puissant majeur",
-    "dofus5": "Dofus Turquoise",
-    "dofus6": "Arcaniste"
+    "dofus4": "Arcaniste",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Dofus Turquoise"
    },
    "ids": {
     "coiffe": 13641,
-    "amulette": 15746,
-    "anneau1": 13642,
-    "anneau2": 34738,
-    "ceinture": 34737,
-    "bottes": 13643,
-    "cape": 15747,
-    "arme": 34739,
-    "bouclier": 18670,
-    "familier": 13673,
+    "amulette": 14094,
+    "anneau1": 14092,
+    "anneau2": 13642,
+    "ceinture": 14095,
+    "bottes": 14093,
+    "cape": 23628,
+    "arme": 23627,
+    "bouclier": 18718,
+    "familier": 33172,
     "dofus1": 7754,
-    "dofus2": 7043,
+    "dofus2": 13829,
     "dofus3": 694,
-    "dofus4": 13825,
-    "dofus5": 739,
-    "dofus6": 30455
+    "dofus4": 30455,
+    "dofus5": 7043,
+    "dofus6": 739
    },
    "panoplies": [
-    "Panoplie de Padgref 3",
-    "Harpinoplie 2",
-    "Cendres de Guira 3"
+    "Panoplie de Padgref 2",
+    "Panoplie du Cycloïde 3",
+    "Panoplie du Strigide 2",
+    "Panoplie des Spiritueurs 2"
    ],
    "points": {
-    "int": 245,
-    "agi": 286
+    "int": 320,
+    "agi": 205
    },
    "pa": 12,
    "pm": 6,
    "pv": 3650,
-   "po": 4,
+   "po": 2,
    "resistancesPct": {
-    "terre": 21,
-    "feu": 44,
-    "eau": 15,
-    "air": 31,
-    "neutre": 10,
-    "min": 10,
-    "moyenne": 24.2
+    "terre": 29,
+    "feu": 6,
+    "eau": 16,
+    "air": 35,
+    "neutre": 8,
+    "min": 6,
+    "moyenne": 18.8
    },
-   "ecartElements": "F/A : 9,7 % d'écart (maximum 10 %)",
+   "ecartElements": "F/A : 9,5 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 150,
-    "int": 735,
-    "cha": 150,
-    "agi": 646,
-    "pui": 530,
-    "doT": 25,
-    "doF": 78,
-    "doE": 25,
-    "doA": 50,
-    "doN": 25,
-    "crit": 87,
-    "doCrit": 142,
+    "fo": 410,
+    "int": 950,
+    "cha": 100,
+    "agi": 765,
+    "pui": 260,
+    "doT": 79,
+    "doF": 96,
+    "doE": 35,
+    "doA": 96,
+    "doN": 79,
+    "crit": 85,
+    "doCrit": 137,
     "sorts": 6,
     "dist": 0,
     "melee": 0,
@@ -91,20 +92,20 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4950,
-    "T1_12": 4555,
+    "T1_13": 4847,
+    "T1_12": 4534,
     "T2_22": 7279,
-    "T2_23": 7553
+    "T2_23": 7528
    },
-   "score": 6084
+   "score": 6047
   },
   "equilibre": {
    "voie": "feu-air",
    "objets": {
     "coiffe": "Coiffe de Padgref",
     "amulette": "Amulette du Strigide",
-    "anneau1": "Anneau de Padgref",
-    "anneau2": "Sceau de Guira",
+    "anneau1": "Ceste de Guerre",
+    "anneau2": "Anneau de Padgref",
     "ceinture": "Ceinture du Strigide",
     "bottes": "Geta de Padgref",
     "cape": "Cape de Glourdorak",
@@ -113,16 +114,16 @@
     "familier": "Volkorne Doré et Émeraude",
     "dofus1": "Dofus Ocre",
     "dofus2": "Dofus Turquoise",
-    "dofus3": "Dofus des Glaces",
-    "dofus4": "Puissant majeur",
-    "dofus5": "Voyageur",
-    "dofus6": "Dofus Pourpre"
+    "dofus3": "Dofus Pourpre",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Puissant majeur",
+    "dofus6": "Voyageur"
    },
    "ids": {
     "coiffe": 13641,
     "amulette": 14094,
-    "anneau1": 13642,
-    "anneau2": 34738,
+    "anneau1": 22192,
+    "anneau2": 13642,
     "ceinture": 14095,
     "bottes": 13643,
     "cape": 32237,
@@ -131,10 +132,10 @@
     "familier": 33158,
     "dofus1": 7754,
     "dofus2": 739,
-    "dofus3": 7043,
-    "dofus4": 13825,
-    "dofus5": 13830,
-    "dofus6": 694
+    "dofus3": 694,
+    "dofus4": 7043,
+    "dofus5": 13825,
+    "dofus6": 13830
    },
    "panoplies": [
     "Panoplie de Padgref 3",
@@ -142,31 +143,31 @@
     "Panoplie de Glourdorak 3"
    ],
    "points": {
-    "int": 330,
-    "agi": 187
+    "int": 305,
+    "agi": 225
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4000,
+   "pv": 4100,
    "po": 4,
    "resistancesPct": {
-    "terre": 35,
+    "terre": 36,
     "feu": 7,
     "eau": 20,
-    "air": 35,
+    "air": 36,
     "neutre": 30,
     "min": 7,
-    "moyenne": 25.4
+    "moyenne": 25.8
    },
-   "ecartElements": "F/A : 9,8 % d'écart (maximum 10 %)",
+   "ecartElements": "F/A : 9,4 % d'écart (maximum 10 %)",
    "stats": {
     "fo": 100,
-    "int": 680,
+    "int": 675,
     "cha": 100,
-    "agi": 497,
-    "pui": 340,
+    "agi": 535,
+    "pui": 300,
     "doT": 35,
-    "doF": 60,
+    "doF": 70,
     "doE": 35,
     "doA": 60,
     "doN": 35,
@@ -179,12 +180,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4529,
-    "T1_12": 4137,
-    "T2_22": 6823,
-    "T2_23": 7029
+    "T1_13": 4493,
+    "T1_12": 4110,
+    "T2_22": 6770,
+    "T2_23": 6973
    },
-   "score": 5629
+   "score": 5587
   }
  },
  "armes": {
@@ -296,7 +297,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4950
+     "offensif": 4847
     },
     "statut": "simulé"
    },
@@ -368,7 +369,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4555
+     "offensif": 4534
     },
     "statut": "simulé"
    },
@@ -575,7 +576,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7553
+     "offensif": 7528
     },
     "statut": "simulé"
    }
@@ -656,7 +657,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4529
+     "equilibre": 4493
     },
     "statut": "simulé"
    },
@@ -728,7 +729,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4137
+     "equilibre": 4110
     },
     "statut": "simulé"
    },
@@ -832,7 +833,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6823
+     "equilibre": 6770
     },
     "statut": "simulé"
    },
@@ -935,14 +936,14 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7029
+     "equilibre": 6973
     },
     "statut": "simulé"
    }
   }
  },
  "moyenne": {
-  "offensif": 6084,
-  "equilibre": 5629
+  "offensif": 6047,
+  "equilibre": 5587
  }
 }

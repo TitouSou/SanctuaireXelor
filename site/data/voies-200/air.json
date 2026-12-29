@@ -5,83 +5,83 @@
  ],
  "niveau": 200,
  "exo": "aucun",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
   "offensif": {
    "voie": "air",
    "objets": {
-    "coiffe": "Coiffe de Padgref",
-    "amulette": "Amulette du Strigide",
-    "anneau1": "Anneau de Culbutœuf",
-    "anneau2": "Anneau de Padgref",
-    "ceinture": "Ceinture du Strigide",
-    "bottes": "Geta de Padgref",
-    "cape": "Ailes d'Elil",
-    "arme": "Arc de Culbutœuf",
-    "bouclier": "Disque de Culbutœuf",
+    "coiffe": "Corne de Torkélonia",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Anneau de Pol Ouatnos",
+    "anneau2": "Convoitise de Misère",
+    "ceinture": "Corset de Misère",
+    "bottes": "Solerets de Misère",
+    "cape": "Carapace de Torkélonia",
+    "arme": "Baguette de Torkélonia",
+    "bouclier": "Quatre-feuilles",
     "familier": "Microsmoglob",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Voyageur",
-    "dofus3": "Equilibriste majeur",
-    "dofus4": "Impétueux",
-    "dofus5": "Dofus Turquoise",
-    "dofus6": "Dofus des Glaces"
+    "dofus2": "Impétueux",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Equilibriste majeur",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Acrobate majeur"
    },
    "ids": {
-    "coiffe": 13641,
-    "amulette": 14094,
-    "anneau1": 32234,
-    "anneau2": 13642,
-    "ceinture": 14095,
-    "bottes": 13643,
-    "cape": 34740,
-    "arme": 32235,
-    "bouclier": 32236,
+    "coiffe": 21235,
+    "amulette": 15701,
+    "anneau1": 15698,
+    "anneau2": 22186,
+    "ceinture": 22188,
+    "bottes": 22187,
+    "cape": 21230,
+    "arme": 21229,
+    "bouclier": 18700,
     "familier": 31885,
     "dofus1": 7754,
-    "dofus2": 13830,
-    "dofus3": 13765,
-    "dofus4": 30453,
-    "dofus5": 739,
-    "dofus6": 7043
+    "dofus2": 30453,
+    "dofus3": 739,
+    "dofus4": 13765,
+    "dofus5": 7043,
+    "dofus6": 12714
    },
    "panoplies": [
-    "Panoplie de Padgref 3",
-    "Panoplie du Strigide 2",
-    "Panoplie de Culbutœuf 3"
+    "Panoplie de Torkélonia 3",
+    "Panoplie de Misère 3",
+    "Panoplie de Pol Ouatnos 2"
    ],
    "points": {
     "agi": 398
    },
    "pa": 12,
    "pm": 6,
-   "pv": 3600,
-   "po": 4,
+   "pv": 3900,
+   "po": 2,
    "resistancesPct": {
     "terre": 31,
-    "feu": 25,
-    "eau": 14,
-    "air": 26,
-    "neutre": 15,
-    "min": 14,
-    "moyenne": 22.2
+    "feu": 17,
+    "eau": 24,
+    "air": 27,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 21.8
    },
    "ecartElements": "A : 0 % d'écart (maximum 0 %)",
    "stats": {
-    "fo": 330,
-    "int": 310,
-    "cha": 330,
-    "agi": 1098,
-    "pui": 220,
-    "doT": 75,
-    "doF": 60,
-    "doE": 75,
-    "doA": 118,
-    "doN": 75,
-    "crit": 88,
-    "doCrit": 117,
+    "fo": 390,
+    "int": 170,
+    "cha": 250,
+    "agi": 968,
+    "pui": 260,
+    "doT": 97,
+    "doF": 50,
+    "doE": 50,
+    "doA": 97,
+    "doN": 25,
+    "crit": 91,
+    "doCrit": 146,
     "sorts": 0,
     "dist": 6,
     "melee": 0,
@@ -89,12 +89,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4755,
-    "T1_12": 4404,
-    "T2_22": 6721,
-    "T2_23": 7080
+    "T1_13": 4771,
+    "T1_12": 4420,
+    "T2_22": 6676,
+    "T2_23": 7033
    },
-   "score": 5740
+   "score": 5725
   },
   "equilibre": {
    "voie": "air",
@@ -304,7 +304,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4755
+     "offensif": 4771
     },
     "statut": "simulé"
    },
@@ -390,7 +390,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4404
+     "offensif": 4420
     },
     "statut": "simulé"
    },
@@ -496,7 +496,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 6721
+     "offensif": 6676
     },
     "statut": "simulé"
    },
@@ -608,7 +608,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7080
+     "offensif": 7033
     },
     "statut": "simulé"
    }
@@ -1013,7 +1013,7 @@
   }
  },
  "moyenne": {
-  "offensif": 5740,
+  "offensif": 5725,
   "equilibre": 5569
  }
 }

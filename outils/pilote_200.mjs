@@ -13,7 +13,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { VOIES } from './degats.mjs';
-import { EXOS } from './regles_200.mjs';
+import { EXOS, TROP_CHERS } from './regles_200.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url)), DOSSIER = join(HERE, 'resultats', 'niveau-200'), CACHE = join(DOSSIER, 'cache');
 mkdirSync(CACHE, { recursive: true });
@@ -62,12 +62,21 @@ async function chercher(base, connus) {
 }
 
 const PROFS = ['offensif', 'equilibre'], VEX = Object.keys(EXOS), NOM_EXO = { aucun: 'sans exo', pa: 'exo PA', pm: 'exo PM', papm: 'exo PA + PM' }, NOM_P = { offensif: 'Offensif', equilibre: 'Équilibré' };
+// Stuffs du calcul précédent (resultats/niveau-200/precedent/) qui ne portent aucun objet interdit depuis : bons départs.
+function precedents(v) {
+  const f = join(DOSSIER, 'precedent', `${v}.json`); if (!existsSync(f)) return {};
+  const l = JSON.parse(readFileSync(f, 'utf8')).stuffs, ok = (s) => Object.values(s.ids).every((id) => !(id >= TROP_CHERS[0] && id <= TROP_CHERS[1]));
+  return Object.fromEntries(PROFS.flatMap((p) => VEX.filter((e) => ok(l[p][e].stuff)).map((e) => [`${p}.${e}`, l[p][e].stuff])));
+}
 async function voie(v) {
-  const R = {}, debut = Date.now();
+  const R = {}, debut = Date.now(), avant = precedents(v);
+  // Aucun des 8 stuffs ne porte un objet interdit depuis : interdire des objets ne peut pas en donner de meilleurs, on les garde.
+  if (Object.keys(avant).length === 8) { ecrire(v, avant, debut, true); return; }
   const bases = {};
   for (const e of VEX) for (const p of [...PROFS].reverse()) {
     const k = `${p}.${e}`; bases[k] = ['--voie', v, '--profil', p, '--exo', e, '--pm', 6];
-    R[k] = await chercher(bases[k], Object.values(R));
+    R[k] = await chercher(bases[k], [...Object.values(R), ...Object.values(avant)]);
+    if (avant[k]) R[k] = { ...mieux(R[k], await tache([...bases[k], '--descente-seule'].map(String), dep([avant[k]]))), recherche: R[k].recherche };
     const x = R[k]; journal(`${v} · ${NOM_P[p]} · ${NOM_EXO[e]} : ${x.score.toFixed(0)} (${x.pa} PA / ${x.pm} PM, ${x.pv} PV, rés. ${x.resistancesPct.moyenne} %)${x.contraintesRespectees ? '' : ' CONTRAINTES NON TENUES'} · retrouvé ${x.recherche.trouve} fois en ${x.recherche.tours} tour(s)${x.recherche.stable ? '' : ' NON STABLE'}`);
   }
   await croiser(v, R, bases);

@@ -6,7 +6,7 @@
  ],
  "niveau": 200,
  "exo": "aucun",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -16,37 +16,37 @@
     "coiffe": "Chapeau de Gein",
     "amulette": "Amulette de Gein",
     "anneau1": "Anneau du Cycloïde",
-    "anneau2": "Sceau de Guira",
+    "anneau2": "Gelano",
     "ceinture": "Ceinture de Gein",
     "bottes": "Bottes du Cycloïde",
     "cape": "Fût d'Aspiratueur",
     "arme": "Katana de Spiritueur",
     "bouclier": "Bouclier du Cycloïde",
-    "familier": "Microsmoglob",
+    "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Arcaniste",
-    "dofus3": "Dofus Turquoise",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Puissant majeur",
-    "dofus6": "Savant majeur"
+    "dofus2": "Dofus des Glaces",
+    "dofus3": "Impétueux",
+    "dofus4": "Savant majeur",
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Puissant majeur"
    },
    "ids": {
     "coiffe": 15431,
     "amulette": 15433,
     "anneau1": 14092,
-    "anneau2": 34738,
+    "anneau2": 2469,
     "ceinture": 15432,
     "bottes": 14093,
     "cape": 23628,
     "arme": 23627,
     "bouclier": 18718,
-    "familier": 31885,
+    "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 30455,
-    "dofus3": 739,
-    "dofus4": 7043,
-    "dofus5": 13825,
-    "dofus6": 12719
+    "dofus2": 7043,
+    "dofus3": 30453,
+    "dofus4": 12719,
+    "dofus5": 739,
+    "dofus6": 13825
    },
    "panoplies": [
     "Panoplie du Cycloïde 3",
@@ -54,49 +54,49 @@
     "Panoplie des Spiritueurs 2"
    ],
    "points": {
-    "fo": 220,
-    "int": 308
+    "fo": 200,
+    "int": 323
    },
    "pa": 12,
    "pm": 6,
-   "pv": 3850,
+   "pv": 3600,
    "po": 2,
    "resistancesPct": {
-    "terre": 29,
+    "terre": 23,
     "feu": 21,
     "eau": 18,
-    "air": 25,
+    "air": 19,
     "neutre": 7,
     "min": 7,
-    "moyenne": 20
+    "moyenne": 17.6
    },
-   "ecartElements": "T/F : 10 % d'écart (maximum 10 %)",
+   "ecartElements": "T/F : 9,7 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 870,
-    "int": 1058,
+    "fo": 850,
+    "int": 1033,
     "cha": 100,
     "agi": 410,
-    "pui": 80,
+    "pui": 40,
     "doT": 104,
     "doF": 104,
     "doE": 25,
     "doA": 69,
     "doN": 104,
-    "crit": 85,
-    "doCrit": 135,
-    "sorts": 6,
-    "dist": 0,
+    "crit": 81,
+    "doCrit": 160,
+    "sorts": 0,
+    "dist": 6,
     "melee": 0,
     "turquoise": 1,
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5345,
-    "T1_12": 4636,
-    "T2_22": 7507,
-    "T2_23": 7720
+    "T1_13": 5342,
+    "T1_12": 4643,
+    "T2_22": 7482,
+    "T2_23": 7683
    },
-   "score": 6302
+   "score": 6288
   },
   "equilibre": {
    "voie": "terre-feu",
@@ -301,7 +301,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 5345
+     "offensif": 5342
     },
     "statut": "simulé"
    },
@@ -377,7 +377,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4636
+     "offensif": 4643
     },
     "statut": "simulé"
    },
@@ -489,7 +489,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7507
+     "offensif": 7482
     },
     "statut": "simulé"
    },
@@ -605,7 +605,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7720
+     "offensif": 7683
     },
     "statut": "simulé"
    }
@@ -1004,7 +1004,7 @@
   }
  },
  "moyenne": {
-  "offensif": 6302,
+  "offensif": 6288,
   "equilibre": 5861
  }
 }

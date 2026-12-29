@@ -6,140 +6,140 @@
  ],
  "niveau": 200,
  "exo": "papm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
   "offensif": {
    "voie": "terre-feu",
    "objets": {
-    "coiffe": "Chapeau de Gein",
-    "amulette": "Amulette de Gein",
+    "coiffe": "Coiffe de Padgref",
+    "amulette": "Talisman Songe",
     "anneau1": "Anneau du Cycloïde",
-    "anneau2": "Sceau de Guira",
-    "ceinture": "Ceinture de Gein",
+    "anneau2": "Anneau de Padgref",
+    "ceinture": "Sangle Ouare",
     "bottes": "Bottes du Cycloïde",
-    "cape": "Fût d'Aspiratueur",
-    "arme": "Katana de Spiritueur",
+    "cape": "Cape Ovri",
+    "arme": "Baguette de Torkélonia",
     "bouclier": "Bouclier du Cycloïde",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
     "dofus2": "Dofus Turquoise",
-    "dofus3": "Arcaniste",
-    "dofus4": "Savant majeur",
-    "dofus5": "Puissant majeur",
-    "dofus6": "Dofus des Glaces"
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Astucieux majeur",
+    "dofus5": "Impétueux",
+    "dofus6": "Dofus Pourpre"
    },
    "ids": {
-    "coiffe": 15431,
-    "amulette": 15433,
+    "coiffe": 13641,
+    "amulette": 14169,
     "anneau1": 14092,
-    "anneau2": 34738,
-    "ceinture": 15432,
+    "anneau2": 13642,
+    "ceinture": 14162,
     "bottes": 14093,
-    "cape": 23628,
-    "arme": 23627,
+    "cape": 14161,
+    "arme": 21229,
     "bouclier": 18718,
     "familier": 13673,
     "dofus1": 7754,
     "dofus2": 739,
-    "dofus3": 30455,
-    "dofus4": 12719,
-    "dofus5": 13825,
-    "dofus6": 7043
+    "dofus3": 7043,
+    "dofus4": 13762,
+    "dofus5": 30453,
+    "dofus6": 694
    },
    "panoplies": [
+    "Panoplie de Padgref 2",
     "Panoplie du Cycloïde 3",
-    "Panoplie de Gein 3",
-    "Panoplie des Spiritueurs 2"
+    "Panoplie du Bonimenteur 3"
    ],
    "points": {
-    "fo": 215,
-    "int": 312
+    "fo": 270,
+    "int": 261
    },
    "pa": 12,
    "pm": 6,
-   "pv": 3850,
-   "po": 2,
+   "pv": 3450,
+   "po": 4,
    "resistancesPct": {
-    "terre": 29,
-    "feu": 21,
-    "eau": 18,
-    "air": 25,
-    "neutre": 7,
-    "min": 7,
-    "moyenne": 20
+    "terre": 16,
+    "feu": 16,
+    "eau": 36,
+    "air": 40,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 23.6
    },
-   "ecartElements": "T/F : 9,8 % d'écart (maximum 10 %)",
+   "ecartElements": "T/F : 9,6 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 865,
-    "int": 1062,
-    "cha": 100,
-    "agi": 410,
-    "pui": 80,
-    "doT": 104,
-    "doF": 104,
-    "doE": 25,
-    "doA": 69,
-    "doN": 104,
-    "crit": 85,
-    "doCrit": 175,
-    "sorts": 6,
-    "dist": 0,
+    "fo": 770,
+    "int": 971,
+    "cha": 260,
+    "agi": 490,
+    "pui": 200,
+    "doT": 106,
+    "doF": 103,
+    "doE": 56,
+    "doA": 92,
+    "doN": 86,
+    "crit": 95,
+    "doCrit": 147,
+    "sorts": 0,
+    "dist": 6,
     "melee": 0,
     "turquoise": 1,
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5753,
-    "T1_12": 5001,
-    "T2_22": 8051,
-    "T2_23": 8261
+    "T1_13": 5770,
+    "T1_12": 5032,
+    "T2_22": 8021,
+    "T2_23": 8222
    },
-   "score": 6767
+   "score": 6761
   },
   "equilibre": {
    "voie": "terre-feu",
    "objets": {
-    "coiffe": "Chapeau de Gein",
-    "amulette": "Amulette de Gein",
-    "anneau1": "Sceau de Guira",
+    "coiffe": "Masque Trithon",
+    "amulette": "Talisman Songe",
+    "anneau1": "Bague Trithon",
     "anneau2": "Anneau du Cycloïde",
-    "ceinture": "Ceinture de Gein",
+    "ceinture": "Sangle Ouare",
     "bottes": "Bottes du Cycloïde",
-    "cape": "Cape au Logis",
-    "arme": "Marteau de Guira",
+    "cape": "Cape Ovri",
+    "arme": "Yaularc",
     "bouclier": "Bouclier du Cycloïde",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Puissant majeur",
-    "dofus3": "Savant majeur",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Dofus Turquoise",
-    "dofus6": "Dofus Pourpre"
+    "dofus2": "Dofus Pourpre",
+    "dofus3": "Dofus Turquoise",
+    "dofus4": "Puissant majeur",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Savant majeur"
    },
    "ids": {
-    "coiffe": 15431,
-    "amulette": 15433,
-    "anneau1": 34738,
+    "coiffe": 18031,
+    "amulette": 14169,
+    "anneau1": 18029,
     "anneau2": 14092,
-    "ceinture": 15432,
+    "ceinture": 14162,
     "bottes": 14093,
-    "cape": 14168,
-    "arme": 34739,
+    "cape": 14161,
+    "arme": 27644,
     "bouclier": 18718,
     "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 13825,
-    "dofus3": 12719,
-    "dofus4": 7043,
-    "dofus5": 739,
-    "dofus6": 694
+    "dofus2": 694,
+    "dofus3": 739,
+    "dofus4": 13825,
+    "dofus5": 7043,
+    "dofus6": 12719
    },
    "panoplies": [
     "Panoplie du Cycloïde 3",
-    "Panoplie de Gein 3",
-    "Cendres de Guira 2"
+    "Panoplie Trithon 2",
+    "Panoplie du Bonimenteur 3"
    ],
    "points": {
     "fo": 195,
@@ -147,31 +147,31 @@
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4100,
-   "po": 4,
+   "pv": 4150,
+   "po": 3,
    "resistancesPct": {
-    "terre": 24,
-    "feu": 43,
-    "eau": 26,
-    "air": 25,
-    "neutre": 7,
-    "min": 7,
-    "moyenne": 25
+    "terre": 22,
+    "feu": 33,
+    "eau": 35,
+    "air": 32,
+    "neutre": 15,
+    "min": 15,
+    "moyenne": 27.4
    },
-   "ecartElements": "T/F : 8,6 % d'écart (maximum 10 %)",
+   "ecartElements": "T/F : 9,4 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 815,
-    "int": 996,
-    "cha": 100,
+    "fo": 705,
+    "int": 896,
+    "cha": 260,
     "agi": 280,
-    "pui": 290,
-    "doT": 108,
-    "doF": 108,
-    "doE": 25,
+    "pui": 310,
+    "doT": 101,
+    "doF": 101,
+    "doE": 56,
     "doA": 55,
-    "doN": 108,
-    "crit": 86,
-    "doCrit": 145,
+    "doN": 96,
+    "crit": 94,
+    "doCrit": 157,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5521,
-    "T1_12": 4786,
-    "T2_22": 7776,
-    "T2_23": 8008
+    "T1_13": 5533,
+    "T1_12": 4817,
+    "T2_22": 7720,
+    "T2_23": 7918
    },
-   "score": 6523
+   "score": 6497
   }
  },
  "armes": {
@@ -301,7 +301,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 5753
+     "offensif": 5770
     },
     "statut": "simulé"
    },
@@ -377,7 +377,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 5001
+     "offensif": 5032
     },
     "statut": "simulé"
    },
@@ -489,7 +489,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 8051
+     "offensif": 8021
     },
     "statut": "simulé"
    },
@@ -605,7 +605,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 8261
+     "offensif": 8222
     },
     "statut": "simulé"
    }
@@ -693,7 +693,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5521
+     "equilibre": 5533
     },
     "statut": "simulé"
    },
@@ -769,7 +769,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4786
+     "equilibre": 4817
     },
     "statut": "simulé"
    },
@@ -881,7 +881,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7776
+     "equilibre": 7720
     },
     "statut": "simulé"
    },
@@ -997,14 +997,14 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 8008
+     "equilibre": 7918
     },
     "statut": "simulé"
    }
   }
  },
  "moyenne": {
-  "offensif": 6767,
-  "equilibre": 6523
+  "offensif": 6761,
+  "equilibre": 6497
  }
 }

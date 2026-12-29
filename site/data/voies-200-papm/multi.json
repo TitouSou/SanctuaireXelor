@@ -8,7 +8,7 @@
  ],
  "niveau": 200,
  "exo": "papm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -106,79 +106,78 @@
    "voie": "multi",
    "objets": {
     "coiffe": "Masque Trithon",
-    "amulette": "Amulette de Pol Ouatnos",
-    "anneau1": "Sceau de Guira",
-    "anneau2": "Anneau de Pol Ouatnos",
-    "ceinture": "Sari de Guira",
-    "bottes": "Bottes Trithon",
-    "cape": "Cape de Glourdorak",
-    "arme": "Masse de Glourdorak",
-    "bouclier": "Bouclier de Glourdorak",
+    "amulette": "Talisman Songe",
+    "anneau1": "Bague Trithon",
+    "anneau2": "Anneau du Cycloïde",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Cape Ovri",
+    "arme": "Sabres d'Atcham",
+    "bouclier": "Bouclier du Cycloïde",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus des Glaces",
-    "dofus3": "Dofus Pourpre",
-    "dofus4": "Turbulent",
-    "dofus5": "Dofus Turquoise",
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Furibond majeur",
+    "dofus5": "Dofus Pourpre",
     "dofus6": "Puissant majeur"
    },
    "ids": {
     "coiffe": 18031,
-    "amulette": 15701,
-    "anneau1": 34738,
-    "anneau2": 15698,
-    "ceinture": 34737,
-    "bottes": 18030,
-    "cape": 32237,
-    "arme": 32238,
-    "bouclier": 32239,
+    "amulette": 14169,
+    "anneau1": 18029,
+    "anneau2": 14092,
+    "ceinture": 14162,
+    "bottes": 14093,
+    "cape": 14161,
+    "arme": 17586,
+    "bouclier": 18718,
     "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 7043,
-    "dofus3": 694,
-    "dofus4": 13829,
-    "dofus5": 739,
+    "dofus2": 739,
+    "dofus3": 7043,
+    "dofus4": 12724,
+    "dofus5": 694,
     "dofus6": 13825
    },
    "panoplies": [
+    "Panoplie du Cycloïde 3",
     "Panoplie Trithon 2",
-    "Panoplie de Pol Ouatnos 2",
-    "Panoplie de Glourdorak 3",
-    "Cendres de Guira 2"
+    "Panoplie du Bonimenteur 3"
    ],
    "points": {
-    "fo": 310,
-    "int": 215,
-    "cha": 10,
-    "agi": 0
+    "fo": 195,
+    "int": 180,
+    "cha": 200,
+    "agi": 120
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4500,
-   "po": 4,
+   "pv": 4200,
+   "po": 3,
    "resistancesPct": {
-    "terre": 37,
-    "feu": 22,
-    "eau": 30,
-    "air": 30,
-    "neutre": 15,
-    "min": 15,
-    "moyenne": 26.8
+    "terre": 15,
+    "feu": 36,
+    "eau": 35,
+    "air": 32,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 25.6
    },
-   "ecartElements": "T/F/E/A : 19,7 % d'écart (maximum 20 %)",
+   "ecartElements": "T/F/E/A : 19,8 % d'écart (maximum 20 %)",
    "stats": {
-    "fo": 410,
-    "int": 395,
-    "cha": 110,
-    "agi": 100,
-    "pui": 530,
-    "doT": 25,
-    "doF": 35,
-    "doE": 25,
-    "doA": 25,
-    "doN": 25,
-    "crit": 93,
-    "doCrit": 240,
+    "fo": 695,
+    "int": 660,
+    "cha": 500,
+    "agi": 440,
+    "pui": 325,
+    "doT": 86,
+    "doF": 96,
+    "doE": 66,
+    "doA": 65,
+    "doN": 86,
+    "crit": 94,
+    "doCrit": 160,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -186,12 +185,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5297,
-    "T1_12": 4950,
-    "T2_22": 7327,
-    "T2_23": 7562
+    "T1_13": 5286,
+    "T1_12": 4913,
+    "T2_22": 7335,
+    "T2_23": 7584
    },
-   "score": 6284
+   "score": 6280
   }
  },
  "armes": {
@@ -681,7 +680,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5297
+     "equilibre": 5286
     },
     "statut": "simulé"
    },
@@ -764,7 +763,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4950
+     "equilibre": 4913
     },
     "statut": "simulé"
    },
@@ -867,7 +866,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7327
+     "equilibre": 7335
     },
     "statut": "simulé"
    },
@@ -970,7 +969,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7562
+     "equilibre": 7584
     },
     "statut": "simulé"
    }
@@ -978,6 +977,6 @@
  },
  "moyenne": {
   "offensif": 6631,
-  "equilibre": 6284
+  "equilibre": 6280
  }
 }

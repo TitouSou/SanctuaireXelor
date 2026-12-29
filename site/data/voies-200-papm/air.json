@@ -5,7 +5,7 @@
  ],
  "niveau": 200,
  "exo": "papm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -14,38 +14,38 @@
    "objets": {
     "coiffe": "Coiffe de Padgref",
     "amulette": "Amulette du Strigide",
-    "anneau1": "Anneau de Culbutœuf",
-    "anneau2": "Anneau de Padgref",
+    "anneau1": "Anneau de Padgref",
+    "anneau2": "Anneau de Culbutœuf",
     "ceinture": "Ceinture du Strigide",
     "bottes": "Geta de Padgref",
-    "cape": "Ailes d'Elil",
+    "cape": "Pèlerine d'Augilol",
     "arme": "Arc de Culbutœuf",
     "bouclier": "Disque de Culbutœuf",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Arcaniste",
-    "dofus3": "Dofus des Glaces",
-    "dofus4": "Dofus Turquoise",
-    "dofus5": "Dofus Pourpre",
-    "dofus6": "Equilibriste majeur"
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Equilibriste majeur",
+    "dofus4": "Dofus Pourpre",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Impétueux"
    },
    "ids": {
     "coiffe": 13641,
     "amulette": 14094,
-    "anneau1": 32234,
-    "anneau2": 13642,
+    "anneau1": 13642,
+    "anneau2": 32234,
     "ceinture": 14095,
     "bottes": 13643,
-    "cape": 34740,
+    "cape": 14001,
     "arme": 32235,
     "bouclier": 32236,
     "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 30455,
-    "dofus3": 7043,
-    "dofus4": 739,
-    "dofus5": 694,
-    "dofus6": 13765
+    "dofus2": 739,
+    "dofus3": 13765,
+    "dofus4": 694,
+    "dofus5": 7043,
+    "dofus6": 30453
    },
    "panoplies": [
     "Panoplie de Padgref 3",
@@ -57,44 +57,44 @@
    },
    "pa": 12,
    "pm": 6,
-   "pv": 3600,
-   "po": 4,
+   "pv": 3400,
+   "po": 5,
    "resistancesPct": {
     "terre": 31,
-    "feu": 25,
-    "eau": 14,
+    "feu": 19,
+    "eau": 18,
     "air": 26,
     "neutre": 15,
-    "min": 14,
-    "moyenne": 22.2
+    "min": 15,
+    "moyenne": 21.8
    },
    "ecartElements": "A : 0 % d'écart (maximum 0 %)",
    "stats": {
     "fo": 330,
     "int": 310,
     "cha": 330,
-    "agi": 1098,
-    "pui": 300,
+    "agi": 1058,
+    "pui": 310,
     "doT": 75,
     "doF": 60,
     "doE": 75,
-    "doA": 118,
+    "doA": 100,
     "doN": 75,
-    "crit": 88,
-    "doCrit": 157,
-    "sorts": 6,
-    "dist": 0,
+    "crit": 90,
+    "doCrit": 167,
+    "sorts": 0,
+    "dist": 6,
     "melee": 0,
     "turquoise": 1,
     "niveau": 200
    },
    "combos": {
     "T1_13": 5321,
-    "T1_12": 4911,
-    "T2_22": 7449,
-    "T2_23": 7868
+    "T1_12": 4893,
+    "T2_22": 7379,
+    "T2_23": 7815
    },
-   "score": 6387
+   "score": 6352
   },
   "equilibre": {
    "voie": "air",
@@ -391,7 +391,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4911
+     "offensif": 4893
     },
     "statut": "simulé"
    },
@@ -497,7 +497,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7449
+     "offensif": 7379
     },
     "statut": "simulé"
    },
@@ -609,7 +609,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7868
+     "offensif": 7815
     },
     "statut": "simulé"
    }
@@ -1014,7 +1014,7 @@
   }
  },
  "moyenne": {
-  "offensif": 6387,
+  "offensif": 6352,
   "equilibre": 6108
  }
 }

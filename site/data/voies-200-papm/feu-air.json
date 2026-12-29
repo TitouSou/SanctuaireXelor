@@ -6,7 +6,7 @@
  ],
  "niveau": 200,
  "exo": "papm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -103,76 +103,76 @@
    "voie": "feu-air",
    "objets": {
     "coiffe": "Coiffe de Padgref",
-    "amulette": "Collier Rhoarim",
-    "anneau1": "Ceste de Guerre",
-    "anneau2": "Anneau de Padgref",
-    "ceinture": "Pagne Rhoarim",
-    "bottes": "Solerets de Guerre",
-    "cape": "Ailes d'Elil",
-    "arme": "Faux've",
-    "bouclier": "Forteresse de Guerre",
-    "familier": "Kokulte",
+    "amulette": "Amulette du Strigide",
+    "anneau1": "Anneau de Padgref",
+    "anneau2": "Convoitise de Misère",
+    "ceinture": "Corset de Misère",
+    "bottes": "Solerets de Misère",
+    "cape": "Cape de Glourdorak",
+    "arme": "Masse de Glourdorak",
+    "bouclier": "Bouclier de Glourdorak",
+    "familier": "Muldo Doré et Émeraude",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Savant majeur",
-    "dofus3": "Dofus Turquoise",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Dofus Pourpre",
-    "dofus6": "Puissant majeur"
+    "dofus2": "Puissant majeur",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Dofus Pourpre",
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Savant majeur"
    },
    "ids": {
     "coiffe": 13641,
-    "amulette": 31761,
-    "anneau1": 22192,
-    "anneau2": 13642,
-    "ceinture": 31762,
-    "bottes": 22189,
-    "cape": 34740,
-    "arme": 31763,
-    "bouclier": 22191,
-    "familier": 13673,
+    "amulette": 14094,
+    "anneau1": 13642,
+    "anneau2": 22186,
+    "ceinture": 22188,
+    "bottes": 22187,
+    "cape": 32237,
+    "arme": 32238,
+    "bouclier": 32239,
+    "familier": 33075,
     "dofus1": 7754,
-    "dofus2": 12719,
-    "dofus3": 739,
-    "dofus4": 7043,
-    "dofus5": 694,
-    "dofus6": 13825
+    "dofus2": 13825,
+    "dofus3": 7043,
+    "dofus4": 694,
+    "dofus5": 739,
+    "dofus6": 12719
    },
    "panoplies": [
     "Panoplie de Padgref 2",
-    "Panoplie de Guerre 3",
-    "Panoplie Rhoarim 3"
+    "Panoplie de Misère 3",
+    "Panoplie de Glourdorak 3"
    ],
    "points": {
-    "int": 230,
-    "agi": 301
+    "int": 325,
+    "agi": 197
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4050,
-   "po": 1,
+   "pv": 4000,
+   "po": 5,
    "resistancesPct": {
-    "terre": 15,
-    "feu": 43,
-    "eau": 43,
-    "air": 15,
-    "neutre": 19,
-    "min": 15,
-    "moyenne": 27
+    "terre": 36,
+    "feu": 7,
+    "eau": 30,
+    "air": 39,
+    "neutre": 15,
+    "min": 7,
+    "moyenne": 25.4
    },
-   "ecartElements": "F/A : 9,8 % d'écart (maximum 10 %)",
+   "ecartElements": "F/A : 9,5 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 280,
-    "int": 960,
-    "cha": 220,
-    "agi": 771,
-    "pui": 190,
-    "doT": 55,
-    "doF": 92,
-    "doE": 45,
-    "doA": 90,
+    "fo": 170,
+    "int": 705,
+    "cha": 170,
+    "agi": 517,
+    "pui": 350,
+    "doT": 50,
+    "doF": 67,
+    "doE": 50,
+    "doA": 67,
     "doN": 25,
-    "crit": 95,
-    "doCrit": 172,
+    "crit": 88,
+    "doCrit": 222,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -180,12 +180,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4815,
-    "T1_12": 4450,
-    "T2_22": 7225,
-    "T2_23": 7446
+    "T1_13": 4796,
+    "T1_12": 4353,
+    "T2_22": 7248,
+    "T2_23": 7466
    },
-   "score": 5984
+   "score": 5966
   }
  },
  "armes": {
@@ -657,7 +657,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4815
+     "equilibre": 4796
     },
     "statut": "simulé"
    },
@@ -729,7 +729,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4450
+     "equilibre": 4353
     },
     "statut": "simulé"
    },
@@ -833,7 +833,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7225
+     "equilibre": 7248
     },
     "statut": "simulé"
    },
@@ -936,7 +936,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7446
+     "equilibre": 7466
     },
     "statut": "simulé"
    }
@@ -944,6 +944,6 @@
  },
  "moyenne": {
   "offensif": 6501,
-  "equilibre": 5984
+  "equilibre": 5966
  }
 }

@@ -2,7 +2,7 @@
  "200": {
   "terre-feu": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR48RzxJNwyHsjxIXEw3DXyNHkp29wLjG4M2ATGvAwZaJ4AEP2RkZGRkZAcdVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDA"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR48RzxJNwwJpTxIXEw3DTVpHkobg3b1Ma8C4zYBAwZLK0AEP2RkZGRkZAcdVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDA"
    },
    "equilibre": {
     "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__zyISR5EpTdZNwxEpjdSN1E3DYICHko2AQLjG4M2BTGvAwZIrAAEP2RkZGRkZAcgVGVycmUtRmV1IMOJcXVpbGlicsOpIG5pdmVhdSAyMDA"
@@ -29,15 +29,15 @@
     "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSQw1SU4QThE1SjdSN1E1S3yNHkp29wLjNgYbgwK2AwyDXUAEP2RkZGRkZAcbRmV1LUVhdSBPZmZlbnNpZiBuaXZlYXUgMjAw"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZVqqHsjdSN1FWq3yNHko2BhuDArY2AQLjAwzcByAEP2RkZGRkZAceRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZXeNWqjdSN1FWq3yNHkoC4zYGNgEbgzGvAwzSCaAEP2RkZGRkZAceRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
    }
   },
   "feu-air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSQw1ST2CNUqHsoexPYM1SzVpHkobgwK2NgYC43b3AxRpI9AEP2RkZGRkZAcbRmV1LUFpciBPZmZlbnNpZiBuaXZlYXUgMjAw"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR41STcONww1SjcPXEw3DYGUHko2BTYGdvcbgwLjAxSqE7AEP2RkZGRkZAcbRmV1LUFpciBPZmZlbnNpZiBuaXZlYXUgMjAw"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4e2h7U1ST1VNUo9Uoexh7Q1SzVpHko2BQK2G4MC4zGvAxThBfAEP2RkZGRkZAceRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSR5ODjdZThE3DDdSN1E3DYFPHkoC4wK2Ma8bgzYBAxSDXUAEP2RkZGRkZAceRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
    }
   },
   "eau-air": {
@@ -45,7 +45,7 @@
     "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSQw1SU4QNUpOETdSN1E1S3yNHko2Bnb3ArYbgwLjAxhhpcAEP2RkZGRkZAcbRWF1LUFpciBPZmZlbnNpZiBuaXZlYXUgMjAw"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSQxInj1VPVKHsoexSJ9IoHyNHko2AQK2G4MxrwLjAxhhpcAEP2RkZGRkZAceRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSO5ODjdZVqpOETdSN1FWq4GlHkobgzYBNgYCtgLjAxhaJ4AEP2RkZGRkZAceRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAw"
    }
   },
   "terre": {
@@ -58,10 +58,10 @@
   },
   "feu": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9Wrj2Ch7JWsIexPYNWrYICHkp29TGvNcIbgwLjAwT4AAQ_ZGRkZGRkBxdGZXUgT2ZmZW5zaWYgbml2ZWF1IDIwMA"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__2WaVq81STdZNUpWsDdSN1FWrYGUHko1wjGvAuM2Bnb1AwT4AAQ_ZGRkZGRkBxdGZXUgT2ZmZW5zaWYgbml2ZWF1IDIwMA"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9Wrj2Ch7JWsIexPYNWrYICHko2ATGvNcIbgwLjAwT4AAQ_ZGRkZGRkBxpGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMA"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33yVq9WrjdZffF98DdSN1FWrYICHko1wjYBMa8bgwLjAwT4AAQ_ZGRkZGRkBxpGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMA"
    }
   },
   "eau": {
@@ -74,7 +74,7 @@
   },
   "air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPh7Q1S3yNHko2BjXFdvUC4xuDAxD4AAQ_ZGRkZGRkBxdBaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMA"
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1LtSQxS8z1VPVJWqlasUu5Wq3yNHkp29QLjNcUbgzGqAxD4AAQ_ZGRkZGRkBxdBaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMA"
    },
    "equilibre": {
     "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfexInj1Vfeo9UjdSSJ9IoDVpHkobgzYFNgEC4zGqAxD4AAQ_ZGRkZGRkBxpBaXIgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMA"
@@ -192,7 +192,7 @@
  "200-pa": {
   "terre-feu": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR48RzxJNwyHsjxIXEw3DTVpHkoC43b3Ma82ARuDAwZWaIAEP2RkZGRkZAckVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDAgZXhvIFBB",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR48RzxJNww1SjxIXEw3DTVpHkobg3b1Ma8C4zYBAwZpI9AEP2RkZGRkZAckVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDAgZXhvIFBB",
     "exo": "pa"
    },
    "equilibre": {
@@ -226,7 +226,7 @@
     "exo": "pa"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DD1Vh7I9UoexRKlEp3yNHko2AQLjG4MCtjGvAwyHHFAEP2RkZGRkZAclRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZXeNWqjdSN1FWqzVpHko2BjYBG4MC4zGvAwzXCGAEP2RkZGRkZAclRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
     "exo": "pa"
    }
   },
@@ -236,7 +236,7 @@
     "exo": "pa"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wQh7U1ST1VNUo9UnwSh7Q1SzVpHko2BQK2G4MC4zYBAxS0ESAEP2RkZGRkZAclRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSR5ODk4QVrA3DDdSN1E3DYEzHkoCtjYBG4MC4zGqAxSSWYAEP2RkZGRkZAclRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
     "exo": "pa"
    }
   },
@@ -246,7 +246,7 @@
     "exo": "pa"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSQxInj1VPVKHsoexSJ9IoDVpHkoCtjGvAuMbgzYBAxhhpcAEP2RkZGRkZAclRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DD1VVqo9UlasSJ9WqzVpHkobgwK2Ma8C4zYBAxhDrUAEP2RkZGRkZAclRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQQQ",
     "exo": "pa"
    }
   },
@@ -266,7 +266,7 @@
     "exo": "pa"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9Wrj1Vh7I9UoexRKlWrTVpHkoxrzXCG4MC4zYBAwT4AAQ_ZGRkZGRkByFGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG8gUEE",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wQVq9Wrj1VPVJWsHwSRKlWrYGUHko2ATGvG4M1wgLjAwT4AAQ_ZGRkZGRkByFGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG8gUEE",
     "exo": "pa"
    }
   },
@@ -282,7 +282,7 @@
   },
   "air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPh7Q1S4IbHkobgwLjNgExqnb3AxD4AAQ_ZGRkZGRkBx5BaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUEE",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPNrE1S4IbHkobgzGqNgEC43b3AxD4AAQ_ZGRkZGRkBx5BaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUEE",
     "exo": "pa"
    },
    "equilibre": {
@@ -308,7 +308,7 @@
     "exo": "pm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSR48RzxJNwyHsjxIN1g3DXyNHko2ATGvG4MCtgLjAwZIrAAEP2RkZGRkZAcnVGVycmUtRmV1IMOJcXVpbGlicsOpIG5pdmVhdSAyMDAgZXhvIFBN",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1LtSR5WrjdZVrA3DDdSN1E3DTVpHkoC4xuDNgY2BTYBAwZ4IBAEP2RkZGRkZAcnVGVycmUtRmV1IMOJcXVpbGlicsOpIG5pdmVhdSAyMDAgZXhvIFBN",
     "exo": "pm"
    }
   },
@@ -338,17 +338,17 @@
     "exo": "pm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DD1VPVKHsoexRKlEp3yNHko2BTYBG4MC4wK2AwybF3AEP2RkZGRkZAclRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZXeNWqjdSN1FWq3yNHkoC4wK2NgEbgzGvAwzXCGAEP2RkZGRkZAclRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
     "exo": "pm"
    }
   },
   "feu-air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSO41ST2CNUqHsoexPYM1SzVpHkobgwK2NgEC43b3AxRs4uAEP2RkZGRkZAciRmV1LUFpciBPZmZlbnNpZiBuaXZlYXUgMjAwIGV4byBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR41STcONww1SjcPXEw3DYGUHko2BQK2dvcbgwLjAxSqE7AEP2RkZGRkZAciRmV1LUFpciBPZmZlbnNpZiBuaXZlYXUgMjAwIGV4byBQTQ",
     "exo": "pm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33ufe81STcONUqHsjcPfe01S4GGHkoC4xuDNgE2BgK2AxS0ESAEP2RkZGRkZAclRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33ufe81STcOVrA1SjcPfe01S4GGHkoC4wK2G4M2ATYGAxSbF3AEP2RkZGRkZAclRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
     "exo": "pm"
    }
   },
@@ -358,7 +358,7 @@
     "exo": "pm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSQxInj1VPVKHsoexSJ9IoDVpHkoC4zYBMa82BRuDAxhhpcAEP2RkZGRkZAclRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__04SSO5ODjdZVqpOETdSN1FWq4GlHkobgzYBMa8CtgLjAxhaJ4AEP2RkZGRkZAclRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4byBQTQ",
     "exo": "pm"
    }
   },
@@ -374,11 +374,11 @@
   },
   "feu": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9Wrj2Ch7JWsIexPYNWrTVpHkp29TGvNcIbgwLjAwT4AAQ_ZGRkZGRkBx5GZXUgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__2WaVq81STdZNUpWsDdSN1FWrYGUHko1wjGvAuMbg3b1AwT4AAQ_ZGRkZGRkBx5GZXUgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUE0",
     "exo": "pm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9Wrj2Ch7JWsIexPYNWrTVpHkoCtjGvNcIbgwLjAwT4AAQ_ZGRkZGRkByFGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG8gUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33yVq9WrjdZffB98TdSN1FWrTVpHko1wjGvAuMCthuDAwT4AAQ_ZGRkZGRkByFGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG8gUE0",
     "exo": "pm"
    }
   },
@@ -394,7 +394,7 @@
   },
   "air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPh7Q1S4GRHkp29QLjMaobgzXFAxD4AAQ_ZGRkZGRkBx5BaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPNrE1S4GRHkoC4xuDMao1xXb1AxD4AAQ_ZGRkZGRkBx5BaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG8gUE0",
     "exo": "pm"
    },
    "equilibre": {
@@ -416,11 +416,11 @@
  "200-papm": {
   "terre-feu": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1xLSR48RzxJNwyHsjxIXEw3DTVpHkoC43b3Ma82ARuDAwZWaIAEP2RkZGRkZAcrVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDAgZXhvcyBQQSBldCBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__1LtSR41STdZNww1SjdSN1E3DTVpHkoC4xuDNcJ29QK2AwZ_njAEP2RkZGRkZAcrVGVycmUtRmV1IE9mZmVuc2lmIG5pdmVhdSAyMDAgZXhvcyBQQSBldCBQTQ",
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSR48RzxJh7I3DDxIN1g3DTVpHko2ATGvG4MC4wK2AwZIrAAEP2RkZGRkZAcuVGVycmUtRmV1IMOJcXVpbGlicsOpIG5pdmVhdSAyMDAgZXhvcyBQQSBldCBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__2v8SR5GbzdZRm03DDdSN1E3DTVpHkoCtgLjNgEbgzGvAwZIrAAEP2RkZGRkZAcuVGVycmUtRmV1IMOJcXVpbGlicsOpIG5pdmVhdSAyMDAgZXhvcyBQQSBldCBQTQ",
     "exo": "papm"
    }
   },
@@ -450,7 +450,7 @@
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZh7JWqjdSN1FWqzVpHkoC4wK2NgEbgzGvAwzNCuAEP2RkZGRkZAcsRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA18DDdZXeNWqjdSN1FWqzVpHkoCtjYBG4MC4zGvAwzXCGAEP2RkZGRkZAcsRmV1LUVhdSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
     "exo": "papm"
    }
   },
@@ -460,7 +460,7 @@
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wTVq81SXwRVrA1SnwSh7RWrTVpHkoxrwLjG4MCtjYBAxRhpcAEP2RkZGRkZAcsRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33ufe81STcONUpWqlasfe1Wq4EzHko2ARuDArYC4zGvAxSvEmAEP2RkZGRkZAcsRmV1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
     "exo": "papm"
    }
   },
@@ -470,7 +470,7 @@
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezSQxInj1VPVKHsoexSJ9IoDVpHkoCtjGvAuMbgzYBAxhhpcAEP2RkZGRkZAcsRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__3wPfA1Inj1VVqo9UlasSJ9WqzVpHkoxrxuDNgE2BQLjAxhhpcAEP2RkZGRkZAcsRWF1LUFpciDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
     "exo": "papm"
    }
   },
@@ -490,7 +490,7 @@
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__4ezVq9GZ04QVrCHsoexRmhWrYICHko2ARuDMa8C4zXCAwT4AAQ_ZGRkZGRkByhGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG9zIFBBIGV0IFBN",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__2v8Vq9WrjdZXeNWsDdSN1FWrTVpHkobgzXCArYC4zGvAwT4AAQ_ZGRkZGRkByhGZXUgw4lxdWlsaWJyw6kgbml2ZWF1IDIwMCBleG9zIFBBIGV0IFBN",
     "exo": "papm"
    }
   },
@@ -506,7 +506,7 @@
   },
   "air": {
    "offensif": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcOfeo1SjcPh7Q1SzVpHkp29xuDAuMCtjXFAxD4AAQ_ZGRkZGRkByVBaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG9zIFBBIGV0IFBN",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33rfew1STcONUp96jcPNrE1SzVpHkoC4zXFArYbg3b1AxD4AAQ_ZGRkZGRkByVBaXIgT2ZmZW5zaWYgbml2ZWF1IDIwMCBleG9zIFBBIGV0IFBN",
     "exo": "papm"
    },
    "equilibre": {
@@ -520,7 +520,7 @@
     "exo": "papm"
    },
    "equilibre": {
-    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__33ufe9Gbz1Vh7I9Uoexfe1GbjVpHkobgwK2NgUC4zYBAw6gFZAoBD9kZGRkZGQHKk11bHRpIMOJcXVpbGlicsOpIG5pdmVhdSAyMDAgZXhvcyBQQSBldCBQTQ",
+    "url": "https://www.dofusbook.net/desktop/fr/equipement/roxx-solver/objets?stuff=AQEfIQL__0SySR5GbzdZRm03DDdSN1E3DTVpHkoC4xuDMbQCtjYBAx5IkESwjAQ_ZGRkZGRkBypNdWx0aSDDiXF1aWxpYnLDqSBuaXZlYXUgMjAwIGV4b3MgUEEgZXQgUE0",
     "exo": "papm"
    }
   }

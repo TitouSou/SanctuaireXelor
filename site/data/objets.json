@@ -1824,24 +1824,14 @@
     "+6 Tacle"
    ]
   },
-  "Sceau de Guira": {
-   "id": 34738,
-   "niveau": 200,
+  "Gelano": {
+   "id": 2469,
+   "niveau": 60,
    "type": "Anneau",
-   "panoplie": "Cendres de Guira",
-   "img": "https://api.dofusdb.fr/img/items/9421.png",
+   "panoplie": "Panoplie Gelax",
+   "img": "https://api.dofusdb.fr/img/items/9047.png",
    "effets": [
-    "+250 Vitalité",
-    "+40 Intelligence",
-    "+25 Sagesse",
-    "+40 Puissance",
-    "+4% Critique",
-    "+10 Prospection",
-    "+6% Résistance Terre",
-    "+6% Résistance Air",
-    "+15 Esquive PA",
-    "-15 Esquive PM",
-    "+15 Dommages Critiques"
+    "+1 PA"
    ]
   },
   "Ceinture de Gein": {
@@ -1909,29 +1899,6 @@
     "+10 Tacle"
    ]
   },
-  "Microsmoglob": {
-   "id": 31885,
-   "niveau": 20,
-   "type": "Familier",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/18331.png",
-   "effets": [
-    "+15% Critique",
-    "+1 PA"
-   ]
-  },
-  "Arcaniste": {
-   "id": 30455,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151265.png",
-   "effets": [
-    "+6% Dommages aux sorts",
-    "-6% Résistance distance",
-    "-6% Résistance mêlée"
-   ]
-  },
   "Dofus des Glaces": {
    "id": 7043,
    "niveau": 180,
@@ -1944,6 +1911,17 @@
     "+25 Dommages Feu",
     "+25 Dommages Eau",
     "+25 Dommages Air"
+   ]
+  },
+  "Impétueux": {
+   "id": 30453,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151268.png",
+   "effets": [
+    "+6% Dommages distance",
+    "-6% Résistance distance"
    ]
   },
   "Couronne du Roi Joueur": {
@@ -2218,17 +2196,6 @@
     "+25 Dommages Poussée"
    ]
   },
-  "Impétueux": {
-   "id": 30453,
-   "niveau": 150,
-   "type": "Trophée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151268.png",
-   "effets": [
-    "+6% Dommages distance",
-    "-6% Résistance distance"
-   ]
-  },
   "Corne de Torkélonia": {
    "id": 21235,
    "niveau": 200,
@@ -2396,6 +2363,17 @@
     "+20 Dommages Critiques"
    ]
   },
+  "Microsmoglob": {
+   "id": 31885,
+   "niveau": 20,
+   "type": "Familier",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/18331.png",
+   "effets": [
+    "+15% Critique",
+    "+1 PA"
+   ]
+  },
   "Amulette Volkorne": {
    "id": 19984,
    "niveau": 200,
@@ -2456,6 +2434,18 @@
     "+10 Fuite"
    ]
   },
+  "Arcaniste": {
+   "id": 30455,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151265.png",
+   "effets": [
+    "+6% Dommages aux sorts",
+    "-6% Résistance distance",
+    "-6% Résistance mêlée"
+   ]
+  },
   "Crinière de la Déchireuse": {
    "id": 31756,
    "niveau": 200,
@@ -2478,6 +2468,30 @@
     "+10 Retrait PM",
     "+10 Dommages Critiques",
     "+25 Dommages Poussée"
+   ]
+  },
+  "Anneau Rtograf": {
+   "id": 24035,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/9348.png",
+   "effets": [
+    "+300 Vitalité",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+60 Agilité",
+    "+3% Critique",
+    "+1 Portée",
+    "+9 Dommages Feu",
+    "+9 Dommages Eau",
+    "+9 Dommages Air",
+    "+3% Résistance Feu",
+    "+3% Résistance Eau",
+    "+3% Résistance Air",
+    "+6 Fuite",
+    "-12 Esquive PM",
+    "+9 Dommages Critiques"
    ]
   },
   "Griffes de la Déchireuse": {
@@ -2528,208 +2542,129 @@
     "+25 Dommages Poussée"
    ]
   },
-  "Harpendentif": {
-   "id": 15746,
+  "Amulette du Strigide": {
+   "id": 14094,
    "niveau": 200,
    "type": "Amulette",
-   "panoplie": "Harpinoplie",
-   "img": "https://api.dofusdb.fr/img/items/1263.png",
+   "panoplie": "Panoplie du Strigide",
+   "img": "https://api.dofusdb.fr/img/items/1235.png",
    "effets": [
     "+400 Vitalité",
     "+40 Sagesse",
-    "+5% Critique",
+    "+70 Puissance",
+    "+6% Critique",
     "+1 PA",
-    "+2 Portée",
-    "+10% Résistance Air",
-    "+15 Fuite",
-    "+25 Esquive PA"
+    "+8% Résistance Terre",
+    "+8% Résistance Air",
+    "+15 Tacle",
+    "+6 Esquive PA",
+    "+25 Dommages Critiques",
+    "-16 Résistances Critiques"
    ]
   },
-  "Sari de Guira": {
-   "id": 34737,
+  "Ceinture du Strigide": {
+   "id": 14095,
    "niveau": 200,
    "type": "Ceinture",
-   "panoplie": "Cendres de Guira",
-   "img": "https://api.dofusdb.fr/img/items/10371.png",
+   "panoplie": "Panoplie du Strigide",
+   "img": "https://api.dofusdb.fr/img/items/10244.png",
    "effets": [
-    "+400 Vitalité",
-    "+40 Intelligence",
-    "+40 Sagesse",
+    "+350 Vitalité",
+    "+50 Sagesse",
     "+60 Puissance",
-    "+6% Critique",
+    "+7% Critique",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
     "+10 Dommages Feu",
-    "+15 Prospection",
-    "+4% Résistance Terre",
-    "+12% Résistance Feu",
-    "+4% Résistance Air",
-    "-6% Résistance Eau",
-    "+25 Dommages Critiques"
-   ]
-  },
-  "Capille": {
-   "id": 15747,
-   "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Harpinoplie",
-   "img": "https://api.dofusdb.fr/img/items/17333.png",
-   "effets": [
-    "+400 Vitalité",
-    "+40 Sagesse",
-    "+60 Puissance",
-    "+3% Critique",
-    "+2 Invocations",
-    "+15 Soins",
-    "+10% Résistance Feu",
-    "+10% Résistance Eau"
-   ]
-  },
-  "Marteau de Guira": {
-   "id": 34739,
-   "niveau": 200,
-   "type": "Marteau",
-   "panoplie": "Cendres de Guira",
-   "img": "https://api.dofusdb.fr/img/items/19089.png",
-   "effets": [
-    "42 à 47 dommages Neutre",
-    "6 à 7 dommages Neutre",
-    "+400 Vitalité",
-    "+50 Intelligence",
-    "+40 Sagesse",
-    "+50 Puissance",
-    "+6% Critique",
-    "+18 Dommages Feu",
-    "+20 Prospection",
-    "+12% Résistance Feu",
-    "+15 Esquive PA",
-    "-15 Esquive PM"
-   ]
-  },
-  "Ailes d'Elil": {
-   "id": 34740,
-   "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Reliques d'Elil",
-   "img": "https://api.dofusdb.fr/img/items/17711.png",
-   "effets": [
-    "+500 Vitalité",
-    "+40 Agilité",
-    "+40 Sagesse",
-    "+40 Puissance",
-    "+5% Critique",
-    "+1 PM",
-    "+18 Dommages Air",
-    "+15 Prospection",
-    "+6% Résistance Feu",
-    "+6% Résistance Eau",
-    "+15 Tacle",
-    "-15 Fuite"
-   ]
-  },
-  "Chakrams d'Elil": {
-   "id": 34742,
-   "niveau": 200,
-   "type": "Dague",
-   "panoplie": "Reliques d'Elil",
-   "img": "https://api.dofusdb.fr/img/items/5112.png",
-   "effets": [
-    "6 à 8 dommages Neutre",
-    "14 à 16 vol Neutre",
-    "+500 Vitalité",
-    "+40 Agilité",
-    "+40 Sagesse",
-    "+40 Puissance",
-    "+3% Critique",
-    "+20 Dommages Air",
-    "+20 Prospection",
-    "+12% Résistance Air",
-    "+15 Tacle",
-    "-15 Fuite"
-   ]
-  },
-  "Pelta d'Elil": {
-   "id": 34741,
-   "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Reliques d'Elil",
-   "img": "https://api.dofusdb.fr/img/items/82621.png",
-   "effets": [
-    "+300 Vitalité",
-    "+40 Agilité",
-    "+40 Sagesse",
-    "+40 Puissance",
-    "+5% Critique",
-    "+15 Prospection",
-    "+4% Résistance Feu",
-    "+4% Résistance Eau",
-    "+12% Résistance Air",
-    "-6% Résistance Terre",
-    "+40 Dommages Poussée"
-   ]
-  },
-  "Némès de Tal Kasha": {
-   "id": 18590,
-   "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de Tal Kasha",
-   "img": "https://api.dofusdb.fr/img/items/16509.png",
-   "effets": [
-    "+350 Vitalité",
-    "+40 Chance",
-    "+40 Agilité",
-    "+30 Sagesse",
-    "+2% Critique",
-    "+1 Invocation",
-    "+20 Dommages Eau",
-    "+20 Dommages Air",
-    "+10% Résistance Terre",
-    "+7% Résistance Feu",
-    "-7 Fuite",
-    "+7 Retrait PA",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Sandales de Tal Kasha": {
-   "id": 18592,
-   "niveau": 200,
-   "type": "Bottes",
-   "panoplie": "Panoplie de Tal Kasha",
-   "img": "https://api.dofusdb.fr/img/items/11319.png",
-   "effets": [
-    "+350 Vitalité",
-    "+40 Chance",
-    "+40 Agilité",
-    "+30 Sagesse",
-    "+6% Critique",
-    "+1 PM",
     "+10 Dommages Eau",
     "+10 Dommages Air",
-    "+15 Prospection",
-    "+7% Résistance Terre",
-    "+7% Résistance Feu",
-    "+10 Retrait PA",
-    "+10 Dommages Critiques"
+    "+7 Soins",
+    "+400 Initiative",
+    "+8% Résistance Neutre",
+    "+10 Tacle",
+    "+15 Dommages Critiques",
+    "-16 Résistances Critiques"
    ]
   },
-  "Chevelure de Tal Kasha": {
-   "id": 18591,
+  "Volkorne Émeraude et Orchidée": {
+   "id": 33172,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97227.png",
+   "effets": [
+    "+70 Intelligence",
+    "+7% Critique",
+    "+1 PA",
+    "Fertile"
+   ]
+  },
+  "Casque Volkorne": {
+   "id": 19982,
    "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Panoplie de Tal Kasha",
-   "img": "https://api.dofusdb.fr/img/items/17377.png",
+   "type": "Chapeau",
+   "panoplie": "Panoplie Volkorne",
+   "img": "https://api.dofusdb.fr/img/items/16548.png",
    "effets": [
     "+400 Vitalité",
-    "+40 Chance",
-    "+40 Agilité",
-    "+30 Sagesse",
-    "+3% Critique",
-    "+1 Portée",
-    "+7 Dommages Eau",
-    "+7 Dommages Air",
-    "+7% Résistance Neutre",
-    "+7% Résistance Eau",
-    "+7% Résistance Air",
-    "+6 Retrait PA",
-    "+30 Dommages Critiques"
+    "+100 Agilité",
+    "+50 Sagesse",
+    "+5% Critique",
+    "+20 Dommages Air",
+    "+15 Prospection",
+    "+10% Résistance Air",
+    "+7 Retrait PA",
+    "+30 Résistances Poussée",
+    "Dracorune impossible"
+   ]
+  },
+  "Muldo Pourpre et Émeraude": {
+   "id": 33103,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97156.png",
+   "effets": [
+    "+1 PM",
+    "+10% Résistance Terre",
+    "+30 Dommages Critiques",
+    "Fertile"
+   ]
+  },
+  "Bouclier du Captain Amakna": {
+   "id": 18670,
+   "niveau": 200,
+   "type": "Bouclier",
+   "panoplie": "Panoplie des Justiciers",
+   "img": "https://api.dofusdb.fr/img/items/82014.png",
+   "effets": [
+    "+250 Vitalité",
+    "+50 Force",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+50 Agilité",
+    "+5% Critique",
+    "-1 Portée",
+    "+3% Résistance Neutre",
+    "+3% Résistance Terre",
+    "+3% Résistance Feu",
+    "+3% Résistance Eau",
+    "+3% Résistance Air",
+    "-15 Fuite",
+    "+5 Dommages Critiques"
+   ]
+  },
+  "Volkorne Jade et Émeraude": {
+   "id": 33189,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97248.png",
+   "effets": [
+    "+7% Critique",
+    "+1 PA",
+    "+8% Résistance Terre",
+    "Fertile"
    ]
   },
   "Amulette du Cycloïde": {
@@ -2813,26 +2748,6 @@
     "+20 Dommages Critiques"
    ]
   },
-  "Heaume de Guerre": {
-   "id": 22190,
-   "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de Guerre",
-   "img": "https://api.dofusdb.fr/img/items/16610.png",
-   "effets": [
-    "+450 Vitalité",
-    "+100 Intelligence",
-    "+40 Sagesse",
-    "+5% Critique",
-    "-1 Portée",
-    "+15 Dommages Feu",
-    "+10% Résistance Terre",
-    "+7% Résistance Air",
-    "+15 Tacle",
-    "+15 Retrait PM",
-    "+10 Dommages Critiques"
-   ]
-  },
   "Ceste de Guerre": {
    "id": 22192,
    "niveau": 200,
@@ -2872,6 +2787,31 @@
     "+15 Dommages Critiques"
    ]
   },
+  "Épée Diablotine": {
+   "id": 26010,
+   "niveau": 200,
+   "type": "Épée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/6753.png",
+   "effets": [
+    "45 à 50 dommages Feu",
+    "8 à 10 vol Feu",
+    "--1 à -0 PM",
+    "+350 Vitalité",
+    "+60 Intelligence",
+    "+30 Sagesse",
+    "+30 Puissance",
+    "+5% Critique",
+    "+1 Invocation",
+    "+15 Dommages Feu",
+    "+15 Soins",
+    "+7% Résistance Neutre",
+    "+7% Résistance Feu",
+    "+10 Tacle",
+    "+7 Retrait PM",
+    "+12 Dommages Critiques"
+   ]
+  },
   "Forteresse de Guerre": {
    "id": 22191,
    "niveau": 200,
@@ -2888,6 +2828,95 @@
     "+15% Résistance Feu",
     "+15 Tacle",
     "+10 Retrait PM"
+   ]
+  },
+  "Heaume de Guerre": {
+   "id": 22190,
+   "niveau": 200,
+   "type": "Chapeau",
+   "panoplie": "Panoplie de Guerre",
+   "img": "https://api.dofusdb.fr/img/items/16610.png",
+   "effets": [
+    "+450 Vitalité",
+    "+100 Intelligence",
+    "+40 Sagesse",
+    "+5% Critique",
+    "-1 Portée",
+    "+15 Dommages Feu",
+    "+10% Résistance Terre",
+    "+7% Résistance Air",
+    "+15 Tacle",
+    "+15 Retrait PM",
+    "+10 Dommages Critiques"
+   ]
+  },
+  "Écrou de Mekamouth": {
+   "id": 32241,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/9402.png",
+   "effets": [
+    "+300 Vitalité",
+    "+30 Sagesse",
+    "+6% Critique",
+    "+1 Invocation",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+10 Prospection",
+    "+10% Résistance Eau",
+    "-10 Esquive PA"
+   ]
+  },
+  "Boulon de Mekamouth": {
+   "id": 32240,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/9403.png",
+   "effets": [
+    "+350 Vitalité",
+    "+40 Force",
+    "+40 Intelligence",
+    "+40 Chance",
+    "+40 Sagesse",
+    "+3% Critique",
+    "+1 Portée",
+    "+15 Prospection",
+    "+7% Résistance Terre",
+    "+7% Résistance Feu",
+    "+6 Retrait PA"
+   ]
+  },
+  "Bêche de Mekamouth": {
+   "id": 32242,
+   "niveau": 200,
+   "type": "Pelle",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/8080.png",
+   "effets": [
+    "39 à 45 dommages Neutre",
+    "6 à 8 vol Feu",
+    "6 à 8 vol Eau",
+    "--1 à -0 PA",
+    "+450 Vitalité",
+    "+60 Force",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+30 Sagesse",
+    "+3% Critique",
+    "+15 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+15 Dommages Feu",
+    "+15 Dommages Eau",
+    "+15 Prospection",
+    "+10% Résistance Terre",
+    "+7% Résistance Feu",
+    "-15 Tacle",
+    "+6 Retrait PA",
+    "-10 Esquive PA"
    ]
   },
   "Visage de Mureine": {
@@ -2973,80 +3002,70 @@
     "Fertile"
    ]
   },
-  "Amulette du Strigide": {
-   "id": 14094,
-   "niveau": 200,
-   "type": "Amulette",
-   "panoplie": "Panoplie du Strigide",
-   "img": "https://api.dofusdb.fr/img/items/1235.png",
-   "effets": [
-    "+400 Vitalité",
-    "+40 Sagesse",
-    "+70 Puissance",
-    "+6% Critique",
-    "+1 PA",
-    "+8% Résistance Terre",
-    "+8% Résistance Air",
-    "+15 Tacle",
-    "+6 Esquive PA",
-    "+25 Dommages Critiques",
-    "-16 Résistances Critiques"
-   ]
-  },
-  "Ceinture du Strigide": {
-   "id": 14095,
-   "niveau": 200,
-   "type": "Ceinture",
-   "panoplie": "Panoplie du Strigide",
-   "img": "https://api.dofusdb.fr/img/items/10244.png",
-   "effets": [
-    "+350 Vitalité",
-    "+50 Sagesse",
-    "+60 Puissance",
-    "+7% Critique",
-    "+10 Dommages Neutre",
-    "+10 Dommages Terre",
-    "+10 Dommages Feu",
-    "+10 Dommages Eau",
-    "+10 Dommages Air",
-    "+7 Soins",
-    "+400 Initiative",
-    "+8% Résistance Neutre",
-    "+10 Tacle",
-    "+15 Dommages Critiques",
-    "-16 Résistances Critiques"
-   ]
-  },
-  "Casque Volkorne": {
-   "id": 19982,
+  "Némès de Tal Kasha": {
+   "id": 18590,
    "niveau": 200,
    "type": "Chapeau",
-   "panoplie": "Panoplie Volkorne",
-   "img": "https://api.dofusdb.fr/img/items/16548.png",
+   "panoplie": "Panoplie de Tal Kasha",
+   "img": "https://api.dofusdb.fr/img/items/16509.png",
    "effets": [
-    "+400 Vitalité",
-    "+100 Agilité",
-    "+50 Sagesse",
-    "+5% Critique",
+    "+350 Vitalité",
+    "+40 Chance",
+    "+40 Agilité",
+    "+30 Sagesse",
+    "+2% Critique",
+    "+1 Invocation",
+    "+20 Dommages Eau",
     "+20 Dommages Air",
-    "+15 Prospection",
-    "+10% Résistance Air",
+    "+10% Résistance Terre",
+    "+7% Résistance Feu",
+    "-7 Fuite",
     "+7 Retrait PA",
-    "+30 Résistances Poussée",
-    "Dracorune impossible"
+    "+15 Dommages Critiques"
    ]
   },
-  "Muldo Pourpre et Émeraude": {
-   "id": 33103,
-   "niveau": 60,
-   "type": "Muldo",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97156.png",
+  "Sandales de Tal Kasha": {
+   "id": 18592,
+   "niveau": 200,
+   "type": "Bottes",
+   "panoplie": "Panoplie de Tal Kasha",
+   "img": "https://api.dofusdb.fr/img/items/11319.png",
    "effets": [
+    "+350 Vitalité",
+    "+40 Chance",
+    "+40 Agilité",
+    "+30 Sagesse",
+    "+6% Critique",
     "+1 PM",
-    "+10% Résistance Terre",
-    "+30 Dommages Critiques",
-    "Fertile"
+    "+10 Dommages Eau",
+    "+10 Dommages Air",
+    "+15 Prospection",
+    "+7% Résistance Terre",
+    "+7% Résistance Feu",
+    "+10 Retrait PA",
+    "+10 Dommages Critiques"
+   ]
+  },
+  "Chevelure de Tal Kasha": {
+   "id": 18591,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie de Tal Kasha",
+   "img": "https://api.dofusdb.fr/img/items/17377.png",
+   "effets": [
+    "+400 Vitalité",
+    "+40 Chance",
+    "+40 Agilité",
+    "+30 Sagesse",
+    "+3% Critique",
+    "+1 Portée",
+    "+7 Dommages Eau",
+    "+7 Dommages Air",
+    "+7% Résistance Neutre",
+    "+7% Résistance Eau",
+    "+7% Résistance Air",
+    "+6 Retrait PA",
+    "+30 Dommages Critiques"
    ]
   },
   "Maskrobe": {
@@ -3093,100 +3112,6 @@
     "-12 Fuite",
     "-12 Retrait PA",
     "+10 Retrait PM"
-   ]
-  },
-  "Bottes de la Dame du Hasard": {
-   "id": 17575,
-   "niveau": 200,
-   "type": "Bottes",
-   "panoplie": "Panoplie de la Dame du Hasard",
-   "img": "https://api.dofusdb.fr/img/items/11305.png",
-   "effets": [
-    "+350 Vitalité",
-    "+70 Intelligence",
-    "+70 Chance",
-    "+40 Sagesse",
-    "+4% Critique",
-    "+1 PM",
-    "+15 Dommages Feu",
-    "+15 Dommages Eau",
-    "+10% Résistance Air",
-    "+6 Fuite",
-    "+6 Retrait PM",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Cape de la Dame du Hasard": {
-   "id": 17577,
-   "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Panoplie de la Dame du Hasard",
-   "img": "https://api.dofusdb.fr/img/items/17361.png",
-   "effets": [
-    "+350 Vitalité",
-    "+70 Intelligence",
-    "+70 Chance",
-    "+40 Sagesse",
-    "+6% Critique",
-    "+1 Portée",
-    "+10 Dommages Feu",
-    "+10 Dommages Eau",
-    "+15 Prospection",
-    "+7% Résistance Terre",
-    "+7% Résistance Eau",
-    "+5 Fuite",
-    "+6 Retrait PM",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Pagne Rhoarim": {
-   "id": 31762,
-   "niveau": 200,
-   "type": "Ceinture",
-   "panoplie": "Panoplie Rhoarim",
-   "img": "https://api.dofusdb.fr/img/items/10358.png",
-   "effets": [
-    "+400 Vitalité",
-    "+60 Force",
-    "+60 Intelligence",
-    "+60 Agilité",
-    "+40 Sagesse",
-    "+5% Critique",
-    "+10 Dommages Terre",
-    "+10 Dommages Feu",
-    "+10 Dommages Air",
-    "+15 Prospection",
-    "+200 Initiative",
-    "+15% Résistance Eau",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Masse Osseuse": {
-   "id": 31760,
-   "niveau": 200,
-   "type": "Marteau",
-   "panoplie": "Panoplie Rhoarim",
-   "img": "https://api.dofusdb.fr/img/items/7093.png",
-   "effets": [
-    "14 à 17 dommages Feu",
-    "14 à 17 dommages Eau",
-    "14 à 17 vol Neutre",
-    "Arme de chasse",
-    "+400 Vitalité",
-    "+60 Intelligence",
-    "+60 Chance",
-    "+40 Sagesse",
-    "+3% Critique",
-    "+1 Invocation",
-    "+10 Dommages Feu",
-    "+10 Dommages Eau",
-    "+20 Prospection",
-    "+300 Initiative",
-    "+7% Résistance Neutre",
-    "+7% Résistance Terre",
-    "+7% Résistance Air",
-    "+10 Tacle",
-    "+15 Dommages Critiques"
    ]
   },
   "Bottes du Strigide": {
@@ -3273,29 +3198,77 @@
     "+12 Dommages Critiques"
    ]
   },
-  "Épée Diablotine": {
-   "id": 26010,
+  "Pagne Rhoarim": {
+   "id": 31762,
    "niveau": 200,
-   "type": "Épée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/6753.png",
+   "type": "Ceinture",
+   "panoplie": "Panoplie Rhoarim",
+   "img": "https://api.dofusdb.fr/img/items/10358.png",
    "effets": [
-    "45 à 50 dommages Feu",
-    "8 à 10 vol Feu",
-    "--1 à -0 PM",
-    "+350 Vitalité",
+    "+400 Vitalité",
+    "+60 Force",
     "+60 Intelligence",
-    "+30 Sagesse",
-    "+30 Puissance",
+    "+60 Agilité",
+    "+40 Sagesse",
     "+5% Critique",
+    "+10 Dommages Terre",
+    "+10 Dommages Feu",
+    "+10 Dommages Air",
+    "+15 Prospection",
+    "+200 Initiative",
+    "+15% Résistance Eau",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Cape de la Dame du Hasard": {
+   "id": 17577,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie de la Dame du Hasard",
+   "img": "https://api.dofusdb.fr/img/items/17361.png",
+   "effets": [
+    "+350 Vitalité",
+    "+70 Intelligence",
+    "+70 Chance",
+    "+40 Sagesse",
+    "+6% Critique",
+    "+1 Portée",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+15 Prospection",
+    "+7% Résistance Terre",
+    "+7% Résistance Eau",
+    "+5 Fuite",
+    "+6 Retrait PM",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Masse Osseuse": {
+   "id": 31760,
+   "niveau": 200,
+   "type": "Marteau",
+   "panoplie": "Panoplie Rhoarim",
+   "img": "https://api.dofusdb.fr/img/items/7093.png",
+   "effets": [
+    "14 à 17 dommages Feu",
+    "14 à 17 dommages Eau",
+    "14 à 17 vol Neutre",
+    "Arme de chasse",
+    "+400 Vitalité",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+40 Sagesse",
+    "+3% Critique",
     "+1 Invocation",
-    "+15 Dommages Feu",
-    "+15 Soins",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+20 Prospection",
+    "+300 Initiative",
     "+7% Résistance Neutre",
-    "+7% Résistance Feu",
+    "+7% Résistance Terre",
+    "+7% Résistance Air",
     "+10 Tacle",
-    "+7 Retrait PM",
-    "+12 Dommages Critiques"
+    "+15 Dommages Critiques"
    ]
   },
   "Muldo Aigue-marine et Émeraude": {
@@ -3309,29 +3282,6 @@
     "+30 Dommages Air",
     "+30 Dommages Critiques",
     "Fertile"
-   ]
-  },
-  "Bouclier du Captain Amakna": {
-   "id": 18670,
-   "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Panoplie des Justiciers",
-   "img": "https://api.dofusdb.fr/img/items/82014.png",
-   "effets": [
-    "+250 Vitalité",
-    "+50 Force",
-    "+50 Intelligence",
-    "+50 Chance",
-    "+50 Agilité",
-    "+5% Critique",
-    "-1 Portée",
-    "+3% Résistance Neutre",
-    "+3% Résistance Terre",
-    "+3% Résistance Feu",
-    "+3% Résistance Eau",
-    "+3% Résistance Air",
-    "-15 Fuite",
-    "+5 Dommages Critiques"
    ]
   },
   "Cape de Glourdorak": {
@@ -3412,16 +3362,6 @@
     "Fertile"
    ]
   },
-  "Gelano": {
-   "id": 2469,
-   "niveau": 60,
-   "type": "Anneau",
-   "panoplie": "Panoplie Gelax",
-   "img": "https://api.dofusdb.fr/img/items/9047.png",
-   "effets": [
-    "+1 PA"
-   ]
-  },
   "Muldo Azur et Émeraude": {
    "id": 33295,
    "niveau": 60,
@@ -3459,56 +3399,32 @@
     "+24 Résistances Terre"
    ]
   },
-  "Collier Rhoarim": {
-   "id": 31761,
+  "Yaularc": {
+   "id": 27644,
    "niveau": 200,
-   "type": "Amulette",
-   "panoplie": "Panoplie Rhoarim",
-   "img": "https://api.dofusdb.fr/img/items/1329.png",
+   "type": "Arc",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/2092.png",
    "effets": [
-    "+350 Vitalité",
-    "+60 Force",
-    "+60 Chance",
-    "+60 Agilité",
+    "25 à 30 dommages Terre",
+    "25 à 30 dommages Feu",
+    "+300 Vitalité",
+    "+70 Force",
+    "+70 Intelligence",
     "+40 Sagesse",
-    "+6% Critique",
-    "+1 PA",
-    "+10 Dommages Terre",
-    "+10 Dommages Eau",
-    "+10 Dommages Air",
-    "+15 Prospection",
-    "+300 Initiative",
-    "+15% Résistance Feu",
-    "+8 Tacle",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Faux've": {
-   "id": 31763,
-   "niveau": 200,
-   "type": "Faux",
-   "panoplie": "Panoplie Rhoarim",
-   "img": "https://api.dofusdb.fr/img/items/7094.png",
-   "effets": [
-    "13 à 16 dommages Terre",
-    "13 à 16 dommages Air",
-    "13 à 16 vol Neutre",
-    "Arme de chasse",
-    "+400 Vitalité",
-    "+60 Force",
-    "+60 Agilité",
-    "+40 Sagesse",
-    "+3% Critique",
-    "+1 Invocation",
-    "+10 Dommages Terre",
-    "+10 Dommages Air",
+    "+5% Critique",
+    "+1 Portée",
+    "+10 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+15 Dommages Feu",
     "+20 Prospection",
-    "+300 Initiative",
-    "+7% Résistance Neutre",
+    "+5% Résistance Neutre",
+    "+7% Résistance Terre",
     "+7% Résistance Feu",
-    "+7% Résistance Eau",
-    "+10 Tacle",
-    "+15 Dommages Critiques"
+    "+10 Fuite",
+    "-10 Tacle",
+    "+12 Dommages Critiques",
+    "-15 Résistances Poussée"
    ]
   },
   "Amulette de Wulan": {
@@ -3547,47 +3463,55 @@
     "+40 Dommages Critiques"
    ]
   },
-  "Casquette de Meno": {
-   "id": 18023,
+  "Collier Rhoarim": {
+   "id": 31761,
    "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de Meno",
-   "img": "https://api.dofusdb.fr/img/items/16496.png",
+   "type": "Amulette",
+   "panoplie": "Panoplie Rhoarim",
+   "img": "https://api.dofusdb.fr/img/items/1329.png",
    "effets": [
     "+350 Vitalité",
-    "+60 Intelligence",
+    "+60 Force",
     "+60 Chance",
-    "+50 Sagesse",
-    "+2% Critique",
-    "+12 Dommages Feu",
-    "+12 Dommages Eau",
-    "+12 Soins",
+    "+60 Agilité",
+    "+40 Sagesse",
+    "+6% Critique",
+    "+1 PA",
+    "+10 Dommages Terre",
+    "+10 Dommages Eau",
+    "+10 Dommages Air",
     "+15 Prospection",
-    "+10% Résistance Eau",
-    "+6 Retrait PM",
-    "+10 Esquive PA",
+    "+300 Initiative",
+    "+15% Résistance Feu",
+    "+8 Tacle",
     "+15 Dommages Critiques"
    ]
   },
-  "Cape de Meno": {
-   "id": 18024,
+  "Sabres d'Atcham": {
+   "id": 17586,
    "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Panoplie de Meno",
-   "img": "https://api.dofusdb.fr/img/items/17367.png",
+   "type": "Épée",
+   "panoplie": "Panoplie d'Atcham",
+   "img": "https://api.dofusdb.fr/img/items/6732.png",
    "effets": [
-    "+400 Vitalité",
-    "+50 Intelligence",
-    "+50 Chance",
+    "20 à 25 dommages Feu",
+    "20 à 25 dommages Eau",
+    "20 à 25 dommages Air",
+    "--1 à -0 PA",
+    "+350 Vitalité",
+    "+40 Intelligence",
+    "+40 Chance",
+    "+40 Agilité",
     "+40 Sagesse",
+    "+15 Puissance",
     "+5% Critique",
-    "+1 Invocation",
-    "+12 Dommages Feu",
-    "+12 Dommages Eau",
-    "+12 Soins",
-    "+10% Résistance Eau",
-    "+10 Fuite",
-    "+6 Retrait PM",
+    "+1 Portée",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+10 Dommages Air",
+    "+10% Résistance Feu",
+    "+7 Fuite",
+    "+7 Retrait PA",
     "+15 Dommages Critiques"
    ]
   }
@@ -4061,6 +3985,14 @@
   },
   "Panoplie de la Déchireuse": {
    "bonus": {
+    "2": [
+     "+40 Intelligence",
+     "+40 Chance",
+     "+5% Critique",
+     "+20 Dommages Poussée",
+     "+10 Retrait PM",
+     "+10 Dommages Critiques"
+    ],
     "3": [
      "+40 Chance",
      "+10 Retrait PM",
@@ -4072,60 +4004,23 @@
     ]
    }
   },
-  "Harpinoplie": {
+  "Panoplie du Strigide": {
    "bonus": {
     "2": [
-     "+1 PM",
+     "+10 Esquive PA",
+     "+50 Puissance",
+     "+15 Tacle",
+     "+20 Dommages Critiques",
+     "+100 Vitalité"
+    ],
+    "3": [
+     "+15 Tacle",
+     "+10 Esquive PA",
+     "+50 Puissance",
+     "+20 Dommages Critiques",
      "+1 PA",
-     "+120 Puissance",
-     "+25 Fuite",
-     "+20 Tacle",
-     "+35 Esquive PA",
-     "+35 Esquive PM",
-     "+35 Soins",
-     "+1 Portée",
-     "+1 Invocation"
-    ]
-   }
-  },
-  "Cendres de Guira": {
-   "bonus": {
-    "2": [
-     "+80 Puissance"
-    ],
-    "3": [
-     "+80 Puissance",
-     "+1 PA"
-    ]
-   }
-  },
-  "Reliques d'Elil": {
-   "bonus": {
-    "2": [
-     "+200 Vitalité"
-    ],
-    "3": [
-     "+200 Vitalité",
-     "+1 PA"
-    ]
-   }
-  },
-  "Panoplie de Tal Kasha": {
-   "bonus": {
-    "2": [
-     "+15 Dommages Air",
-     "+15 Dommages Eau",
-     "+10 Retrait PA",
-     "+15 Dommages Critiques",
-     "+5% Critique"
-    ],
-    "3": [
-     "+10 Retrait PA",
-     "+15 Dommages Air",
-     "+15 Dommages Eau",
-     "+15 Dommages Critiques",
-     "+1 PA",
-     "+5% Critique"
+     "+5% Critique",
+     "+100 Vitalité"
     ]
    }
   },
@@ -4169,6 +4064,23 @@
     ]
    }
   },
+  "Panoplie de Mekamouth": {
+   "bonus": {
+    "3": [
+     "+1 Portée",
+     "+8% Critique",
+     "+15 Retrait PA",
+     "+15 Dommages Eau",
+     "+15 Dommages Feu",
+     "+15 Dommages Terre",
+     "+15 Dommages Neutre",
+     "+70 Intelligence",
+     "+70 Chance",
+     "+70 Force",
+     "+1 PA"
+    ]
+   }
+  },
   "Panoplie du Gouffre": {
    "bonus": {
     "3": [
@@ -4179,35 +4091,32 @@
     ]
    }
   },
-  "Panoplie du Strigide": {
+  "Panoplie de Tal Kasha": {
    "bonus": {
     "2": [
-     "+10 Esquive PA",
-     "+50 Puissance",
-     "+15 Tacle",
-     "+20 Dommages Critiques",
-     "+100 Vitalité"
+     "+15 Dommages Air",
+     "+15 Dommages Eau",
+     "+10 Retrait PA",
+     "+15 Dommages Critiques",
+     "+5% Critique"
     ],
     "3": [
-     "+15 Tacle",
-     "+10 Esquive PA",
-     "+50 Puissance",
-     "+20 Dommages Critiques",
+     "+10 Retrait PA",
+     "+15 Dommages Air",
+     "+15 Dommages Eau",
+     "+15 Dommages Critiques",
      "+1 PA",
-     "+5% Critique",
-     "+100 Vitalité"
+     "+5% Critique"
     ]
    }
   },
-  "Panoplie de la Dame du Hasard": {
+  "Panoplie du Cœur Saignant": {
    "bonus": {
     "2": [
-     "+40 Intelligence",
-     "+40 Chance",
+     "+20 Dommages Critiques",
      "+10 Retrait PM",
-     "+15 Dommages Critiques",
-     "+10 Fuite",
-     "+10% Résistance Feu"
+     "+30 Puissance",
+     "+7% Résistance Feu"
     ]
    }
   },
@@ -4222,27 +4131,6 @@
      "+10 Dommages Critiques",
      "+10 Dommages Feu",
      "+10 Dommages Eau"
-    ],
-    "3": [
-     "+500 Initiative",
-     "+30 Puissance",
-     "+1 PA",
-     "+10 Dommages Critiques",
-     "+5% Critique",
-     "+60 Intelligence",
-     "+60 Chance",
-     "+10 Dommages Feu",
-     "+10 Dommages Eau"
-    ]
-   }
-  },
-  "Panoplie du Cœur Saignant": {
-   "bonus": {
-    "2": [
-     "+20 Dommages Critiques",
-     "+10 Retrait PM",
-     "+30 Puissance",
-     "+7% Résistance Feu"
     ]
    }
   },
@@ -4255,19 +4143,6 @@
      "+20 Dommages Poussée",
      "+30 Soins",
      "+5% Critique"
-    ]
-   }
-  },
-  "Panoplie de Meno": {
-   "bonus": {
-    "2": [
-     "+15 Dommages Feu",
-     "+15 Dommages Eau",
-     "+10% Résistance Feu",
-     "+1 Portée",
-     "+15 Retrait PM",
-     "+30 Soins",
-     "+10% Critique"
     ]
    }
   }

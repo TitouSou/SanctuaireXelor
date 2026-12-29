@@ -181,9 +181,9 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6302,
+      "offensif": 6288,
       "equilibre": 5861
      },
      "pm": {
@@ -193,25 +193,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 5345,
+        "degats": 5342,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4636,
+        "degats": 4643,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7507,
+        "degats": 7482,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7720,
+        "degats": 7683,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -247,9 +247,9 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6767,
+      "offensif": 6740,
       "equilibre": 6306
      },
      "pm": {
@@ -259,25 +259,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 5753,
+        "degats": 5741,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 5001,
+        "degats": 4999,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 8051,
+        "degats": 8010,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8261,
+        "degats": 8211,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -313,10 +313,10 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6481,
-      "equilibre": 6083
+      "equilibre": 6074
      },
      "pm": {
       "offensif": 6,
@@ -351,25 +351,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5137,
+        "degats": 5170,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4440,
+        "degats": 4499,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7261,
+        "degats": 7221,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7495,
+        "degats": 7405,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -379,10 +379,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6767,
-      "equilibre": 6523
+      "offensif": 6761,
+      "equilibre": 6497
      },
      "pm": {
       "offensif": 6,
@@ -391,25 +391,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 5753,
+        "degats": 5770,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 5001,
+        "degats": 5032,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 8051,
+        "degats": 8021,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8261,
+        "degats": 8222,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -417,25 +417,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5521,
+        "degats": 5533,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4786,
+        "degats": 4817,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7776,
+        "degats": 7720,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8008,
+        "degats": 7918,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -520,7 +520,7 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6184,
       "equilibre": 6067
@@ -586,7 +586,7 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6548,
       "equilibre": 6277
@@ -652,7 +652,7 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6431,
       "equilibre": 6297
@@ -718,7 +718,7 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6653,
       "equilibre": 6486
@@ -859,7 +859,7 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6272,
       "equilibre": 6075
@@ -925,7 +925,7 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6773,
       "equilibre": 6507
@@ -991,7 +991,7 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6524,
       "equilibre": 6311
@@ -1057,7 +1057,7 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6838,
       "equilibre": 6584
@@ -1198,10 +1198,10 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 5949,
-      "equilibre": 5712
+      "equilibre": 5708
      },
      "pm": {
       "offensif": 6,
@@ -1236,25 +1236,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4817,
+        "degats": 4809,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4516,
+        "degats": 4525,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6640,
+        "degats": 6636,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6877,
+        "degats": 6860,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1264,10 +1264,10 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6410,
-      "equilibre": 6165
+      "equilibre": 6132
      },
      "pm": {
       "offensif": 6,
@@ -1302,25 +1302,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5189,
+        "degats": 5170,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4865,
+        "degats": 4883,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7166,
+        "degats": 7125,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7439,
+        "degats": 7349,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1330,10 +1330,10 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6173,
-      "equilibre": 5936
+      "equilibre": 5935
      },
      "pm": {
       "offensif": 6,
@@ -1368,25 +1368,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4999,
+        "degats": 5001,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4681,
+        "degats": 4699,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6899,
+        "degats": 6900,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7165,
+        "degats": 7139,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1396,10 +1396,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6607,
-      "equilibre": 6357
+      "equilibre": 6354
      },
      "pm": {
       "offensif": 6,
@@ -1440,19 +1440,19 @@
         "arme": null
        },
        "T1_12": {
-        "degats": 5054,
+        "degats": 5053,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7389,
+        "degats": 7384,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7627,
+        "degats": 7624,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1537,10 +1537,10 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 5838,
-      "equilibre": 5470
+      "offensif": 5809,
+      "equilibre": 5420
      },
      "pm": {
       "offensif": 6,
@@ -1549,25 +1549,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 4756,
+        "degats": 4651,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4364,
+        "degats": 4358,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6988,
+        "degats": 6996,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7244,
+        "degats": 7232,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1575,25 +1575,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4441,
+        "degats": 4377,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4102,
+        "degats": 3967,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6562,
+        "degats": 6552,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6776,
+        "degats": 6785,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1603,10 +1603,10 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6277,
-      "equilibre": 5893
+      "equilibre": 5744
      },
      "pm": {
       "offensif": 6,
@@ -1641,25 +1641,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4775,
+        "degats": 4631,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4374,
+        "degats": 4268,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7096,
+        "degats": 6913,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7325,
+        "degats": 7165,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1669,10 +1669,10 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6084,
-      "equilibre": 5629
+      "offensif": 6047,
+      "equilibre": 5587
      },
      "pm": {
       "offensif": 6,
@@ -1681,13 +1681,13 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 4950,
+        "degats": 4847,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4555,
+        "degats": 4534,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1699,7 +1699,7 @@
         "arme": null
        },
        "T2_23": {
-        "degats": 7553,
+        "degats": 7528,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1707,25 +1707,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4529,
+        "degats": 4493,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4137,
+        "degats": 4110,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6823,
+        "degats": 6770,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7029,
+        "degats": 6973,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1735,10 +1735,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6501,
-      "equilibre": 5984
+      "equilibre": 5966
      },
      "pm": {
       "offensif": 6,
@@ -1773,25 +1773,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4815,
+        "degats": 4796,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4450,
+        "degats": 4353,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7225,
+        "degats": 7248,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7446,
+        "degats": 7466,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1876,10 +1876,10 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 5477,
-      "equilibre": 5240
+      "equilibre": 5092
      },
      "pm": {
       "offensif": 6,
@@ -1914,25 +1914,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4418,
+        "degats": 4325,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4127,
+        "degats": 4022,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6039,
+        "degats": 5872,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6377,
+        "degats": 6151,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -1942,10 +1942,10 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 5940,
-      "equilibre": 5674
+      "equilibre": 5450
      },
      "pm": {
       "offensif": 6,
@@ -1980,25 +1980,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4778,
+        "degats": 4528,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4485,
+        "degats": 4336,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6527,
+        "degats": 6346,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6905,
+        "degats": 6589,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2008,10 +2008,10 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 5703,
-      "equilibre": 5450
+      "equilibre": 5265
      },
      "pm": {
       "offensif": 6,
@@ -2046,25 +2046,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4595,
+        "degats": 4448,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4317,
+        "degats": 4154,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6256,
+        "degats": 6094,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6633,
+        "degats": 6362,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2074,10 +2074,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6130,
-      "equilibre": 5674
+      "equilibre": 5653
      },
      "pm": {
       "offensif": 6,
@@ -2112,25 +2112,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 4778,
+        "degats": 4765,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4485,
+        "degats": 4517,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6527,
+        "degats": 6472,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 6905,
+        "degats": 6857,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2214,7 +2214,7 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6315,
       "equilibre": 6145
@@ -2280,7 +2280,7 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6725,
       "equilibre": 6518
@@ -2346,7 +2346,7 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6584,
       "equilibre": 6334
@@ -2412,7 +2412,7 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6915,
       "equilibre": 6658
@@ -2552,10 +2552,10 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6479,
-      "equilibre": 6349
+      "offensif": 6345,
+      "equilibre": 6153
      },
      "pm": {
       "offensif": 6,
@@ -2564,25 +2564,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 5320,
+        "degats": 5202,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 5019,
+        "degats": 4891,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7577,
+        "degats": 7413,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7999,
+        "degats": 7875,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2590,25 +2590,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5213,
+        "degats": 5035,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4907,
+        "degats": 4662,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7423,
+        "degats": 7169,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7854,
+        "degats": 7744,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2618,10 +2618,10 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6795,
-      "equilibre": 6643
+      "equilibre": 6480
      },
      "pm": {
       "offensif": 6,
@@ -2656,7 +2656,47 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5461,
+        "degats": 5326,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": null
+       },
+       "T1_12": {
+        "degats": 4961,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": null
+       },
+       "T2_22": {
+        "degats": 7577,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": null
+       },
+       "T2_23": {
+        "degats": 8056,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": null
+       }
+      }
+     }
+    },
+    "pm": {
+     "statut": "simulé",
+     "date": "2026-12-29",
+     "moyenne": {
+      "offensif": 6611,
+      "equilibre": 6303
+     },
+     "pm": {
+      "offensif": 6,
+      "equilibre": 6
+     },
+     "combos": {
+      "offensif": {
+       "T1_13": {
+        "degats": 5418,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2668,53 +2708,13 @@
         "arme": null
        },
        "T2_22": {
-        "degats": 7751,
+        "degats": 7712,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8283,
-        "statut": "simulé",
-        "aVerifie": false,
-        "arme": null
-       }
-      }
-     }
-    },
-    "pm": {
-     "statut": "simulé",
-     "date": "2026-12-28",
-     "moyenne": {
-      "offensif": 6676,
-      "equilibre": 6518
-     },
-     "pm": {
-      "offensif": 6,
-      "equilibre": 6
-     },
-     "combos": {
-      "offensif": {
-       "T1_13": {
-        "degats": 5480,
-        "statut": "simulé",
-        "aVerifie": false,
-        "arme": null
-       },
-       "T1_12": {
-        "degats": 5139,
-        "statut": "simulé",
-        "aVerifie": false,
-        "arme": null
-       },
-       "T2_22": {
-        "degats": 7795,
-        "statut": "simulé",
-        "aVerifie": false,
-        "arme": null
-       },
-       "T2_23": {
-        "degats": 8289,
+        "degats": 8235,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2722,25 +2722,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5355,
+        "degats": 5161,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 5012,
+        "degats": 4753,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7609,
+        "degats": 7333,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8098,
+        "degats": 7964,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2750,10 +2750,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6991,
-      "equilibre": 6769
+      "equilibre": 6625
      },
      "pm": {
       "offensif": 6,
@@ -2788,25 +2788,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5564,
+        "degats": 5421,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 5205,
+        "degats": 5031,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7932,
+        "degats": 7709,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 8377,
+        "degats": 8340,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -2890,7 +2890,7 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6034,
       "equilibre": 5836
@@ -2956,7 +2956,7 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6392,
       "equilibre": 6249
@@ -3022,7 +3022,7 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6199,
       "equilibre": 6021
@@ -3088,7 +3088,7 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6624,
       "equilibre": 6476
@@ -3228,9 +3228,9 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 5740,
+      "offensif": 5725,
       "equilibre": 5569
      },
      "pm": {
@@ -3240,25 +3240,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 4755,
+        "degats": 4771,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4404,
+        "degats": 4420,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 6721,
+        "degats": 6676,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7080,
+        "degats": 7033,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -3294,9 +3294,9 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6208,
+      "offensif": 6169,
       "equilibre": 5960
      },
      "pm": {
@@ -3306,25 +3306,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 5153,
+        "degats": 5149,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4769,
+        "degats": 4747,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7259,
+        "degats": 7184,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7652,
+        "degats": 7594,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -3360,9 +3360,9 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 5970,
+      "offensif": 5926,
       "equilibre": 5749
      },
      "pm": {
@@ -3372,25 +3372,25 @@
      "combos": {
       "offensif": {
        "T1_13": {
-        "degats": 4916,
+        "degats": 4907,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4569,
+        "degats": 4544,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7019,
+        "degats": 6940,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7374,
+        "degats": 7312,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -3426,9 +3426,9 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
-      "offensif": 6387,
+      "offensif": 6352,
       "equilibre": 6108
      },
      "pm": {
@@ -3444,19 +3444,19 @@
         "arme": null
        },
        "T1_12": {
-        "degats": 4911,
+        "degats": 4893,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7449,
+        "degats": 7379,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7868,
+        "degats": 7815,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
@@ -3569,7 +3569,7 @@
    "niveau200": {
     "aucun": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6193,
       "equilibre": 5848
@@ -3635,7 +3635,7 @@
     },
     "pa": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6404,
       "equilibre": 6198
@@ -3701,7 +3701,7 @@
     },
     "pm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6400,
       "equilibre": 6038
@@ -3767,10 +3767,10 @@
     },
     "papm": {
      "statut": "simulé",
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "moyenne": {
       "offensif": 6631,
-      "equilibre": 6284
+      "equilibre": 6280
      },
      "pm": {
       "offensif": 6,
@@ -3805,25 +3805,25 @@
       },
       "equilibre": {
        "T1_13": {
-        "degats": 5297,
+        "degats": 5286,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T1_12": {
-        "degats": 4950,
+        "degats": 4913,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_22": {
-        "degats": 7327,
+        "degats": 7335,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
        },
        "T2_23": {
-        "degats": 7562,
+        "degats": 7584,
         "statut": "simulé",
         "aVerifie": false,
         "arme": null

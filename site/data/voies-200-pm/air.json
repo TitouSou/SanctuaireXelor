@@ -5,7 +5,7 @@
  ],
  "niveau": 200,
  "exo": "pm",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -18,16 +18,16 @@
     "anneau2": "Anneau de Padgref",
     "ceinture": "Ceinture du Strigide",
     "bottes": "Geta de Padgref",
-    "cape": "Ailes d'Elil",
+    "cape": "Pèlerine d'Augilol",
     "arme": "Arc de Culbutœuf",
     "bouclier": "Disque de Culbutœuf",
     "familier": "Volkorne Émeraude et Ébène",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Impétueux",
-    "dofus3": "Dofus Turquoise",
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Dofus des Glaces",
     "dofus4": "Acrobate majeur",
-    "dofus5": "Dofus des Glaces",
-    "dofus6": "Equilibriste majeur"
+    "dofus5": "Equilibriste majeur",
+    "dofus6": "Impétueux"
    },
    "ids": {
     "coiffe": 13641,
@@ -36,16 +36,16 @@
     "anneau2": 13642,
     "ceinture": 14095,
     "bottes": 13643,
-    "cape": 34740,
+    "cape": 14001,
     "arme": 32235,
     "bouclier": 32236,
     "familier": 33169,
     "dofus1": 7754,
-    "dofus2": 30453,
-    "dofus3": 739,
+    "dofus2": 739,
+    "dofus3": 7043,
     "dofus4": 12714,
-    "dofus5": 7043,
-    "dofus6": 13765
+    "dofus5": 13765,
+    "dofus6": 30453
    },
    "panoplies": [
     "Panoplie de Padgref 3",
@@ -57,31 +57,31 @@
    },
    "pa": 12,
    "pm": 6,
-   "pv": 3600,
-   "po": 4,
+   "pv": 3400,
+   "po": 5,
    "resistancesPct": {
     "terre": 31,
-    "feu": 25,
-    "eau": 14,
+    "feu": 19,
+    "eau": 18,
     "air": 26,
     "neutre": 15,
-    "min": 14,
-    "moyenne": 22.2
+    "min": 15,
+    "moyenne": 21.8
    },
    "ecartElements": "A : 0 % d'écart (maximum 0 %)",
    "stats": {
     "fo": 330,
     "int": 310,
     "cha": 330,
-    "agi": 1228,
-    "pui": 220,
+    "agi": 1188,
+    "pui": 230,
     "doT": 75,
     "doF": 60,
     "doE": 75,
-    "doA": 118,
+    "doA": 100,
     "doN": 75,
-    "crit": 86,
-    "doCrit": 117,
+    "crit": 88,
+    "doCrit": 127,
     "sorts": 0,
     "dist": 6,
     "melee": 0,
@@ -89,12 +89,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4916,
-    "T1_12": 4569,
-    "T2_22": 7019,
-    "T2_23": 7374
+    "T1_13": 4907,
+    "T1_12": 4544,
+    "T2_22": 6940,
+    "T2_23": 7312
    },
-   "score": 5970
+   "score": 5926
   },
   "equilibre": {
    "voie": "air",
@@ -304,7 +304,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4916
+     "offensif": 4907
     },
     "statut": "simulé"
    },
@@ -390,7 +390,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 4569
+     "offensif": 4544
     },
     "statut": "simulé"
    },
@@ -496,7 +496,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7019
+     "offensif": 6940
     },
     "statut": "simulé"
    },
@@ -608,7 +608,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "offensif": 7374
+     "offensif": 7312
     },
     "statut": "simulé"
    }
@@ -1013,7 +1013,7 @@
   }
  },
  "moyenne": {
-  "offensif": 5970,
+  "offensif": 5926,
   "equilibre": 5749
  }
 }

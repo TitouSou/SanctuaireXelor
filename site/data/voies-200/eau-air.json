@@ -6,7 +6,7 @@
  ],
  "niveau": 200,
  "exo": "aucun",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "statut": "simulé",
  "format": 2,
  "stuffs": {
@@ -101,77 +101,77 @@
   "equilibre": {
    "voie": "eau-air",
    "objets": {
-    "coiffe": "Némès de Tal Kasha",
-    "amulette": "Amulette de Pol Ouatnos",
-    "anneau1": "Anneau de Pol Ouatnos",
-    "anneau2": "Sceau de Guira",
-    "ceinture": "Sari de Guira",
-    "bottes": "Sandales de Tal Kasha",
-    "cape": "Chevelure de Tal Kasha",
-    "arme": "Marteau de Guira",
-    "bouclier": "Quatre-feuilles",
-    "familier": "Microsmoglob",
+    "coiffe": "Casque Volkorne",
+    "amulette": "Talisman Songe",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau Volkorne",
+    "ceinture": "Sangle Ouare",
+    "bottes": "Solerets de Misère",
+    "cape": "Cape Ovri",
+    "arme": "Arc Volkorne",
+    "bouclier": "Bouclier du Captain Amakna",
+    "familier": "Volkorne Jade et Émeraude",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Puissant majeur",
-    "dofus3": "Dofus Pourpre",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Savant majeur",
+    "dofus2": "Dofus des Glaces",
+    "dofus3": "Puissant majeur",
+    "dofus4": "Voyageur",
+    "dofus5": "Dofus Pourpre",
     "dofus6": "Dofus Turquoise"
    },
    "ids": {
-    "coiffe": 18590,
-    "amulette": 15701,
-    "anneau1": 15698,
-    "anneau2": 34738,
-    "ceinture": 34737,
-    "bottes": 18592,
-    "cape": 18591,
-    "arme": 34739,
-    "bouclier": 18700,
-    "familier": 31885,
+    "coiffe": 19982,
+    "amulette": 14169,
+    "anneau1": 22186,
+    "anneau2": 19985,
+    "ceinture": 14162,
+    "bottes": 22187,
+    "cape": 14161,
+    "arme": 19986,
+    "bouclier": 18670,
+    "familier": 33189,
     "dofus1": 7754,
-    "dofus2": 13825,
-    "dofus3": 694,
-    "dofus4": 7043,
-    "dofus5": 12719,
+    "dofus2": 7043,
+    "dofus3": 13825,
+    "dofus4": 13830,
+    "dofus5": 694,
     "dofus6": 739
    },
    "panoplies": [
-    "Panoplie de Tal Kasha 3",
-    "Panoplie de Pol Ouatnos 2",
-    "Cendres de Guira 3"
+    "Panoplie Volkorne 3",
+    "Panoplie de Misère 2",
+    "Panoplie du Bonimenteur 3"
    ],
    "points": {
-    "cha": 230,
-    "agi": 301
+    "cha": 220,
+    "agi": 308
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4150,
-   "po": 2,
+   "pv": 4050,
+   "po": 0,
    "resistancesPct": {
-    "terre": 41,
-    "feu": 38,
-    "eau": 15,
-    "air": 24,
-    "neutre": 7,
-    "min": 7,
-    "moyenne": 25
+    "terre": 11,
+    "feu": 13,
+    "eau": 43,
+    "air": 41,
+    "neutre": 18,
+    "min": 11,
+    "moyenne": 25.2
    },
-   "ecartElements": "E/A : 0,5 % d'écart (maximum 10 %)",
+   "ecartElements": "E/A : 9,9 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 100,
-    "int": 290,
-    "cha": 530,
-    "agi": 521,
-    "pui": 480,
-    "doT": 25,
-    "doF": 53,
-    "doE": 77,
-    "doA": 77,
-    "doN": 25,
-    "crit": 89,
-    "doCrit": 152,
+    "fo": 460,
+    "int": 460,
+    "cha": 850,
+    "agi": 778,
+    "pui": 380,
+    "doT": 96,
+    "doF": 96,
+    "doE": 128,
+    "doA": 97,
+    "doN": 86,
+    "crit": 74,
+    "doCrit": 85,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4418,
-    "T1_12": 4127,
-    "T2_22": 6039,
-    "T2_23": 6377
+    "T1_13": 4325,
+    "T1_12": 4022,
+    "T2_22": 5872,
+    "T2_23": 6151
    },
-   "score": 5240
+   "score": 5092
   }
  },
  "armes": {
@@ -694,7 +694,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4418
+     "equilibre": 4325
     },
     "statut": "simulé"
    },
@@ -779,7 +779,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4127
+     "equilibre": 4022
     },
     "statut": "simulé"
    },
@@ -885,7 +885,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6039
+     "equilibre": 5872
     },
     "statut": "simulé"
    },
@@ -997,7 +997,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6377
+     "equilibre": 6151
     },
     "statut": "simulé"
    }
@@ -1005,6 +1005,6 @@
  },
  "moyenne": {
   "offensif": 5477,
-  "equilibre": 5240
+  "equilibre": 5092
  }
 }

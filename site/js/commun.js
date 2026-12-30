@@ -152,6 +152,9 @@ export function basculeExo(conteneur, visible, surChangement) {
     conteneur.querySelector(`[data-exo="${b.dataset.exo}"]`)?.focus();
   }));
 }
+// Noms des stuffs. « offensifArme » (30/12/2026, choix du joueur) : variante de l'Offensif avec coup d'arme, publiée pour
+// certaines voies et certains exos seulement ; son bouton est caché ailleurs.
+export const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré', offensifArme: 'Offensif cac' };
 // Gain d'une version par rapport à « sans exo » : « +465 (+7,4 %) ».
 export const gainExo = (v, sans) => `${v >= sans ? '+' : '−'}${nf(Math.abs(v - sans))} (${v >= sans ? '+' : '−'}${Math.abs((v / sans - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)`;
 // Boutons « Niveau 199 / Niveau 200 » dans `conteneur` ; `surChangement(n)` est appelé au clic.
@@ -216,7 +219,7 @@ export function ligne(sorts, cle, stats, resist, arme = null, opts = null) {
   const [nom, extra, m] = cle.split('|');
   if (nom === 'Arme') {
     const pArme = m === '1' ? puissanceMaitrise(stats) : 0, lignes = arme.effets.filter((e) => e.type === 'degats');
-    const parLigne = lignes.map((e, i) => degatsLigneArme(e, arme, stats, { melee: (extra.length === lignes.length ? extra[i] : extra[0]) === '1', pArme, resist }));
+    const parLigne = lignes.map((e, i) => degatsLigneArme(e, arme, stats, { melee: (extra.length === lignes.length ? extra[i] : extra[0]) === '1', pArme, resist, finaux: opts?.finaux ?? 1 }));
     const somme = (k) => parLigne.reduce((a, x) => a + x[k], 0);
     const cc = arme.cc > 0 ? Math.min(100, arme.cc + (stats.crit || 0)) / 100 : 0;
     return { nom: `Coup d'arme (${arme.nom})${m === '1' ? " avec Maîtrise d'Arme" : ''}`, el: parLigne[0]?.el || 'N', extra: 0,

@@ -102,7 +102,8 @@ Demande du joueur, maintenant niveau 200 : 11 voies × Offensif / Équilibré ×
 - ✅ Site (choix du joueur) : niveau **200 par défaut**, bascule 199 / 200 gardée ; **deux interrupteurs « Exo PA » et « Exo PM »** (accueil, Stuffs, voies, dégâts des sorts), avec le gain par rapport à sans exo ; combos montrés au 200 : les **4 anciens combos sans coup d'arme**, « simulés ». Publication : `outils/publier_200.mjs`, puis `build/construire_site.mjs`.
 - **29/12/2026** : les 88 stuffs recalculés sans les 18 objets de Zuhul (Guira, Elil…), trop chers (30 millions). Les stuffs avec eux restent dans `outils/resultats/niveau-200/precedent/` (hors du dépôt).
 - **29/12/2026 (suite)** : Équilibré du 200 à **30 %** de résistance moyenne (25 avant) et 5 PM autorisés seulement à +10 % de dégâts (`SEUIL_5PM` de `outils/regles_200.mjs`). Offensifs inchangés. Les Équilibrés à 25 % restent dans `outils/resultats/niveau-200/avant-30/` (hors du dépôt).
-- Plus tard : nouvelle recherche de combos au niveau 200 (Glas, coup d'arme).
+- **30/12/2026** : recherche du meilleur stuff Multi (Offensif, exos PA et PM) **coup d'arme compris**, stuff et combos optimisés ensemble (55 armes essayées, sans les 5 armes « meilleur élément »). Hache du Chalœil : **6 903** de moyenne à 6 PM (6 631 pour l'Offensif publié), 7 399 à 5 PM. Le joueur garde la version **6 PM, comme variante** « Offensif cac » à côté de l'Offensif : source `outils/variantes-200/multi.json`, ajoutée par `outils/publier_200.mjs` ; bouton caché là où la variante n'existe pas. La version 5 PM n'est pas publiée. Outils de recherche dans `outils/resultats/cac-200/` (hors du dépôt).
+- Plus tard : nouvelle recherche de combos au niveau 200 avec Glas ; coup d'arme pour les autres voies.
 
 ## Historique (01/12/2026) : premier calcul du niveau 200, faux et abandonné
 

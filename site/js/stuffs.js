@@ -1,15 +1,15 @@
 // Page « Stuffs » : le stuff Offensif ou Équilibré de chaque voie, objet par objet.
 import { $, nf, echap, entete, lire, garder, charger, statutHTML, pastillesElements, spriteObjet, activerInfobulles,
-  versionSako, dossierVoies, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau, basculeExo, exoChoisi, EXOS, gainExo, reglerAdresse, boutonDofusbook, noteDofusbook } from './commun.js';
+  versionSako, dossierVoies, basculeSako, VERSIONS_SAKO, texteSako, aSansSako, niveauChoisi, versionDonnees, basculeNiveau, basculeExo, exoChoisi, EXOS, NOM_PROFIL, gainExo, reglerAdresse, boutonDofusbook, noteDofusbook } from './commun.js';
 
 entete('stuffs.html');
 const SLOT = { coiffe: 'Coiffe', amulette: 'Amulette', anneau1: 'Anneau', anneau2: 'Anneau', ceinture: 'Ceinture', bottes: 'Bottes', cape: 'Cape',
   arme: 'Arme', bouclier: 'Bouclier', familier: 'Familier / monture', prysmaradite: 'Prysmaradite', dofus1: 'Dofus / trophée', dofus2: 'Dofus / trophée', dofus3: 'Dofus / trophée',
   dofus4: 'Dofus / trophée', dofus5: 'Dofus / trophée', dofus6: 'Dofus / trophée' };
 const CARAC = { fo: 'Force', int: 'Intelligence', cha: 'Chance', agi: 'Agilité' };
-const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
 const TEXTE_PROFIL = {
   offensif: 'Le plus de dégâts possible sur les combos de la voie, sans contrainte de vie.',
+  offensifArme: 'Variante de l\'Offensif qui frappe aussi avec son arme : le plus de dégâts possible, coup d\'arme compris, avec ses propres combos. Le monstre est au corps à corps.',
   equilibre: 'Au moins 3 500 PV (repère : 4 500), aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible.',
   equilibre200: 'Au moins 4 000 PV, aucune résistance % négative et au moins 30 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible.',
 };
@@ -37,7 +37,7 @@ function differences(a, b) {
 }
 
 const params = new URLSearchParams(location.search);
-let IDX, OBJ, DB = {}, V, voie = params.get('v') || lire('voie', 'terre-feu'), profil = params.get('p') || lire('stuff', 'offensif'), sako = versionSako(), niveau = niveauChoisi();
+let IDX, OBJ, DB = {}, V, voie = params.get('v') || lire('voie', 'terre-feu'), voulu = params.get('p') || lire('stuff', 'offensif'), profil = 'offensif', sako = versionSako(), niveau = niveauChoisi();
 const cache = new Map();
 const chargerVoie = async (v, k) => { const c = `${k}/${v}`; if (!cache.has(c)) cache.set(c, await charger(`${dossierVoies(k)}/${v}.json`)); return cache.get(c); };
 
@@ -45,24 +45,27 @@ async function init() {
   [IDX, OBJ, DB] = await Promise.all([charger('data/index.json'), charger('data/objets.json'), charger('data/dofusbook.json').catch(() => ({}))]);
   activerInfobulles(OBJ.objets);
   if (!IDX.voies.some((v) => v.id === voie)) voie = 'terre-feu';
-  if (!NOM_PROFIL[profil]) profil = 'offensif';
+  if (!NOM_PROFIL[voulu]) voulu = 'offensif';
   // Niveau 199 / 200 (01/12/2026) : chaque niveau a ses stuffs.
   if (!(IDX.voiesNiveau200 || []).length) niveau = 199;
   else { $('blocNiveau').style.display = 'flex'; basculeNiveau($('niveau'), niveau, (n) => { niveau = n; maj(); }); }
   $('voies').innerHTML = FAMILLES.map(([f, nom]) => `<div class="groupe-voies"><span class="muted">${nom}</span><div class="bascule petite" role="group" aria-label="Voies ${nom}">${
     IDX.voies.filter((v) => v.famille === f).map((v) => `<button data-voie="${v.id}">${pastillesElements(v.elements)} ${echap(v.nom)}</button>`).join('')}</div></div>`).join('');
   $('voies').querySelectorAll('[data-voie]').forEach((b) => b.addEventListener('click', () => { voie = b.dataset.voie; maj(); }));
-  document.querySelectorAll('[data-profil]').forEach((b) => b.addEventListener('click', () => { profil = b.dataset.profil; maj(); }));
+  document.querySelectorAll('[data-profil]').forEach((b) => b.addEventListener('click', () => { voulu = b.dataset.profil; maj(); }));
   await maj();
 }
 
 async function maj() {
-  garder('voie', voie); garder('stuff', profil);
+  garder('voie', voie); garder('stuff', voulu);
   // Version sans Sakochère : Terre-Feu seulement (29/11/2026), au niveau 199. `sako` garde le choix du visiteur ; `k` est la
   // version affichée (niveau 200 : « 200 », « 200-pa », « 200-pm » ou « 200-papm » selon les exos, 28/12/2026).
   const n200 = niveau === 200 && (IDX.voiesNiveau200 || []).includes(voie), sakoVisible = !n200 && aSansSako(voie), exo = n200 ? exoChoisi() : 'aucun';
   basculeExo($('exo'), n200, () => maj()); $('texteExo').hidden = !n200;
   const k = versionDonnees(voie, n200 ? 200 : 199, sako);
+  // La variante « Offensif cac » n'existe pas partout : ailleurs, l'Offensif s'affiche et le choix est gardé.
+  V = await chargerVoie(voie, k);
+  profil = V.stuffs[voulu] ? voulu : 'offensif';
   basculeSako($('sako'), sako, (v) => { sako = v; maj(); }, voie);
   $('texteSako').style.display = sakoVisible ? 'flex' : 'none';
   $('surTitre').textContent = `Niveau ${n200 ? 200 : 199} · jets max · parchemins 100`;
@@ -74,12 +77,11 @@ async function maj() {
   // Pas d'étiquette « 5 PM » sur les boutons des voies (01/12/2026, choix du joueur : elle décalait les boutons) ; un stuff
   // à 5 PM est signalé dans ses chiffres clés (PA / PM).
   $('voies').querySelectorAll('[data-voie]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.voie === voie)));
-  document.querySelectorAll('[data-profil]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.profil === profil)));
+  document.querySelectorAll('[data-profil]').forEach((b) => { b.hidden = !V.stuffs[b.dataset.profil]; b.setAttribute('aria-pressed', String(b.dataset.profil === profil)); });
   $('profilTexte').textContent = (n200 && TEXTE_PROFIL[`${profil}200`]) || TEXTE_PROFIL[profil];
-  V = await chargerVoie(voie, k);
-  const sansExo = exo === 'aucun' ? null : (await chargerVoie(voie, '200')).stuffs[profil];
+  const sansExo = exo === 'aucun' ? null : (await chargerVoie(voie, '200')).stuffs[profil] || null;
   const autreVersion = sakoVisible ? await chargerVoie(voie, k === 'avec' ? 'sans' : 'avec').catch(() => null) : null;
-  const info = IDX.voies.find((v) => v.id === voie), st = V.stuffs[profil], autre = V.stuffs[profil === 'offensif' ? 'equilibre' : 'offensif'];
+  const info = IDX.voies.find((v) => v.id === voie), st = V.stuffs[profil], cleAutre = profil === 'offensif' ? 'equilibre' : 'offensif', autre = V.stuffs[cleAutre];
   document.title = `Stuff ${NOM_PROFIL[profil]} ${info.nom} · Sanctuaire Xélor`;
   $('titre').textContent = `${info.nom} · ${NOM_PROFIL[profil]}${n200 ? ` · niveau 200, ${EXOS[exo]}` : sakoVisible ? ` · ${texteSako(k)}` : ''}`;
   $('elements').innerHTML = pastillesElements(V.elements);
@@ -103,7 +105,7 @@ async function maj() {
   ].join('');
   const ecart = st.score - autre.score, ecartPV = st.pv - autre.pv;
   const remplace = differences(st.objets, autre.objets), diff = Object.keys(remplace);
-  const nomAutre = NOM_PROFIL[profil === 'offensif' ? 'equilibre' : 'offensif'];
+  const nomAutre = NOM_PROFIL[cleAutre];
   const memesPoints = Object.keys(CARAC).every((k) => (st.points[k] || 0) === (autre.points[k] || 0));
   // Stuff à 5 PM (règle du joueur, 24/11/2026) : retenu seulement s'il fait au moins +5 % par rapport au meilleur à 6 PM.
   // Niveau 200 (29/12/2026) : Équilibré seulement, à partir de +10 % ; le score du meilleur 6 PM est dans le stuff.
@@ -120,7 +122,8 @@ async function maj() {
   // Ce que l'exo change par rapport au stuff sans exo (28/12/2026).
   const nbExo = sansExo ? Object.keys(differences(st.objets, sansExo.objets)).length : 0;
   const exoTxt = !sansExo ? '' : `<p><b>Par rapport au stuff ${NOM_PROFIL[profil]} sans exo</b> : ${gainExo(st.score, sansExo.score)} de dégâts moyens, ${st.pv - sansExo.pv >= 0 ? '+' : ''}${nf(st.pv - sansExo.pv)} PV, ${nbExo ? `${nbExo} emplacement${nbExo > 1 ? 's' : ''} différent${nbExo > 1 ? 's' : ''}` : 'mêmes objets'}. ${exo === 'papm' ? 'Les exos sont à mettre' : "L'exo est à mettre"} sur l'équipement de ton choix.</p>`;
-  $('comparaison').innerHTML = versionTxt + exoTxt + cinqPM + (!diff.length && memesPoints
+  const cacTxt = profil === 'offensifArme' ? `<p><b>Coup d'arme compté</b> : ${echap(st.objets.arme)}, une fois par tour, au corps à corps. Les combos de cette variante sont à elle et restent à tester en jeu.</p>` : '';
+  $('comparaison').innerHTML = cacTxt + versionTxt + exoTxt + cinqPM + (!diff.length && memesPoints
     ? `<p><b>Offensif et Équilibré sont identiques pour cette voie</b> : le stuff qui fait le plus de dégâts respecte déjà le profil Équilibré (au moins ${n200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${n200 ? 30 : 20} % de résistance moyenne sur les cinq éléments).</p>
       <p class="muted" style="font-size:13.5px">Combos avec ce stuff : 13 PA ${nf(st.combos.T1_13)} · 12 PA ${nf(st.combos.T1_12)} · 22 PA ${nf(st.combos.T2_22)} · 23 PA ${nf(st.combos.T2_23)}.</p>`
     : `<p><b>Par rapport à l'${nomAutre}</b> : ${ecart >= 0 ? '+' : ''}${nf(ecart)} dégâts moyens (${ecart >= 0 ? '+' : ''}${((st.score / autre.score - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %), ${ecartPV >= 0 ? '+' : ''}${nf(ecartPV)} PV, ${rp && rpA ? `résistance moyenne ${rp.moyenne - rpA.moyenne >= 0 ? '+' : ''}${(Math.round((rp.moyenne - rpA.moyenne) * 10) / 10).toLocaleString('fr-FR')} points, ` : ''}portée ${st.po - autre.po >= 0 ? '+' : ''}${st.po - autre.po}. ${

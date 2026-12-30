@@ -151,6 +151,7 @@ Le joueur est niveau 200. Ces règles **remplacent** celles du 29/11/2026 (secti
 - **Dracorunes** (3.8) : ignorées dans le calcul des stuffs.
 - **Conditions** : seules les conditions de caractéristiques, de PA / PM et de panoplie (`pk`) sont acceptées ; toute autre condition exclut l'objet.
 - **Note d'un stuff** : moyenne des 4 anciens combos **sans coup d'arme** (T1 à 13 et 12 PA, T2 à 22 et 23 PA), sans Glas et sans nouvelle recherche, rejoués avec le moteur actuel (`outils/combos-sans-arme/`, `outils/rejouer_sans_arme.mjs`). L'arme ne compte que par ses caractéristiques. Les enchaînements sont gardés même quand ils utilisent un sort hors de l'élément de la voie (Eau-Air, Feu-Air, Feu-Eau, Terre-Eau).
+- **Variante « Offensif cac »** (✅ choix du joueur, 30/12/2026) : un stuff peut être publié **en plus** de l'Offensif avec ses propres combos et son coup d'arme. L'Offensif noté sans coup d'arme reste en place. Pour l'instant : Multi, exos PA et PM, **Hache du Chalœil**, 12 PA / 6 PM, mêmes objets interdits et même équilibre (20 %). Combos « simulés », monstre collé au départ.
 
 ## Niveau 200 : anciennes règles d'objets et effets des Dofus (29/11/2026)
 

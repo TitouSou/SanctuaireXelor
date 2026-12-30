@@ -3900,6 +3900,44 @@
     "+7% Résistance Eau",
     "+7% Résistance Air"
    ]
+  },
+  "Hache du Chalœil": {
+   "id": 17683,
+   "niveau": 200,
+   "type": "Hache",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/19075.png",
+   "effets": [
+    "16 à 20 dommages Terre",
+    "16 à 20 dommages Feu",
+    "16 à 20 dommages Eau",
+    "+400 Vitalité",
+    "+50 Force",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+40 Sagesse",
+    "+15 Puissance",
+    "+4% Critique",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+15 Prospection",
+    "+10% Résistance Air",
+    "+15 Fuite",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Pugiliste": {
+   "id": 30454,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151270.png",
+   "effets": [
+    "+6% Dommages mêlée",
+    "-6% Résistance distance"
+   ]
   }
  },
  "panoplies": {

@@ -29,7 +29,7 @@ import { creerSimulateur, zone } from '../moteur/simulateur.mjs';
 import { SITUATIONS, SITUATIONS_SCORE, departCombo } from '../moteur/situations.mjs';
 import { degatsLigne, SYNCHRO_DEGATS, multiplicateursTurquoise, finauxNiveau200 } from '../moteur/formule.mjs';
 import { VOIES, ligneMoteur } from '../outils/degats.mjs';
-import { MAITRISE, degatsPoussee } from '../moteur/armes.mjs';
+import { MAITRISE, degatsPoussee, degatsLigneArme, puissanceMaitrise } from '../moteur/armes.mjs';
 import { lienDofusbook } from '../outils/lien_dofusbook.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -148,21 +148,26 @@ function ligneSite(k, stats, arme) {
 }
 // Niveau 200 (01/12/2026) : comme site/js/voie.js, chaque coup avec son % de dommages mêlée ou distance et ses dommages
 // finaux (Nébuleux en moyenne, Turquoise : finauxNiveau200, copiée sur le site) ; Glas : ses 4 lignes. Effets de l'Ébène et
-// du Domakuro, coup d'arme : pas encore affichés par le site (le build échoue si un stuff du niveau 200 en a besoin).
-function coupSite200(k, stats, melee, finaux) {
+// du Domakuro : pas encore affichés par le site (le build échoue si un stuff du niveau 200 en a besoin).
+function coupSite200(k, stats, melee, finaux, arme) {
   const [nom, extra, cases] = k.split('|'), d = sorts[nom], dm = melee ? stats.melee || 0 : stats.dist || 0;
   if (nom === 'Poussee') return { moyenne: degatsPoussee(stats, +extra, 200), cc: 0 };
-  if (!d || nom === 'Arme') throw new Error(`niveau 200 : coup ${k} non prévu par le site`);
+  if (nom === 'Arme') {
+    const l = arme.effets.filter((e) => e.type === 'degats'), pArme = cases === '1' ? puissanceMaitrise(stats) : 0;
+    return { moyenne: l.reduce((a, e, i) => a + degatsLigneArme(e, arme, stats, { melee: (extra.length === l.length ? extra[i] : extra[0]) === '1', pArme, finaux }).moyenne, 0),
+      cc: arme.cc > 0 ? Math.min(100, arme.cc + (stats.crit || 0)) / 100 : 0 };
+  }
+  if (!d) throw new Error(`niveau 200 : coup ${k} non prévu par le site`);
   if (d.els) {
     const l = d.els.map((el) => degatsLigne(el, d.n, d.c, d.cb, stats, { extra: d.parTF * +extra, dm, finaux, degressif: +cases || 0 }));
     return { moyenne: l.reduce((a, x) => a + x.moyenne, 0), cc: l[0].cc };
   }
   return degatsLigne(d.el, d.n, d.c, d.cb, stats, { extra: +extra, dm, finaux, degressif: +cases || 0 });
 }
-function totalSite200(ordre, stats) {
-  const cc = ordre.map(([k, , m]) => coupSite200(k, stats, m === 1, 1).cc);
+function totalSite200(ordre, stats, arme) {
+  const cc = ordre.map(([k, , m]) => coupSite200(k, stats, m === 1, 1, arme).cc);
   const fin = finauxNiveau200(ordre.map(([k], i) => ({ pc: cc[i], bonus: !k.startsWith('Poussee|') })), stats, 'moyenne');
-  return ordre.reduce((a, [k, , m], i) => a + coupSite200(k, stats, m === 1, fin[i]).moyenne, 0);
+  return ordre.reduce((a, [k, , m], i) => a + coupSite200(k, stats, m === 1, fin[i], arme).moyenne, 0);
 }
 function totalSite(liste, ordre, stats, arme) {
   if (stats.turquoise) {
@@ -182,6 +187,8 @@ function totalSite(liste, ordre, stats, arme) {
 const DOSSIER = join(SITE, 'data', 'voies'), DOSSIER_SANS = join(SITE, 'data', 'voies-sans-sako'), DOSSIER_200 = join(SITE, 'data', 'voies-200');
 // Versions d'exo du niveau 200 (28/12/2026) : sans exo, exo PA, exo PM, exo PA + PM.
 const EXOS_200 = { aucun: ['', ''], pa: ['-pa', ' exo PA'], pm: ['-pm', ' exo PM'], papm: ['-papm', ' exos PA et PM'] };
+// Stuffs d'une voie : Offensif, Équilibré et, au niveau 200, une variante éventuelle (« offensifArme », 30/12/2026).
+const profils = (r) => ['offensif', 'equilibre', ...Object.keys(r.stuffs).filter((p) => p === 'offensifArme')];
 const listeVoies = (d) => readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, ''))
   .sort((a, b) => ORDRE.indexOf(a) - ORDRE.indexOf(b));
 const voies = listeVoies(DOSSIER);
@@ -206,16 +213,15 @@ for (const version of VERSIONS) for (const voie of voies) {
   const niveau = version.niveau || 199;
   if ((r.niveau || 199) !== niveau) ko(`${tag} : niveau ${r.niveau || 199} au lieu de ${niveau}`);
   const pas = { voie, armes: r.armes, combos: {} };
-  for (const st of ['offensif', 'equilibre']) {
+  for (const st of profils(r)) {
     if (niveau === 200) for (const e of ['ebene', 'domakuro', 'abyssal']) if (r.stuffs[st].stats[e]) ko(`${tag} ${st} : effet « ${e} » pas encore affiché par le site`);
-    if (niveau === 200 && r.armes[st]) ko(`${tag} ${st} : coup d'arme pas encore prévu au niveau 200`);
     pas.combos[st] = {};
     for (const [cle, f] of Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })) {
       const variantes = [['principal', f], ...(f.verifieEnJeu ? [['verifie', f.verifieEnJeu]] : [])];
       pas.combos[st][cle] = {};
       for (const [quoi, c] of variantes) {
         const e = etapes(cle, c, r.stuffs[st].stats, r.armes[st], niveau);
-        const site = niveau === 200 ? totalSite200(e.ordre, r.stuffs[st].stats) : totalSite(e.etapes, e.ordre, r.stuffs[st].stats, r.armes[st]);
+        const site = niveau === 200 ? totalSite200(e.ordre, r.stuffs[st].stats, r.armes[st]) : totalSite(e.etapes, e.ordre, r.stuffs[st].stats, r.armes[st]);
         if (Math.abs(site - c.degats[st]) > 1) ko(`${tag} ${st} ${cle} ${quoi} : le site calcule ${Math.round(site)} au lieu de ${c.degats[st]}`);
         pas.combos[st][cle][quoi] = { caseMonstre: c.caseMonstre, statut: c.statut, degats: c.degats, arme: c.arme || null, paRestants: e.etapes.at(-1).pa,
           depart: e.depart, etapes: e.etapes, ordre: e.ordre };
@@ -225,7 +231,7 @@ for (const version of VERSIONS) for (const voie of voies) {
   ecrire(join(SITE, 'data', version.pas, `${voie}.json`), JSON.stringify(pas) + '\n');
   const resume = { statut: r.statut, date: r.date, moyenne: r.moyenne,
     pm: { offensif: r.stuffs.offensif.pm, equilibre: r.stuffs.equilibre.pm },
-    combos: Object.fromEntries(['offensif', 'equilibre'].map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })
+    combos: Object.fromEntries(profils(r).map((st) => [st, Object.fromEntries(Object.entries({ ...r.combos[st], ...(r.corpsACorps?.[st] || {}) })
       .map(([k, f]) => [k, { degats: f.degats[st], statut: f.statut, aVerifie: !!f.verifieEnJeu, arme: f.arme || null }]))])) };
   if (!version.nom) index.push({ id: voie, nom: NOM_VOIE[voie], famille: famille(r), elements: r.elements, ...resume });
   else { const v = index.find((x) => x.id === voie); if (v && version.exo) (v.niveau200 ||= {})[version.exo] = resume; else if (v) v[version.cle] = resume; }
@@ -288,7 +294,7 @@ ecrire(join(SITE, 'data', 'objets.json'), JSON.stringify({ objets, panoplies }, 
 // mêmes points), fabriquée par outils/lien_dofusbook.mjs. Toujours à jour : refaite à chaque build. Clés : « avec », « sans »
 // (sans Sakochère), « 200 », « 200-pa », « 200-pm » et « 200-papm » (niveau 200 ; l'exo n'est pas dans le lien : le joueur
 // choisit lui-même l'objet).
-const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
+const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré', offensifArme: 'Offensif cac' };
 const liensDofusbook = {};
 for (const version of VERSIONS) for (const voie of voies) {
   if (!existsSync(join(version.dossier, `${voie}.json`))) continue;
@@ -296,7 +302,7 @@ for (const version of VERSIONS) for (const voie of voies) {
   const cle = version.niveau === 200 ? version.pas.slice(4) : version.cle === 'sansSako' ? 'sans' : 'avec';
   const aSans = existsSync(join(DOSSIER_SANS, `${voie}.json`));
   ((liensDofusbook[cle] ||= {})[voie] = {});
-  for (const p of ['offensif', 'equilibre']) {
+  for (const p of profils(r)) {
     const nom = `${NOM_VOIE[voie]} ${NOM_PROFIL[p]}${version.niveau === 200 ? ` ${version.nom}` : cle === 'avec' && aSans ? ' avec Sakochère' : ''}`;
     liensDofusbook[cle][voie][p] = { url: lienDofusbook(r.stuffs[p], objets, { niveau: version.niveau || 199, nom }),
       ...(r.stuffs[p].objets.prysmaradite ? { sansPrysmaradite: r.stuffs[p].objets.prysmaradite } : {}), ...(version.exo && version.exo !== 'aucun' ? { exo: version.exo } : {}) };

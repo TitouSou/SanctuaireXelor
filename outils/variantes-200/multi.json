@@ -1,0 +1,603 @@
+{
+ "voie": "multi",
+ "date": "2026-12-30",
+ "papm": {
+  "offensifArme": {
+   "arme": {
+    "id": 17683,
+    "nom": "Hache du Chalœil",
+    "pa": 4,
+    "po": [
+     1,
+     1
+    ],
+    "ligne": true,
+    "diag": true,
+    "los": true,
+    "t": 1,
+    "cc": 20,
+    "cb": 8,
+    "effets": [
+     {
+      "type": "degats",
+      "el": "T",
+      "n": [
+       16,
+       20
+      ],
+      "vol": false
+     },
+     {
+      "type": "degats",
+      "el": "F",
+      "n": [
+       16,
+       20
+      ],
+      "vol": false
+     },
+     {
+      "type": "degats",
+      "el": "E",
+      "n": [
+       16,
+       20
+      ],
+      "vol": false
+     }
+    ],
+    "nbLignes": 3,
+    "deplace": false,
+    "utilisable": true,
+    "raison": null
+   },
+   "stuff": {
+    "objets": {
+     "coiffe": "Coiffe de Padgref",
+     "amulette": "Talisman Songe",
+     "anneau1": "Anneau de Padgref",
+     "anneau2": "Anneau de Culbutœuf",
+     "ceinture": "Sangle Ouare",
+     "bottes": "Geta de Padgref",
+     "cape": "Cape Ovri",
+     "arme": "Hache du Chalœil",
+     "bouclier": "Disque de Culbutœuf",
+     "familier": "Kokulte",
+     "dofus1": "Dofus Ocre",
+     "dofus2": "Dofus des Glaces",
+     "dofus3": "Dofus Turquoise",
+     "dofus4": "Puissant majeur",
+     "dofus5": "Pugiliste",
+     "dofus6": "Dofus Pourpre"
+    },
+    "ids": {
+     "coiffe": 13641,
+     "amulette": 14169,
+     "anneau1": 13642,
+     "anneau2": 32234,
+     "ceinture": 14162,
+     "bottes": 13643,
+     "cape": 14161,
+     "arme": 17683,
+     "bouclier": 32236,
+     "familier": 13673,
+     "dofus1": 7754,
+     "dofus2": 7043,
+     "dofus3": 739,
+     "dofus4": 13825,
+     "dofus5": 30454,
+     "dofus6": 694
+    },
+    "panoplies": [
+     "Panoplie de Padgref 3",
+     "Panoplie du Bonimenteur 3",
+     "Panoplie de Culbutœuf 2"
+    ],
+    "points": {
+     "fo": 200,
+     "int": 165,
+     "cha": 255,
+     "agi": 0
+    },
+    "pa": 12,
+    "pm": 6,
+    "paTotal": 12,
+    "pmTotal": 6,
+    "pv": 3450,
+    "po": 4,
+    "resistancesPct": {
+     "terre": 23,
+     "feu": 29,
+     "eau": 28,
+     "air": 36,
+     "neutre": 17,
+     "min": 17,
+     "moyenne": 26.6
+    },
+    "ecartElements": 19.9,
+    "stats": {
+     "fo": 650,
+     "int": 685,
+     "cha": 705,
+     "agi": 450,
+     "pui": 225,
+     "doT": 86,
+     "doF": 91,
+     "doE": 86,
+     "doA": 70,
+     "doN": 86,
+     "crit": 94,
+     "doCrit": 152,
+     "sorts": 0,
+     "dist": 0,
+     "melee": 6,
+     "armes": 0,
+     "turquoise": 1,
+     "niveau": 200
+    },
+    "combos": {
+     "T1_13": 5960,
+     "T1_12": 5461,
+     "T2_22": 7967,
+     "T2_23": 8224
+    },
+    "score": 6902.81,
+    "contraintesRespectees": true
+   },
+   "combos": {
+    "T1_13": {
+     "caseMonstre": [
+      1,
+      0
+     ],
+     "actions": [
+      {
+       "sort": "Astrolabe",
+       "cible": "M"
+      },
+      {
+       "sort": "Gelure",
+       "cible": "M"
+      },
+      {
+       "sort": "Arme",
+       "cible": "M"
+      },
+      {
+       "sort": "Sables",
+       "cible": "M"
+      },
+      {
+       "sort": "Souvenir",
+       "cible": "M"
+      },
+      {
+       "sort": "CompteGoutte",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Aiguille",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      }
+     ],
+     "lignes": {
+      "Gelure|0": 1,
+      "Arme|111|0": 1,
+      "Sables|0": 1,
+      "Souvenir|0": 1,
+      "CompteGoutte|0": 1,
+      "Ralentissement|0": 2,
+      "Aiguille|0": 2,
+      "Refraction|0": 1
+     },
+     "sequence": [
+      "Gelure|0",
+      "Arme|111|0",
+      "Sables|0",
+      "Souvenir|0",
+      "CompteGoutte|0",
+      "Ralentissement|0",
+      "Aiguille|0",
+      "Ralentissement|0",
+      "Aiguille|0",
+      "Refraction|0"
+     ],
+     "melee": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coups": [
+      {
+       "pa": 4,
+       "X": [
+        0,
+        0
+       ],
+       "M": [
+        1,
+        0
+       ],
+       "et": false,
+       "nbLignes": 3,
+       "deplace": false,
+       "contacts": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    "T1_12": {
+     "caseMonstre": [
+      1,
+      0
+     ],
+     "actions": [
+      {
+       "sort": "Astrolabe",
+       "cible": "M"
+      },
+      {
+       "sort": "Gelure",
+       "cible": "M"
+      },
+      {
+       "sort": "Arme",
+       "cible": "M"
+      },
+      {
+       "sort": "Sables",
+       "cible": "M"
+      },
+      {
+       "sort": "Souvenir",
+       "cible": "M"
+      },
+      {
+       "sort": "CompteGoutte",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Aiguille",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      }
+     ],
+     "lignes": {
+      "Gelure|0": 1,
+      "Arme|111|0": 1,
+      "Sables|0": 1,
+      "Souvenir|0": 1,
+      "CompteGoutte|0": 1,
+      "Ralentissement|0": 1,
+      "Aiguille|0": 2,
+      "Refraction|0": 1
+     },
+     "sequence": [
+      "Gelure|0",
+      "Arme|111|0",
+      "Sables|0",
+      "Souvenir|0",
+      "CompteGoutte|0",
+      "Ralentissement|0",
+      "Aiguille|0",
+      "Aiguille|0",
+      "Refraction|0"
+     ],
+     "melee": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coups": [
+      {
+       "pa": 4,
+       "X": [
+        0,
+        0
+       ],
+       "M": [
+        1,
+        0
+       ],
+       "et": false,
+       "nbLignes": 3,
+       "deplace": false,
+       "contacts": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    "T2_22": {
+     "caseMonstre": [
+      1,
+      0
+     ],
+     "actions": [
+      {
+       "sort": "Astrolabe",
+       "cible": "M"
+      },
+      {
+       "sort": "Sables",
+       "cible": "M"
+      },
+      {
+       "sort": "Arme",
+       "cible": "M"
+      },
+      {
+       "sort": "Aiguille",
+       "cible": "M"
+      },
+      {
+       "sort": "Rayon",
+       "cible": "M"
+      },
+      {
+       "sort": "Gelure",
+       "cible": "M"
+      },
+      {
+       "sort": "CompteGoutte",
+       "cible": "M"
+      },
+      {
+       "sort": "Souvenir",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      },
+      {
+       "sort": "Perturbation",
+       "cible": "M"
+      }
+     ],
+     "lignes": {
+      "Sables|0": 1,
+      "Arme|111|0": 1,
+      "Aiguille|0": 2,
+      "Rayon|12": 1,
+      "Gelure|0": 1,
+      "CompteGoutte|0": 1,
+      "Souvenir|0": 1,
+      "Ralentissement|0": 2,
+      "Refraction|0": 2,
+      "Perturbation|0": 1
+     },
+     "sequence": [
+      "Sables|0",
+      "Arme|111|0",
+      "Aiguille|0",
+      "Rayon|12",
+      "Aiguille|0",
+      "Gelure|0",
+      "CompteGoutte|0",
+      "Souvenir|0",
+      "Ralentissement|0",
+      "Ralentissement|0",
+      "Refraction|0",
+      "Refraction|0",
+      "Perturbation|0"
+     ],
+     "melee": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coups": [
+      {
+       "pa": 4,
+       "X": [
+        1,
+        0
+       ],
+       "M": [
+        0,
+        0
+       ],
+       "et": false,
+       "nbLignes": 3,
+       "deplace": false,
+       "contacts": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    "T2_23": {
+     "caseMonstre": [
+      1,
+      0
+     ],
+     "actions": [
+      {
+       "sort": "Astrolabe",
+       "cible": "M"
+      },
+      {
+       "sort": "Gelure",
+       "cible": "M"
+      },
+      {
+       "sort": "Arme",
+       "cible": "M"
+      },
+      {
+       "sort": "CompteGoutte",
+       "cible": "M"
+      },
+      {
+       "sort": "Aiguille",
+       "cible": "M"
+      },
+      {
+       "sort": "Gousset",
+       "cible": "M"
+      },
+      {
+       "sort": "Sables",
+       "cible": "M"
+      },
+      {
+       "sort": "Souvenir",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Ralentissement",
+       "cible": "M"
+      },
+      {
+       "sort": "Rayon",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      },
+      {
+       "sort": "Refraction",
+       "cible": "M"
+      },
+      {
+       "sort": "Gelure",
+       "cible": "M"
+      }
+     ],
+     "lignes": {
+      "Gelure|0": 2,
+      "Arme|111|0": 1,
+      "CompteGoutte|0": 1,
+      "Aiguille|0": 2,
+      "Gousset|0": 1,
+      "Sables|0": 1,
+      "Souvenir|0": 1,
+      "Ralentissement|0": 2,
+      "Rayon|12": 1,
+      "Refraction|0": 2
+     },
+     "sequence": [
+      "Gelure|0",
+      "Arme|111|0",
+      "CompteGoutte|0",
+      "Aiguille|0",
+      "Gousset|0",
+      "Aiguille|0",
+      "Sables|0",
+      "Souvenir|0",
+      "Ralentissement|0",
+      "Ralentissement|0",
+      "Rayon|12",
+      "Refraction|0",
+      "Refraction|0",
+      "Gelure|0"
+     ],
+     "melee": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coups": [
+      {
+       "pa": 4,
+       "X": [
+        0,
+        0
+       ],
+       "M": [
+        1,
+        0
+       ],
+       "et": false,
+       "nbLignes": 3,
+       "deplace": false,
+       "contacts": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

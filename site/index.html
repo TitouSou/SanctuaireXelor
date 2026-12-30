@@ -86,6 +86,7 @@ try {
       <div class="chiffres"><div><div class="k">Offensif</div><div class="v">${nf(r.moyenne.offensif)}</div></div><div><div class="k">Équilibré</div><div class="v">${nf(r.moyenne.equilibre)}</div></div></div>
       ${r !== v && x !== 'aucun' ? `<span class="muted num" style="font-size:12.5px">Gain : Offensif ${gainExo(r.moyenne.offensif, nu.moyenne.offensif)} · Équilibré ${gainExo(r.moyenne.equilibre, nu.moyenne.equilibre)}</span>` : ''}
       ${r === v && aSansSako(v.id) && v.sansSako ? `<span class="muted num" style="font-size:12.5px">Sans Sakochère : Offensif ${nf(v.sansSako.moyenne.offensif)} · Équilibré ${nf(v.sansSako.moyenne.equilibre)}</span>` : ''}
+      ${r.moyenne.offensifArme ? `<span class="muted num" style="font-size:12.5px">Variante Offensif cac (coup d'arme) : ${nf(r.moyenne.offensifArme)}</span>` : ''}
       <span class="muted num" style="font-size:12.5px">Offensif : 13 PA ${nf(r.combos.offensif.T1_13.degats)} · 23 PA ${nf(r.combos.offensif.T2_23.degats)}${Object.values(r.combos.offensif).some((c) => c.arme) ? ' · avec coup d\'arme' : ''}</span></a>`;
       }).join('');
     }

@@ -73,6 +73,7 @@ Ancienne description (avant le format 2) — **Recherche par passes** (`--equili
 - `optimiseur_200.mjs` : la note est linéaire pour un critique donné, donc évaluée très vite ; recuits courts, descente par paires, tours « bannir » (un recuit sans chaque objet du meilleur stuff). Le résultat est recalculé avec la formule complète ;
 - `pilote_200.mjs [--voies …] [--bilan]` : 8 recherches par voie, cache et reprise, résultats et `bilan.md` dans `outils/resultats/niveau-200/`. Contrôle chaque stuff retenu avec `optimiseur_stuff.mjs --mode n200 --objets … --exo …`, et qu'un exo ne fait jamais moins bien ;
 - `pilote_200.mjs --renforcer` : deuxième passe sur les voies déjà calculées (`--encore` pour la refaire) ;
+- `variantes-200/<voie>.json` : stuffs publiés en plus au niveau 200, avec leurs combos et leur coup d'arme (« Offensif cac ») ;
 - `publier_200.mjs` : écrit `site/data/voies-200[-pa|-pm|-papm]/`, à lancer avant `build/construire_site.mjs` ;
 - `essai_graines_200.sh` : stabilité sur 6 graines.
 - Calcul long : `garder_eveille.ps1 -Motif pilote_200`.

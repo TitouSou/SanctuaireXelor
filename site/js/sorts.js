@@ -42,8 +42,8 @@ async function chargerVoie() {
 }
 
 function maj() {
-  if (!['offensif', 'equilibre'].includes(stuff)) stuff = 'offensif';
-  document.querySelectorAll('[data-stuff]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.stuff === stuff)));
+  const voulu = lire('stuff', 'offensif'); stuff = V.stuffs[voulu] ? voulu : 'offensif';
+  document.querySelectorAll('[data-stuff]').forEach((b) => { b.hidden = !V.stuffs[b.dataset.stuff]; b.setAttribute('aria-pressed', String(b.dataset.stuff === stuff)); });
   const st = V.stuffs[stuff], s = st.stats;
   $('resumeStuff').textContent = `${nf(st.pv)} PV · ${s.crit} % crit · ${s.doCrit} Do crit · +${s.sorts} % aux sorts${niveau === 200 && s.dist ? ` · ${s.dist > 0 ? '+' : ''}${s.dist} % à distance (compté)` : ''}`;
   const lignes = LIGNES.map(([k, extra, nom]) => ({ k, extra, nomAff: nom, ...ligne(SORTS, `${k}|${extra}`, s, resist, null, niveau === 200 ? { dm: s.dist || 0, finaux: 1 } : null), d: SORTS[k] }))

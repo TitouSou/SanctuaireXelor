@@ -2,11 +2,13 @@
 // Quatre versions d'exo (28/12/2026), chacune dans son dossier : site/data/voies-200/ (sans exo), voies-200-pa/,
 // voies-200-pm/ et voies-200-papm/. Même format que les voies du niveau 199 (format 2). Combos : les 4 anciens combos sans
 // coup d'arme qui ont servi à noter les stuffs (outils/combos-sans-arme/rejoues.json, ✅ choix du joueur), tous « simulés ».
+// Variantes (30/12/2026, choix du joueur) : outils/variantes-200/<voie>.json ajoute à une version d'exo un stuff de plus, avec
+// ses propres combos et son coup d'arme (« offensifArme » : la Hache du Chalœil en Multi, exos PA et PM).
 // Usage :  node outils/publier_200.mjs     puis  node build/construire_site.mjs
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VOIES } from './degats.mjs';
+import { VOIES, comboJeu } from './degats.mjs';
 import { EXOS, PROFILS_200 } from './regles_200.mjs';
 import { SP } from '../moteur/sorts.mjs';
 
@@ -30,6 +32,21 @@ for (const [voie, V] of Object.entries(VOIES)) {
       o.armes[p] = null; o.variantes[p] = variantes; o.moyenne[p] = Math.round(s.score);
       o.combos[p] = Object.fromEntries(SITUATIONS.map((k) => { const { caseMonstre, actions, lignes, sequence, melee } = jeu.combos[k];
         return [k, { caseMonstre, actions, lignes, sequence, melee, arme: null, coups: [], degats: { [p]: s.combos[k] }, statut: 'simulé' }]; }));
+    }
+    const fv = join(HERE, 'variantes-200', `${voie}.json`), variante = existsSync(fv) ? JSON.parse(readFileSync(fv, 'utf8'))[exo] : null;
+    for (const [p, v] of Object.entries(variante || {})) {
+      const { stats, ...st } = v.stuff;
+      if (!st.contraintesRespectees || st.pa !== 12 || st.pm !== 6 || st.objets.arme !== v.arme.nom) throw new Error(`${voie} ${p} ${exo} : contraintes non tenues`);
+      delete st.contraintesRespectees; delete st.paTotal; delete st.pmTotal;
+      o.combos[p] = Object.fromEntries(SITUATIONS.map((k) => { const c = v.combos[k], d = Math.round(comboJeu(c, stats, null, v.arme, k));
+        if (Math.abs(d - st.combos[k]) > 1) throw new Error(`${voie} ${p} ${k} : ${d} au lieu de ${st.combos[k]}`);
+        return [k, { ...c, arme: v.arme.nom, degats: { [p]: d }, statut: 'simulé' }]; }));
+      o.stuffs[p] = { voie, ...st, ecartElements: `${V.elementsPoints.join('/')} : ${String(st.ecartElements).replace('.', ',')} % d'écart (maximum ${V.ecart || 0} %)`, stats, score: Math.round(st.score) };
+      o.armes[p] = v.arme; o.moyenne[p] = Math.round(st.score);
+      o.variantes[p] = {};
+      for (const a of SITUATIONS.flatMap((k) => v.combos[k].actions)) if (SP[a.sort]) {
+        if ((o.variantes[p][SP[a.sort].p] ||= a.sort) !== a.sort) throw new Error(`${voie} ${p} : deux variantes de la même paire (${a.sort})`);
+      }
     }
     const d = join(SITE, `voies-200${exo === 'aucun' ? '' : `-${exo}`}`); mkdirSync(d, { recursive: true });
     writeFileSync(join(d, `${voie}.json`), JSON.stringify(o, null, 1) + '\n');

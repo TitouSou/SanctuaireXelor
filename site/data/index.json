@@ -3770,7 +3770,8 @@
      "date": "2026-12-29",
      "moyenne": {
       "offensif": 6631,
-      "equilibre": 6074
+      "equilibre": 6074,
+      "offensifArme": 6903
      },
      "pm": {
       "offensif": 6,
@@ -3827,6 +3828,32 @@
         "statut": "simulé",
         "aVerifie": false,
         "arme": null
+       }
+      },
+      "offensifArme": {
+       "T1_13": {
+        "degats": 5960,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": "Hache du Chalœil"
+       },
+       "T1_12": {
+        "degats": 5461,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": "Hache du Chalœil"
+       },
+       "T2_22": {
+        "degats": 7967,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": "Hache du Chalœil"
+       },
+       "T2_23": {
+        "degats": 8224,
+        "statut": "simulé",
+        "aVerifie": false,
+        "arme": "Hache du Chalœil"
        }
       }
      }

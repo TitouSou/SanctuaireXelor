@@ -11,7 +11,7 @@ const NOM_PROFIL = { offensif: 'Offensif', equilibre: 'Équilibré' };
 const TEXTE_PROFIL = {
   offensif: 'Le plus de dégâts possible sur les combos de la voie, sans contrainte de vie.',
   equilibre: 'Au moins 3 500 PV (repère : 4 500), aucune résistance % négative et au moins 20 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible.',
-  equilibre200: 'Au moins 4 000 PV, aucune résistance % négative et au moins 25 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible.',
+  equilibre200: 'Au moins 4 000 PV, aucune résistance % négative et au moins 30 % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible.',
 };
 const NOMS_RES = [['terre', 'Terre'], ['feu', 'Feu'], ['eau', 'Eau'], ['air', 'Air'], ['neutre', 'Neutre']];
 const pct = (x) => `${x.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %`;
@@ -106,9 +106,10 @@ async function maj() {
   const nomAutre = NOM_PROFIL[profil === 'offensif' ? 'equilibre' : 'offensif'];
   const memesPoints = Object.keys(CARAC).every((k) => (st.points[k] || 0) === (autre.points[k] || 0));
   // Stuff à 5 PM (règle du joueur, 24/11/2026) : retenu seulement s'il fait au moins +5 % par rapport au meilleur à 6 PM.
+  // Niveau 200 (29/12/2026) : Équilibré seulement, à partir de +10 % ; le score du meilleur 6 PM est dans le stuff.
   // Version sans Sakochère : son bilan 5 PM / 6 PM est dans stuffsSansSako (stuffsTurquoise y est celui des stuffs avec).
-  const t = n200 ? null : (k === 'sans' ? V.stuffsSansSako : V.stuffsTurquoise)?.[profil];
-  const cinqPM = st.pm === 5 ? `<p><b>Stuff à 5 PM</b> : il fait ${nf(st.score)} de dégâts moyens contre ${t?.score6 ? `${nf(t.score6)} pour le meilleur stuff ${NOM_PROFIL[profil]} à 6 PM${sakoVisible ? ` ${texteSako(k)}` : ''} (+${((st.score / t.score6 - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)` : 'le meilleur stuff à 6 PM'}, au-delà du seuil de +5 % : il est donc retenu. Les combos n'utilisent que 3 PM ; il en reste 2 pour se placer, au lieu de 3.</p>` : '';
+  const t = n200 ? st : (k === 'sans' ? V.stuffsSansSako : V.stuffsTurquoise)?.[profil];
+  const cinqPM = st.pm === 5 ? `<p><b>Stuff à 5 PM</b> : il fait ${nf(st.score)} de dégâts moyens contre ${t?.score6 ? `${nf(t.score6)} pour le meilleur stuff ${NOM_PROFIL[profil]} à 6 PM${sakoVisible ? ` ${texteSako(k)}` : ''} (+${((st.score / t.score6 - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %)` : 'le meilleur stuff à 6 PM'}, au-delà du seuil de +${n200 ? 10 : 5} % : il est donc retenu. Les combos n'utilisent que 3 PM ; il en reste 2 pour se placer, au lieu de 3.</p>` : '';
   // Comparaison avec l'autre version des stuffs (avec / sans Sakochère, 28/11/2026), même profil.
   const stV = autreVersion?.stuffs[profil];
   const diffV = stV ? Object.keys(differences(st.objets, stV.objets)) : [];
@@ -120,7 +121,7 @@ async function maj() {
   const nbExo = sansExo ? Object.keys(differences(st.objets, sansExo.objets)).length : 0;
   const exoTxt = !sansExo ? '' : `<p><b>Par rapport au stuff ${NOM_PROFIL[profil]} sans exo</b> : ${gainExo(st.score, sansExo.score)} de dégâts moyens, ${st.pv - sansExo.pv >= 0 ? '+' : ''}${nf(st.pv - sansExo.pv)} PV, ${nbExo ? `${nbExo} emplacement${nbExo > 1 ? 's' : ''} différent${nbExo > 1 ? 's' : ''}` : 'mêmes objets'}. ${exo === 'papm' ? 'Les exos sont à mettre' : "L'exo est à mettre"} sur l'équipement de ton choix.</p>`;
   $('comparaison').innerHTML = versionTxt + exoTxt + cinqPM + (!diff.length && memesPoints
-    ? `<p><b>Offensif et Équilibré sont identiques pour cette voie</b> : le stuff qui fait le plus de dégâts respecte déjà le profil Équilibré (au moins ${n200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${n200 ? 25 : 20} % de résistance moyenne sur les cinq éléments).</p>
+    ? `<p><b>Offensif et Équilibré sont identiques pour cette voie</b> : le stuff qui fait le plus de dégâts respecte déjà le profil Équilibré (au moins ${n200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${n200 ? 30 : 20} % de résistance moyenne sur les cinq éléments).</p>
       <p class="muted" style="font-size:13.5px">Combos avec ce stuff : 13 PA ${nf(st.combos.T1_13)} · 12 PA ${nf(st.combos.T1_12)} · 22 PA ${nf(st.combos.T2_22)} · 23 PA ${nf(st.combos.T2_23)}.</p>`
     : `<p><b>Par rapport à l'${nomAutre}</b> : ${ecart >= 0 ? '+' : ''}${nf(ecart)} dégâts moyens (${ecart >= 0 ? '+' : ''}${((st.score / autre.score - 1) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %), ${ecartPV >= 0 ? '+' : ''}${nf(ecartPV)} PV, ${rp && rpA ? `résistance moyenne ${rp.moyenne - rpA.moyenne >= 0 ? '+' : ''}${(Math.round((rp.moyenne - rpA.moyenne) * 10) / 10).toLocaleString('fr-FR')} points, ` : ''}portée ${st.po - autre.po >= 0 ? '+' : ''}${st.po - autre.po}. ${
     diff.length ? `${diff.length} emplacement${diff.length > 1 ? 's' : ''} change${diff.length > 1 ? 'nt' : ''} (marqué${diff.length > 1 ? 's' : ''} ◆ ci-dessous).` : 'Mêmes objets : seule la répartition des points change.'}</p>

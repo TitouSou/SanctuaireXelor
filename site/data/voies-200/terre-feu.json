@@ -101,77 +101,77 @@
   "equilibre": {
    "voie": "terre-feu",
    "objets": {
-    "coiffe": "Couronne du Roi Joueur",
+    "coiffe": "Heaume de Guerre",
     "amulette": "Talisman Songe",
-    "anneau1": "Anneau du Cycloïde",
-    "anneau2": "Chevalière du Roi Joueur",
+    "anneau1": "Boulon de Mekamouth",
+    "anneau2": "Écrou de Mekamouth",
     "ceinture": "Sangle Ouare",
-    "bottes": "Bottes du Cycloïde",
+    "bottes": "Solerets de Guerre",
     "cape": "Cape Ovri",
-    "arme": "Épée de la Reine des Voleurs",
-    "bouclier": "Bouclier du Cycloïde",
-    "familier": "Muldo Corail et Émeraude",
+    "arme": "Bêche de Mekamouth",
+    "bouclier": "Forteresse de Guerre",
+    "familier": "Muldo Ambre et Émeraude",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Puissant majeur",
-    "dofus3": "Dofus Turquoise",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Turbulent",
-    "dofus6": "Savant majeur"
+    "dofus2": "Dofus des Glaces",
+    "dofus3": "Dofus Pourpre",
+    "dofus4": "Dofus Turquoise",
+    "dofus5": "Puissant majeur",
+    "dofus6": "Furibond majeur"
    },
    "ids": {
-    "coiffe": 17573,
+    "coiffe": 22190,
     "amulette": 14169,
-    "anneau1": 14092,
-    "anneau2": 17574,
+    "anneau1": 32240,
+    "anneau2": 32241,
     "ceinture": 14162,
-    "bottes": 14093,
+    "bottes": 22189,
     "cape": 14161,
-    "arme": 15496,
-    "bouclier": 18718,
-    "familier": 33282,
+    "arme": 32242,
+    "bouclier": 22191,
+    "familier": 33268,
     "dofus1": 7754,
-    "dofus2": 13825,
-    "dofus3": 739,
-    "dofus4": 7043,
-    "dofus5": 13829,
-    "dofus6": 12719
+    "dofus2": 7043,
+    "dofus3": 694,
+    "dofus4": 739,
+    "dofus5": 13825,
+    "dofus6": 12724
    },
    "panoplies": [
-    "Panoplie du Cycloïde 3",
-    "Panoplie du Roi Joueur 2",
-    "Panoplie du Bonimenteur 3"
+    "Panoplie de Guerre 3",
+    "Panoplie du Bonimenteur 3",
+    "Panoplie de Mekamouth 3"
    ],
    "points": {
-    "fo": 195,
-    "int": 326
+    "fo": 320,
+    "int": 205
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4000,
-   "po": 4,
+   "pv": 4350,
+   "po": 0,
    "resistancesPct": {
-    "terre": 18,
-    "feu": 36,
-    "eau": 28,
-    "air": 42,
-    "neutre": 10,
-    "min": 10,
-    "moyenne": 26.8
+    "terre": 27,
+    "feu": 39,
+    "eau": 37,
+    "air": 25,
+    "neutre": 22,
+    "min": 22,
+    "moyenne": 30
    },
-   "ecartElements": "T/F : 9,8 % d'écart (maximum 10 %)",
+   "ecartElements": "T/F : 9,6 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 865,
-    "int": 996,
-    "cha": 260,
-    "agi": 340,
-    "pui": 130,
-    "doT": 125,
-    "doF": 140,
-    "doE": 56,
-    "doA": 70,
-    "doN": 125,
-    "crit": 83,
-    "doCrit": 100,
+    "fo": 810,
+    "int": 975,
+    "cha": 430,
+    "agi": 100,
+    "pui": 210,
+    "doT": 126,
+    "doF": 131,
+    "doE": 96,
+    "doA": 25,
+    "doN": 96,
+    "crit": 76,
+    "doCrit": 105,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4965,
-    "T1_12": 4303,
-    "T2_22": 6983,
-    "T2_23": 7195
+    "T1_13": 4871,
+    "T1_12": 4209,
+    "T2_22": 6896,
+    "T2_23": 7115
    },
-   "score": 5861
+   "score": 5773
   }
  },
  "armes": {
@@ -693,7 +693,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4965
+     "equilibre": 4871
     },
     "statut": "simulé"
    },
@@ -769,7 +769,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4303
+     "equilibre": 4209
     },
     "statut": "simulé"
    },
@@ -881,7 +881,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6983
+     "equilibre": 6896
     },
     "statut": "simulé"
    },
@@ -997,7 +997,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7195
+     "equilibre": 7115
     },
     "statut": "simulé"
    }
@@ -1005,6 +1005,6 @@
  },
  "moyenne": {
   "offensif": 6288,
-  "equilibre": 5861
+  "equilibre": 5773
  }
 }

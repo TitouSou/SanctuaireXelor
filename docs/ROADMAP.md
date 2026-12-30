@@ -101,6 +101,7 @@ Demande du joueur, maintenant niveau 200 : 11 voies × Offensif / Équilibré ×
 - ✅ Terre-Feu validée par le joueur, puis les 11 voies calculées (75 min). Passe de renfort (`pilote_200.mjs --renforcer`) : nouveaux tirages plus longs et départs venant des autres voies, car un stuff « stable » de la voie Terre avait été battu depuis un autre.
 - ✅ Site (choix du joueur) : niveau **200 par défaut**, bascule 199 / 200 gardée ; **deux interrupteurs « Exo PA » et « Exo PM »** (accueil, Stuffs, voies, dégâts des sorts), avec le gain par rapport à sans exo ; combos montrés au 200 : les **4 anciens combos sans coup d'arme**, « simulés ». Publication : `outils/publier_200.mjs`, puis `build/construire_site.mjs`.
 - **29/12/2026** : les 88 stuffs recalculés sans les 18 objets de Zuhul (Guira, Elil…), trop chers (30 millions). Les stuffs avec eux restent dans `outils/resultats/niveau-200/precedent/` (hors du dépôt).
+- **29/12/2026 (suite)** : Équilibré du 200 à **30 %** de résistance moyenne (25 avant) et 5 PM autorisés seulement à +10 % de dégâts (`SEUIL_5PM` de `outils/regles_200.mjs`). Offensifs inchangés. Les Équilibrés à 25 % restent dans `outils/resultats/niveau-200/avant-30/` (hors du dépôt).
 - Plus tard : nouvelle recherche de combos au niveau 200 (Glas, coup d'arme).
 
 ## Historique (01/12/2026) : premier calcul du niveau 200, faux et abandonné

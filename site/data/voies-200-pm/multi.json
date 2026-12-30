@@ -114,13 +114,13 @@
     "cape": "Cape Ovri",
     "arme": "Arc Volkorne",
     "bouclier": "Bouclier du Cycloïde",
-    "familier": "Kokulte",
+    "familier": "Dragodinde en armure",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus des Glaces",
-    "dofus3": "Dofus Pourpre",
-    "dofus4": "Dofus Turquoise",
-    "dofus5": "Puissant majeur",
-    "dofus6": "Cuirassé Terre majeur"
+    "dofus2": "Dofus Turquoise",
+    "dofus3": "Furibond majeur",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Dofus Pourpre",
+    "dofus6": "Puissant majeur"
    },
    "ids": {
     "coiffe": 19982,
@@ -132,13 +132,13 @@
     "cape": 14161,
     "arme": 19986,
     "bouclier": 18718,
-    "familier": 13673,
+    "familier": 33035,
     "dofus1": 7754,
-    "dofus2": 7043,
-    "dofus3": 694,
-    "dofus4": 739,
-    "dofus5": 13825,
-    "dofus6": 12682
+    "dofus2": 739,
+    "dofus3": 12724,
+    "dofus4": 7043,
+    "dofus5": 694,
+    "dofus6": 13825
    },
    "panoplies": [
     "Panoplie du Cycloïde 3",
@@ -146,38 +146,38 @@
     "Panoplie du Bonimenteur 3"
    ],
    "points": {
-    "fo": 245,
-    "int": 245,
+    "fo": 210,
+    "int": 270,
     "cha": 100,
-    "agi": 25
+    "agi": 55
    },
    "pa": 12,
    "pm": 6,
    "pv": 4050,
    "po": 2,
    "resistancesPct": {
-    "terre": 16,
-    "feu": 16,
-    "eau": 38,
-    "air": 42,
-    "neutre": 15,
+    "terre": 15,
+    "feu": 23,
+    "eau": 45,
+    "air": 49,
+    "neutre": 22,
     "min": 15,
-    "moyenne": 25.4
+    "moyenne": 30.8
    },
-   "ecartElements": "T/F/E/A : 19,6 % d'écart (maximum 20 %)",
+   "ecartElements": "T/F/E/A : 19,9 % d'écart (maximum 20 %)",
    "stats": {
-    "fo": 835,
-    "int": 835,
+    "fo": 860,
+    "int": 860,
     "cha": 610,
-    "agi": 555,
-    "pui": 280,
+    "agi": 585,
+    "pui": 350,
     "doT": 116,
     "doF": 116,
     "doE": 106,
     "doA": 105,
     "doN": 116,
-    "crit": 89,
-    "doCrit": 90,
+    "crit": 80,
+    "doCrit": 50,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -185,12 +185,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5067,
-    "T1_12": 4651,
-    "T2_22": 7076,
-    "T2_23": 7357
+    "T1_13": 4800,
+    "T1_12": 4352,
+    "T2_22": 6752,
+    "T2_23": 7056
    },
-   "score": 6038
+   "score": 5740
   }
  },
  "armes": {
@@ -680,7 +680,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5067
+     "equilibre": 4800
     },
     "statut": "simulé"
    },
@@ -763,7 +763,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4651
+     "equilibre": 4352
     },
     "statut": "simulé"
    },
@@ -866,7 +866,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7076
+     "equilibre": 6752
     },
     "statut": "simulé"
    },
@@ -969,7 +969,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7357
+     "equilibre": 7056
     },
     "statut": "simulé"
    }
@@ -977,6 +977,6 @@
  },
  "moyenne": {
   "offensif": 6400,
-  "equilibre": 6038
+  "equilibre": 5740
  }
 }

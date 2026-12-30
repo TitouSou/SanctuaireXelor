@@ -102,77 +102,78 @@
   "equilibre": {
    "voie": "feu-air",
    "objets": {
-    "coiffe": "Coiffe de Padgref",
-    "amulette": "Amulette du Strigide",
-    "anneau1": "Ceste de Guerre",
-    "anneau2": "Anneau de Padgref",
-    "ceinture": "Ceinture du Strigide",
-    "bottes": "Geta de Padgref",
-    "cape": "Cape de Glourdorak",
-    "arme": "Masse de Glourdorak",
-    "bouclier": "Bouclier de Glourdorak",
-    "familier": "Volkorne Doré et Émeraude",
+    "coiffe": "Masque de l'Esprit Malsain",
+    "amulette": "Amulette de Pol Ouatnos",
+    "anneau1": "Anneau de Pol Ouatnos",
+    "anneau2": "Anneau du Cycloïde",
+    "ceinture": "Ceinture de l'Esprit Malsain",
+    "bottes": "Bottes du Cycloïde",
+    "cape": "Cape d'Atcham",
+    "arme": "Sabres d'Atcham",
+    "bouclier": "Bouclier du Cycloïde",
+    "familier": "Microsmoglob",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus Turquoise",
-    "dofus3": "Dofus Pourpre",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Puissant majeur",
-    "dofus6": "Voyageur"
+    "dofus2": "Puissant majeur",
+    "dofus3": "Dofus des Glaces",
+    "dofus4": "Dofus Turquoise",
+    "dofus5": "Dofus Pourpre",
+    "dofus6": "Turbulent"
    },
    "ids": {
-    "coiffe": 13641,
-    "amulette": 14094,
-    "anneau1": 22192,
-    "anneau2": 13642,
-    "ceinture": 14095,
-    "bottes": 13643,
-    "cape": 32237,
-    "arme": 32238,
-    "bouclier": 32239,
-    "familier": 33158,
+    "coiffe": 19252,
+    "amulette": 15701,
+    "anneau1": 15698,
+    "anneau2": 14092,
+    "ceinture": 19250,
+    "bottes": 14093,
+    "cape": 17584,
+    "arme": 17586,
+    "bouclier": 18718,
+    "familier": 31885,
     "dofus1": 7754,
-    "dofus2": 739,
-    "dofus3": 694,
-    "dofus4": 7043,
-    "dofus5": 13825,
-    "dofus6": 13830
+    "dofus2": 13825,
+    "dofus3": 7043,
+    "dofus4": 739,
+    "dofus5": 694,
+    "dofus6": 13829
    },
    "panoplies": [
-    "Panoplie de Padgref 3",
-    "Panoplie du Strigide 2",
-    "Panoplie de Glourdorak 3"
+    "Panoplie du Cycloïde 3",
+    "Panoplie d'Atcham 2",
+    "Panoplie de l'Esprit Malsain 2",
+    "Panoplie de Pol Ouatnos 2"
    ],
    "points": {
-    "int": 305,
-    "agi": 225
+    "int": 245,
+    "agi": 286
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4100,
+   "pv": 4300,
    "po": 4,
    "resistancesPct": {
-    "terre": 36,
-    "feu": 7,
-    "eau": 20,
-    "air": 36,
-    "neutre": 30,
-    "min": 7,
-    "moyenne": 25.8
+    "terre": 42,
+    "feu": 23,
+    "eau": 39,
+    "air": 38,
+    "neutre": 10,
+    "min": 10,
+    "moyenne": 30.4
    },
-   "ecartElements": "F/A : 9,4 % d'écart (maximum 10 %)",
+   "ecartElements": "F/A : 9,7 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 100,
-    "int": 675,
-    "cha": 100,
-    "agi": 535,
-    "pui": 300,
-    "doT": 35,
-    "doF": 70,
-    "doE": 35,
-    "doA": 60,
-    "doN": 35,
-    "crit": 92,
-    "doCrit": 202,
+    "fo": 280,
+    "int": 765,
+    "cha": 340,
+    "agi": 696,
+    "pui": 295,
+    "doT": 55,
+    "doF": 107,
+    "doE": 77,
+    "doA": 77,
+    "doN": 55,
+    "crit": 91,
+    "doCrit": 127,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -180,12 +181,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4493,
-    "T1_12": 4110,
-    "T2_22": 6770,
-    "T2_23": 6973
+    "T1_13": 4414,
+    "T1_12": 4008,
+    "T2_22": 6557,
+    "T2_23": 6782
    },
-   "score": 5587
+   "score": 5440
   }
  },
  "armes": {
@@ -657,7 +658,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4493
+     "equilibre": 4414
     },
     "statut": "simulé"
    },
@@ -729,7 +730,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4110
+     "equilibre": 4008
     },
     "statut": "simulé"
    },
@@ -833,7 +834,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6770
+     "equilibre": 6557
     },
     "statut": "simulé"
    },
@@ -936,7 +937,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6973
+     "equilibre": 6782
     },
     "statut": "simulé"
    }
@@ -944,6 +945,6 @@
  },
  "moyenne": {
   "offensif": 6047,
-  "equilibre": 5587
+  "equilibre": 5440
  }
 }

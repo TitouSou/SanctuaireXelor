@@ -23,10 +23,10 @@ for (const [voie, V] of Object.entries(VOIES)) {
     const o = { voie, elements, niveau: 200, exo, date: r.date, statut: 'simulé', format: 2, stuffs: {}, armes: {}, variantes: {}, combos: {}, moyenne: {} };
     for (const p of Object.keys(PROFILS_200)) {
       const s = r.stuffs[p][exo].stuff;
-      if (!s.contraintesRespectees || s.pa !== 12 || s.pm !== 6) throw new Error(`${voie} ${p} ${exo} : contraintes non tenues`);
+      if (!s.contraintesRespectees || s.pa !== 12 || !(s.pm === 6 || (p === 'equilibre' && s.pm === 5))) throw new Error(`${voie} ${p} ${exo} : contraintes non tenues`);
       const lettres = V.elementsPoints.join('/');
       o.stuffs[p] = { voie, objets: s.objets, ids: s.ids, panoplies: s.panoplies, points: s.points, pa: s.pa, pm: s.pm, pv: s.pv, po: s.po, resistancesPct: s.resistancesPct,
-        ecartElements: `${lettres} : ${String(s.ecartElements).replace('.', ',')} % d'écart (maximum ${V.ecart || 0} %)`, stats: s.stats, combos: s.combos, score: Math.round(s.score) };
+        ecartElements: `${lettres} : ${String(s.ecartElements).replace('.', ',')} % d'écart (maximum ${V.ecart || 0} %)`, stats: s.stats, combos: s.combos, score: Math.round(s.score), ...(s.pm === 5 ? { score6: Math.round(r.stuffs[p][exo].score6) } : {}) };
       o.armes[p] = null; o.variantes[p] = variantes; o.moyenne[p] = Math.round(s.score);
       o.combos[p] = Object.fromEntries(SITUATIONS.map((k) => { const { caseMonstre, actions, lignes, sequence, melee } = jeu.combos[k];
         return [k, { caseMonstre, actions, lignes, sequence, melee, arme: null, coups: [], degats: { [p]: s.combos[k] }, statut: 'simulé' }]; }));

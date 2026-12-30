@@ -1924,27 +1924,24 @@
     "-6% Résistance distance"
    ]
   },
-  "Couronne du Roi Joueur": {
-   "id": 17573,
+  "Heaume de Guerre": {
+   "id": 22190,
    "niveau": 200,
    "type": "Chapeau",
-   "panoplie": "Panoplie du Roi Joueur",
-   "img": "https://api.dofusdb.fr/img/items/16491.png",
+   "panoplie": "Panoplie de Guerre",
+   "img": "https://api.dofusdb.fr/img/items/16610.png",
    "effets": [
-    "+350 Vitalité",
-    "+80 Force",
-    "+80 Intelligence",
-    "+50 Sagesse",
+    "+450 Vitalité",
+    "+100 Intelligence",
+    "+40 Sagesse",
     "+5% Critique",
-    "+1 Portée",
-    "+12 Dommages Neutre",
-    "+12 Dommages Terre",
-    "+12 Dommages Feu",
-    "+15 Prospection",
-    "+10% Résistance Air",
-    "-5 Fuite",
-    "+6 Retrait PM",
-    "+25 Résistances Critiques"
+    "-1 Portée",
+    "+15 Dommages Feu",
+    "+10% Résistance Terre",
+    "+7% Résistance Air",
+    "+15 Tacle",
+    "+15 Retrait PM",
+    "+10 Dommages Critiques"
    ]
   },
   "Talisman Songe": {
@@ -1971,26 +1968,44 @@
     "+15 Dommages Critiques"
    ]
   },
-  "Chevalière du Roi Joueur": {
-   "id": 17574,
+  "Boulon de Mekamouth": {
+   "id": 32240,
    "niveau": 200,
    "type": "Anneau",
-   "panoplie": "Panoplie du Roi Joueur",
-   "img": "https://api.dofusdb.fr/img/items/9313.png",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/9403.png",
    "effets": [
-    "+250 Vitalité",
-    "+50 Force",
-    "+50 Intelligence",
+    "+350 Vitalité",
+    "+40 Force",
+    "+40 Intelligence",
+    "+40 Chance",
     "+40 Sagesse",
     "+3% Critique",
     "+1 Portée",
-    "+12 Dommages Neutre",
-    "+12 Dommages Terre",
-    "+12 Dommages Feu",
+    "+15 Prospection",
+    "+7% Résistance Terre",
+    "+7% Résistance Feu",
+    "+6 Retrait PA"
+   ]
+  },
+  "Écrou de Mekamouth": {
+   "id": 32241,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/9402.png",
+   "effets": [
+    "+300 Vitalité",
+    "+30 Sagesse",
+    "+6% Critique",
+    "+1 Invocation",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
     "+10 Prospection",
-    "+10% Résistance Feu",
-    "-5 Fuite",
-    "+6 Retrait PM"
+    "+10% Résistance Eau",
+    "-10 Esquive PA"
    ]
   },
   "Sangle Ouare": {
@@ -2016,6 +2031,27 @@
     "+25 Dommages Poussée"
    ]
   },
+  "Solerets de Guerre": {
+   "id": 22189,
+   "niveau": 200,
+   "type": "Bottes",
+   "panoplie": "Panoplie de Guerre",
+   "img": "https://api.dofusdb.fr/img/items/11344.png",
+   "effets": [
+    "+400 Vitalité",
+    "+100 Intelligence",
+    "+30 Sagesse",
+    "+4% Critique",
+    "+1 PM",
+    "+20 Dommages Feu",
+    "+7% Résistance Neutre",
+    "+7% Résistance Eau",
+    "+20 Tacle",
+    "-20 Fuite",
+    "+10 Retrait PM",
+    "+15 Dommages Critiques"
+   ]
+  },
   "Cape Ovri": {
    "id": 14161,
    "niveau": 200,
@@ -2037,42 +2073,51 @@
     "-11 Tacle"
    ]
   },
-  "Épée de la Reine des Voleurs": {
-   "id": 15496,
+  "Bêche de Mekamouth": {
+   "id": 32242,
    "niveau": 200,
-   "type": "Épée",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/6730.png",
+   "type": "Pelle",
+   "panoplie": "Panoplie de Mekamouth",
+   "img": "https://api.dofusdb.fr/img/items/8080.png",
    "effets": [
-    "41 à 45 dommages Neutre",
-    "7 à 12 vol Terre",
-    "7 à 12 vol Air",
-    "+350 Vitalité",
+    "39 à 45 dommages Neutre",
+    "6 à 8 vol Feu",
+    "6 à 8 vol Eau",
+    "--1 à -0 PA",
+    "+450 Vitalité",
     "+60 Force",
-    "+60 Agilité",
-    "+50 Sagesse",
-    "+1 PM",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+30 Sagesse",
+    "+3% Critique",
     "+15 Dommages Neutre",
     "+15 Dommages Terre",
-    "+15 Dommages Air",
-    "+10% Résistance Feu",
-    "+15 Fuite",
-    "-15 Esquive PA",
-    "-25 Esquive PM",
-    "+20 Dommages Critiques"
+    "+15 Dommages Feu",
+    "+15 Dommages Eau",
+    "+15 Prospection",
+    "+10% Résistance Terre",
+    "+7% Résistance Feu",
+    "-15 Tacle",
+    "+6 Retrait PA",
+    "-10 Esquive PA"
    ]
   },
-  "Muldo Corail et Émeraude": {
-   "id": 33282,
-   "niveau": 60,
-   "type": "Muldo",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97324.png",
+  "Forteresse de Guerre": {
+   "id": 22191,
+   "niveau": 200,
+   "type": "Bouclier",
+   "panoplie": "Panoplie de Guerre",
+   "img": "https://api.dofusdb.fr/img/items/82255.png",
    "effets": [
-    "+1 PM",
-    "+30 Dommages Feu",
-    "+30 Dommages Critiques",
-    "Fertile"
+    "+250 Vitalité",
+    "+80 Intelligence",
+    "+40 Sagesse",
+    "+5% Critique",
+    "-1 Portée",
+    "+5% Résistance Neutre",
+    "+15% Résistance Feu",
+    "+15 Tacle",
+    "+10 Retrait PM"
    ]
   },
   "Masque Trithon": {
@@ -2194,6 +2239,37 @@
     "+7% Résistance Terre",
     "+12% Résistance Feu",
     "+25 Dommages Poussée"
+   ]
+  },
+  "Bague de Corruption": {
+   "id": 22205,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie de Corruption",
+   "img": "https://api.dofusdb.fr/img/items/9341.png",
+   "effets": [
+    "+250 Vitalité",
+    "+60 Force",
+    "+20 Sagesse",
+    "+7% Critique",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+10% Résistance Eau",
+    "-5 Esquive PA",
+    "+10 Dommages Critiques"
+   ]
+  },
+  "Muldo Ébène et Émeraude": {
+   "id": 33082,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97159.png",
+   "effets": [
+    "+1 PM",
+    "+10% Résistance Air",
+    "+30 Dommages Critiques",
+    "Fertile"
    ]
   },
   "Corne de Torkélonia": {
@@ -2374,6 +2450,37 @@
     "+1 PA"
    ]
   },
+  "Roncier": {
+   "id": 18694,
+   "niveau": 180,
+   "type": "Bouclier",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/82165.png",
+   "effets": [
+    "+180 Vitalité",
+    "+30 Puissance",
+    "+4% Critique",
+    "+20 Dommages Renvoyés",
+    "+5% Résistance Neutre",
+    "+10% Résistance Terre",
+    "+10% Résistance Feu",
+    "+12 Tacle",
+    "+10 Retrait PM"
+   ]
+  },
+  "Volkorne Jade et Améthyste": {
+   "id": 33186,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97252.png",
+   "effets": [
+    "+1 PA",
+    "+8% Résistance Terre",
+    "+8% Résistance Air",
+    "Fertile"
+   ]
+  },
   "Amulette Volkorne": {
    "id": 19984,
    "niveau": 200,
@@ -2446,100 +2553,17 @@
     "-6% Résistance mêlée"
    ]
   },
-  "Crinière de la Déchireuse": {
-   "id": 31756,
-   "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de la Déchireuse",
-   "img": "https://api.dofusdb.fr/img/items/16860.png",
-   "effets": [
-    "+450 Vitalité",
-    "+70 Intelligence",
-    "+70 Chance",
-    "+40 Sagesse",
-    "+3% Critique",
-    "-1 Portée",
-    "+1 Invocation",
-    "+12 Dommages Feu",
-    "+12 Dommages Eau",
-    "+25 Prospection",
-    "+7% Résistance Terre",
-    "+7% Résistance Air",
-    "+10 Retrait PM",
-    "+10 Dommages Critiques",
-    "+25 Dommages Poussée"
-   ]
-  },
-  "Anneau Rtograf": {
-   "id": 24035,
-   "niveau": 200,
-   "type": "Anneau",
+  "Muldo Azur et Émeraude": {
+   "id": 33295,
+   "niveau": 60,
+   "type": "Muldo",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/9348.png",
+   "img": "https://api.dofusdb.fr/img/items/97337.png",
    "effets": [
-    "+300 Vitalité",
-    "+60 Intelligence",
-    "+60 Chance",
-    "+60 Agilité",
-    "+3% Critique",
-    "+1 Portée",
-    "+9 Dommages Feu",
-    "+9 Dommages Eau",
-    "+9 Dommages Air",
-    "+3% Résistance Feu",
-    "+3% Résistance Eau",
-    "+3% Résistance Air",
-    "+6 Fuite",
-    "-12 Esquive PM",
-    "+9 Dommages Critiques"
-   ]
-  },
-  "Griffes de la Déchireuse": {
-   "id": 31759,
-   "niveau": 200,
-   "type": "Dague",
-   "panoplie": "Panoplie de la Déchireuse",
-   "img": "https://api.dofusdb.fr/img/items/5105.png",
-   "effets": [
-    "11 à 13 dommages Eau",
-    "11 à 13 vol Feu",
-    "Vole 1 à 0 PM",
-    "Arme de chasse",
-    "+350 Vitalité",
-    "+70 Intelligence",
-    "+70 Chance",
-    "+40 Sagesse",
-    "+5% Critique",
-    "+12 Dommages Feu",
-    "+12 Dommages Eau",
-    "+20 Prospection",
-    "+300 Initiative",
-    "+7% Résistance Terre",
-    "+7% Résistance Eau",
-    "+8 Fuite",
-    "+10 Retrait PM",
-    "-10 Esquive PA",
-    "+8 Dommages Critiques",
-    "+20 Dommages Poussée"
-   ]
-  },
-  "Trophée de la Déchireuse": {
-   "id": 31757,
-   "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Panoplie de la Déchireuse",
-   "img": "https://api.dofusdb.fr/img/items/82549.png",
-   "effets": [
-    "+250 Vitalité",
-    "+60 Intelligence",
-    "+60 Chance",
-    "+40 Sagesse",
-    "+4% Critique",
-    "+15 Prospection",
-    "+7% Résistance Feu",
-    "+7% Résistance Air",
-    "+10 Retrait PM",
-    "+25 Dommages Poussée"
+    "+1 PM",
+    "+30 Dommages Eau",
+    "+30 Dommages Critiques",
+    "Fertile"
    ]
   },
   "Amulette du Strigide": {
@@ -2599,36 +2623,139 @@
     "Fertile"
    ]
   },
-  "Casque Volkorne": {
-   "id": 19982,
+  "Masque de l'Esprit Malsain": {
+   "id": 19252,
    "niveau": 200,
    "type": "Chapeau",
-   "panoplie": "Panoplie Volkorne",
-   "img": "https://api.dofusdb.fr/img/items/16548.png",
+   "panoplie": "Panoplie de l'Esprit Malsain",
+   "img": "https://api.dofusdb.fr/img/items/16530.png",
    "effets": [
-    "+400 Vitalité",
-    "+100 Agilité",
+    "+350 Vitalité",
+    "+60 Intelligence",
+    "+60 Chance",
     "+50 Sagesse",
-    "+5% Critique",
-    "+20 Dommages Air",
-    "+15 Prospection",
+    "+4% Critique",
+    "+15 Dommages Feu",
+    "+15 Dommages Eau",
+    "+12 Soins",
     "+10% Résistance Air",
-    "+7 Retrait PA",
-    "+30 Résistances Poussée",
-    "Dracorune impossible"
+    "+15 Tacle",
+    "+10 Esquive PM",
+    "+20 Dommages Poussée"
    ]
   },
-  "Muldo Pourpre et Émeraude": {
-   "id": 33103,
-   "niveau": 60,
-   "type": "Muldo",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97156.png",
+  "Ceinture de l'Esprit Malsain": {
+   "id": 19250,
+   "niveau": 200,
+   "type": "Ceinture",
+   "panoplie": "Panoplie de l'Esprit Malsain",
+   "img": "https://api.dofusdb.fr/img/items/10328.png",
    "effets": [
-    "+1 PM",
+    "+400 Vitalité",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+40 Sagesse",
+    "+2% Critique",
+    "+15 Dommages Feu",
+    "+15 Dommages Eau",
+    "+15 Prospection",
+    "+10% Résistance Neutre",
     "+10% Résistance Terre",
-    "+30 Dommages Critiques",
-    "Fertile"
+    "+7 Esquive PM",
+    "+12 Dommages Critiques"
+   ]
+  },
+  "Cape d'Atcham": {
+   "id": 17584,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie d'Atcham",
+   "img": "https://api.dofusdb.fr/img/items/17360.png",
+   "effets": [
+    "+350 Vitalité",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+60 Agilité",
+    "+40 Sagesse",
+    "+4% Critique",
+    "+12 Dommages Feu",
+    "+12 Dommages Eau",
+    "+12 Dommages Air",
+    "+15 Prospection",
+    "+10% Résistance Terre",
+    "+7 Fuite",
+    "+7 Retrait PA",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Sabres d'Atcham": {
+   "id": 17586,
+   "niveau": 200,
+   "type": "Épée",
+   "panoplie": "Panoplie d'Atcham",
+   "img": "https://api.dofusdb.fr/img/items/6732.png",
+   "effets": [
+    "20 à 25 dommages Feu",
+    "20 à 25 dommages Eau",
+    "20 à 25 dommages Air",
+    "--1 à -0 PA",
+    "+350 Vitalité",
+    "+40 Intelligence",
+    "+40 Chance",
+    "+40 Agilité",
+    "+40 Sagesse",
+    "+15 Puissance",
+    "+5% Critique",
+    "+1 Portée",
+    "+10 Dommages Feu",
+    "+10 Dommages Eau",
+    "+10 Dommages Air",
+    "+10% Résistance Feu",
+    "+7 Fuite",
+    "+7 Retrait PA",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Kidibonnet": {
+   "id": 15694,
+   "niveau": 200,
+   "type": "Chapeau",
+   "panoplie": "Panoplie de la Baleine",
+   "img": "https://api.dofusdb.fr/img/items/16448.png",
+   "effets": [
+    "+400 Vitalité",
+    "+50 Chance",
+    "+40 Sagesse",
+    "+15 Puissance",
+    "+4% Critique",
+    "+1 PA",
+    "+15 Dommages Eau",
+    "+15 Prospection",
+    "+7% Résistance Neutre",
+    "+7% Résistance Feu",
+    "+15 Tacle",
+    "+10 Esquive PM"
+   ]
+  },
+  "Ceintacé": {
+   "id": 15699,
+   "niveau": 200,
+   "type": "Ceinture",
+   "panoplie": "Panoplie de la Baleine",
+   "img": "https://api.dofusdb.fr/img/items/10281.png",
+   "effets": [
+    "+350 Vitalité",
+    "+40 Sagesse",
+    "+50 Puissance",
+    "+4% Critique",
+    "+1 PA",
+    "+15 Prospection",
+    "+10% Résistance Neutre",
+    "+10% Résistance Eau",
+    "-10 Fuite",
+    "+7 Esquive PM",
+    "+20 Dommages Critiques",
+    "+20 Résistances Poussée"
    ]
   },
   "Bouclier du Captain Amakna": {
@@ -2652,19 +2779,6 @@
     "+3% Résistance Air",
     "-15 Fuite",
     "+5 Dommages Critiques"
-   ]
-  },
-  "Volkorne Jade et Émeraude": {
-   "id": 33189,
-   "niveau": 60,
-   "type": "Volkorne",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97248.png",
-   "effets": [
-    "+7% Critique",
-    "+1 PA",
-    "+8% Résistance Terre",
-    "Fertile"
    ]
   },
   "Amulette du Cycloïde": {
@@ -2709,24 +2823,6 @@
     "+7 Retrait PM"
    ]
   },
-  "Bague de Corruption": {
-   "id": 22205,
-   "niveau": 200,
-   "type": "Anneau",
-   "panoplie": "Panoplie de Corruption",
-   "img": "https://api.dofusdb.fr/img/items/9341.png",
-   "effets": [
-    "+250 Vitalité",
-    "+60 Force",
-    "+20 Sagesse",
-    "+7% Critique",
-    "+12 Dommages Neutre",
-    "+12 Dommages Terre",
-    "+10% Résistance Eau",
-    "-5 Esquive PA",
-    "+10 Dommages Critiques"
-   ]
-  },
   "Ceinturonce de Corruption": {
    "id": 22209,
    "niveau": 200,
@@ -2748,6 +2844,150 @@
     "+20 Dommages Critiques"
    ]
   },
+  "Bandana de Mama Ayuto": {
+   "id": 30860,
+   "niveau": 200,
+   "type": "Chapeau",
+   "panoplie": "Panoplie de Mama Ayuto",
+   "img": "https://api.dofusdb.fr/img/items/16835.png",
+   "effets": [
+    "+400 Vitalité",
+    "+70 Force",
+    "+50 Sagesse",
+    "+5% Critique",
+    "-1 Portée",
+    "+15 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+20 Soins",
+    "+7% Résistance Neutre",
+    "+5% Résistance Terre",
+    "+5% Résistance Air",
+    "+7 Tacle",
+    "+7 Fuite",
+    "+25 Dommages Poussée"
+   ]
+  },
+  "Amulette du Cœur Saignant": {
+   "id": 19244,
+   "niveau": 200,
+   "type": "Amulette",
+   "panoplie": "Panoplie du Cœur Saignant",
+   "img": "https://api.dofusdb.fr/img/items/1299.png",
+   "effets": [
+    "+400 Vitalité",
+    "+80 Force",
+    "+50 Sagesse",
+    "+6% Critique",
+    "+1 PA",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
+    "+15 Prospection",
+    "+10% Résistance Feu",
+    "+7 Tacle",
+    "-5 Fuite",
+    "+7 Retrait PM",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Bottes du Cœur Saignant": {
+   "id": 19245,
+   "niveau": 200,
+   "type": "Bottes",
+   "panoplie": "Panoplie du Cœur Saignant",
+   "img": "https://api.dofusdb.fr/img/items/11329.png",
+   "effets": [
+    "+350 Vitalité",
+    "+90 Force",
+    "+40 Sagesse",
+    "+4% Critique",
+    "+1 PM",
+    "+1 Portée",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+7% Résistance Eau",
+    "+7% Résistance Air",
+    "+7 Tacle",
+    "-5 Fuite",
+    "+7 Retrait PM",
+    "+12 Dommages Critiques"
+   ]
+  },
+  "Cape du Cœur Saignant": {
+   "id": 19246,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie du Cœur Saignant",
+   "img": "https://api.dofusdb.fr/img/items/17393.png",
+   "effets": [
+    "+400 Vitalité",
+    "+80 Force",
+    "+40 Sagesse",
+    "+3% Critique",
+    "+1 Invocation",
+    "+15 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+10% Résistance Terre",
+    "+10% Résistance Air",
+    "+7 Tacle",
+    "-5 Fuite",
+    "+5 Retrait PM",
+    "+10 Dommages Critiques"
+   ]
+  },
+  "Rouleau de Mama Ayuto": {
+   "id": 30859,
+   "niveau": 200,
+   "type": "Marteau",
+   "panoplie": "Panoplie de Mama Ayuto",
+   "img": "https://api.dofusdb.fr/img/items/7746.png",
+   "effets": [
+    "32 à 38 dommages Terre",
+    "9 à 12 vol Neutre",
+    "+450 Vitalité",
+    "+90 Force",
+    "+30 Sagesse",
+    "+3% Critique",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+10 Soins",
+    "+7% Résistance Eau",
+    "+5% Résistance Air",
+    "+10 Tacle",
+    "+20 Dommages Poussée",
+    "Repousse de #1 case"
+   ]
+  },
+  "Paravoile de Mama Ayuto": {
+   "id": 30858,
+   "niveau": 200,
+   "type": "Bouclier",
+   "panoplie": "Panoplie de Mama Ayuto",
+   "img": "https://api.dofusdb.fr/img/items/82521.png",
+   "effets": [
+    "+250 Vitalité",
+    "+80 Force",
+    "+40 Sagesse",
+    "+1 PM",
+    "+15 Soins",
+    "+10% Résistance Terre",
+    "+5% Résistance Air",
+    "+15 Fuite",
+    "+30 Dommages Poussée"
+   ]
+  },
+  "Muldo Ambre et Ébène": {
+   "id": 33260,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97302.png",
+   "effets": [
+    "+1 PM",
+    "+30 Dommages Terre",
+    "+10% Résistance Air",
+    "Fertile"
+   ]
+  },
   "Ceste de Guerre": {
    "id": 22192,
    "niveau": 200,
@@ -2763,27 +3003,6 @@
     "-10 Soins",
     "+7% Résistance Terre",
     "+7% Résistance Air",
-    "+15 Dommages Critiques"
-   ]
-  },
-  "Solerets de Guerre": {
-   "id": 22189,
-   "niveau": 200,
-   "type": "Bottes",
-   "panoplie": "Panoplie de Guerre",
-   "img": "https://api.dofusdb.fr/img/items/11344.png",
-   "effets": [
-    "+400 Vitalité",
-    "+100 Intelligence",
-    "+30 Sagesse",
-    "+4% Critique",
-    "+1 PM",
-    "+20 Dommages Feu",
-    "+7% Résistance Neutre",
-    "+7% Résistance Eau",
-    "+20 Tacle",
-    "-20 Fuite",
-    "+10 Retrait PM",
     "+15 Dommages Critiques"
    ]
   },
@@ -2812,111 +3031,17 @@
     "+12 Dommages Critiques"
    ]
   },
-  "Forteresse de Guerre": {
-   "id": 22191,
-   "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Panoplie de Guerre",
-   "img": "https://api.dofusdb.fr/img/items/82255.png",
+  "Muldo Corail et Émeraude": {
+   "id": 33282,
+   "niveau": 60,
+   "type": "Muldo",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97324.png",
    "effets": [
-    "+250 Vitalité",
-    "+80 Intelligence",
-    "+40 Sagesse",
-    "+5% Critique",
-    "-1 Portée",
-    "+5% Résistance Neutre",
-    "+15% Résistance Feu",
-    "+15 Tacle",
-    "+10 Retrait PM"
-   ]
-  },
-  "Heaume de Guerre": {
-   "id": 22190,
-   "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de Guerre",
-   "img": "https://api.dofusdb.fr/img/items/16610.png",
-   "effets": [
-    "+450 Vitalité",
-    "+100 Intelligence",
-    "+40 Sagesse",
-    "+5% Critique",
-    "-1 Portée",
-    "+15 Dommages Feu",
-    "+10% Résistance Terre",
-    "+7% Résistance Air",
-    "+15 Tacle",
-    "+15 Retrait PM",
-    "+10 Dommages Critiques"
-   ]
-  },
-  "Écrou de Mekamouth": {
-   "id": 32241,
-   "niveau": 200,
-   "type": "Anneau",
-   "panoplie": "Panoplie de Mekamouth",
-   "img": "https://api.dofusdb.fr/img/items/9402.png",
-   "effets": [
-    "+300 Vitalité",
-    "+30 Sagesse",
-    "+6% Critique",
-    "+1 Invocation",
-    "+10 Dommages Neutre",
-    "+10 Dommages Terre",
-    "+10 Dommages Feu",
-    "+10 Dommages Eau",
-    "+10 Prospection",
-    "+10% Résistance Eau",
-    "-10 Esquive PA"
-   ]
-  },
-  "Boulon de Mekamouth": {
-   "id": 32240,
-   "niveau": 200,
-   "type": "Anneau",
-   "panoplie": "Panoplie de Mekamouth",
-   "img": "https://api.dofusdb.fr/img/items/9403.png",
-   "effets": [
-    "+350 Vitalité",
-    "+40 Force",
-    "+40 Intelligence",
-    "+40 Chance",
-    "+40 Sagesse",
-    "+3% Critique",
-    "+1 Portée",
-    "+15 Prospection",
-    "+7% Résistance Terre",
-    "+7% Résistance Feu",
-    "+6 Retrait PA"
-   ]
-  },
-  "Bêche de Mekamouth": {
-   "id": 32242,
-   "niveau": 200,
-   "type": "Pelle",
-   "panoplie": "Panoplie de Mekamouth",
-   "img": "https://api.dofusdb.fr/img/items/8080.png",
-   "effets": [
-    "39 à 45 dommages Neutre",
-    "6 à 8 vol Feu",
-    "6 à 8 vol Eau",
-    "--1 à -0 PA",
-    "+450 Vitalité",
-    "+60 Force",
-    "+60 Intelligence",
-    "+60 Chance",
-    "+30 Sagesse",
-    "+3% Critique",
-    "+15 Dommages Neutre",
-    "+15 Dommages Terre",
-    "+15 Dommages Feu",
-    "+15 Dommages Eau",
-    "+15 Prospection",
-    "+10% Résistance Terre",
-    "+7% Résistance Feu",
-    "-15 Tacle",
-    "+6 Retrait PA",
-    "-10 Esquive PA"
+    "+1 PM",
+    "+30 Dommages Feu",
+    "+30 Dommages Critiques",
+    "Fertile"
    ]
   },
   "Visage de Mureine": {
@@ -3002,6 +3127,27 @@
     "Fertile"
    ]
   },
+  "Bottes de l'Esprit Malsain": {
+   "id": 19251,
+   "niveau": 200,
+   "type": "Bottes",
+   "panoplie": "Panoplie de l'Esprit Malsain",
+   "img": "https://api.dofusdb.fr/img/items/11331.png",
+   "effets": [
+    "+400 Vitalité",
+    "+50 Intelligence",
+    "+50 Chance",
+    "+40 Sagesse",
+    "+3% Critique",
+    "+1 PM",
+    "+12 Dommages Feu",
+    "+12 Dommages Eau",
+    "+15 Soins",
+    "+10% Résistance Feu",
+    "+12 Tacle",
+    "+10 Esquive PM"
+   ]
+  },
   "Némès de Tal Kasha": {
    "id": 18590,
    "niveau": 200,
@@ -3021,6 +3167,28 @@
     "+7% Résistance Feu",
     "-7 Fuite",
     "+7 Retrait PA",
+    "+15 Dommages Critiques"
+   ]
+  },
+  "Ceinture Voldelor": {
+   "id": 17104,
+   "niveau": 200,
+   "type": "Ceinture",
+   "panoplie": "Panoplie de Voldelor",
+   "img": "https://api.dofusdb.fr/img/items/10297.png",
+   "effets": [
+    "+300 Vitalité",
+    "+70 Chance",
+    "+70 Agilité",
+    "+50 Sagesse",
+    "+1 Portée",
+    "+15 Dommages Eau",
+    "+15 Dommages Air",
+    "+15 Prospection",
+    "+10% Résistance Feu",
+    "+10% Résistance Eau",
+    "+7 Fuite",
+    "-5 Esquive PM",
     "+15 Dommages Critiques"
    ]
   },
@@ -3068,6 +3236,147 @@
     "+30 Dommages Critiques"
    ]
   },
+  "Volkorne Jade et Émeraude": {
+   "id": 33189,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97248.png",
+   "effets": [
+    "+7% Critique",
+    "+1 PA",
+    "+8% Résistance Terre",
+    "Fertile"
+   ]
+  },
+  "Casque Volkorne": {
+   "id": 19982,
+   "niveau": 200,
+   "type": "Chapeau",
+   "panoplie": "Panoplie Volkorne",
+   "img": "https://api.dofusdb.fr/img/items/16548.png",
+   "effets": [
+    "+400 Vitalité",
+    "+100 Agilité",
+    "+50 Sagesse",
+    "+5% Critique",
+    "+20 Dommages Air",
+    "+15 Prospection",
+    "+10% Résistance Air",
+    "+7 Retrait PA",
+    "+30 Résistances Poussée",
+    "Dracorune impossible"
+   ]
+  },
+  "Volkorne Saphir et Émeraude": {
+   "id": 33242,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97273.png",
+   "effets": [
+    "+7% Critique",
+    "+1 PA",
+    "+8% Résistance Eau",
+    "Fertile"
+   ]
+  },
+  "Couronne du Roi Joueur": {
+   "id": 17573,
+   "niveau": 200,
+   "type": "Chapeau",
+   "panoplie": "Panoplie du Roi Joueur",
+   "img": "https://api.dofusdb.fr/img/items/16491.png",
+   "effets": [
+    "+350 Vitalité",
+    "+80 Force",
+    "+80 Intelligence",
+    "+50 Sagesse",
+    "+5% Critique",
+    "+1 Portée",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+12 Dommages Feu",
+    "+15 Prospection",
+    "+10% Résistance Air",
+    "-5 Fuite",
+    "+6 Retrait PM",
+    "+25 Résistances Critiques"
+   ]
+  },
+  "Chevalière du Roi Joueur": {
+   "id": 17574,
+   "niveau": 200,
+   "type": "Anneau",
+   "panoplie": "Panoplie du Roi Joueur",
+   "img": "https://api.dofusdb.fr/img/items/9313.png",
+   "effets": [
+    "+250 Vitalité",
+    "+50 Force",
+    "+50 Intelligence",
+    "+40 Sagesse",
+    "+3% Critique",
+    "+1 Portée",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+12 Dommages Feu",
+    "+10 Prospection",
+    "+10% Résistance Feu",
+    "-5 Fuite",
+    "+6 Retrait PM"
+   ]
+  },
+  "Bottes du Roi Joueur": {
+   "id": 17572,
+   "niveau": 200,
+   "type": "Bottes",
+   "panoplie": "Panoplie du Roi Joueur",
+   "img": "https://api.dofusdb.fr/img/items/11304.png",
+   "effets": [
+    "+350 Vitalité",
+    "+60 Force",
+    "+60 Intelligence",
+    "+40 Sagesse",
+    "+6% Critique",
+    "+1 PM",
+    "+1 Portée",
+    "+15 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+15 Dommages Feu",
+    "+15 Prospection",
+    "+10% Résistance Eau",
+    "-5 Fuite",
+    "+6 Retrait PM"
+   ]
+  },
+  "Yaularc": {
+   "id": 27644,
+   "niveau": 200,
+   "type": "Arc",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/2092.png",
+   "effets": [
+    "25 à 30 dommages Terre",
+    "25 à 30 dommages Feu",
+    "+300 Vitalité",
+    "+70 Force",
+    "+70 Intelligence",
+    "+40 Sagesse",
+    "+5% Critique",
+    "+1 Portée",
+    "+10 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+15 Dommages Feu",
+    "+20 Prospection",
+    "+5% Résistance Neutre",
+    "+7% Résistance Terre",
+    "+7% Résistance Feu",
+    "+10 Fuite",
+    "-10 Tacle",
+    "+12 Dommages Critiques",
+    "-15 Résistances Poussée"
+   ]
+  },
   "Maskrobe": {
    "id": 15695,
    "niveau": 200,
@@ -3092,26 +3401,115 @@
     "+20 Résistances Poussée"
    ]
   },
-  "Diadème de Wulan": {
-   "id": 24030,
+  "Cuirassé Terre majeur": {
+   "id": 12682,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151021.png",
+   "effets": [
+    "+8% Résistance Terre",
+    "+24 Résistances Terre"
+   ]
+  },
+  "Carapace Air majeure": {
+   "id": 16329,
+   "niveau": 150,
+   "type": "Trophée",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/151243.png",
+   "effets": [
+    "-40 Puissance",
+    "+16% Résistance Air"
+   ]
+  },
+  "Anneau Rtograf": {
+   "id": 24035,
    "niveau": 200,
-   "type": "Chapeau",
-   "panoplie": "Panoplie de Wulan",
-   "img": "https://api.dofusdb.fr/img/items/16643.png",
+   "type": "Anneau",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/9348.png",
+   "effets": [
+    "+300 Vitalité",
+    "+60 Intelligence",
+    "+60 Chance",
+    "+60 Agilité",
+    "+3% Critique",
+    "+1 Portée",
+    "+9 Dommages Feu",
+    "+9 Dommages Eau",
+    "+9 Dommages Air",
+    "+3% Résistance Feu",
+    "+3% Résistance Eau",
+    "+3% Résistance Air",
+    "+6 Fuite",
+    "-12 Esquive PM",
+    "+9 Dommages Critiques"
+   ]
+  },
+  "Cape de Glourdorak": {
+   "id": 32237,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie de Glourdorak",
+   "img": "https://api.dofusdb.fr/img/items/17669.png",
    "effets": [
     "+400 Vitalité",
-    "+70 Force",
-    "+70 Chance",
-    "+35 Sagesse",
-    "+5% Critique",
-    "+18 Dommages Neutre",
-    "+18 Dommages Terre",
-    "+18 Dommages Eau",
+    "+50 Sagesse",
+    "+6% Critique",
+    "+2 Portée",
+    "+10 Soins",
+    "+20 Prospection",
+    "+3% Résistance Terre",
+    "+6% Résistance Eau",
+    "+10% Résistance Air",
+    "+10 Fuite",
+    "+30 Dommages Critiques",
+    "-30 Résistances Critiques"
+   ]
+  },
+  "Masse de Glourdorak": {
+   "id": 32238,
+   "niveau": 200,
+   "type": "Marteau",
+   "panoplie": "Panoplie de Glourdorak",
+   "img": "https://api.dofusdb.fr/img/items/7749.png",
+   "effets": [
+    "9 à 14 vol Neutre",
+    "9 à 14 vol Neutre",
+    "9 à 14 vol Neutre",
+    "+500 Vitalité",
+    "+50 Sagesse",
+    "+8% Critique",
+    "+10 Soins",
+    "+30 Prospection",
+    "+15% Résistance Neutre",
+    "+10 Tacle",
+    "+6 Esquive PM",
+    "+20 Dommages Critiques",
+    "+20 Dommages Poussée",
+    "Repousse de #1 case"
+   ]
+  },
+  "Bouclier de Glourdorak": {
+   "id": 32239,
+   "niveau": 200,
+   "type": "Bouclier",
+   "panoplie": "Panoplie de Glourdorak",
+   "img": "https://api.dofusdb.fr/img/items/82563.png",
+   "effets": [
+    "+250 Vitalité",
+    "+50 Sagesse",
+    "+6% Critique",
+    "+2 Invocations",
+    "+10 Soins",
+    "+20 Prospection",
     "+10% Résistance Terre",
-    "+5% Résistance Feu",
-    "-12 Fuite",
-    "-12 Retrait PA",
-    "+10 Retrait PM"
+    "+6% Résistance Eau",
+    "+3% Résistance Air",
+    "+6 Esquive PA",
+    "+30 Dommages Poussée",
+    "-30 Résistances Poussée"
    ]
   },
   "Bottes du Strigide": {
@@ -3135,67 +3533,121 @@
     "-16 Résistances Critiques"
    ]
   },
-  "Paravoile de Mama Ayuto": {
-   "id": 30858,
+  "Diadème de Wulan": {
+   "id": 24030,
    "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Panoplie de Mama Ayuto",
-   "img": "https://api.dofusdb.fr/img/items/82521.png",
-   "effets": [
-    "+250 Vitalité",
-    "+80 Force",
-    "+40 Sagesse",
-    "+1 PM",
-    "+15 Soins",
-    "+10% Résistance Terre",
-    "+5% Résistance Air",
-    "+15 Fuite",
-    "+30 Dommages Poussée"
-   ]
-  },
-  "Amulette du Cœur Saignant": {
-   "id": 19244,
-   "niveau": 200,
-   "type": "Amulette",
-   "panoplie": "Panoplie du Cœur Saignant",
-   "img": "https://api.dofusdb.fr/img/items/1299.png",
+   "type": "Chapeau",
+   "panoplie": "Panoplie de Wulan",
+   "img": "https://api.dofusdb.fr/img/items/16643.png",
    "effets": [
     "+400 Vitalité",
-    "+80 Force",
-    "+50 Sagesse",
-    "+6% Critique",
-    "+1 PA",
-    "+10 Dommages Neutre",
-    "+10 Dommages Terre",
-    "+15 Prospection",
-    "+10% Résistance Feu",
-    "+7 Tacle",
-    "-5 Fuite",
-    "+7 Retrait PM",
-    "+15 Dommages Critiques"
+    "+70 Force",
+    "+70 Chance",
+    "+35 Sagesse",
+    "+5% Critique",
+    "+18 Dommages Neutre",
+    "+18 Dommages Terre",
+    "+18 Dommages Eau",
+    "+10% Résistance Terre",
+    "+5% Résistance Feu",
+    "-12 Fuite",
+    "-12 Retrait PA",
+    "+10 Retrait PM"
    ]
   },
-  "Bottes du Cœur Saignant": {
-   "id": 19245,
+  "Amulette de Wulan": {
+   "id": 24029,
+   "niveau": 200,
+   "type": "Amulette",
+   "panoplie": "Panoplie de Wulan",
+   "img": "https://api.dofusdb.fr/img/items/1317.png",
+   "effets": [
+    "+300 Vitalité",
+    "+60 Force",
+    "+60 Chance",
+    "+30 Sagesse",
+    "+4% Critique",
+    "+1 PA",
+    "+1 Portée",
+    "+15 Dommages Neutre",
+    "+15 Dommages Terre",
+    "+15 Dommages Eau",
+    "+7% Résistance Eau",
+    "+7% Résistance Air",
+    "-15 Fuite",
+    "-15 Retrait PA",
+    "+6 Retrait PM",
+    "+20 Dommages Critiques"
+   ]
+  },
+  "Bottes du Cœur Vaillant": {
+   "id": 19242,
    "niveau": 200,
    "type": "Bottes",
-   "panoplie": "Panoplie du Cœur Saignant",
-   "img": "https://api.dofusdb.fr/img/items/11329.png",
+   "panoplie": "Panoplie du Cœur Vaillant",
+   "img": "https://api.dofusdb.fr/img/items/11328.png",
    "effets": [
     "+350 Vitalité",
-    "+90 Force",
+    "+70 Force",
+    "+70 Agilité",
     "+40 Sagesse",
-    "+4% Critique",
+    "+2% Critique",
     "+1 PM",
     "+1 Portée",
     "+12 Dommages Neutre",
     "+12 Dommages Terre",
+    "+12 Dommages Air",
+    "+7% Résistance Neutre",
     "+7% Résistance Eau",
-    "+7% Résistance Air",
-    "+7 Tacle",
-    "-5 Fuite",
-    "+7 Retrait PM",
-    "+12 Dommages Critiques"
+    "+25 Dommages Poussée"
+   ]
+  },
+  "Cape du Cœur Vaillant": {
+   "id": 19243,
+   "niveau": 200,
+   "type": "Cape",
+   "panoplie": "Panoplie du Cœur Vaillant",
+   "img": "https://api.dofusdb.fr/img/items/17392.png",
+   "effets": [
+    "+350 Vitalité",
+    "+50 Force",
+    "+50 Agilité",
+    "+30 Sagesse",
+    "+4% Critique",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+12 Dommages Air",
+    "+7% Résistance Neutre",
+    "+7% Résistance Feu",
+    "+7% Résistance Eau",
+    "+7 Retrait PA",
+    "+25 Dommages Poussée"
+   ]
+  },
+  "Arc de Wulan": {
+   "id": 24031,
+   "niveau": 200,
+   "type": "Arc",
+   "panoplie": "Panoplie de Wulan",
+   "img": "https://api.dofusdb.fr/img/items/2090.png",
+   "effets": [
+    "17 à 22 dommages Terre",
+    "17 à 22 dommages Eau",
+    "--1 à -0 PM",
+    "+350 Vitalité",
+    "+80 Force",
+    "+80 Chance",
+    "+40 Sagesse",
+    "+6% Critique",
+    "+12 Dommages Neutre",
+    "+12 Dommages Terre",
+    "+12 Dommages Eau",
+    "+12% Résistance Terre",
+    "+6% Résistance Air",
+    "-10 Fuite",
+    "-10 Retrait PA",
+    "+8 Retrait PM",
+    "+15 Dommages Critiques"
    ]
   },
   "Pagne Rhoarim": {
@@ -3271,6 +3723,22 @@
     "+15 Dommages Critiques"
    ]
   },
+  "Croclier": {
+   "id": 21225,
+   "niveau": 200,
+   "type": "Bouclier",
+   "panoplie": "Panoplie de Crocuzko",
+   "img": "https://api.dofusdb.fr/img/items/82235.png",
+   "effets": [
+    "+250 Vitalité",
+    "+50 Puissance",
+    "+7% Critique",
+    "+800 Initiative",
+    "+15% Résistance Eau",
+    "+15 Tacle",
+    "+12 Esquive PM"
+   ]
+  },
   "Muldo Aigue-marine et Émeraude": {
    "id": 33307,
    "niveau": 60,
@@ -3284,183 +3752,65 @@
     "Fertile"
    ]
   },
-  "Cape de Glourdorak": {
-   "id": 32237,
+  "Faux've": {
+   "id": 31763,
    "niveau": 200,
-   "type": "Cape",
-   "panoplie": "Panoplie de Glourdorak",
-   "img": "https://api.dofusdb.fr/img/items/17669.png",
+   "type": "Faux",
+   "panoplie": "Panoplie Rhoarim",
+   "img": "https://api.dofusdb.fr/img/items/7094.png",
    "effets": [
+    "13 à 16 dommages Terre",
+    "13 à 16 dommages Air",
+    "13 à 16 vol Neutre",
+    "Arme de chasse",
     "+400 Vitalité",
-    "+50 Sagesse",
-    "+6% Critique",
-    "+2 Portée",
-    "+10 Soins",
+    "+60 Force",
+    "+60 Agilité",
+    "+40 Sagesse",
+    "+3% Critique",
+    "+1 Invocation",
+    "+10 Dommages Terre",
+    "+10 Dommages Air",
     "+20 Prospection",
-    "+3% Résistance Terre",
-    "+6% Résistance Eau",
-    "+10% Résistance Air",
-    "+10 Fuite",
-    "+30 Dommages Critiques",
-    "-30 Résistances Critiques"
-   ]
-  },
-  "Masse de Glourdorak": {
-   "id": 32238,
-   "niveau": 200,
-   "type": "Marteau",
-   "panoplie": "Panoplie de Glourdorak",
-   "img": "https://api.dofusdb.fr/img/items/7749.png",
-   "effets": [
-    "9 à 14 vol Neutre",
-    "9 à 14 vol Neutre",
-    "9 à 14 vol Neutre",
-    "+500 Vitalité",
-    "+50 Sagesse",
-    "+8% Critique",
-    "+10 Soins",
-    "+30 Prospection",
-    "+15% Résistance Neutre",
+    "+300 Initiative",
+    "+7% Résistance Neutre",
+    "+7% Résistance Feu",
+    "+7% Résistance Eau",
     "+10 Tacle",
-    "+6 Esquive PM",
-    "+20 Dommages Critiques",
-    "+20 Dommages Poussée",
-    "Repousse de #1 case"
+    "+15 Dommages Critiques"
    ]
   },
-  "Bouclier de Glourdorak": {
-   "id": 32239,
-   "niveau": 200,
-   "type": "Bouclier",
-   "panoplie": "Panoplie de Glourdorak",
-   "img": "https://api.dofusdb.fr/img/items/82563.png",
-   "effets": [
-    "+250 Vitalité",
-    "+50 Sagesse",
-    "+6% Critique",
-    "+2 Invocations",
-    "+10 Soins",
-    "+20 Prospection",
-    "+10% Résistance Terre",
-    "+6% Résistance Eau",
-    "+3% Résistance Air",
-    "+6 Esquive PA",
-    "+30 Dommages Poussée",
-    "-30 Résistances Poussée"
-   ]
-  },
-  "Volkorne Doré et Émeraude": {
-   "id": 33158,
-   "niveau": 60,
-   "type": "Volkorne",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97296.png",
-   "effets": [
-    "+200 Vitalité",
-    "+7% Critique",
-    "+1 PA",
-    "Fertile"
-   ]
-  },
-  "Muldo Azur et Émeraude": {
-   "id": 33295,
-   "niveau": 60,
-   "type": "Muldo",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97337.png",
-   "effets": [
-    "+1 PM",
-    "+30 Dommages Eau",
-    "+30 Dommages Critiques",
-    "Fertile"
-   ]
-  },
-  "Volkorne Émeraude et Ébène": {
-   "id": 33169,
-   "niveau": 60,
-   "type": "Volkorne",
-   "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/97229.png",
-   "effets": [
-    "+70 Agilité",
-    "+7% Critique",
-    "+1 PA",
-    "Fertile"
-   ]
-  },
-  "Cuirassé Terre majeur": {
-   "id": 12682,
+  "Cuirassé Neutre majeur": {
+   "id": 12685,
    "niveau": 150,
    "type": "Trophée",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/151021.png",
+   "img": "https://api.dofusdb.fr/img/items/151018.png",
    "effets": [
-    "+8% Résistance Terre",
-    "+24 Résistances Terre"
+    "+8% Résistance Neutre",
+    "+24 Résistances Neutre"
    ]
   },
-  "Yaularc": {
-   "id": 27644,
-   "niveau": 200,
-   "type": "Arc",
+  "Cuirassé Feu majeur": {
+   "id": 12679,
+   "niveau": 150,
+   "type": "Trophée",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/2092.png",
+   "img": "https://api.dofusdb.fr/img/items/151015.png",
    "effets": [
-    "25 à 30 dommages Terre",
-    "25 à 30 dommages Feu",
-    "+300 Vitalité",
-    "+70 Force",
-    "+70 Intelligence",
-    "+40 Sagesse",
-    "+5% Critique",
-    "+1 Portée",
-    "+10 Dommages Neutre",
-    "+15 Dommages Terre",
-    "+15 Dommages Feu",
-    "+20 Prospection",
-    "+5% Résistance Neutre",
-    "+7% Résistance Terre",
-    "+7% Résistance Feu",
-    "+10 Fuite",
-    "-10 Tacle",
-    "+12 Dommages Critiques",
-    "-15 Résistances Poussée"
+    "+8% Résistance Feu",
+    "+24 Résistances Feu"
    ]
   },
-  "Amulette de Wulan": {
-   "id": 24029,
-   "niveau": 200,
-   "type": "Amulette",
-   "panoplie": "Panoplie de Wulan",
-   "img": "https://api.dofusdb.fr/img/items/1317.png",
-   "effets": [
-    "+300 Vitalité",
-    "+60 Force",
-    "+60 Chance",
-    "+30 Sagesse",
-    "+4% Critique",
-    "+1 PA",
-    "+1 Portée",
-    "+15 Dommages Neutre",
-    "+15 Dommages Terre",
-    "+15 Dommages Eau",
-    "+7% Résistance Eau",
-    "+7% Résistance Air",
-    "-15 Fuite",
-    "-15 Retrait PA",
-    "+6 Retrait PM",
-    "+20 Dommages Critiques"
-   ]
-  },
-  "Pioute vert": {
-   "id": 7712,
-   "niveau": 20,
-   "type": "Familier",
+  "Carapace Neutre majeure": {
+   "id": 16320,
+   "niveau": 150,
+   "type": "Trophée",
    "panoplie": null,
-   "img": "https://api.dofusdb.fr/img/items/18026.png",
+   "img": "https://api.dofusdb.fr/img/items/151246.png",
    "effets": [
-    "+120 Force",
-    "+40 Dommages Critiques"
+    "-40 Puissance",
+    "+16% Résistance Neutre"
    ]
   },
   "Collier Rhoarim": {
@@ -3487,32 +3837,68 @@
     "+15 Dommages Critiques"
    ]
   },
-  "Sabres d'Atcham": {
-   "id": 17586,
+  "Cape des Justiciers": {
+   "id": 14937,
    "niveau": 200,
-   "type": "Épée",
-   "panoplie": "Panoplie d'Atcham",
-   "img": "https://api.dofusdb.fr/img/items/6732.png",
+   "type": "Cape",
+   "panoplie": "Panoplie des Justiciers",
+   "img": "https://api.dofusdb.fr/img/items/17292.png",
    "effets": [
-    "20 à 25 dommages Feu",
-    "20 à 25 dommages Eau",
-    "20 à 25 dommages Air",
-    "--1 à -0 PA",
-    "+350 Vitalité",
+    "+250 Vitalité",
+    "+40 Force",
     "+40 Intelligence",
     "+40 Chance",
     "+40 Agilité",
     "+40 Sagesse",
-    "+15 Puissance",
-    "+5% Critique",
-    "+1 Portée",
+    "+2% Critique",
+    "+1 PA",
+    "+10 Dommages Neutre",
+    "+10 Dommages Terre",
     "+10 Dommages Feu",
     "+10 Dommages Eau",
     "+10 Dommages Air",
-    "+10% Résistance Feu",
-    "+7 Fuite",
-    "+7 Retrait PA",
-    "+15 Dommages Critiques"
+    "+10% Résistance Air"
+   ]
+  },
+  "Volkorne Améthyste et Pourpre": {
+   "id": 33151,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97276.png",
+   "effets": [
+    "+70 Force",
+    "+1 PA",
+    "+8% Résistance Air",
+    "Fertile"
+   ]
+  },
+  "Volkorne Émeraude et Ébène": {
+   "id": 33169,
+   "niveau": 60,
+   "type": "Volkorne",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97229.png",
+   "effets": [
+    "+70 Agilité",
+    "+7% Critique",
+    "+1 PA",
+    "Fertile"
+   ]
+  },
+  "Dragodinde en armure": {
+   "id": 33035,
+   "niveau": 60,
+   "type": "Dragodinde",
+   "panoplie": null,
+   "img": "https://api.dofusdb.fr/img/items/97088.png",
+   "effets": [
+    "+70 Puissance",
+    "+7% Résistance Neutre",
+    "+7% Résistance Terre",
+    "+7% Résistance Feu",
+    "+7% Résistance Eau",
+    "+7% Résistance Air"
    ]
   }
  },
@@ -3829,15 +4215,28 @@
     ]
    }
   },
-  "Panoplie du Roi Joueur": {
+  "Panoplie de Guerre": {
    "bonus": {
     "2": [
-     "+40 Force",
-     "+40 Intelligence",
-     "+10% Critique",
-     "+30 Résistances Critiques",
+     "+60 Intelligence",
      "+10 Retrait PM",
-     "+10% Résistance Terre"
+     "+10 Dommages Critiques",
+     "+20 Tacle"
+    ],
+    "3": [
+     "+60 Intelligence",
+     "+10 Retrait PM",
+     "+10 Dommages Critiques",
+     "+1 PA",
+     "+20 Tacle"
+    ],
+    "4": [
+     "+60 Intelligence",
+     "+10 Retrait PM",
+     "+10 Dommages Critiques",
+     "+1 PA",
+     "+20 Tacle",
+     "+10% Critique"
     ]
    }
   },
@@ -3863,6 +4262,23 @@
      "+10% Résistance Feu",
      "+10% Résistance Eau",
      "+15 Tacle",
+     "+1 PA"
+    ]
+   }
+  },
+  "Panoplie de Mekamouth": {
+   "bonus": {
+    "3": [
+     "+1 Portée",
+     "+8% Critique",
+     "+15 Retrait PA",
+     "+15 Dommages Eau",
+     "+15 Dommages Feu",
+     "+15 Dommages Terre",
+     "+15 Dommages Neutre",
+     "+70 Intelligence",
+     "+70 Chance",
+     "+70 Force",
      "+1 PA"
     ]
    }
@@ -3980,27 +4396,23 @@
      "+150 Intelligence",
      "+150 Force",
      "+1 PA"
-    ]
-   }
-  },
-  "Panoplie de la Déchireuse": {
-   "bonus": {
-    "2": [
-     "+40 Intelligence",
-     "+40 Chance",
-     "+5% Critique",
-     "+20 Dommages Poussée",
-     "+10 Retrait PM",
-     "+10 Dommages Critiques"
     ],
-    "3": [
-     "+40 Chance",
-     "+10 Retrait PM",
-     "+40 Intelligence",
-     "+20 Dommages Poussée",
-     "+5% Critique",
+    "4": [
+     "+20 Dommages Eau",
+     "+20 Dommages Neutre",
+     "+20 Dommages Terre",
+     "+20 Dommages Air",
+     "+20 Dommages Feu",
+     "+200 Chance",
+     "+200 Agilité",
+     "+200 Intelligence",
+     "+200 Force",
      "+1 PA",
-     "+10 Dommages Critiques"
+     "+5% Résistance Neutre",
+     "+5% Résistance Terre",
+     "+5% Résistance Feu",
+     "+5% Résistance Eau",
+     "+5% Résistance Air"
     ]
    }
   },
@@ -4024,6 +4436,53 @@
     ]
    }
   },
+  "Panoplie d'Atcham": {
+   "bonus": {
+    "2": [
+     "+30 Intelligence",
+     "+30 Agilité",
+     "+7% Résistance Air",
+     "+7% Résistance Eau",
+     "+7% Résistance Feu",
+     "+15 Dommages Critiques",
+     "+10 Retrait PA",
+     "+30 Chance",
+     "+10 Fuite"
+    ]
+   }
+  },
+  "Panoplie de l'Esprit Malsain": {
+   "bonus": {
+    "2": [
+     "+80 Soins",
+     "+20 Esquive PM",
+     "+30 Dommages Critiques",
+     "+150 Vitalité",
+     "+1000 Initiative",
+     "+10 Tacle",
+     "+10% Critique",
+     "+30 Puissance",
+     "+1 Invocation",
+     "+10% Résistance Eau"
+    ]
+   }
+  },
+  "Panoplie de la Baleine": {
+   "bonus": {
+    "2": [
+     "+50 Puissance",
+     "+30 Sagesse",
+     "+4% Critique",
+     "+1 Invocation",
+     "+4% Résistance Terre",
+     "+4% Résistance Air",
+     "+5 Dommages Neutre",
+     "+5 Dommages Terre",
+     "+5 Dommages Eau",
+     "+5 Dommages Air"
+    ]
+   }
+  },
   "Panoplie de Corruption": {
    "bonus": {
     "2": [
@@ -4039,45 +4498,31 @@
     ]
    }
   },
-  "Panoplie de Guerre": {
+  "Panoplie du Cœur Saignant": {
    "bonus": {
     "2": [
-     "+60 Intelligence",
+     "+20 Dommages Critiques",
      "+10 Retrait PM",
-     "+10 Dommages Critiques",
-     "+20 Tacle"
+     "+30 Puissance",
+     "+7% Résistance Feu"
     ],
     "3": [
-     "+60 Intelligence",
+     "+20 Dommages Critiques",
      "+10 Retrait PM",
-     "+10 Dommages Critiques",
      "+1 PA",
-     "+20 Tacle"
-    ],
-    "4": [
-     "+60 Intelligence",
-     "+10 Retrait PM",
-     "+10 Dommages Critiques",
-     "+1 PA",
-     "+20 Tacle",
-     "+10% Critique"
+     "+30 Puissance",
+     "+7% Résistance Feu"
     ]
    }
   },
-  "Panoplie de Mekamouth": {
+  "Panoplie de Mama Ayuto": {
    "bonus": {
     "3": [
-     "+1 Portée",
-     "+8% Critique",
-     "+15 Retrait PA",
-     "+15 Dommages Eau",
-     "+15 Dommages Feu",
-     "+15 Dommages Terre",
-     "+15 Dommages Neutre",
-     "+70 Intelligence",
-     "+70 Chance",
-     "+70 Force",
-     "+1 PA"
+     "+1 PA",
+     "+10% Résistance Neutre",
+     "+20 Soins",
+     "+30 Dommages Poussée",
+     "+60 Force"
     ]
    }
   },
@@ -4093,13 +4538,6 @@
   },
   "Panoplie de Tal Kasha": {
    "bonus": {
-    "2": [
-     "+15 Dommages Air",
-     "+15 Dommages Eau",
-     "+10 Retrait PA",
-     "+15 Dommages Critiques",
-     "+5% Critique"
-    ],
     "3": [
      "+10 Retrait PA",
      "+15 Dommages Air",
@@ -4110,13 +4548,56 @@
     ]
    }
   },
-  "Panoplie du Cœur Saignant": {
+  "Panoplie du Roi Joueur": {
+   "bonus": {
+    "3": [
+     "+10% Critique",
+     "+30 Résistances Critiques",
+     "+40 Force",
+     "+40 Intelligence",
+     "+1 PA",
+     "+10 Retrait PM",
+     "+10% Résistance Terre"
+    ]
+   }
+  },
+  "Panoplie de Glourdorak": {
+   "bonus": {
+    "3": [
+     "+1 PA",
+     "+1000 Initiative",
+     "+20 Dommages Critiques",
+     "+20 Dommages Poussée",
+     "+30 Soins",
+     "+5% Critique"
+    ]
+   }
+  },
+  "Panoplie du Cœur Vaillant": {
    "bonus": {
     "2": [
-     "+20 Dommages Critiques",
+     "+15 Retrait PA",
+     "+10% Critique",
+     "+1000 Initiative",
+     "+30 Dommages Poussée",
+     "+150 Vitalité",
+     "+3% Résistance Air",
+     "+3% Résistance Eau",
+     "+3% Résistance Feu",
+     "+3% Résistance Terre",
+     "+3% Résistance Neutre",
+     "+30 Puissance"
+    ]
+   }
+  },
+  "Panoplie de Wulan": {
+   "bonus": {
+    "3": [
+     "+40 Force",
+     "+40 Chance",
      "+10 Retrait PM",
-     "+30 Puissance",
-     "+7% Résistance Feu"
+     "+15 Dommages Critiques",
+     "+1 PA"
     ]
    }
   },
@@ -4134,15 +4615,20 @@
     ]
    }
   },
-  "Panoplie de Glourdorak": {
+  "Panoplie des Justiciers": {
    "bonus": {
-    "3": [
-     "+1 PA",
-     "+1000 Initiative",
-     "+20 Dommages Critiques",
-     "+20 Dommages Poussée",
-     "+30 Soins",
-     "+5% Critique"
+    "2": [
+     "+10 Dommages Eau",
+     "+10 Dommages Air",
+     "+5% Résistance Air",
+     "+5% Résistance Eau",
+     "+5% Résistance Feu",
+     "+5% Résistance Terre",
+     "+5% Résistance Neutre",
+     "+10 Dommages Feu",
+     "+10 Dommages Terre",
+     "+10 Dommages Neutre",
+     "+150 Vitalité"
     ]
    }
   }

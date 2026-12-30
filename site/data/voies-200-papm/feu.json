@@ -110,11 +110,11 @@
     "bouclier": "Forteresse de Guerre",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus des Glaces",
-    "dofus3": "Astucieux majeur",
+    "dofus2": "Savant majeur",
+    "dofus3": "Dofus Turquoise",
     "dofus4": "Dofus Pourpre",
-    "dofus5": "Dofus Turquoise",
-    "dofus6": "Savant majeur"
+    "dofus5": "Astucieux majeur",
+    "dofus6": "Dofus des Glaces"
    },
    "ids": {
     "coiffe": 22190,
@@ -128,11 +128,11 @@
     "bouclier": 22191,
     "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 7043,
-    "dofus3": 13762,
+    "dofus2": 12719,
+    "dofus3": 739,
     "dofus4": 694,
-    "dofus5": 739,
-    "dofus6": 12719
+    "dofus5": 13762,
+    "dofus6": 7043
    },
    "panoplies": [
     "Panoplie de Guerre 4",

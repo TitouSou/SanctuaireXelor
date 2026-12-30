@@ -109,14 +109,14 @@
     "bottes": "Solerets de Misère",
     "cape": "Carapace de Torkélonia",
     "arme": "Baguette de Torkélonia",
-    "bouclier": "Bouclier du Cycloïde",
+    "bouclier": "Roncier",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Puissant majeur",
-    "dofus3": "Dofus Turquoise",
-    "dofus4": "Dofus Pourpre",
-    "dofus5": "Dofus des Glaces",
-    "dofus6": "Turbulent"
+    "dofus2": "Dofus des Glaces",
+    "dofus3": "Turbulent",
+    "dofus4": "Carapace Neutre majeure",
+    "dofus5": "Puissant majeur",
+    "dofus6": "Dofus Turquoise"
    },
    "ids": {
     "coiffe": 21235,
@@ -127,14 +127,14 @@
     "bottes": 22187,
     "cape": 21230,
     "arme": 21229,
-    "bouclier": 18718,
+    "bouclier": 18694,
     "familier": 13673,
     "dofus1": 7754,
-    "dofus2": 13825,
-    "dofus3": 739,
-    "dofus4": 694,
-    "dofus5": 7043,
-    "dofus6": 13829
+    "dofus2": 7043,
+    "dofus3": 13829,
+    "dofus4": 16320,
+    "dofus5": 13825,
+    "dofus6": 739
    },
    "panoplies": [
     "Panoplie de Torkélonia 3",
@@ -142,35 +142,35 @@
     "Panoplie de Pol Ouatnos 2"
    ],
    "points": {
-    "fo": 350,
-    "agi": 147
+    "fo": 345,
+    "agi": 157
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4150,
+   "pv": 4080,
    "po": 2,
    "resistancesPct": {
-    "terre": 39,
-    "feu": 23,
+    "terre": 41,
+    "feu": 27,
     "eau": 24,
-    "air": 31,
-    "neutre": 10,
-    "min": 10,
-    "moyenne": 25.4
+    "air": 27,
+    "neutre": 31,
+    "min": 24,
+    "moyenne": 30
    },
-   "ecartElements": "T/A : 10 % d'écart (maximum 10 %)",
+   "ecartElements": "T/A : 9,9 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 800,
-    "int": 230,
+    "fo": 735,
+    "int": 170,
     "cha": 170,
-    "agi": 597,
-    "pui": 380,
+    "agi": 547,
+    "pui": 290,
     "doT": 97,
     "doF": 50,
     "doE": 50,
     "doA": 97,
     "doN": 25,
-    "crit": 89,
+    "crit": 87,
     "doCrit": 174,
     "sorts": 0,
     "dist": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5120,
-    "T1_12": 4844,
-    "T2_22": 7533,
-    "T2_23": 7748
+    "T1_13": 4765,
+    "T1_12": 4517,
+    "T2_22": 6987,
+    "T2_23": 7179
    },
-   "score": 6311
+   "score": 5862
   }
  },
  "armes": {
@@ -751,7 +751,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5120
+     "equilibre": 4765
     },
     "statut": "simulé"
    },
@@ -845,7 +845,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4844
+     "equilibre": 4517
     },
     "statut": "simulé"
    },
@@ -968,7 +968,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7533
+     "equilibre": 6987
     },
     "statut": "simulé"
    },
@@ -1091,7 +1091,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7748
+     "equilibre": 7179
     },
     "statut": "simulé"
    }
@@ -1099,6 +1099,6 @@
  },
  "moyenne": {
   "offensif": 6524,
-  "equilibre": 6311
+  "equilibre": 5862
  }
 }

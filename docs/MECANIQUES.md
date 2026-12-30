@@ -139,8 +139,8 @@ Données : champs DofusDB de l'arme (`apCost`, `minRange`, `range`, `criticalHit
 Le joueur est niveau 200. Ces règles **remplacent** celles du 29/11/2026 (section suivante), sauf la lecture des dégâts qui reste valable. Code : `outils/regles_200.mjs`. Le niveau 199 ne change pas.
 
 - **Personnage** : 1 050 PV de base + 100 de parchemin, 995 points de caractéristiques, jets max, parchemins 100. **Tous les niveaux d'objets** comptent.
-- **PA / PM** : toujours **12 PA et 6 PM**. Pas de stuff à 5 PM au niveau 200, même plus fort (✅ joueur, 28/12/2026 ; la règle des +5 % reste celle du niveau 199).
-- **Offensif** : aucun minimum de PV ni de résistance. **Équilibré** : au moins **4 000 PV**, **25 %** de résistance moyenne sur les cinq éléments, aucune résistance % négative.
+- **PA / PM** : **12 PA et 6 PM**. L'Offensif est toujours à 6 PM. L'Équilibré peut passer à **5 PM seulement s'il fait au moins +10 %** de dégâts par rapport au meilleur stuff à 6 PM de la même voie et de la même version d'exo (✅ joueur, 29/12/2026 ; la veille, aucun 5 PM). La règle des +5 % reste celle du niveau 199.
+- **Offensif** : aucun minimum de PV ni de résistance. **Équilibré** : au moins **4 000 PV**, **30 %** de résistance moyenne sur les cinq éléments (✅ joueur, 29/12/2026 ; 25 % avant), aucune résistance % négative.
 - **Dofus Ocre** toujours porté. **Portée** jamais négative (comme au niveau 199) : les combos sont calculés avec la portée de base des sorts.
 - **Exos** : 4 versions de chaque stuff (sans exo, exo PA, exo PM, exo PA + PM). Forgemagie **globale** : +1 PA et / ou +1 PM sur le total du personnage, sans désigner d'objet ; le joueur choisit lui-même où la mettre (✅ 28/12/2026). Les autres lignes restent au jet max ; l'exo compte dans le maximum de 12 PA / 6 PM.
 - **Interdits partout** : légendaires (`isLegendary`), prysmaradites (le joueur en ajoutera une selon la situation), Dolmanax, les deux Vulbis, Argenté Scintillant, Sylvestre, Tacheté, Nébuleux, Ivoire, Ébène, Domakuro, Abyssal, Sakochère, Kwaltess, Kougnard, Monture du Vénérable.

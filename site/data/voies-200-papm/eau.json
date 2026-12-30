@@ -107,14 +107,14 @@
     "bottes": "Solerets de Misère",
     "cape": "Dorsale de Willorque",
     "arme": "Lancepince d'Exécrabe",
-    "bouclier": "Quatre-feuilles",
+    "bouclier": "Roncier",
     "familier": "Volkorne Émeraude et Indigo",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Dofus Turquoise",
-    "dofus3": "Joueur majeur",
+    "dofus2": "Joueur majeur",
+    "dofus3": "Taquin majeur",
     "dofus4": "Dofus des Glaces",
-    "dofus5": "Ravageur Eau majeur",
-    "dofus6": "Taquin majeur"
+    "dofus5": "Dofus Turquoise",
+    "dofus6": "Ravageur Eau majeur"
    },
    "ids": {
     "coiffe": 34330,
@@ -125,14 +125,14 @@
     "bottes": 22187,
     "cape": 34332,
     "arme": 34331,
-    "bouclier": 18700,
+    "bouclier": 18694,
     "familier": 33170,
     "dofus1": 7754,
-    "dofus2": 739,
-    "dofus3": 12716,
+    "dofus2": 12716,
+    "dofus3": 13768,
     "dofus4": 7043,
-    "dofus5": 12690,
-    "dofus6": 13768
+    "dofus5": 739,
+    "dofus6": 12690
    },
    "panoplies": [
     "Panoplie de Misère 2",
@@ -144,31 +144,31 @@
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4150,
+   "pv": 4130,
    "po": 1,
    "resistancesPct": {
-    "terre": 7,
-    "feu": 17,
+    "terre": 17,
+    "feu": 27,
     "eau": 70,
     "air": 35,
-    "neutre": 0,
-    "min": 0,
-    "moyenne": 25.8
+    "neutre": 5,
+    "min": 5,
+    "moyenne": 30.8
    },
    "ecartElements": "E : 0 % d'écart (maximum 0 %)",
    "stats": {
     "fo": 200,
     "int": 200,
-    "cha": 1428,
+    "cha": 1348,
     "agi": 170,
-    "pui": 190,
+    "pui": 220,
     "doT": 50,
     "doF": 66,
     "doE": 136,
     "doA": 47,
     "doN": 40,
-    "crit": 86,
-    "doCrit": 147,
+    "crit": 82,
+    "doCrit": 135,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -176,12 +176,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5275,
-    "T1_12": 4990,
-    "T2_22": 7758,
-    "T2_23": 7880
+    "T1_13": 5038,
+    "T1_12": 4763,
+    "T2_22": 7405,
+    "T2_23": 7526
    },
-   "score": 6476
+   "score": 6183
   }
  },
  "armes": {
@@ -584,7 +584,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5275
+     "equilibre": 5038
     },
     "statut": "simulé"
    },
@@ -651,7 +651,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4990
+     "equilibre": 4763
     },
     "statut": "simulé"
    },
@@ -740,7 +740,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7758
+     "equilibre": 7405
     },
     "statut": "simulé"
    },
@@ -826,7 +826,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7880
+     "equilibre": 7526
     },
     "statut": "simulé"
    }
@@ -834,6 +834,6 @@
  },
  "moyenne": {
   "offensif": 6624,
-  "equilibre": 6476
+  "equilibre": 6183
  }
 }

@@ -106,7 +106,7 @@
    "voie": "multi",
    "objets": {
     "coiffe": "Casque Volkorne",
-    "amulette": "Talisman Songe",
+    "amulette": "Amulette Volkorne",
     "anneau1": "Anneau du Cycloïde",
     "anneau2": "Anneau Volkorne",
     "ceinture": "Sangle Ouare",
@@ -114,17 +114,17 @@
     "cape": "Cape Ovri",
     "arme": "Arc Volkorne",
     "bouclier": "Bouclier du Cycloïde",
-    "familier": "Muldo Pourpre et Émeraude",
+    "familier": "Volkorne Saphir et Émeraude",
     "dofus1": "Dofus Ocre",
     "dofus2": "Dofus Turquoise",
-    "dofus3": "Dofus des Glaces",
-    "dofus4": "Dofus Pourpre",
+    "dofus3": "Dofus Pourpre",
+    "dofus4": "Voyageur",
     "dofus5": "Puissant majeur",
-    "dofus6": "Savant majeur"
+    "dofus6": "Dofus des Glaces"
    },
    "ids": {
     "coiffe": 19982,
-    "amulette": 14169,
+    "amulette": 19984,
     "anneau1": 14092,
     "anneau2": 19985,
     "ceinture": 14162,
@@ -132,52 +132,52 @@
     "cape": 14161,
     "arme": 19986,
     "bouclier": 18718,
-    "familier": 33103,
+    "familier": 33242,
     "dofus1": 7754,
     "dofus2": 739,
-    "dofus3": 7043,
-    "dofus4": 694,
+    "dofus3": 694,
+    "dofus4": 13830,
     "dofus5": 13825,
-    "dofus6": 12719
+    "dofus6": 7043
    },
    "panoplies": [
     "Panoplie du Cycloïde 3",
-    "Panoplie Volkorne 3",
-    "Panoplie du Bonimenteur 3"
+    "Panoplie Volkorne 4",
+    "Panoplie du Bonimenteur 2"
    ],
    "points": {
-    "fo": 270,
-    "int": 210,
-    "cha": 100,
-    "agi": 55
+    "fo": 280,
+    "int": 170,
+    "cha": 105,
+    "agi": 100
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4050,
+   "pv": 4150,
    "po": 2,
    "resistancesPct": {
-    "terre": 18,
-    "feu": 16,
-    "eau": 38,
-    "air": 42,
-    "neutre": 15,
-    "min": 15,
-    "moyenne": 25.8
+    "terre": 13,
+    "feu": 31,
+    "eau": 51,
+    "air": 39,
+    "neutre": 20,
+    "min": 13,
+    "moyenne": 30.8
    },
    "ecartElements": "T/F/E/A : 19,6 % d'écart (maximum 20 %)",
    "stats": {
     "fo": 860,
-    "int": 860,
-    "cha": 610,
-    "agi": 585,
+    "int": 790,
+    "cha": 605,
+    "agi": 680,
     "pui": 280,
-    "doT": 116,
-    "doF": 116,
-    "doE": 106,
-    "doA": 105,
-    "doN": 116,
-    "crit": 80,
-    "doCrit": 80,
+    "doT": 106,
+    "doF": 126,
+    "doE": 96,
+    "doA": 110,
+    "doN": 106,
+    "crit": 81,
+    "doCrit": 50,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -185,12 +185,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 4900,
-    "T1_12": 4472,
-    "T2_22": 6864,
-    "T2_23": 7154
+    "T1_13": 4572,
+    "T1_12": 4154,
+    "T2_22": 6425,
+    "T2_23": 6697
    },
-   "score": 5848
+   "score": 5462
   }
  },
  "armes": {
@@ -680,7 +680,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4900
+     "equilibre": 4572
     },
     "statut": "simulé"
    },
@@ -763,7 +763,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 4472
+     "equilibre": 4154
     },
     "statut": "simulé"
    },
@@ -866,7 +866,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 6864
+     "equilibre": 6425
     },
     "statut": "simulé"
    },
@@ -969,7 +969,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7154
+     "equilibre": 6697
     },
     "statut": "simulé"
    }
@@ -977,6 +977,6 @@
  },
  "moyenne": {
   "offensif": 6193,
-  "equilibre": 5848
+  "equilibre": 5462
  }
 }

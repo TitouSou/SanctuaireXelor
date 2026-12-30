@@ -99,76 +99,76 @@
   "equilibre": {
    "voie": "terre",
    "objets": {
-    "coiffe": "Corne de Torkélonia",
-    "amulette": "Amulette du Cœur Saignant",
-    "anneau1": "Bague de Corruption",
-    "anneau2": "Alliance de Corruption",
+    "coiffe": "Diadème de Wulan",
+    "amulette": "Amulette de Wulan",
+    "anneau1": "Alliance de Corruption",
+    "anneau2": "Bague de Corruption",
     "ceinture": "Ceinturonce de Corruption",
     "bottes": "Bottes du Cœur Saignant",
-    "cape": "Carapace de Torkélonia",
-    "arme": "Baguette de Torkélonia",
-    "bouclier": "Paravoile de Mama Ayuto",
-    "familier": "Pioute vert",
+    "cape": "Cape du Cœur Saignant",
+    "arme": "Arc de Wulan",
+    "bouclier": "Roncier",
+    "familier": "Muldo Ambre et Émeraude",
     "dofus1": "Dofus Ocre",
-    "dofus2": "Furibond majeur",
-    "dofus3": "Ravageur Terre majeur",
-    "dofus4": "Dofus des Glaces",
-    "dofus5": "Dofus Turquoise",
-    "dofus6": "Puissant majeur"
+    "dofus2": "Ravageur Terre majeur",
+    "dofus3": "Puissant majeur",
+    "dofus4": "Dofus Turquoise",
+    "dofus5": "Dofus des Glaces",
+    "dofus6": "Furibond majeur"
    },
    "ids": {
-    "coiffe": 21235,
-    "amulette": 19244,
-    "anneau1": 22205,
-    "anneau2": 22206,
+    "coiffe": 24030,
+    "amulette": 24029,
+    "anneau1": 22206,
+    "anneau2": 22205,
     "ceinture": 22209,
     "bottes": 19245,
-    "cape": 21230,
-    "arme": 21229,
-    "bouclier": 30858,
-    "familier": 7712,
+    "cape": 19246,
+    "arme": 24031,
+    "bouclier": 18694,
+    "familier": 33268,
     "dofus1": 7754,
-    "dofus2": 12724,
-    "dofus3": 12747,
-    "dofus4": 7043,
-    "dofus5": 739,
-    "dofus6": 13825
+    "dofus2": 12747,
+    "dofus3": 13825,
+    "dofus4": 739,
+    "dofus5": 7043,
+    "dofus6": 12724
    },
    "panoplies": [
     "Panoplie du Cœur Saignant 2",
-    "Panoplie de Torkélonia 3",
-    "Panoplie de Corruption 3"
+    "Panoplie de Corruption 3",
+    "Panoplie de Wulan 3"
    ],
    "points": {
     "fo": 398
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4100,
-   "po": 3,
+   "pv": 4030,
+   "po": 4,
    "resistancesPct": {
-    "terre": 34,
-    "feu": 27,
-    "eau": 17,
-    "air": 29,
-    "neutre": 20,
-    "min": 17,
-    "moyenne": 25.4
+    "terre": 56,
+    "feu": 22,
+    "eau": 24,
+    "air": 37,
+    "neutre": 15,
+    "min": 15,
+    "moyenne": 30.8
    },
    "ecartElements": "T : 0 % d'écart (maximum 0 %)",
    "stats": {
-    "fo": 1388,
+    "fo": 1218,
     "int": 100,
-    "cha": 100,
-    "agi": 320,
+    "cha": 350,
+    "agi": 100,
     "pui": 100,
-    "doT": 133,
+    "doT": 166,
     "doF": 25,
-    "doE": 25,
-    "doA": 72,
-    "doN": 74,
-    "crit": 84,
-    "doCrit": 176,
+    "doE": 70,
+    "doA": 25,
+    "doN": 124,
+    "crit": 74,
+    "doCrit": 167,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -176,12 +176,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5467,
-    "T1_12": 5098,
-    "T2_22": 7902,
-    "T2_23": 8167
+    "T1_13": 5074,
+    "T1_12": 4745,
+    "T2_22": 7345,
+    "T2_23": 7673
    },
-   "score": 6658
+   "score": 6210
   }
  },
  "armes": {
@@ -670,7 +670,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5467
+     "equilibre": 5074
     },
     "statut": "simulé"
    },
@@ -753,7 +753,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5098
+     "equilibre": 4745
     },
     "statut": "simulé"
    },
@@ -855,7 +855,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7902
+     "equilibre": 7345
     },
     "statut": "simulé"
    },
@@ -964,7 +964,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 8167
+     "equilibre": 7673
     },
     "statut": "simulé"
    }
@@ -972,6 +972,6 @@
  },
  "moyenne": {
   "offensif": 6915,
-  "equilibre": 6658
+  "equilibre": 6210
  }
 }

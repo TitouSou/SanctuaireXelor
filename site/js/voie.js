@@ -194,7 +194,7 @@ function majStuff() {
     niveau === 200 ? `<li><b>Effets des Dofus comptés :</b> ${[s.turquoise ? 'Turquoise (+1 % de dommages finaux par critique des coups précédents du combo, 10 au plus)' : '', s.nebuleux ? `Nébuleux (${CAS_NEBULEUX[nebuleux].toLowerCase()})` : ''].filter(Boolean).join(' ; ') || 'aucun'} ; % de dommages distance ${s.dist || 0}, mêlée ${s.melee || 0}, appliqués coup par coup</li>` : '',
     st.resistancesPct ? `<li><b>Résistances % :</b> Terre ${st.resistancesPct.terre}, Feu ${st.resistancesPct.feu}, Eau ${st.resistancesPct.eau}, Air ${st.resistancesPct.air}, Neutre ${st.resistancesPct.neutre} (moyenne ${String(st.resistancesPct.moyenne).replace('.', ',')} %)</li>` : '',
     st.ecartElements && st.ecartElements.includes('/') ? `<li><b>Équilibre :</b> ${echap(st.ecartElements)}</li>` : '',
-    `<li><b>Contrainte :</b> ${etat.stuff === 'equilibre' ? `au moins ${niveau === 200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${niveau === 200 ? 25 : 20} % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible` : 'le plus de dégâts possible'}</li>`,
+    `<li><b>Contrainte :</b> ${etat.stuff === 'equilibre' ? `au moins ${niveau === 200 ? '4 000' : '3 500'} PV, aucune résistance % négative et au moins ${niveau === 200 ? 30 : 20} % de résistance moyenne sur les cinq éléments, en perdant le moins de dégâts possible` : 'le plus de dégâts possible'}</li>`,
   ].join('');
   majNebuleux();
   majDegats();

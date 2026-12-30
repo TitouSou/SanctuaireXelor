@@ -102,44 +102,45 @@
    "voie": "terre-eau",
    "objets": {
     "coiffe": "Diadème de Wulan",
-    "amulette": "Talisman Songe",
+    "amulette": "Amulette de Wulan",
     "anneau1": "Anneau de Culbutœuf",
     "anneau2": "Convoitise de Misère",
     "ceinture": "Sangle Ouare",
     "bottes": "Solerets de Misère",
     "cape": "Cape Ovri",
-    "arme": "Arc de Culbutœuf",
+    "arme": "Arc de Wulan",
     "bouclier": "Disque de Culbutœuf",
-    "familier": "Kokulte",
+    "familier": "Volkorne Saphir et Émeraude",
     "dofus1": "Dofus Ocre",
     "dofus2": "Dofus Pourpre",
-    "dofus3": "Furibond majeur",
+    "dofus3": "Dofus Turquoise",
     "dofus4": "Dofus des Glaces",
     "dofus5": "Puissant majeur",
-    "dofus6": "Dofus Turquoise"
+    "dofus6": "Furibond majeur"
    },
    "ids": {
     "coiffe": 24030,
-    "amulette": 14169,
+    "amulette": 24029,
     "anneau1": 32234,
     "anneau2": 22186,
     "ceinture": 14162,
     "bottes": 22187,
     "cape": 14161,
-    "arme": 32235,
+    "arme": 24031,
     "bouclier": 32236,
-    "familier": 13673,
+    "familier": 33242,
     "dofus1": 7754,
     "dofus2": 694,
-    "dofus3": 12724,
+    "dofus3": 739,
     "dofus4": 7043,
     "dofus5": 13825,
-    "dofus6": 739
+    "dofus6": 12724
    },
    "panoplies": [
     "Panoplie de Misère 2",
-    "Panoplie du Bonimenteur 3",
-    "Panoplie de Culbutœuf 3"
+    "Panoplie de Wulan 3",
+    "Panoplie du Bonimenteur 2",
+    "Panoplie de Culbutœuf 2"
    ],
    "points": {
     "fo": 365,
@@ -147,31 +148,31 @@
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4100,
-   "po": 3,
+   "pv": 4050,
+   "po": 4,
    "resistancesPct": {
-    "terre": 25,
+    "terre": 37,
     "feu": 27,
-    "eau": 30,
-    "air": 38,
+    "eau": 45,
+    "air": 33,
     "neutre": 10,
     "min": 10,
-    "moyenne": 26
+    "moyenne": 30.4
    },
-   "ecartElements": "T/E : 9,4 % d'écart (maximum 10 %)",
+   "ecartElements": "T/E : 9,6 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 985,
-    "int": 260,
-    "cha": 747,
-    "agi": 400,
+    "fo": 1015,
+    "int": 140,
+    "cha": 777,
+    "agi": 310,
     "pui": 310,
-    "doT": 124,
-    "doF": 66,
-    "doE": 136,
-    "doA": 87,
-    "doN": 114,
-    "crit": 91,
-    "doCrit": 120,
+    "doT": 116,
+    "doF": 51,
+    "doE": 128,
+    "doA": 67,
+    "doN": 106,
+    "crit": 82,
+    "doCrit": 115,
     "sorts": 0,
     "dist": 0,
     "melee": 0,
@@ -179,12 +180,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5339,
-    "T1_12": 5024,
-    "T2_22": 7696,
-    "T2_23": 7884
+    "T1_13": 5130,
+    "T1_12": 4799,
+    "T2_22": 7340,
+    "T2_23": 7588
    },
-   "score": 6486
+   "score": 6215
   }
  },
  "armes": {
@@ -699,7 +700,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5339
+     "equilibre": 5130
     },
     "statut": "simulé"
    },
@@ -783,7 +784,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5024
+     "equilibre": 4799
     },
     "statut": "simulé"
    },
@@ -898,7 +899,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7696
+     "equilibre": 7340
     },
     "statut": "simulé"
    },
@@ -1013,7 +1014,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7884
+     "equilibre": 7588
     },
     "statut": "simulé"
    }
@@ -1021,6 +1022,6 @@
  },
  "moyenne": {
   "offensif": 6653,
-  "equilibre": 6486
+  "equilibre": 6215
  }
 }

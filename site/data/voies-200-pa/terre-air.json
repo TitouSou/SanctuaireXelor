@@ -103,37 +103,37 @@
    "objets": {
     "coiffe": "Corne de Torkélonia",
     "amulette": "Amulette de Pol Ouatnos",
-    "anneau1": "Anneau de Pol Ouatnos",
-    "anneau2": "Convoitise de Misère",
+    "anneau1": "Convoitise de Misère",
+    "anneau2": "Anneau de Pol Ouatnos",
     "ceinture": "Corset de Misère",
     "bottes": "Solerets de Misère",
     "cape": "Carapace de Torkélonia",
     "arme": "Baguette de Torkélonia",
-    "bouclier": "Bouclier du Cycloïde",
+    "bouclier": "Roncier",
     "familier": "Kokulte",
     "dofus1": "Dofus Ocre",
     "dofus2": "Dofus Pourpre",
-    "dofus3": "Dofus des Glaces",
-    "dofus4": "Puissant majeur",
-    "dofus5": "Furibond majeur",
+    "dofus3": "Carapace Air majeure",
+    "dofus4": "Dofus des Glaces",
+    "dofus5": "Puissant majeur",
     "dofus6": "Dofus Turquoise"
    },
    "ids": {
     "coiffe": 21235,
     "amulette": 15701,
-    "anneau1": 15698,
-    "anneau2": 22186,
+    "anneau1": 22186,
+    "anneau2": 15698,
     "ceinture": 22188,
     "bottes": 22187,
     "cape": 21230,
     "arme": 21229,
-    "bouclier": 18718,
+    "bouclier": 18694,
     "familier": 13673,
     "dofus1": 7754,
     "dofus2": 694,
-    "dofus3": 7043,
-    "dofus4": 13825,
-    "dofus5": 12724,
+    "dofus3": 16329,
+    "dofus4": 7043,
+    "dofus5": 13825,
     "dofus6": 739
    },
    "panoplies": [
@@ -142,35 +142,35 @@
     "Panoplie de Pol Ouatnos 2"
    ],
    "points": {
-    "fo": 330,
-    "agi": 187
+    "fo": 345,
+    "agi": 157
    },
    "pa": 12,
    "pm": 6,
-   "pv": 4150,
+   "pv": 4080,
    "po": 2,
    "resistancesPct": {
-    "terre": 39,
-    "feu": 23,
+    "terre": 41,
+    "feu": 27,
     "eau": 24,
-    "air": 31,
-    "neutre": 10,
-    "min": 10,
-    "moyenne": 25.4
+    "air": 43,
+    "neutre": 15,
+    "min": 15,
+    "moyenne": 30
    },
-   "ecartElements": "T/A : 9,7 % d'écart (maximum 10 %)",
+   "ecartElements": "T/A : 9,5 % d'écart (maximum 10 %)",
    "stats": {
-    "fo": 840,
-    "int": 230,
+    "fo": 735,
+    "int": 170,
     "cha": 170,
-    "agi": 637,
-    "pui": 380,
+    "agi": 547,
+    "pui": 370,
     "doT": 97,
     "doF": 50,
     "doE": 50,
     "doA": 97,
     "doN": 25,
-    "crit": 95,
+    "crit": 87,
     "doCrit": 174,
     "sorts": 0,
     "dist": 0,
@@ -179,12 +179,12 @@
     "niveau": 200
    },
    "combos": {
-    "T1_13": 5292,
-    "T1_12": 5010,
-    "T2_22": 7758,
-    "T2_23": 7968
+    "T1_13": 4952,
+    "T1_12": 4687,
+    "T2_22": 7270,
+    "T2_23": 7472
    },
-   "score": 6507
+   "score": 6095
   }
  },
  "armes": {
@@ -751,7 +751,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5292
+     "equilibre": 4952
     },
     "statut": "simulé"
    },
@@ -845,7 +845,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 5010
+     "equilibre": 4687
     },
     "statut": "simulé"
    },
@@ -968,7 +968,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7758
+     "equilibre": 7270
     },
     "statut": "simulé"
    },
@@ -1091,7 +1091,7 @@
     "arme": null,
     "coups": [],
     "degats": {
-     "equilibre": 7968
+     "equilibre": 7472
     },
     "statut": "simulé"
    }
@@ -1099,6 +1099,6 @@
  },
  "moyenne": {
   "offensif": 6773,
-  "equilibre": 6507
+  "equilibre": 6095
  }
 }

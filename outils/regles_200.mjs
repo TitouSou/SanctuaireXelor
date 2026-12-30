@@ -6,8 +6,11 @@ const nom = (o) => o?.name?.fr ?? o?.name ?? '';
 export const NIVEAU = 200, PV_BASE = 1050 + 100, POINTS = 995;
 export const PROFILS_200 = {
   offensif: { pv: 0, resMin: -Infinity, resMoy: -Infinity, malusMax: 1 },
-  equilibre: { pv: 4000, resMin: 0, resMoy: 25, malusMax: 0 },
+  equilibre: { pv: 4000, resMin: 0, resMoy: 30, malusMax: 0 }, // 30 % de résistance moyenne depuis le 29/12/2026 (25 avant)
 };
+// Équilibré : un stuff à 5 PM n'est retenu que s'il fait au moins +10 % sur le meilleur à 6 PM de la même voie et de la même
+// version d'exo (✅ joueur, 29/12/2026). L'Offensif reste toujours à 6 PM.
+export const SEUIL_5PM = 1.10;
 // Exos : +1 PA et / ou +1 PM sur le total du personnage. Le joueur choisit lui-même l'objet à forgemager (28/12/2026).
 export const EXOS = { aucun: [0, 0], pa: [1, 0], pm: [0, 1], papm: [1, 1] };
 export const SLOTS_EXO = ['coiffe', 'amulette', 'anneau1', 'anneau2', 'ceinture', 'bottes', 'cape', 'arme', 'bouclier'];
